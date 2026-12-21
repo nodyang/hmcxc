@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<ActionService>
+    <Design>
+        <Path path="报表/胶片冷却报表">
+          <Action action="8977DEEC-F18A-4509-BD8E-73F83A8A6F5B">
+            <Caption>窗体初始化</Caption>
+            <Remark>上校称报表初始化</Remark>
+          </Action>
+          <Action action="D07AF257-FC7C-4010-9C28-FE15114D4D92">
+            <Caption>查询</Caption>
+            <Remark>查询</Remark>
+          </Action>
+          <Action action="B019C016-A99E-41B9-ADC3-871A900C265D">
+            <Caption>打印</Caption>
+            <Remark>打印</Remark>
+          </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+      <Design action="8977DEEC-F18A-4509-BD8E-73F83A8A6F5B">
+        <Runtime action="4E8BB06E-54CF-481A-9E38-0051E3408DD8"/>
+      </Design>
+      <!--查询-->
+      <Design action="D07AF257-FC7C-4010-9C28-FE15114D4D92">
+        <Runtime action="3AE44186-47C7-4637-87E8-98930086742F"/>
+      </Design>
+     <!--打印-->
+      <Design action="B019C016-A99E-41B9-ADC3-871A900C265D">
+        <Runtime action="A1567504-C604-4D54-9937-C61929038C69"/>
+      </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+          <Action action="4E8BB06E-54CF-481A-9E38-0051E3408DD8" class="Mesnac.Action.Feeding.Report.PptCool.InitFormAction"/>
+          <Action action="3AE44186-47C7-4637-87E8-98930086742F" class="Mesnac.Action.Feeding.Report.PptCool.SelectAction"/>
+          <Action action="A1567504-C604-4D54-9937-C61929038C69" class="Mesnac.Action.Feeding.Report.PptCool.ExportAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

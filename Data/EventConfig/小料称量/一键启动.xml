@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<ActionService>
+  <Design>
+    <Path path="一键启动">
+      <Action action="FA37B2B6BB6B43DF8BB54A5A632BA815">
+        <Caption>一键启动初始化</Caption>
+        <Remark>一键启动初始化</Remark>
+      </Action>
+      <Action action="C4DE00CB487D42D4B063430E6130DD4A">
+        <Caption>步骤1初始化</Caption>
+        <Remark>步骤1初始化</Remark>
+      </Action>
+      <Action action="41DE7E13DAFD46F68401BE37B5FA72F4">
+        <Caption>步骤2初始化</Caption>
+        <Remark>步骤2初始化</Remark>
+      </Action>
+      <Action action="F5B8034B8039482BBB049ADA398D01BA">
+        <Caption>步骤3初始化</Caption>
+        <Remark>步骤3初始化</Remark>
+      </Action>
+    </Path>
+  </Design>
+
+  <DesignToRuntime>
+    <Design action="FA37B2B6BB6B43DF8BB54A5A632BA815">
+      <Runtime action="38CE98D959324128ABD3DD3F88220AE9"/>
+    </Design>
+    <Design action="C4DE00CB487D42D4B063430E6130DD4A">
+      <Runtime action="58FC03F27DC048BC8E812CD15460A5F5"/>
+    </Design>
+    <Design action="41DE7E13DAFD46F68401BE37B5FA72F4">
+      <Runtime action="080ED480931442709E67E2C62F7181DA"/>
+    </Design>
+    <Design action="F5B8034B8039482BBB049ADA398D01BA">
+      <Runtime action="9F9701CA8E1E4C799581272B80A02EC8"/>
+    </Design>
+  </DesignToRuntime>
+
+  <Runtime>
+    <Import assembly = "Data/Action/ChemicalWeighing/Mesnac.Action.ChemicalWeighing.dll">
+      <Action action="38CE98D959324128ABD3DD3F88220AE9" class="Mesnac.Action.ChemicalWeighing.OneButtonStart.OneButtonStartInit"/>
+      <Action action="58FC03F27DC048BC8E812CD15460A5F5" class="Mesnac.Action.ChemicalWeighing.OneButtonStart.Step1Init"/>
+      <Action action="080ED480931442709E67E2C62F7181DA" class="Mesnac.Action.ChemicalWeighing.OneButtonStart.Step2Init"/>
+      <Action action="9F9701CA8E1E4C799581272B80A02EC8" class="Mesnac.Action.ChemicalWeighing.OneButtonStart.Step3Init"/>
+    </Import>
+  </Runtime>
+</ActionService>

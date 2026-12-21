@@ -1,0 +1,73 @@
+<?xml version="1.0"?>
+<ActionService>
+  <Design>
+    <Path path="监控画面">
+      <Action action="3AF2FD2A3D8046E1A74BAAEEF8108CBD">
+        <Caption>料仓参数设置</Caption>
+        <Remark>料仓参数设置</Remark>
+      </Action>
+      <Action action="97CCB8DB813342CBAF985F4A64C87AF7">
+        <Caption>小料主监控初始化</Caption>
+        <Remark>小料主监控初始化</Remark>
+      </Action>
+      <Action action="CA95305B2B0F476587664AB133CBA40D">
+        <Caption>画面跳转InPanel</Caption>
+        <Remark>画面跳转InPanel</Remark>
+      </Action>
+      <Action action="B26D97EEA4F04E589FB0673B43BD4723">
+        <Caption>画面跳转InTag</Caption>
+        <Remark>画面跳转InTag</Remark>
+      </Action>
+      <Action action="2304E11EF450454AACB90C19FB502A75">
+          <Caption>文本框写入</Caption>
+          <Remark>文本框写入</Remark>
+      </Action>
+      <Action action="A59ADB15AA324DF19D92727DD9DC36B9">
+          <Caption>复选框写入</Caption>
+          <Remark>复选框写入</Remark>
+      </Action>
+      <Action action="D41616A222D642EBBFE9BB1956C6D561">
+          <Caption>下拉框写入</Caption>
+          <Remark>下拉框写入</Remark>
+      </Action>
+    </Path>
+  </Design>
+
+  <DesignToRuntime>
+    <Design action="3AF2FD2A3D8046E1A74BAAEEF8108CBD">
+      <Runtime action="4EF541839A5D489D93A871F4CBFEC9DB"/>
+    </Design>
+    <Design action="97CCB8DB813342CBAF985F4A64C87AF7">
+      <Runtime action="14BE9B7088B141EC8B039FB8C3556E86"/>
+    </Design>
+    <Design action="CA95305B2B0F476587664AB133CBA40D">
+      <Runtime action="1DE6321B8A1044AA92B7578C89411381"/>
+    </Design>
+    <Design action="B26D97EEA4F04E589FB0673B43BD4723">
+      <Runtime action="C4702CA71E3E4AE29FBAFFBDF622347E"/>
+    </Design>
+    <Design action="2304E11EF450454AACB90C19FB502A75">
+      <Runtime action="38E06692488C4B2DB72F557247C52E50"/>
+    </Design>
+    <Design action="A59ADB15AA324DF19D92727DD9DC36B9">
+      <Runtime action="14E6A92FC6A94322AC6589C91F078F9A"/>
+    </Design>
+    <Design action="D41616A222D642EBBFE9BB1956C6D561">
+      <Runtime action="D3B7CD9009304300A26D92EC5F655B5C"/>
+    </Design>
+  </DesignToRuntime>
+
+  <Runtime>
+    <Import assembly = "Data/Action/ChemicalWeighing/Mesnac.Action.ChemicalWeighing.dll">
+      <Action action="4EF541839A5D489D93A871F4CBFEC9DB" class="Mesnac.Action.ChemicalWeighing.Product.StorageBinViewDio.SBVSetFromViewAction"/>
+      <Action action="14BE9B7088B141EC8B039FB8C3556E86" class="Mesnac.Action.ChemicalWeighing.FinishBatch.SCADAHelper.InitScadaAction"/>
+      <Action action="38E06692488C4B2DB72F557247C52E50" class="Mesnac.Action.ChemicalWeighing.FinishBatch.SCADAHelper.TextBoxWrite"/>
+      <Action action="14E6A92FC6A94322AC6589C91F078F9A" class="Mesnac.Action.ChemicalWeighing.FinishBatch.SCADAHelper.CheckBoxWrite"/>
+      <Action action="D3B7CD9009304300A26D92EC5F655B5C" class="Mesnac.Action.ChemicalWeighing.FinishBatch.SCADAHelper.ComboboxWrite"/>
+    </Import>
+    <Import assembly = "Data/Action/Default/Mesnac.Action.Default.dll">
+      <Action action="1DE6321B8A1044AA92B7578C89411381" class="Mesnac.Action.Default.Scada.FormShowInPanel"/>
+      <Action action="C4702CA71E3E4AE29FBAFFBDF622347E" class="Mesnac.Action.Default.Scada.FormShowInTag"/>
+    </Import>
+  </Runtime>
+</ActionService>

@@ -1,0 +1,53 @@
+<?xml version="1.0"?>
+<ActionService>
+    <Design>
+        <Path path="日志/报警日志">
+            <Action action="EB021692D8C646F783E20E024A7BC220">
+                <Caption>系统报警日志初始化</Caption>
+                <Remark>系统报警日志初始化</Remark>
+            </Action>
+            <Action action="83C2299EC8444AB289DADB5E927CC2A9">
+                <Caption>系统报警日志查询</Caption>
+                <Remark>系统报警日志查询</Remark>
+            </Action>
+            <Action action="E592442512B14B39862C402AB0EE30BD">
+                <Caption>导出报警日志</Caption>
+                <Remark>导出报警日志到Excel中</Remark>
+            </Action>
+        </Path>
+        <Path path="报警/控件报警">
+            <Action action="83C2299EC8444AB289DADB5E927CC2B0">
+                <Caption>控件报警事件</Caption>
+                <Remark>控件报警事件处理</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--报警日志初始化-->
+        <Design action="EB021692D8C646F783E20E024A7BC220">
+            <Runtime action="64A6181817DB4021AC6D14B252832C70"/>
+        </Design>
+        <!--报警日志查询-->
+        <Design action="83C2299EC8444AB289DADB5E927CC2A9">
+            <Runtime action="82323CD689664563B6BB130C19673B2D"/>
+        </Design>
+        <!--导出报警日志-->
+        <Design action="E592442512B14B39862C402AB0EE30BD">
+            <Runtime action="7751CF23B8754313B984FB1C3D2777F8"/>
+        </Design>
+        <!--报警/控件报警-->
+        <Design action="83C2299EC8444AB289DADB5E927CC2B0">
+            <Runtime action="C56634E38CEC4B7992481E07C6AAF59D"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="64A6181817DB4021AC6D14B252832C70" class="Mesnac.Action.Feeding.Report.AlarmReportInit"/>
+            <Action action="82323CD689664563B6BB130C19673B2D" class="Mesnac.Action.Feeding.Report.AlarmReportSelect"/>
+            <Action action="C56634E38CEC4B7992481E07C6AAF59D" class="Mesnac.Action.Feeding.Alarm.ControlAlarmAction"/>
+            <Action action="7751CF23B8754313B984FB1C3D2777F8" class="Mesnac.Action.Feeding.Report.ExportAlarmDataAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

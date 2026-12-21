@@ -1,0 +1,213 @@
+<?xml version="1.0"?>
+<ActionService>
+    <Design>
+        <Path path="工艺管理/配方管理">
+            <Action action="77F39EAD21EB4A3189E7D009A223D0A6">
+                <Caption>窗体初始化</Caption>
+                <Remark>窗体初始化</Remark>
+            </Action>
+            <Action action="3D6A731DE0E54020A8C09BCCE8A25C47">
+                <Caption>选择配方类型</Caption>
+                <Remark>选择配方类型组合框</Remark>
+            </Action>
+            <Action action="F0071940B77045DC948C05A72ACF4592">
+                <Caption>选择配方物料</Caption>
+                <Remark>选择配方物料组合框</Remark>
+            </Action>
+            <Action action="C9D668727FA34FF8ABDCE014D5E1564A">
+                <Caption>配方状态-全部</Caption>
+                <Remark>配方状态-全部</Remark>
+            </Action>
+            <Action action="2EF955DC30CF42BEAF8F7321A5D80E50">
+                <Caption>配方状态-用完</Caption>
+                <Remark>配方状态-用完</Remark>
+            </Action>
+            <Action action="5746B66E72BC4976B4809AC798A9CDD2">
+                <Caption>配方状态-正用</Caption>
+                <Remark>配方状态-正用</Remark>
+            </Action>
+            <Action action="8AB5345B9BAA4C15BE60134A86EFFAC1">
+                <Caption>配方状态-作废</Caption>
+                <Remark>配方状态-作废</Remark>
+            </Action>
+            <Action action="767CCDE2C4A14ECD895C0F83C898DB9B">
+                <Caption>刷新</Caption>
+                <Remark>刷新配方</Remark>
+            </Action>
+            <Action action="94F5196CCF9149BD9693A141C378FAA4">
+                <Caption>配方筛选</Caption>
+                <Remark>配方筛选</Remark>
+            </Action>
+            <Action action="0587AA81BFF0433AB834DA53BCF46929">
+                <Caption>查询</Caption>
+                <Remark>配方查询</Remark>
+            </Action>
+            <Action action="BE5A815489624F56AC29D7D6FAC0AFCE">
+                <Caption>添加</Caption>
+                <Remark>界面进入配方添加状态</Remark>
+            </Action>
+            <Action action="DFCD7B54FCF74F68AFC248F29801F16B">
+                <Caption>修改</Caption>
+                <Remark>界面进入配方编辑状态</Remark>
+            </Action>
+            <Action action="DBA87552179840FFAA708E312D1B7D87">
+                <Caption>删除</Caption>
+                <Remark>删除当前配方</Remark>
+            </Action>
+            <Action action="FECD03F6C9C846DE994139DDC71DB024">
+                <Caption>保存</Caption>
+                <Remark>保存添加或编辑后的配方</Remark>
+            </Action>
+            <Action action="CE1A7268CBC442A48161602F9854156E">
+                <Caption>另存为</Caption>
+                <Remark>配方另存为</Remark>
+            </Action>
+            <Action action="2B24CE8898B5494BA6C31F11C97C388F">
+                <Caption>取消</Caption>
+                <Remark>取消添加或编辑状态</Remark>
+            </Action>
+            <Action action="21E9ACD4EE114329B0C13BE31580924F">
+                <Caption>导出</Caption>
+                <Remark>导出所有配方数据</Remark>
+            </Action>
+            <Action action="41EB741C7E984C939E21FB93D300C020">
+                <Caption>导入</Caption>
+                <Remark>导入所有配方数据</Remark>
+            </Action>
+            <Action action="85D9961B73BD486B9B19FA2C3D2682F7">
+                <Caption>撤销</Caption>
+                <Remark>撤销最近的操作</Remark>
+            </Action>
+            <Action action="9F8E17B180E0492AB9760E14780D2E05">
+                <Caption>恢复</Caption>
+                <Remark>恢复最近的操作</Remark>
+            </Action>
+            <Action action="17502BB4683E4C6FA8DBD1F23CF06EC5">
+                <Caption>显示计划配方</Caption>
+                <Remark>显示选中计划对应的配方</Remark>
+            </Action>
+            <Action action="52EB741C7E984C939E21FB93D300C052">
+                <Caption>配方报表(预览)</Caption>
+                <Remark>配方报表明细</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="77F39EAD21EB4A3189E7D009A223D0A6">
+            <Runtime action="B6F409336D494673A60FDF5E32AE4E9C"/>
+            <!--<Runtime action="ACAC0C47CEB04BABAF6622568178E66C"/>-->
+        </Design>
+        <!--选择配方类型-->
+        <Design action="3D6A731DE0E54020A8C09BCCE8A25C47">
+            <Runtime action="348BA6DAFF674DEEB6F58264289B6678"/>
+        </Design>
+        <!--选择配方物料-->
+        <Design action="F0071940B77045DC948C05A72ACF4592">
+            <Runtime action="A32839C6E7034A14A1A0CAAF75063D7F"/>
+        </Design>
+        <!--选择配方状态 全部-->
+        <Design action="C9D668727FA34FF8ABDCE014D5E1564A">
+            <Runtime action="BC9BF8D8799F4D3B896EB7DC78570BB7"/>
+        </Design>
+        <!--选择配方状态 用完-->
+        <Design action="2EF955DC30CF42BEAF8F7321A5D80E50">
+            <Runtime action="BC9BF8D8799F4D3B896EB7DC78570BB7" parameters="0"/>
+        </Design>
+        <!--选择配方状态 正用-->
+        <Design action="5746B66E72BC4976B4809AC798A9CDD2">
+            <Runtime action="BC9BF8D8799F4D3B896EB7DC78570BB7" parameters="1"/>
+        </Design>
+        <!--选择配方状态 作废-->
+        <Design action="8AB5345B9BAA4C15BE60134A86EFFAC1">
+            <Runtime action="BC9BF8D8799F4D3B896EB7DC78570BB7" parameters="2"/>
+        </Design>
+        <!--刷新-->
+        <Design action="767CCDE2C4A14ECD895C0F83C898DB9B">
+            <Runtime action="E5B26C6879814E6DA60D0740A3DADBDF"/>
+        </Design>
+        <!--配方筛选-->
+        <Design action="94F5196CCF9149BD9693A141C378FAA4">
+            <Runtime action="CBF8E2572F5446EE9E04DBBE0AEAA256"/>
+        </Design>
+        <!--查询-->
+        <Design action="0587AA81BFF0433AB834DA53BCF46929">
+            <Runtime action="D035CADE50B34E069FBFCD4CA942C6C2"/>
+        </Design>
+        <!--添加-->
+        <Design action="BE5A815489624F56AC29D7D6FAC0AFCE">
+            <Runtime action="EC856D5742E4439C836A5079ED2F46C0"/>
+        </Design>
+        <!--修改-->
+        <Design action="DFCD7B54FCF74F68AFC248F29801F16B">
+            <Runtime action="CCAF164804E044AC895E21015E4851C1"/>
+        </Design>
+        <!--删除-->
+        <Design action="DBA87552179840FFAA708E312D1B7D87">
+            <Runtime action="A43087CE99D64549B9FAC34027FC5860"/>
+        </Design>
+        <!--保存-->
+        <Design action="FECD03F6C9C846DE994139DDC71DB024">
+            <Runtime action="AD770811A4C943428B342D0E359502F7"/>
+            <Runtime action="E5B26C6879814E6DA60D0740A3DADBDF"/>
+        </Design>
+        <!--另存为-->
+        <Design action="CE1A7268CBC442A48161602F9854156E">
+            <Runtime action="88E5ADE6BB44498E8BC5FD61872668A9"/>
+        </Design>
+        <!--取消-->
+        <Design action="2B24CE8898B5494BA6C31F11C97C388F">
+            <Runtime action="8F17F1459FBB46A4913B95952E322173"/>
+        </Design>
+        <!--导出-->
+        <Design action="21E9ACD4EE114329B0C13BE31580924F">
+            <Runtime action="DFB5793E16044CFF9822536104E44434"/>
+        </Design>
+        <!--导入-->
+        <Design action="41EB741C7E984C939E21FB93D300C020">
+            <Runtime action="C6CEBB2624394041BAF5B11D52653860"/>
+        </Design>
+        <!--撤销-->
+        <Design action="85D9961B73BD486B9B19FA2C3D2682F7">
+            <Runtime action="4CD57755DFAE472684E5A0D78BCD26E0"/>
+        </Design>
+        <!--恢复-->
+        <Design action="9F8E17B180E0492AB9760E14780D2E05">
+            <Runtime action="EB9099D723784B5CB8E8AD1C75DFCACA"/>
+        </Design>
+        <!--显示计划配方-->
+        <Design action="17502BB4683E4C6FA8DBD1F23CF06EC5">
+            <Runtime action="70FE1D2F22A14775BFB1F640D4CDB1A3"/>
+        </Design>
+        <!--配方明细-->
+        <Design action="52EB741C7E984C939E21FB93D300C052">
+            <Runtime action="99FE1D2F22A14775BFB1F640D4CDB166"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="B6F409336D494673A60FDF5E32AE4E9C" class="Mesnac.Action.Feeding.Technical.PmtRecipe.InitFormAction"/>
+            <Action action="348BA6DAFF674DEEB6F58264289B6678" class="Mesnac.Action.Feeding.Technical.PmtRecipe.SelectRecipeTypeComboBoxAction"/>
+            <Action action="BC9BF8D8799F4D3B896EB7DC78570BB7" class="Mesnac.Action.Feeding.Technical.PmtRecipe.SelectRecipeStateAction"/>
+            <Action action="A32839C6E7034A14A1A0CAAF75063D7F" class="Mesnac.Action.Feeding.Technical.PmtRecipe.SelectRecipeMaterialAction"/>
+            <Action action="E5B26C6879814E6DA60D0740A3DADBDF" class="Mesnac.Action.Feeding.Technical.PmtRecipe.RefreshAction"/>
+            <Action action="CBF8E2572F5446EE9E04DBBE0AEAA256" class="Mesnac.Action.Feeding.Technical.PmtRecipe.FilterAction"/>
+            <Action action="ACAC0C47CEB04BABAF6622568178E66C" class="Mesnac.Action.Feeding.Technical.PmtRecipe.NewEmptyRecipeAction"/>
+            <Action action="D035CADE50B34E069FBFCD4CA942C6C2" class="Mesnac.Action.Feeding.Technical.PmtRecipe.SelectAction"/>
+            <Action action="EC856D5742E4439C836A5079ED2F46C0" class="Mesnac.Action.Feeding.Technical.PmtRecipe.InsertAction"/>
+            <Action action="CCAF164804E044AC895E21015E4851C1" class="Mesnac.Action.Feeding.Technical.PmtRecipe.ModifyAction"/>
+            <Action action="A43087CE99D64549B9FAC34027FC5860" class="Mesnac.Action.Feeding.Technical.PmtRecipe.DeleteAction"/>
+            <Action action="AD770811A4C943428B342D0E359502F7" class="Mesnac.Action.Feeding.Technical.PmtRecipe.SaveAction"/>
+            <Action action="88E5ADE6BB44498E8BC5FD61872668A9" class="Mesnac.Action.Feeding.Technical.PmtRecipe.SaveAsAction"/>
+            <Action action="8F17F1459FBB46A4913B95952E322173" class="Mesnac.Action.Feeding.Technical.PmtRecipe.CancelAction"/>
+            <Action action="DFB5793E16044CFF9822536104E44434" class="Mesnac.Action.Feeding.Technical.PmtRecipe.ExportAction"/>
+            <Action action="C6CEBB2624394041BAF5B11D52653860" class="Mesnac.Action.Feeding.Technical.PmtRecipe.ImportAction"/>
+            <Action action="4CD57755DFAE472684E5A0D78BCD26E0" class="Mesnac.Action.Feeding.Technical.PmtRecipe.UndoAction"/>
+            <Action action="EB9099D723784B5CB8E8AD1C75DFCACA" class="Mesnac.Action.Feeding.Technical.PmtRecipe.RedoAction"/>
+            <Action action="70FE1D2F22A14775BFB1F640D4CDB1A3" class="Mesnac.Action.Feeding.Technical.PmtRecipe.ShowPlanRecipeAction"/>
+            <Action action="99FE1D2F22A14775BFB1F640D4CDB166" class="Mesnac.Action.Feeding.Technical.PmtRecipe.RecipeReportAction"/>          
+        </Import>
+    </Runtime>
+</ActionService>

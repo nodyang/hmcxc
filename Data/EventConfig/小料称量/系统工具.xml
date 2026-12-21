@@ -1,0 +1,80 @@
+﻿<?xml version="1.0"?>
+<ActionService>
+    <Design>
+        <Path path="系统工具">
+          <Action action="A40D04AB7520472A84BC80C920463B8C">
+            <Caption>计算器</Caption>
+            <Remark>调用系统计算器</Remark>
+          </Action>
+          <Action action="22AB6B4BFA1646F7BA9D50951F23A3C1">
+            <Caption>同步网络时间</Caption>
+            <Remark>同步网络服务器的系统时间</Remark>
+          </Action>
+          <Action action="91CB1366D0BD42428D58B16CDC0F176B">
+            <Caption>系统配置</Caption>
+            <Remark>系统配置</Remark>
+          </Action>
+          <Action action="0EC980699EAC4F9CB913DE2654B7017D">
+            <Caption>PLC配置下传初始化</Caption>
+            <Remark>PLC配置下传初始化</Remark>
+          </Action>
+          <Action action="918F52C2C05C4EE18CA1F6A1E075233C">
+            <Caption>PLC配置下传</Caption>
+            <Remark>PLC配置下传</Remark>
+          </Action>
+          <Action action="ED207BB456024989AB45DED2845B62EE">
+            <Caption>从数据库获取配置</Caption>
+            <Remark>从数据库获取配置</Remark>
+          </Action>
+          <Action action="916F2822D90E404FA6CCBB6ED5C229BF">
+            <Caption>历史曲线</Caption>
+            <Remark>历史曲线</Remark>
+          </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+      <!--计算器-->
+      <Design action="A40D04AB7520472A84BC80C920463B8C">
+        <Runtime action="10EEA0CAFC954920A4845BEA640DB7C4"/>
+      </Design>
+      <!--同步网络服务器时间-->
+      <Design action="22AB6B4BFA1646F7BA9D50951F23A3C1">
+        <Runtime action="3FAC45A309B44E7CB7B32E8FD41CB73A"/>
+      </Design>
+      <!--系统配置-->
+      <Design action="91CB1366D0BD42428D58B16CDC0F176B">
+        <Runtime action="509FB14D58A44DE7BA7BBBADA39F9A68"/>
+      </Design>
+      <!--PLC配置下传初始化-->
+      <Design action="0EC980699EAC4F9CB913DE2654B7017D">
+        <Runtime action="E46AFD6180E24B71ACB6DD9CD7B2526A"/>
+      </Design>
+      <!--PLC配置下传-->
+      <Design action="918F52C2C05C4EE18CA1F6A1E075233C">
+        <Runtime action="8C6BA34119EB4E8DB62685BE4F85A853"/>
+      </Design>
+      <!--从数据库获取配置-->
+      <Design action="ED207BB456024989AB45DED2845B62EE">
+        <Runtime action="2FB45CFF9DE743B68419A6DCE48351B0"/>
+      </Design>
+      <!--历史曲线-->
+      <Design action="916F2822D90E404FA6CCBB6ED5C229BF">
+        <Runtime action="8926EEC552F247ADB3ED4612B7D45A85"/>
+      </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+      <Import assembly = "Data/Action/Default/Mesnac.Action.Default.dll">
+        <Action action="10EEA0CAFC954920A4845BEA640DB7C4" class="Mesnac.Action.Default.Tools.CalCalculatorAction"/>
+        <Action action="3FAC45A309B44E7CB7B32E8FD41CB73A" class="Mesnac.Action.Default.Tools.SystemDateTimeAction"/>
+      </Import>
+      <Import assembly = "Data/Action/ChemicalWeighing/Mesnac.Action.ChemicalWeighing.dll">
+        <Action action="509FB14D58A44DE7BA7BBBADA39F9A68" class="Mesnac.Action.ChemicalWeighing.SysSetting.SysSettingAction"/>
+        <Action action="E46AFD6180E24B71ACB6DD9CD7B2526A" class="Mesnac.Action.ChemicalWeighing.SysSetting.PlcCommandDownInitAction"/>
+        <Action action="8C6BA34119EB4E8DB62685BE4F85A853" class="Mesnac.Action.ChemicalWeighing.SysSetting.PlcCommandDownAction"/>
+        <Action action="2FB45CFF9DE743B68419A6DCE48351B0" class="Mesnac.Action.ChemicalWeighing.SysSetting.ParaDownFromDB"/>
+        <Action action="8926EEC552F247ADB3ED4612B7D45A85" class="Mesnac.Action.ChemicalWeighing.Curve.CurveShowAction"/>
+      </Import>
+    </Runtime>
+</ActionService>

@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="自动称量参数">
+            <Action action="64F6975609244259AA51C6725BF669DD">
+                <Caption>窗体初始化</Caption>
+                <Remark>窗体初始化</Remark>
+            </Action>
+            <Action action="E79054919FA8412680C77D48D74219CC">
+                <Caption>查询</Caption>
+                <Remark>查询称量参数</Remark>
+            </Action>
+            <Action action="CE6FCEE874284C63A32C98FF29CA7EB1">
+                <Caption>添加</Caption>
+                <Remark>添加称量参数</Remark>
+            </Action>
+            <Action action="4AA2B4C18EEF465F8E3FAD4BF07A5FEF">
+                <Caption>修改</Caption>
+                <Remark>修改称量参数</Remark>
+            </Action>
+          <Action action="649186A2A6394DE581CB8A4A13AE8C78">
+                <Caption>删除</Caption>
+                <Remark>删除选中的称量参数</Remark>
+          </Action>
+          <Action action="4AB5323475974B53B424728A16FAC26E">
+                <Caption>导出</Caption>
+                <Remark>导出称量参数至Excel</Remark>
+          </Action>
+          <Action action="6FD50FDAF7094A5583660BE075A79D59">
+                <Caption>导入</Caption>
+                <Remark>从Excel导入称量参数</Remark>
+          </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="64F6975609244259AA51C6725BF669DD">
+            <Runtime action="95237051EDC543178BBD4215AE0231F2"/>
+        </Design>
+        <!--查询-->
+        <Design action="E79054919FA8412680C77D48D74219CC">
+            <Runtime action="9D7722949A0E44C69357AFD9ABB8F607"/>
+        </Design>
+        <!--添加-->
+        <Design action="CE6FCEE874284C63A32C98FF29CA7EB1">
+            <Runtime action="F8E36F045FE44FF7B774D95F1F53B7BD"/>
+            <!--窗体初始化-->
+            <Runtime action="95237051EDC543178BBD4215AE0231F2"/>
+        </Design>
+        <!--修改-->
+        <Design action="4AA2B4C18EEF465F8E3FAD4BF07A5FEF">
+            <Runtime action="22FE3AD38CD24DA59A4872CDBF6E4119"/>
+            <!--窗体初始化-->
+            <Runtime action="95237051EDC543178BBD4215AE0231F2"/>
+        </Design>
+        <!--删除选中的称量参数-->
+        <Design action="649186A2A6394DE581CB8A4A13AE8C78">
+            <Runtime action="0123D38013224510921A6034EFC5AA23"/>
+            <!--窗体初始化-->
+            <Runtime action="95237051EDC543178BBD4215AE0231F2"/>
+        </Design>
+        <!--导出-->
+        <Design action="4AB5323475974B53B424728A16FAC26E">
+            <Runtime action="B9BB8F16477F4C6C8B2CAC6CECA9F926"/>
+        </Design>
+        <!--导入-->
+        <Design action="6FD50FDAF7094A5583660BE075A79D59">
+            <Runtime action="1109106B76B6450CBC20148DFCC4064D"/>
+            <!--窗体初始化-->
+            <Runtime action="95237051EDC543178BBD4215AE0231F2"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/ChemicalWeighing/Mesnac.Action.ChemicalWeighing.dll">
+            <Action action="95237051EDC543178BBD4215AE0231F2" class="Mesnac.Action.ChemicalWeighing.AutoParameters.InitFormAction"/>
+            <Action action="9D7722949A0E44C69357AFD9ABB8F607" class="Mesnac.Action.ChemicalWeighing.AutoParameters.SelectAction"/>
+            <Action action="F8E36F045FE44FF7B774D95F1F53B7BD" class="Mesnac.Action.ChemicalWeighing.AutoParameters.InsertAction"/>
+            <Action action="22FE3AD38CD24DA59A4872CDBF6E4119" class="Mesnac.Action.ChemicalWeighing.AutoParameters.ModifyAction"/>
+            <Action action="0123D38013224510921A6034EFC5AA23" class="Mesnac.Action.ChemicalWeighing.AutoParameters.DeleteAction"/>
+            <Action action="B9BB8F16477F4C6C8B2CAC6CECA9F926" class="Mesnac.Action.ChemicalWeighing.AutoParameters.ExportAction"/>
+            <Action action="1109106B76B6450CBC20148DFCC4064D" class="Mesnac.Action.ChemicalWeighing.AutoParameters.ImportAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

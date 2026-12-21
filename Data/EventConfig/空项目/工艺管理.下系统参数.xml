@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="工艺管理/下系统参数">
+            <Action action="064F1D72B0F04F7090037F52256E50C3">
+                <Caption>窗体初始化</Caption>
+                <Remark>窗体初始化</Remark>
+            </Action>
+            <Action action="0898A5C65E1C44B487BA2154A56D5719">
+                <Caption>保存</Caption>
+                <Remark>保存</Remark>
+            </Action>
+            <Action action="04BF55D121B64525B1B4C05362E81428">
+                <Caption>下传PLC</Caption>
+                <Remark>下传PLC</Remark>
+            </Action>
+        </Path>    
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="064F1D72B0F04F7090037F52256E50C3">
+            <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+            <Runtime action="DBAAFFD640574E56B98F86C511416BA0"/>
+        </Design>
+        <!--保存-->
+        <Design action="0898A5C65E1C44B487BA2154A56D5719">
+            <Runtime action="7CD199239B414A9AA81F2F12A14CDB23"/>
+        </Design>
+        <!--下传PLC-->
+        <Design action="04BF55D121B64525B1B4C05362E81428">
+            <Runtime action="5DC3999CB4D54D688D2E82997BFFE0C4"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="DBAAFFD640574E56B98F86C511416BA0" class="Mesnac.Action.Feeding.Technical.PmtMillSysParam.InitFormAction"/>
+            <Action action="7CD199239B414A9AA81F2F12A14CDB23" class="Mesnac.Action.Feeding.Technical.PmtMillSysParam.SaveAction"/>
+            <Action action="5DC3999CB4D54D688D2E82997BFFE0C4" class="Mesnac.Action.Feeding.Technical.PmtMillSysParam.DownloadAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

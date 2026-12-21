@@ -1,0 +1,462 @@
+
+  <Object type="Mesnac.Gui.Common.FrmRunTemplate, Mesnac.Gui.Common, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="FrmBasRole" children="Controls">
+    <Object type="System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="Panel2" children="Controls">
+      <Object type="Mesnac.Controls.Default.MCDataGridView, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCDataGridView1" children="Controls">
+        <Property name="DisplayAllColumn">False</Property>
+        <Property name="DgvColumn">
+          <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJoBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EYXRhR3JpZFZpZXdDb2x1bW5zLCBNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGxdXQMAAAAGX2l0ZW1zBV9zaXplCF92ZXJzaW9uBAAAKk1lc25hYy5Db250cm9scy5CYXNlLkRhdGFHcmlkVmlld0NvbHVtbnNbXQIAAAAICAkDAAAAAgAAAD4AAAAHAwAAAAABAAAABAAAAAQoTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGF0YUdyaWRWaWV3Q29sdW1ucwIAAAAJBAAAAAkFAAAADQIFBAAAAChNZXNuYWMuQ29udHJvbHMuQmFzZS5EYXRhR3JpZFZpZXdDb2x1bW5zAgAAAApfZmlsZWREYXRhDF9kaXNwbGF5TmFtZQEBAgAAAAYGAAAACFNlcUluZGV4BgcAAAAG5bqP5Y+3AQUAAAAEAAAABggAAAAIUm9sZU5hbWUGCQAAAAnop5LoibLlkI0L</Binary>
+        </Property>
+        <Property name="ClickActionList">
+          <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAEAAAAEAAAABwMAAAAAAQAAAAQAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAJBAAAAA0DBQQAAAAhTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uAwAAABU8R1VJRD5rX19CYWNraW5nRmllbGQVPE5hbWU+a19fQmFja2luZ0ZpZWxkFzxSZW1hcms+a19fQmFja2luZ0ZpZWxkAQEBAgAAAAYFAAAAIDJDNDdGMjBBOEI3QzQ2NTlCMEMxRDY2NDQ3MURCMzQ1BgYAAAAJ6YCJ5oup6KGMBgcAAAAV6YCJ5oup6KGo5qC85Lit55qE6KGMCw==</Binary>
+        </Property>
+        <Property name="DoubleClickActionList">
+          <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAAAAAAAAAAABwMAAAAAAQAAAAAAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAL</Binary>
+        </Property>
+        <Property name="SelectionChangedActionList">
+          <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAEAAAACAAAABwMAAAAAAQAAAAQAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAJBAAAAA0DBQQAAAAhTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uAwAAABU8R1VJRD5rX19CYWNraW5nRmllbGQVPE5hbWU+a19fQmFja2luZ0ZpZWxkFzxSZW1hcms+a19fQmFja2luZ0ZpZWxkAQEBAgAAAAYFAAAAIDJDNDdGMjBBOEI3QzQ2NTlCMEMxRDY2NDQ3MURCMzQ1BgYAAAAJ6YCJ5oup6KGMBgcAAAAV6YCJ5oup6KGo5qC85Lit55qE6KGMCw==</Binary>
+        </Property>
+        <Property name="MCKey" />
+        <Property name="MCDataSourceID">MCDataSource1</Property>
+        <Property name="IsDbControl">True</Property>
+        <Property name="InitDataSource">SELECT * FROM BasRole Order BY SeqIndex</Property>
+        <Property name="ActionDataSource">SELECT * FROM BasRole Order BY SeqIndex</Property>
+        <Property name="BindDataSource">
+          <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAE5TeXN0ZW0uRGF0YSwgVmVyc2lvbj00LjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3N2E1YzU2MTkzNGUwODkFAQAAABVTeXN0ZW0uRGF0YS5EYXRhVGFibGUDAAAAGURhdGFUYWJsZS5SZW1vdGluZ1ZlcnNpb24JWG1sU2NoZW1hC1htbERpZmZHcmFtAwEBDlN5c3RlbS5WZXJzaW9uAgAAAAkDAAAABgQAAACFBDw/eG1sIHZlcnNpb249IjEuMCIgZW5jb2Rpbmc9InV0Zi0xNiI/Pg0KPHhzOnNjaGVtYSB4bWxucz0iIiB4bWxuczp4cz0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEiIHhtbG5zOm1zZGF0YT0idXJuOnNjaGVtYXMtbWljcm9zb2Z0LWNvbTp4bWwtbXNkYXRhIj4NCiAgPHhzOmVsZW1lbnQgbmFtZT0iTUNEYXRhR3JpZFZpZXciPg0KICAgIDx4czpjb21wbGV4VHlwZT4NCiAgICA8L3hzOmNvbXBsZXhUeXBlPg0KICA8L3hzOmVsZW1lbnQ+DQogIDx4czplbGVtZW50IG5hbWU9InRtcERhdGFTZXQiIG1zZGF0YTpJc0RhdGFTZXQ9InRydWUiIG1zZGF0YTpNYWluRGF0YVRhYmxlPSJNQ0RhdGFHcmlkVmlldyIgbXNkYXRhOlVzZUN1cnJlbnRMb2NhbGU9InRydWUiPg0KICAgIDx4czpjb21wbGV4VHlwZT4NCiAgICAgIDx4czpjaG9pY2UgbWluT2NjdXJzPSIwIiBtYXhPY2N1cnM9InVuYm91bmRlZCIgLz4NCiAgICA8L3hzOmNvbXBsZXhUeXBlPg0KICA8L3hzOmVsZW1lbnQ+DQo8L3hzOnNjaGVtYT4GBQAAAIABPGRpZmZncjpkaWZmZ3JhbSB4bWxuczptc2RhdGE9InVybjpzY2hlbWFzLW1pY3Jvc29mdC1jb206eG1sLW1zZGF0YSIgeG1sbnM6ZGlmZmdyPSJ1cm46c2NoZW1hcy1taWNyb3NvZnQtY29tOnhtbC1kaWZmZ3JhbS12MSIgLz4EAwAAAA5TeXN0ZW0uVmVyc2lvbgQAAAAGX01ham9yBl9NaW5vcgZfQnVpbGQJX1JldmlzaW9uAAAAAAgICAgCAAAAAAAAAP//////////Cw==</Binary>
+        </Property>
+        <Property name="DbOptionType">None</Property>
+        <Property name="MCVisible">True</Property>
+        <Property name="MCEnabled">True</Property>
+        <Property name="MCMultiSelect">False</Property>
+        <Property name="AutoGenerateColumns">False</Property>
+        <Property name="BackgroundColor">White</Property>
+        <Property name="ColumnHeadersHeight">30</Property>
+        <Property name="Dock">Fill</Property>
+        <Property name="Location">0, 0</Property>
+        <Property name="Name">MCDataGridView1</Property>
+        <Property name="Size">884, 443</Property>
+        <Property name="TabIndex">12</Property>
+      </Object>
+      <Property name="Dock">Fill</Property>
+      <Property name="Location">0, 118</Property>
+      <Property name="Name">Panel2</Property>
+      <Property name="Size">884, 443</Property>
+    </Object>
+    <Object type="System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="Panel1" children="Controls">
+      <Object type="System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="GroupBox2" children="Controls">
+        <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCLabel6" children="Controls">
+          <Property name="Format" />
+          <Property name="TextName" />
+          <Property name="NewFillColor">Red</Property>
+          <Property name="OldFillColor">DarkGray</Property>
+          <Property name="MCKey" />
+          <Property name="MCDataSourceID" />
+          <Property name="IsDbControl">False</Property>
+          <Property name="InitDataSource" />
+          <Property name="ActionDataSource" />
+          <Property name="BindDataSource" />
+          <Property name="DbOptionType">None</Property>
+          <Property name="MCVisible">True</Property>
+          <Property name="MCEnabled">True</Property>
+          <Property name="Text">*</Property>
+          <Property name="ForeColor">Red</Property>
+          <Property name="Location">328, 31</Property>
+          <Property name="Name">MCLabel6</Property>
+          <Property name="Size">11, 12</Property>
+        </Object>
+        <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="lblGUID" children="Controls">
+          <Property name="Format" />
+          <Property name="TextName" />
+          <Property name="NewFillColor">Red</Property>
+          <Property name="OldFillColor">DarkGray</Property>
+          <Property name="MCKey">[DataSource1].[BasRole].[GUID]</Property>
+          <Property name="MCDataSourceID" />
+          <Property name="IsDbControl">True</Property>
+          <Property name="InitDataSource" />
+          <Property name="ActionDataSource" />
+          <Property name="BindDataSource" />
+          <Property name="DbOptionType">Modify</Property>
+          <Property name="MCVisible">False</Property>
+          <Property name="MCEnabled">True</Property>
+          <Property name="Text">lblGUID</Property>
+          <Property name="Font">微软雅黑, 10.5pt</Property>
+          <Property name="ForeColor">ActiveCaptionText</Property>
+          <Property name="Location">792, 18</Property>
+          <Property name="Name">lblGUID</Property>
+          <Property name="Size">86, 19</Property>
+        </Object>
+        <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCLabel2" children="Controls">
+          <Property name="Format" />
+          <Property name="TextName" />
+          <Property name="NewFillColor">Red</Property>
+          <Property name="OldFillColor">DarkGray</Property>
+          <Property name="MCKey">Role_RoleName</Property>
+          <Property name="MCDataSourceID" />
+          <Property name="IsDbControl">False</Property>
+          <Property name="InitDataSource" />
+          <Property name="ActionDataSource" />
+          <Property name="BindDataSource" />
+          <Property name="DbOptionType">None</Property>
+          <Property name="MCVisible">True</Property>
+          <Property name="MCEnabled">True</Property>
+          <Property name="TextAlign">MiddleRight</Property>
+          <Property name="Text">角色名</Property>
+          <Property name="Font">微软雅黑, 10.5pt</Property>
+          <Property name="Location">222, 25</Property>
+          <Property name="Name">MCLabel2</Property>
+          <Property name="Size">100, 20</Property>
+        </Object>
+        <Object type="Mesnac.Controls.Default.MCTextBox, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCTextBox2" children="Controls">
+          <Property name="KeyDownActionList">
+            <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAAAAAAAAAAABwMAAAAAAQAAAAAAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAL</Binary>
+          </Property>
+          <Property name="TextChangedActionList">
+            <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAAAAAAAAAAABwMAAAAAAQAAAAAAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAL</Binary>
+          </Property>
+          <Property name="WaterMarkText" />
+          <Property name="ControlType">Integer</Property>
+          <Property name="MaxValue">99999</Property>
+          <Property name="MinValue">1</Property>
+          <Property name="IsEmpty">True</Property>
+          <Property name="MCKey">[DataSource1].[BasRole].[SeqIndex]</Property>
+          <Property name="MCDataSourceID" />
+          <Property name="IsDbControl">True</Property>
+          <Property name="InitDataSource" />
+          <Property name="ActionDataSource" />
+          <Property name="BindDataSource" />
+          <Property name="DbOptionType">Modify</Property>
+          <Property name="MCVisible">True</Property>
+          <Property name="MCEnabled">True</Property>
+          <Property name="TextName" />
+          <Property name="ReadOnly">True</Property>
+          <Property name="Location">95, 25</Property>
+          <Property name="Name">MCTextBox2</Property>
+          <Property name="Size">100, 21</Property>
+          <Property name="TabIndex">1</Property>
+          <Property name="TabStop">False</Property>
+        </Object>
+        <Object type="Mesnac.Controls.Default.MCTextBox, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCTextBox1" children="Controls">
+          <Property name="KeyDownActionList">
+            <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAAAAAAAAAAABwMAAAAAAQAAAAAAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAL</Binary>
+          </Property>
+          <Property name="TextChangedActionList">
+            <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAAAAAAAAAAABwMAAAAAAQAAAAAAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAL</Binary>
+          </Property>
+          <Property name="WaterMarkText" />
+          <Property name="MaxValue">0</Property>
+          <Property name="MinValue">0</Property>
+          <Property name="IsEmpty">False</Property>
+          <Property name="MCKey">[DataSource1].[BasRole].[RoleName]</Property>
+          <Property name="MCDataSourceID" />
+          <Property name="IsDbControl">True</Property>
+          <Property name="InitDataSource" />
+          <Property name="ActionDataSource" />
+          <Property name="BindDataSource" />
+          <Property name="DbOptionType">Modify</Property>
+          <Property name="MCVisible">True</Property>
+          <Property name="MCEnabled">True</Property>
+          <Property name="TextName" />
+          <Property name="Location">345, 25</Property>
+          <Property name="Name">MCTextBox1</Property>
+          <Property name="Size">121, 21</Property>
+          <Property name="TabIndex">2</Property>
+        </Object>
+        <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCLabel1" children="Controls">
+          <Property name="Format" />
+          <Property name="TextName" />
+          <Property name="NewFillColor">Red</Property>
+          <Property name="OldFillColor">DarkGray</Property>
+          <Property name="MCKey">Role_Serial</Property>
+          <Property name="MCDataSourceID" />
+          <Property name="IsDbControl">False</Property>
+          <Property name="InitDataSource" />
+          <Property name="ActionDataSource" />
+          <Property name="BindDataSource" />
+          <Property name="DbOptionType">None</Property>
+          <Property name="MCVisible">True</Property>
+          <Property name="MCEnabled">True</Property>
+          <Property name="TextAlign">MiddleRight</Property>
+          <Property name="Text">序号</Property>
+          <Property name="Font">微软雅黑, 10.5pt</Property>
+          <Property name="Location">-11, 25</Property>
+          <Property name="Name">MCLabel1</Property>
+          <Property name="Size">100, 20</Property>
+        </Object>
+        <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCLabel4" children="Controls">
+          <Property name="Format" />
+          <Property name="TextName" />
+          <Property name="NewFillColor">Red</Property>
+          <Property name="OldFillColor">DarkGray</Property>
+          <Property name="MCKey">ShowMsgControl</Property>
+          <Property name="MCDataSourceID" />
+          <Property name="IsDbControl">False</Property>
+          <Property name="InitDataSource" />
+          <Property name="ActionDataSource" />
+          <Property name="BindDataSource" />
+          <Property name="DbOptionType">None</Property>
+          <Property name="MCVisible">False</Property>
+          <Property name="MCEnabled">True</Property>
+          <Property name="Text">提示信息……</Property>
+          <Property name="Font">微软雅黑, 10.5pt</Property>
+          <Property name="Location">556, 25</Property>
+          <Property name="Name">MCLabel4</Property>
+          <Property name="Size">129, 19</Property>
+        </Object>
+        <Property name="TabStop">False</Property>
+        <Property name="BackColor">White</Property>
+        <Property name="Dock">Fill</Property>
+        <Property name="Location">0, 50</Property>
+        <Property name="Name">GroupBox2</Property>
+        <Property name="Size">884, 68</Property>
+        <Property name="TabIndex">0</Property>
+      </Object>
+      <Object type="System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="GroupBox1" children="Controls">
+        <Object type="Mesnac.Controls.Default.MCButton, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCButton9" children="Controls">
+          <Property name="ClickActionList">
+            <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAEAAAAGAAAABwMAAAAAAQAAAAQAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAJBAAAAA0DBQQAAAAhTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uAwAAABU8R1VJRD5rX19CYWNraW5nRmllbGQVPE5hbWU+a19fQmFja2luZ0ZpZWxkFzxSZW1hcms+a19fQmFja2luZ0ZpZWxkAQEBAgAAAAYFAAAAIEMwRkRERDJDOTNGNDQyRDk4REYwOTYzMjQwQjBGQUIzBgYAAAAG5p+l6K+iBgcAAAAS5p+l6K+i6KeS6Imy5L+h5oGvCw==</Binary>
+          </Property>
+          <Property name="MCKey">Role_Select</Property>
+          <Property name="MCDataSourceID" />
+          <Property name="IsDbControl">False</Property>
+          <Property name="InitDataSource" />
+          <Property name="ActionDataSource" />
+          <Property name="BindDataSource" />
+          <Property name="DbOptionType">None</Property>
+          <Property name="MCVisible">True</Property>
+          <Property name="MCEnabled">True</Property>
+          <Property name="MCPurview">False</Property>
+          <Property name="Format" />
+          <Property name="TextName" />
+          <Property name="NewFillColor">Red</Property>
+          <Property name="OldFillColor">DarkGray</Property>
+          <Property name="FlatStyle">Popup</Property>
+          <Property name="Text">查询</Property>
+          <Property name="Font">微软雅黑, 10.5pt</Property>
+          <Property name="Location">12, 13</Property>
+          <Property name="Name">MCButton9</Property>
+          <Property name="Size">100, 30</Property>
+          <Property name="TabIndex">4</Property>
+        </Object>
+        <Object type="Mesnac.Controls.Default.MCButton, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCButton8" children="Controls">
+          <Property name="ClickActionList">
+            <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAEAAAACAAAABwMAAAAAAQAAAAQAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAJBAAAAA0DBQQAAAAhTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uAwAAABU8R1VJRD5rX19CYWNraW5nRmllbGQVPE5hbWU+a19fQmFja2luZ0ZpZWxkFzxSZW1hcms+a19fQmFja2luZ0ZpZWxkAQEBAgAAAAYFAAAAIDQwMkYyQ0E1RDc1RjRDRDY5RkNGNzhCNjlFMzUyRjc4BgYAAAAM5pyA5ZCO5LiA6KGMBgcAAAAV6YCJ5oup6KGo5qC85Lit55qE6KGMCw==</Binary>
+          </Property>
+          <Property name="MCKey">Role_Final</Property>
+          <Property name="MCDataSourceID" />
+          <Property name="IsDbControl">False</Property>
+          <Property name="InitDataSource" />
+          <Property name="ActionDataSource" />
+          <Property name="BindDataSource" />
+          <Property name="DbOptionType">None</Property>
+          <Property name="MCVisible">True</Property>
+          <Property name="MCEnabled">True</Property>
+          <Property name="MCPurview">False</Property>
+          <Property name="Format" />
+          <Property name="TextName" />
+          <Property name="NewFillColor">Red</Property>
+          <Property name="OldFillColor">DarkGray</Property>
+          <Property name="FlatStyle">Popup</Property>
+          <Property name="Text">最后一条</Property>
+          <Property name="Font">微软雅黑, 10.5pt</Property>
+          <Property name="Location">612, 13</Property>
+          <Property name="Name">MCButton8</Property>
+          <Property name="Size">100, 30</Property>
+          <Property name="TabIndex">10</Property>
+        </Object>
+        <Object type="Mesnac.Controls.Default.MCButton, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCButton4" children="Controls">
+          <Property name="ClickActionList">
+            <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAEAAAAEAAAABwMAAAAAAQAAAAQAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAJBAAAAA0DBQQAAAAhTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uAwAAABU8R1VJRD5rX19CYWNraW5nRmllbGQVPE5hbWU+a19fQmFja2luZ0ZpZWxkFzxSZW1hcms+a19fQmFja2luZ0ZpZWxkAQEBAgAAAAYFAAAAIDJDOUJGMkU1REJGRTRFMzJCNDRFMTAyMTg5ODAyQkJCBgYAAAAG5L+u5pS5BgcAAAAk6YWN5pa5566h55CG5Lit55qE5p2h5Lu25L+h5oGv5p+l6K+iCw==</Binary>
+          </Property>
+          <Property name="MCKey">Role_M</Property>
+          <Property name="MCDataSourceID" />
+          <Property name="IsDbControl">False</Property>
+          <Property name="InitDataSource" />
+          <Property name="ActionDataSource" />
+          <Property name="BindDataSource" />
+          <Property name="DbOptionType">None</Property>
+          <Property name="MCVisible">True</Property>
+          <Property name="MCEnabled">True</Property>
+          <Property name="MCPurview">True</Property>
+          <Property name="Format" />
+          <Property name="TextName" />
+          <Property name="NewFillColor">Red</Property>
+          <Property name="OldFillColor">DarkGray</Property>
+          <Property name="FlatStyle">Popup</Property>
+          <Property name="Text">修改</Property>
+          <Property name="Font">微软雅黑, 10.5pt</Property>
+          <Property name="Location">212, 13</Property>
+          <Property name="Name">MCButton4</Property>
+          <Property name="Size">100, 30</Property>
+          <Property name="TabIndex">6</Property>
+        </Object>
+        <Object type="Mesnac.Controls.Default.MCButton, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCButton3" children="Controls">
+          <Property name="ClickActionList">
+            <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAEAAAAZAAAABwMAAAAAAQAAAAQAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAJBAAAAA0DBQQAAAAhTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uAwAAABU8R1VJRD5rX19CYWNraW5nRmllbGQVPE5hbWU+a19fQmFja2luZ0ZpZWxkFzxSZW1hcms+a19fQmFja2luZ0ZpZWxkAQEBAgAAAAYFAAAAIEU3RDdDRDM5NDJDMzQ3MjFBQ0I5N0YwOTQ2RTEyQ0QzBgYAAAAG5re75YqgBgcAAAAM5re75Yqg6KeS6ImyCw==</Binary>
+          </Property>
+          <Property name="MCKey">Role_Add</Property>
+          <Property name="MCDataSourceID" />
+          <Property name="IsDbControl">False</Property>
+          <Property name="InitDataSource" />
+          <Property name="ActionDataSource" />
+          <Property name="BindDataSource" />
+          <Property name="DbOptionType">None</Property>
+          <Property name="MCVisible">True</Property>
+          <Property name="MCEnabled">True</Property>
+          <Property name="MCPurview">True</Property>
+          <Property name="Format" />
+          <Property name="TextName" />
+          <Property name="NewFillColor">Red</Property>
+          <Property name="OldFillColor">DarkGray</Property>
+          <Property name="FlatStyle">Popup</Property>
+          <Property name="Text">添加</Property>
+          <Property name="Font">微软雅黑, 10.5pt</Property>
+          <Property name="Location">112, 13</Property>
+          <Property name="Name">MCButton3</Property>
+          <Property name="Size">100, 30</Property>
+          <Property name="TabIndex">5</Property>
+        </Object>
+        <Object type="Mesnac.Controls.Default.MCButton, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCButton1" children="Controls">
+          <Property name="ClickActionList">
+            <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAEAAAAEAAAABwMAAAAAAQAAAAQAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAJBAAAAA0DBQQAAAAhTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uAwAAABU8R1VJRD5rX19CYWNraW5nRmllbGQVPE5hbWU+a19fQmFja2luZ0ZpZWxkFzxSZW1hcms+a19fQmFja2luZ0ZpZWxkAQEBAgAAAAYFAAAAIENCOEI2MkQ3MDkxNTREMTM5MTRGMzlCRkE0MjVBMjNDBgYAAAAG5p+l6K+iBgcAAAAk6YWN5pa5566h55CG5Lit55qE5p2h5Lu25L+h5oGv5p+l6K+iCw==</Binary>
+          </Property>
+          <Property name="MCKey">Role_Refresh</Property>
+          <Property name="MCDataSourceID" />
+          <Property name="IsDbControl">False</Property>
+          <Property name="InitDataSource" />
+          <Property name="ActionDataSource" />
+          <Property name="BindDataSource" />
+          <Property name="DbOptionType">Query</Property>
+          <Property name="MCVisible">True</Property>
+          <Property name="MCEnabled">True</Property>
+          <Property name="MCPurview">False</Property>
+          <Property name="Format" />
+          <Property name="TextName" />
+          <Property name="NewFillColor">Red</Property>
+          <Property name="OldFillColor">DarkGray</Property>
+          <Property name="FlatStyle">Popup</Property>
+          <Property name="Text">刷新</Property>
+          <Property name="Font">微软雅黑, 10.5pt</Property>
+          <Property name="Location">712, 13</Property>
+          <Property name="Name">MCButton1</Property>
+          <Property name="Size">100, 30</Property>
+          <Property name="TabIndex">11</Property>
+        </Object>
+        <Object type="Mesnac.Controls.Default.MCButton, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCButton7" children="Controls">
+          <Property name="ClickActionList">
+            <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAEAAAACAAAABwMAAAAAAQAAAAQAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAJBAAAAA0DBQQAAAAhTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uAwAAABU8R1VJRD5rX19CYWNraW5nRmllbGQVPE5hbWU+a19fQmFja2luZ0ZpZWxkFzxSZW1hcms+a19fQmFja2luZ0ZpZWxkAQEBAgAAAAYFAAAAIDg3N0IyNjJBNkJBMzRFRDdBNjdGM0EyOUJCMjI2QjIwBgYAAAAJ5LiL5LiA6KGMBgcAAAAV6YCJ5oup6KGo5qC85Lit55qE6KGMCw==</Binary>
+          </Property>
+          <Property name="MCKey">Role_Next</Property>
+          <Property name="MCDataSourceID" />
+          <Property name="IsDbControl">False</Property>
+          <Property name="InitDataSource" />
+          <Property name="ActionDataSource" />
+          <Property name="BindDataSource" />
+          <Property name="DbOptionType">None</Property>
+          <Property name="MCVisible">True</Property>
+          <Property name="MCEnabled">True</Property>
+          <Property name="MCPurview">False</Property>
+          <Property name="Format" />
+          <Property name="TextName" />
+          <Property name="NewFillColor">Red</Property>
+          <Property name="OldFillColor">DarkGray</Property>
+          <Property name="FlatStyle">Popup</Property>
+          <Property name="Text">下一条</Property>
+          <Property name="Font">微软雅黑, 10.5pt</Property>
+          <Property name="Location">412, 13</Property>
+          <Property name="Name">MCButton7</Property>
+          <Property name="Size">100, 30</Property>
+          <Property name="TabIndex">8</Property>
+        </Object>
+        <Object type="Mesnac.Controls.Default.MCButton, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCButton5" children="Controls">
+          <Property name="ClickActionList">
+            <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAEAAAACAAAABwMAAAAAAQAAAAQAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAJBAAAAA0DBQQAAAAhTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uAwAAABU8R1VJRD5rX19CYWNraW5nRmllbGQVPE5hbWU+a19fQmFja2luZ0ZpZWxkFzxSZW1hcms+a19fQmFja2luZ0ZpZWxkAQEBAgAAAAYFAAAAIEY1MzExRDM1ODFBMjRGQUFBRERDMkE3NjYwNzFCRUY1BgYAAAAJ56ys5LiA6KGMBgcAAAAV6YCJ5oup6KGo5qC85Lit55qE6KGMCw==</Binary>
+          </Property>
+          <Property name="MCKey">Role_First</Property>
+          <Property name="MCDataSourceID" />
+          <Property name="IsDbControl">False</Property>
+          <Property name="InitDataSource" />
+          <Property name="ActionDataSource" />
+          <Property name="BindDataSource" />
+          <Property name="DbOptionType">None</Property>
+          <Property name="MCVisible">True</Property>
+          <Property name="MCEnabled">True</Property>
+          <Property name="MCPurview">False</Property>
+          <Property name="Format" />
+          <Property name="TextName" />
+          <Property name="NewFillColor">Red</Property>
+          <Property name="OldFillColor">DarkGray</Property>
+          <Property name="FlatStyle">Popup</Property>
+          <Property name="Text">第一条</Property>
+          <Property name="Font">微软雅黑, 10.5pt</Property>
+          <Property name="Location">512, 13</Property>
+          <Property name="Name">MCButton5</Property>
+          <Property name="Size">100, 30</Property>
+          <Property name="TabIndex">9</Property>
+        </Object>
+        <Object type="Mesnac.Controls.Default.MCButton, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCButton6" children="Controls">
+          <Property name="ClickActionList">
+            <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAEAAAACAAAABwMAAAAAAQAAAAQAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAJBAAAAA0DBQQAAAAhTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uAwAAABU8R1VJRD5rX19CYWNraW5nRmllbGQVPE5hbWU+a19fQmFja2luZ0ZpZWxkFzxSZW1hcms+a19fQmFja2luZ0ZpZWxkAQEBAgAAAAYFAAAAIEFDMTBFODJFRkU2RDQ2RjY5MDdBMTg1NkZDRUMxN0Y5BgYAAAAJ5LiK5LiA6KGMBgcAAAAV6YCJ5oup6KGo5qC85Lit55qE6KGMCw==</Binary>
+          </Property>
+          <Property name="MCKey">Role_Last</Property>
+          <Property name="MCDataSourceID" />
+          <Property name="IsDbControl">False</Property>
+          <Property name="InitDataSource" />
+          <Property name="ActionDataSource" />
+          <Property name="BindDataSource" />
+          <Property name="DbOptionType">None</Property>
+          <Property name="MCVisible">True</Property>
+          <Property name="MCEnabled">True</Property>
+          <Property name="MCPurview">False</Property>
+          <Property name="Format" />
+          <Property name="TextName" />
+          <Property name="NewFillColor">Red</Property>
+          <Property name="OldFillColor">DarkGray</Property>
+          <Property name="FlatStyle">Popup</Property>
+          <Property name="Text">上一条</Property>
+          <Property name="Font">微软雅黑, 10.5pt</Property>
+          <Property name="Location">312, 13</Property>
+          <Property name="Name">MCButton6</Property>
+          <Property name="Size">100, 30</Property>
+          <Property name="TabIndex">7</Property>
+        </Object>
+        <Property name="TabStop">False</Property>
+        <Property name="BackColor">White</Property>
+        <Property name="Dock">Top</Property>
+        <Property name="Location">0, 0</Property>
+        <Property name="Name">GroupBox1</Property>
+        <Property name="Size">884, 50</Property>
+        <Property name="TabIndex">1</Property>
+      </Object>
+      <Property name="Dock">Top</Property>
+      <Property name="Location">0, 0</Property>
+      <Property name="Name">Panel1</Property>
+      <Property name="Size">884, 118</Property>
+    </Object>
+    <Property name="LoadActionList">
+      <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAEAAAASAAAABwMAAAAAAQAAAAQAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAJBAAAAA0DBQQAAAAhTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uAwAAABU8R1VJRD5rX19CYWNraW5nRmllbGQVPE5hbWU+a19fQmFja2luZ0ZpZWxkFzxSZW1hcms+a19fQmFja2luZ0ZpZWxkAQEBAgAAAAYFAAAAIDBCQTVERjE2Qjg4ODRCNDRBMTc2MDgzNDJGQ0VBNjE5BgYAAAAP56qX5L2T5Yid5aeL5YyWBgcAAAAP56qX5L2T5Yid5aeL5YyWCw==</Binary>
+    </Property>
+    <Property name="ActivatedActionList">
+      <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAAAAAAAAAAABwMAAAAAAQAAAAAAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAL</Binary>
+    </Property>
+    <Property name="ReloadActionList">
+      <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAAAAAAAAAAABwMAAAAAAQAAAAAAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAL</Binary>
+    </Property>
+    <Property name="RefreshDataActionList">
+      <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAAAAAAAAAAABwMAAAAAAQAAAAAAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAL</Binary>
+    </Property>
+    <Property name="BHaveAction">False</Property>
+    <Property name="MCPurview">True</Property>
+    <Property name="AllowOriginalSizeShow">False</Property>
+    <Property name="BackColor">Control</Property>
+    <Property name="Size">900, 600</Property>
+    <Property name="StartPosition">WindowsDefaultLocation</Property>
+    <Property name="Text">角色信息</Property>
+    <Property name="WindowState">Normal</Property>
+    <Property name="BackgroundImage" />
+    <Property name="BackgroundImageLayout">Tile</Property>
+    <Property name="Font">宋体, 9pt</Property>
+    <Property name="ForeColor">ControlText</Property>
+    <Property name="Name">FrmBasRole</Property>
+  </Object>
+  <Object type="Mesnac.Controls.Base.MCDataSource, Mesnac.Controls.Base, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCDataSource1">
+    <Property name="MCKey">[DataSource1].[BasRole]</Property>
+  </Object>

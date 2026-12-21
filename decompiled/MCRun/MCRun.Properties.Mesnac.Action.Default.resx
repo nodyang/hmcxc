@@ -1,0 +1,96 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+<resheader name="resmimetype"><value>text/microsoft-resx</value></resheader><resheader name="version"><value>1.3</value></resheader><resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><data name="Mesnac_Action_Default_Purview_BasUser_User_Account" xml:space="preserve"><value>用户账号</value></data>
+  <data name="Mesnac_Action_Default_Next" xml:space="preserve"><value>下一条</value></data>
+  <data name="Mesnac_Action_Default_Last" xml:space="preserve"><value>上一条</value></data>
+  <data name="Mesnac_Action_Default_Purview_BasUser_FrmInsert_label4_Text" xml:space="preserve"><value>班组</value></data>
+  <data name="Mesnac_Action_Default_Purview_SelectDefault" xml:space="preserve"><value>分配默认权限</value></data>
+  <data name="Mesnac_Action_Default_Purview_BasRole_FrmInsert_msg2" xml:space="preserve"><value>已存在此角色名称，请输入新的角色名称!</value></data>
+  <data name="Mesnac_Action_Default_Purview_BasRole_FrmInsert_msg1" xml:space="preserve"><value>角色名称不能为空，请输入角色名称!</value></data>
+  <data name="Mesnac_Action_Default_Purview_BasRole_FrmInsert_Text" xml:space="preserve"><value>添加角色</value></data>
+  <data name="Mesnac_Action_Default_Purview_BasUser_FrmInsert_groupBox1_Text" xml:space="preserve"><value>用户信息</value></data>
+  <data name="Mesnac_Action_Default_Purview_BasUser_FrmInsert_label5_Text" xml:space="preserve"><value>人员姓名</value></data>
+  <data name="Mesnac_Action_Default_Fresh" xml:space="preserve"><value>刷新</value></data>
+  <data name="Mesnac_Action_Default_First" xml:space="preserve"><value>第一条</value></data>
+  <data name="Mesnac_Action_Default_Final" xml:space="preserve"><value>最后一条</value></data>
+  <data name="Mesnac_Action_Default_Purview_BasUser_FrmInsert_label3_Text" xml:space="preserve"><value>角色</value></data>
+  <data name="Mesnac_Action_Default_Purview_BasUser_User_Name" xml:space="preserve"><value>人员姓名</value></data>
+  <data name="Mesnac_Action_Default_Purview_BasUser_User_Role" xml:space="preserve"><value>角色</value></data>
+  <data name="Mesnac_Action_Default_Purview_BasUser_FrmInsert_label1_Text" xml:space="preserve"><value>用户账号</value></data>
+  <data name="Mesnac_Action_Default_Purview_BasUser_FrmInsert_label2_Text" xml:space="preserve"><value>密码</value></data>
+  <data name="Mesnac_Action_Default_Purview_PermissionAssignment" xml:space="preserve"><value>权限分配</value></data>
+  <data name="Mesnac_Action_Default_Purview_BasUser_FrmBasUser" xml:space="preserve"><value>账号信息</value></data>
+  <data name="Mesnac_Action_Default_Add" xml:space="preserve"><value>添加</value></data>
+  <data name="Mesnac_Action_Default_Purview_Save" xml:space="preserve"><value>保存</value></data>
+  <data name="Mesnac_Action_Default_Purview_Load" xml:space="preserve"><value>加载权限</value></data>
+  <data name="Mesnac_Action_Default_Purview_BasUser_User_Password" xml:space="preserve"><value>密码</value></data>
+  <data name="Mesnac_Action_Default_SynchroData_Delete_msg2" xml:space="preserve"><value>信息删除成功！</value></data>
+  <data name="Mesnac_Action_Default_SynchroData_Delete_msg1" xml:space="preserve"><value>您确认要删除当前信息吗？</value></data>
+  <data name="Mesnac_Action_Default_SynchroData_Update_msg3" xml:space="preserve"><value>信息修改成功！</value></data>
+  <data name="Mesnac_Action_Default_SynchroData_Update_msg1" xml:space="preserve"><value>您确认要修改当前信息吗？</value></data>
+  <data name="Mesnac_Action_Default_Purview_BasUser_FrmInsert_msg3" xml:space="preserve"><value>密码不能为空，请输入密码!</value></data>
+  <data name="Mesnac_Action_Default_Purview_BasUser_FrmInsert_msg2" xml:space="preserve"><value>已存在此用户账号，请输入新的用户账号!</value></data>
+  <data name="Mesnac_Action_Default_Purview_BasUser_FrmInsert_msg1" xml:space="preserve"><value>用户账号不能为空，请输入用户账号!</value></data>
+  <data name="Mesnac_Action_Default_Purview_BasUser_FrmInsert_msg6" xml:space="preserve"><value>人员姓名不能为空，请输入人员姓名!</value></data>
+  <data name="Mesnac_Action_Default_Purview_BasUser_FrmInsert_msg5" xml:space="preserve"><value>所属班组不能为空，请选择班组!</value></data>
+  <data name="Mesnac_Action_Default_Purview_BasUser_FrmInsert_msg4" xml:space="preserve"><value>所属角色不能为空，请选择角色!</value></data>
+  <data name="Mesnac_Action_Default_Purview_BasUser_FrmInsert_Text" xml:space="preserve"><value>添加用户</value></data>
+  <data name="Mesnac_Action_Default_Purview_Reset" xml:space="preserve"><value>重置</value></data>
+  <data name="Mesnac_Action_Default_Purview_BasRole_RoleName" xml:space="preserve"><value>角色名</value></data>
+  <data name="Mesnac_Action_Default_Purview_LoadPurview_msg3" xml:space="preserve"><value>信息加载完成！</value></data>
+  <data name="Mesnac_Action_Default_Purview_LoadPurview_msg2" xml:space="preserve"><value>重要警告</value></data>
+  <data name="Mesnac_Action_Default_Purview_LoadPurview_msg1" xml:space="preserve"><value>您确定重新加载所有权限？</value></data>
+  <data name="Mesnac_Action_Default_Purview_SavePurview_msg1" xml:space="preserve"><value>信息保存完毕!</value></data>
+  <data name="Mesnac_Action_Default_Purview_SelectAll" xml:space="preserve"><value>勾选所有</value></data>
+  <data name="Mesnac_Action_Default_Purview_BasRole_FrmInsert_groupBox1_Text" xml:space="preserve"><value>角色信息</value></data>
+  <data name="Mesnac_Action_Default_FrmSysLogin_BtnText" xml:space="preserve"><value>登录</value></data>
+  <data name="Mesnac_Action_Default_Purview_BasUser_FrmInsert_groupBox1_Text_Query" xml:space="preserve"><value>查询条件</value></data>
+  <data name="Mesnac_Action_Default_Test_Text" xml:space="preserve"><value>您现在正在进行业务测试...</value></data>
+  <data name="Mesnac_Action_Default_LocalDbHelper_Error_Text" xml:space="preserve"><value>尝试连接本地数据库失败！</value></data>
+  <data name="Mesnac_Action_Default_Purview_BasUser_FrmInsert_Text_Query" xml:space="preserve"><value>查询用户</value></data>
+  <data name="Mesnac_Action_Default_SynchroData_Select_msg1" xml:space="preserve"><value>信息查询成功，条数为{0}</value></data>
+  <data name="Mesnac_Action_Default_Purview_CancleAll" xml:space="preserve"><value>取消所有</value></data>
+  <data name="Mesnac_Action_Default_Select" xml:space="preserve"><value>查询</value></data>
+  <data name="Mesnac_Action_Default_Serial" xml:space="preserve"><value>序号</value></data>
+  <data name="Mesnac_Action_Default_Purview_BasRole_FrmInsert_groupBox1_Text_Query" xml:space="preserve"><value>查询条件</value></data>
+  <data name="Mesnac_Action_Default_Purview_BasRole_FrmInsert_label1_Text" xml:space="preserve"><value>角色名称</value></data>
+  <data name="Mesnac_Action_Default_Purview_Default" xml:space="preserve"><value>存为默认权限</value></data>
+  <data name="Mesnac_Action_Default_FrmSysLogin_Text" xml:space="preserve"><value>密炼智能装备信息化平台</value></data>
+  <data name="Mesnac_Action_Default_FrmSysLogin_msg4" xml:space="preserve"><value>对不起，您选择的帐号没有权限执行此操作！</value></data>
+  <data name="Mesnac_Action_Default_FrmSysLogin_msg1" xml:space="preserve"><value>验证帐号、密码时执行失败！</value></data>
+  <data name="Mesnac_Action_Default_FrmSysLogin_msg3" xml:space="preserve"><value>您输入的密码不正确，请重新输入！</value></data>
+  <data name="Mesnac_Action_Default_FrmSysLogin_msg2" xml:space="preserve"><value>此帐号已经停用，请选择其它帐号！</value></data>
+  <data name="Mesnac_Action_Default_M" xml:space="preserve"><value>修改</value></data>
+  <data name="Mesnac_Action_Default_SynchroData_Insert_msg1" xml:space="preserve"><value>您确认要添加当前信息吗？</value></data>
+  <data name="Mesnac_Action_Default_SynchroData_Insert_msg2" xml:space="preserve"><value>操作失败，操作界面存在验证失败的控件!</value></data>
+  <data name="Mesnac_Action_Default_SynchroData_Insert_msg3" xml:space="preserve"><value>信息添加成功！</value></data>
+  <data name="Mesnac_Action_Default_Purview_SaveIni" xml:space="preserve"><value>保存为初始权限</value></data>
+  <data name="Mesnac_Action_Default_Purview_BasRole_FrmInsert_Text_Query" xml:space="preserve"><value>查询角色</value></data>
+  </root>

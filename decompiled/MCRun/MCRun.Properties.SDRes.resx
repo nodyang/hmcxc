@@ -1,0 +1,1724 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+<resheader name="resmimetype"><value>text/microsoft-resx</value></resheader><resheader name="version"><value>1.3</value></resheader><resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><data name="MainWindow.Windows.ClassBrowser.ClassViewSettingsButton.ToolTip" xml:space="preserve"><value>Class View Settings</value></data>
+  <data name="MainWindow.Windows.Debug.Local" xml:space="preserve"><value>Local</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.OptionPanels.GeneralOptionsPanel.GeneratedCodeGroupBox" xml:space="preserve"><value>Generated code</value></data>
+  <data name="MainWindow.Windows.PropertiesScoutLabel" xml:space="preserve"><value>Properties</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.RenameCategoryDialog.NewCategoryDialogName" xml:space="preserve"><value>New Category</value></data>
+  <data name="ICSharpCode.NAntAddIn.StopNAntMenuLabel" xml:space="preserve"><value>&amp;Stop NAnt</value></data>
+  <data name="ICSharpCode.CodeCoverage.EndLine" xml:space="preserve"><value>End Line</value></data>
+  <data name="XML.MainMenu.DebugMenu" xml:space="preserve"><value>&amp;Debug</value></data>
+  <data name="ICSharpCode.NAntAddIn.NAntAddInOptionPanel.NAntVersionLabel" xml:space="preserve"><value>NAnt &amp;Version</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.SortOptionsDialog.RemoveDuplicateLinesCheckBox" xml:space="preserve"><value>&amp;Remove duplicate lines</value></data>
+  <data name="CSharpBinding.InsertAnonymousMethodWithParameters" xml:space="preserve"><value>Insert anonymous method with parameters.</value></data>
+  <data name="Icons.16x16.CloseFileIcon" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAuwEAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAACxMAAAsTAQCanBgAAAExSURBVDhP
+xZGvbsMwEIfzCH4Ejw0GDvoR/Ah+BMPCwMLADtXSpC3aNMlgUiuNBBYGFhoW+g1+u4vzt0k3Fe2k
+H4nv++7sZPeW0hZ9uk/3VQ8/7/eD4MFXJabhb+loWQy/vlet5O3jBRkD8eKB6BE5gSTudwnX1+Ez
+XYOb1+I4O06xyPeBJlMNAsT6KmkjXByFzmkrnAugsXRsUFgzPiBPmkJ8DcQJGDqwMdSm0ezklYBW
+ujmV4XMHnyhHjboUsEYvBeNkyg04eoV6K2D0VFCyYDJ9BlMYptUZjlUOXwhopeaC9jcOq6/AxwQH
+lwTqKR8F5bYX/AFz6AHdRiJ/lFMBNQfXQoHuGXxqbpxETUBdSpraR6C0ElKKuaDYWFj6NYZeV2vV
+rshTuFGK9XT4v1eW/QD3+c/CIRlGPAAAAABJRU5ErkJgggs=</value></data><data name="Dialog.ProjectOptions.Build.FileAlignment" xml:space="preserve"><value>&amp;File Alignment:</value></data>
+  <data name="ICSharpCode.CodeCoverage.OptionsPanel.NCoverConfigurationGroupBoxText" xml:space="preserve"><value>NCover Configuration</value></data>
+  <data name="MainWindow.Windows.ClassBrowser.NoResultsFound" xml:space="preserve"><value>No search results found.</value></data>
+  <data name="ICSharpCode.SharpDevelop.Internal.Project.ProjectReference.PublicKeyToken.Description" xml:space="preserve"><value>The public key token</value></data>
+  <data name="MainWindow.StatusBar.CompilingMessage" xml:space="preserve"><value>Compiling ${Project}</value></data>
+  <data name="MainWindow.Windows.SearchResultPanel.ShowLast.ToolTip" xml:space="preserve"><value>Show last searches</value></data>
+  <data name="ICSharpCode.SharpDevelop.Internal.Project.ProjectFile.CustomToolNamespace" xml:space="preserve"><value>Custom Tool Namespace</value></data>
+  <data name="ICSharpCode.Services.FileUtilityService.CantLoadFileStandardText" xml:space="preserve"><value>Can't load file ${FileNameWithoutPath} under ${Path}.
+Check the file permission and the existence of that file.</value></data>
+  <data name="Dialog.ProjectOptions.Build.Off" xml:space="preserve"><value>Off</value></data>
+  <data name="XML.MainMenu.SearchMenu.ClrBookmark.Description" xml:space="preserve"><value>Clear all bookmarks in current buffer</value></data>
+  <data name="MainWindow.Windows.FileScout.Size" xml:space="preserve"><value>Size</value></data>
+  <data name="ICSharpCode.SharpDevelop.Commands.ConvertCommand.FinishedMessage" xml:space="preserve"><value>Project conversion has been successfully finished. You can find the converted project at this location:</value></data>
+  <data name="Dialog.Goto.DialogName" xml:space="preserve"><value>Go to</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.ConfigureSidebarDialog.DialogName" xml:space="preserve"><value>Configure Sidebar</value></data>
+  <data name="MainWindow.SaveChangesMessageHeader" xml:space="preserve"><value>Save Changes in</value></data>
+  <data name="PadIcons.TaskList" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAPwMAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAEnMAABJzAYwiuQcAAAK1SURBVDhP
+tZJbSJNhHIdnXUQ33nTRbdGBiiC6KCuIgkSoJVJ2ugtdmUJlFJhlaqaomB2UpUslxdNcNqvNzeNc
+y7nSqVnzbG4q2TykpcvSlJ6+b0kUZnf94P0uXnie9/1/70+yWGq18WjzrpKXep75rX9Hb+7icU0r
+jw0tlBZc5KMzH5czkz5bEmFBPmQVP0NRVE1aYdVCoba2EzGzc9+Zm/2CVnmdnOJcbiRn0V4XTsTZ
+g7wfddH+dgTd8y68DshYt27NknlcIikRThbhrzNz6FUJ9HfImRhMZ6gjih5zIGqFPzdjL2Jp6qRY
+b2W3XxDx8VHLpFIfD7fgUfUbN+yamqXoQSTyxADk8TISIwKICz/J7dgL5GTeZSg7iVa/TXgfCSYm
+5ornr1uoKl4xOfWNsU9fGP7wmcERF33OCbodH2i02aky1TOcEkmbdD36e+n4HAshLu6aZ2ho8E9B
+ga6e0XEX75xj2AdG6OkbpqPXKcC9VJteMp50iTbfDVSkJJOprGTv4TNER19e7h5B/ORqLAwMjtLW
++ZbPFgMNza1YrDYqjXWM3Y2g++gW1EHHUetMZKhq2eV7mnPngpa6TxfnyFY/F2A7MzkJTN8LZ/LO
+VUo0pYzLo3EE7qPk2B5UTw3ojK9RPGxgu/AKbliMKMhUGWi2dVPjvYqJE5uZjg3AFeaPU7Ybzd7V
+FKjL0Ar9qKizI1c1CoJTf3TB476yipY2B+WGOoy+Gxk5shGHdC2lO1dgSsugpPwFZeYeyi39pCqb
+FggkCmU1tp5hzNZOnuiNGA5tRbNrJbXhIai0JkqftQsCBzrzALfyxBH+Iii32IUat5OvqSdDuJE8
+R4c8r5I0pRl5UQMphVYBtpKY/XKhQIy4uW2/zF1TrwOB7JDK3MtLesoN/L7mkcUjPq34c39V9f9F
+IvkBjZ36LWZKJxcAAAAASUVORK5CYIIL</value></data><data name="Global.BrowseButtonText" xml:space="preserve"><value>&amp;Browse...</value></data>
+  <data name="MainWindow.Windows.BookmarksLabel" xml:space="preserve"><value>Bookmarks</value></data>
+  <data name="Dialog.ProjectOptions.Build.OutputPath" xml:space="preserve"><value>&amp;Output Path:</value></data>
+  <data name="Icons.16x16.MiscFiles" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAHwEAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAEnMAABJzAYwiuQcAAACVSURBVDhP
+nZHBDQMhDAT9pJ/UQj/3ogdqgndauDI2rAORUIgxWWlkTrAjSycAJKUEDznn9hzaGXwE9/3cQkGM
+sVUWAk/6BpPkWMDyoGUWcO4IIaCU8lsg0tasD50rKGBMgcVWYIV/wikQXHr1zji6BVruLT32ebBB
+l/TIJYpLwEcWpoCXHpil4CRfglrrEZOAH/8AQF6dId6QVrVnqwAAAABJRU5ErkJgggs=</value></data><data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.ConfigureSidebarDialog.Categories" xml:space="preserve"><value>Categories</value></data>
+  <data name="XML.TextAreaContextMenu.BufferOptions" xml:space="preserve"><value>Buffer Options</value></data>
+  <data name="FormsDesigner.DesignTabPages.DesignTabPage" xml:space="preserve"><value>Design</value></data>
+  <data name="MainWindow.Windows.Debug.ExceptionHistory.Time" xml:space="preserve"><value>Time</value></data>
+  <data name="Icons.16x16.DTDIcon" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAvAIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAJHSURBVDhPjZLtS1NxFMfvn9L/IPjKF0ngi6QX
+hvjGl0kYyETmQxNNRy50uLu5B9FlW2tzLlaMLqtrdLfcpG2uWmBpkCOoGcYCzaL1sG7fzu/n3dot
+X3Tgwzk795zvObv3CDWbnb2XtVoTcDjS8HhyHK/3KQKBF4hEdmCzJb7G43sntfJ/bW7+EeKvgF84
+HruvAFFMqOeM7tNai94sFhnyDvCDqqsMlWKCx4QlvA1JeodpZ0o1TIZOaW2CkM+r2Nj4iVyuikzm
+O9bXK1hb+4xk8hCKcoC2NhMqVdpgeROx2FvQ34BoT6oOh3yWC7DmUOgl/P5NLCw8ht2ehsWyivGx
+GIaGVtDaOojIbQmu8HMuwjZxXMvDapVVaj8hsKmBG1u4ulSAy52hBwrM5jgumqIYGAiipcWAYFRC
++QtQrhDkc7uAz5cHCYwJbN36dDGNK2z6eAyDNN1guI6mpvPw35Sw+wmcEvFsD/SFskxgUujutqGr
+axodHZfR3n6Jr8ymNjdf4M0Mb1hCcR8oHhDktz6AD+UCmp3p7ByBd0WCJ9RAUIPi7fJRI4OJLC4+
+0QkIw8OR+nqFRt4f5XieYpZjdS5XRi9gNC7XXxAjWyJYTJ7/1vIM9jJFMaUX6O8P4OM3IP0GSBF/
++1rMOKS6mRlFL9DX5+MHo7w+nkRDzOqmpmS9QG+vl5+uXCTopLknVht8DXbmExN39AJmczQ7Ohqm
+S7wLx5zMcTrv03E9gNujwD2fIB7CRZhMtzAyslSitj8CmvUQLPmfCD2/Abd1h59OKPLQAAAAAElF
+TkSuQmCCCw==</value></data><data name="XML.MainMenu.FormatMenu.HorizontalSpacingMenu.HorizSpaceMakeEqual" xml:space="preserve"><value>Make &amp;Equal</value></data>
+  <data name="ICSharpCode.XmlEditor.XmlSchemaPanel.SchemasGroupBoxText" xml:space="preserve"><value>Schemas</value></data>
+  <data name="ICSharpCode.ConsolePad.GotoSdkItem" xml:space="preserve"><value>Change to SDK directory</value></data>
+  <data name="XML.MainMenu.EditMenu.WordCount" xml:space="preserve"><value>&amp;Word Count…</value></data>
+  <data name="XML.MainMenu.EditMenu.FormatMenu.Capitalize" xml:space="preserve"><value>Capitalize</value></data>
+  <data name="XML.StartupTips.Tip2" xml:space="preserve"><value>That you can open the template completion window with Ctrl+J?</value></data>
+  <data name="XML.StartupTips.Tip3" xml:space="preserve"><value>That you can type "? name = ...;" (C#) or "Dim name As ? = ..." (VB) and SharpDevelop will substitute the question mark with the type of "..."?</value></data>
+  <data name="XML.StartupTips.Tip1" xml:space="preserve"><value>That you should look out for new SharpDevelop versions and tell all your friends how good SharpDevelop is and write cool C# programs with it!</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.UserCredentialsDialog.UserNameLabel" xml:space="preserve"><value>&amp;User name:</value></data>
+  <data name="XML.MainMenu.DebugMenu.Continue.Description" xml:space="preserve"><value>Continues the process execution.</value></data>
+  <data name="XML.MainMenu.RunMenu.Run.Description" xml:space="preserve"><value>Run compiled exe (does recompile)</value></data>
+  <data name="Dialog.ProjectOptions.ApplicationSettings.Win32Resource" xml:space="preserve"><value>Win32 R&amp;esource File:</value></data>
+  <data name="XML.MainMenu.FileMenu.New.File" xml:space="preserve"><value>&amp;File…</value></data>
+  <data name="Dialog.ProjectOptions.BuildOptions.OptimizeCode" xml:space="preserve"><value>O&amp;ptimize code</value></data>
+  <data name="ICSharpCode.XmlEditor.ValidateXmlMenuLabel" xml:space="preserve"><value>&amp;Validate XML</value></data>
+  <data name="Icons.16x16.ClosedResourceFolder" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAA2AEAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAACxMAAAsTAQCanBgAAAFOSURBVDhP
+zZE/S8NQFMXfR3AUN7+AQouLkxbcNeDqIlLQWZTMTlI6hXbr1jrVrW4VixAHTVCEdBCeg2AwkoYQ
+SMh05dz4atL6b9MLh/fy8s7v3NyIf1Hz/fM+TQrn2esfCpeDIKAkSVjYu677e0g+Val31vtS3dMu
+q91pI0AIHE5WmqasKIrIH41Y6Eo+PtNBy+d9rV4rAua0W9o3LArDkPdK8sEh594my7boqOUyAPsp
+gErEDDzPyxKlJGfosGG38UL6ScqreWWSfqhnAHwPSnXg+/44HWYIps3jVwZgnQIgPY7jT9PX9u4y
+0zBhAJ4BqO5UiwA1MJjdJ8kAXIYpL5xdDAakbWgZAL8DZgwvnz670qSZ5TqvC+sdWty6pKXtmzGg
+slopAmBWbbPeJ29fm9wyBKNSuVT+ABgNg38LBoNvQ3tIwKXvxIA/LiHeAO+19qj8buidAAAAAElF
+TkSuQmCCCw==</value></data><data name="ICSharpCode.NUnitPad.NUnitPadContent.PadName" xml:space="preserve"><value>Unit Tests</value></data>
+  <data name="XML.MainMenu.EditMenu.FormatMenu" xml:space="preserve"><value>&amp;Format</value></data>
+  <data name="ICSharpCode.PInvokeAddIn.InsertPInvokeSignaturesForm.DialogName" xml:space="preserve"><value>Insert PInvoke Signature</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.ConfigureSidebarDialog.Namespace" xml:space="preserve"><value>Namespace</value></data>
+  <data name="ICSharpCode.PInvokeAddIn.InsertPInvokeSignaturesForm.MoreInfoLinkLabel" xml:space="preserve"><value>More info</value></data>
+  <data name="XML.MainMenu.FileMenu.RecentFiles" xml:space="preserve"><value>Recent &amp;Files</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.ToolboxProvider.CantLoadSidbarComponentLibraryWarning" xml:space="preserve"><value>Can't load side bar component library.
+No Windows Forms components will be avaiable, please configure the side bar manually.
+(right click on a side bar category-&gt;Customize SideBar)</value></data>
+  <data name="MainWindow.Windows.SearchResultPanel.CollapseAll.ToolTip" xml:space="preserve"><value>Collapse all</value></data>
+  <data name="Dialog.SelectReferenceDialog.GacReferencePanel.ChooseSpecificAssemblyVersion" xml:space="preserve"><value>Choose specific assembly version</value></data>
+  <data name="MainWindow.Windows.Debug.Threads.Priority.AboveNormal" xml:space="preserve"><value>Above normal</value></data>
+  <data name="ICSharpCode.NAntAddIn.AbstractRunNAntCommand.RunningNAntMessage" xml:space="preserve"><value>Running NAnt.</value></data>
+  <data name="Dialog.ProjectOptions.Build.SuppressWarnings" xml:space="preserve"><value>&amp;Suppress Warnings:</value></data>
+  <data name="MainWindow.Windows.Debug.CallStack" xml:space="preserve"><value>Callstack</value></data>
+  <data name="MainWindow.Windows.Debug.Threads.Priority.Lowest" xml:space="preserve"><value>Lowest</value></data>
+  <data name="MainWindow.Windows.UnitTestsTreeView.ClearResults" xml:space="preserve"><value>Clear results</value></data>
+  <data name="XML.MainMenu.EditMenu.SelectAll" xml:space="preserve"><value>Select &amp;All</value></data>
+  <data name="ICSharpCode.XmlEditor.XmlSchemaPanel.FileExtensionsGroupBoxText" xml:space="preserve"><value>File Extensions</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.AddSidebarComponents.Components.Location" xml:space="preserve"><value>Location</value></data>
+  <data name="ICSharpCode.Core.Services.ErrorDialogs.ShowExceptionButton" xml:space="preserve"><value>Show Exception</value></data>
+  <data name="ICSharpCode.CodeAnalysis.ProjectOptions.LoadingRules" xml:space="preserve"><value>Loading available rules...</value></data>
+  <data name="ICSharpCode.SharpDevelop.Commands.ChooseLayoutCommand.PlainItem" xml:space="preserve"><value>Plain</value></data>
+  <data name="XML.MainMenu.FileMenu.New.File.Description" xml:space="preserve"><value>Open new buffer</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.ConfigureSidebarDialog.AddComponentsButton" xml:space="preserve"><value>&amp;Add Components</value></data>
+  <data name="Dialog.SelectReferenceDialog.SelectButton" xml:space="preserve"><value>S&amp;elect</value></data>
+  <data name="Dialog.ProjectOptions.Signing.PasswordsDontMatch" xml:space="preserve"><value>The entered passwords do not match.</value></data>
+  <data name="Dialog.ProjectOptions.DebugOptions.StartOptions" xml:space="preserve"><value>Start Options</value></data>
+  <data name="Icons.16x16.CombineIcon" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAA6wIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAACxMAAAsTAQCanBgAAAJhSURBVDhP
+pdNrSFNhHIDxQxZR0AeTwBAKCqIPQVaQEEFEdMHUsKAoS8Ur5n0zlibDy7y0Oc3L0imWl7SxSZmo
+mYhLUlsjK29Qoi28a2BJKumCpzmjTLa+9MIPDgf+z/u+HI4A/BchUzPJWtGqFUnlU0hKJoksmOBy
+xhjnkkc5nTjKMckIR8TDVtaAxvCdoqY/MjUr7jSYUdQuIdMtcrNiAVHpPOHqeUJU3zgY0mX11wkk
+mtnfu5+XTRNdOEFg9rjV8VW7LnMNNFgJmiYDZrPZch3ba3DIRHFeCrdTb6Gra/71FkamFznsHvTv
+wODQIK976y1Pk6iiXCmXi0iIP0VtYTxGY+NKoEhjOzDzZYG2l7sYHlfw3NhPgyqZtrQwcv0dWGgX
+6KwScDtrDTTZDLx68xFV3ja6BxIR+YaD6T1oi4kXNqDPEGiTCmTJFPYDlco4WqukGEyN3AuJgYwC
+3m7ejlgQaEwXeKbcz+NMkf1Ai9yTpYEnTI310qTM4+uFQOosw9cs+rV7aa8KpTT4gP3AC3UAc+/K
+mNIrmTCWMaZVk381GN84KTqFGNklF6rD3ewHOtVBLPU95HNHPqb6JHq0UZg67tJVo0DutZNEL0ey
+fXbbD3QV+/Gj5z7jLZkM1SbQ+yCCgepImpM9SXHfjvzKDgr89yDkVzy1fs+1cmI9mNOnMquXMaQT
+010WwgdNFK0ZF5F6OFF6fR+hbo62/7BlliU+5LJeWRJ7gr7KMMYeRfCpJpaWNG9yfJxJOOlMqJ+P
+7eHVtjoI67Zs2piV7HeUmQYJhnxvbpxxIiY0gMT0XI+fKVz259xyoSEAAAAASUVORK5CYIIL</value></data><data name="XML.MainMenu.DebugMenu.StepInto" xml:space="preserve"><value>Step into</value></data>
+  <data name="Dialog.TipOfTheDay.checkBox1Text" xml:space="preserve"><value>Show tips at startup</value></data>
+  <data name="Icons.16x16.DRIVE" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAABwEAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAEnMAABJzAYwiuQcAAAB9SURBVDhP
+pY9BDoAgDAT7Z77gEzjyDb7A0SNHvlLbHkgwS8Jqk9G6uGMUVf0FDBlgyABDhrmklJRlCvyh1krh
+HbF6lNkppayC3ru21rb4F+W2ly+JPee8CsYYcbArv4ECv58ABf4LpwMFX/CyTVxtNxOJ96bgDzBk
+gOE5Kg9lFtDGvtJ4dQAAAABJRU5ErkJgggs=</value></data><data name="ICSharpCode.SharpDevelop.Internal.Project.ProjectFile.BuildAction" xml:space="preserve"><value>Build action</value></data>
+  <data name="ICSharpCode.SharpDevelop.Commands.ChooseLayoutCommand.ResetToDefaultsQuestion" xml:space="preserve"><value>Are you sure that you want to reset the layout configuration ?
+Note: This doesn't affect own custom layouts.</value></data>
+  <data name="Dialog.WordCountDialog.WordsText" xml:space="preserve"><value>Words</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.OptionPanels.GridOptionsPanel.ShowGridComboBox" xml:space="preserve"><value>&amp;Show Grid</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.AddWebReferenceDialog.StopButtonTooltip" xml:space="preserve"><value>Stop</value></data>
+  <data name="Icons.16x16.CDROM" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAjQEAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAEnMAABJzAYwiuQcAAAEDSURBVDhP
+nZKxkYNADEVpiZoogRYogZCUEmiBcENCUkJCQp2emL9eDPbc3Xq+NZb0H7KWysy+qm1bk95r6JaQ
+ZBrSYCk1Ns/zI+hikmiqh8EaNwswTVNAUF3X3vYBgBkjEiS5MAJZ1zWiIDdA13VuTNagACUjh2lZ
+lgx6BPD0vu9tHEcHvMyVtxHJY06eR0BuABrUJPNxHBki80fAtm1hIAIqJ+D3vu9RvwAoltKoRESO
+hbJAwJy8A4rlYQoZgbA4buG8FR/de8jfALpjJAiN5/8934fKAaHY/Tl9BkAsRR6VANUeARWfLgpx
+NE0J1XQXAAk97be6AOLLw18kcwb8X1b9ANIxuGSR0Mx6AAAAAElFTkSuQmCCCw==</value></data><data name="Icons.16x16.Class" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAcgIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAEnMAABJzAYwiuQcAAAHoSURBVDhP
+hZHPSxtBFMcfG7INSPojYJGeipRe2ptXC/03vHkwRmNjEmiTYiAU4tZgJBHXZJUkkGyoRYi3Qu/1
+1B6MkNKDQkXIIaJYQgL+QPg6M9ElYxJ7+My89+Z9v/N2hwBIbGyMsE2u3YeUlMtvcXVFyOdfslRu
+7IcVlMujuLwknJ0RGg1CPO5i5W7BXcSytfUG5+eEVotwckKo1Qh7e4Rg0MGOu0XfXufZdmNgmq9w
+cUFoNglHR4S/B4RqlRAIODA+rsJms6VvmznfR00RFZ5pLGUGhjGM9fVh1OuE/X1CpcLFKtxuN6Y9
+HoQ+vIeeTKJQKGDzeUqIG3SIP/QFmupuu+r6C8zPP8LODh+bix9YN+srKyI2Hs8J8T8m/k1fkVBm
+kHIG2gacWGwIfr8Dk5Py2LlcTuTLziCyTz+xmzfB44TznahbBpyJCVns9XqpVCxaNS7Un4TwecBj
+1SSDTnw+H0UiESqVSpLponMGriT7Fze5JOokGo2SpmmUz2aFgWmaos7FPFDHxth6jwEXb2//oIyu
+Yy2dhrG6ClfGaB8eH4N+/oIa/tgt7AWf4GE6005OT0GVCpRQGMqsv7u5H+pCHIMGm2B3Fwq7WZma
+Fp/Ws7kf9sQS7LEYFN/s/1+hH0o43PEqoGvzs5TPbBzeEwAAAABJRU5ErkJgggs=</value></data><data name="ICSharpCode.SharpDevelop.Gui.Components.BooleanTypeConverter.TrueString" xml:space="preserve"><value>True</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.AddWebReferenceDialog.DialogTitle" xml:space="preserve"><value>Add Web Reference</value></data>
+  <data name="ICSharpCode.NAntAddIn.NAntPadContent.NAntPropertiesToolTip" xml:space="preserve"><value>Enter NAnt properties.</value></data>
+  <data name="ICSharpCode.SharpDevelop.Internal.Project.ProjectFile.CustomToolNamespace.Description" xml:space="preserve"><value>Specifies the namespace the custom tool places it's output.</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.AddWebReferenceDialog.ServiceNameProperty" xml:space="preserve"><value>Service</value></data>
+  <data name="ICSharpCode.SharpDevelop.Commands.SaveFile.InvalidFileNameError" xml:space="preserve"><value>File name '${FileName}' is invalid.</value></data>
+  <data name="Icons.16x16.NETWORK" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAHgEAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAEnMAABJzAYwiuQcAAACUSURBVDhP
+pZLRDYAgDETZmRVYiRX45JN1ag9to7WNEEmeIeXuWtRERL9wizvoppRCu2hAzpnGGJPWmlJrDYEn
+sX123l3wPAKkO+i9u7CUxWlOFgZ4RnC/VhiAwgphwOqSAJh5zSfvOWkT+DQgwoo93KKAcT8D5M1a
+Cn8yASGeBuiYlrMBfhr/XLmUL6zQngtucR1KBytuu6C+rIL/AAAAAElFTkSuQmCCCw==</value></data><data name="Dialog.WizardDialog.FinishButton" xml:space="preserve"><value>Finish</value></data>
+  <data name="XML.MainMenu.EditMenu.FormatMenu.LowerCase" xml:space="preserve"><value>To Lower Case</value></data>
+  <data name="ICSharpCode.PInvokeAddIn.InsertPInvokeSignaturesForm.ModuleNameLabel" xml:space="preserve"><value>Module:</value></data>
+  <data name="XML.MainMenu.DebugMenu.Break" xml:space="preserve"><value>&amp;Break</value></data>
+  <data name="XML.MainMenu.ToolMenu.InsGUID" xml:space="preserve"><value>Insert new &amp;GUID</value></data>
+  <data name="Icons.16x16.BrowserRefresh" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAYwIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAEnMAABJzAYwiuQcAAAHZSURBVDhP
+pZHbShtRFIbzAmJuvfMJ9BV8iN6KYouoBFO1KmI9oSAtorb1gAq2GrRaJQ0qIkYRYhXxItForYpG
+PNUYCFOTjNPJ6e+sFSeZ3V5IccG3NzOz/29t1pgAPAle+tZC6Jw+eZSaljkoasL8j+D9iqRtqYrH
+44hGo1AUBbIs4+4uhEDwF3aOb1kwPH/iUdR4WsLLu6UAkskkYyx6uo8CYRXwnsssePY5iMGZ7x7t
+U0bQM3+NRCLB6GUMB2TA7YuwQEerjKDLfsZX18u68RKmIRPz6fAr77t+wLUFOBxAdZO2GAVvp44Q
+i8XopRA2QgLC/ROoarTT0Yygc8wLVVVZkv3RzF39EaS764KtK2DzEqhsmBUFHSPbCMkpAQV1/r7B
+hhZ2nQOWuilR0Na/Din8O41R8u1SYqj7qg9wngIVNROioLl7BX5JYYxdCQou+yTMHWoD/AEsHAFl
+1nFR8PrNIq6CMqMHs0bNsB14WJAznpsWEKWWUVHQ0O7A6W2EMXbXyftSwILp/RQvyodFQX3LDI5v
+wgwFaPr0O/O1YKGzFZP7EuwHgM2boqR0QBTUNk5i7yLE0LSdZxJPnIa2rA2NupNg4kFQ9PyDKHhV
+b8P/UFjc+yCA6Q+0zxCpUVcMAQAAAABJRU5ErkJgggs=</value></data><data name="ICSharpCode.CodeCoverage.Line" xml:space="preserve"><value>Line</value></data>
+  <data name="MainWindow.Windows.HelpScoutLabel" xml:space="preserve"><value>Help</value></data>
+  <data name="ICSharpCode.SharpDevelop.Commands.ChooseLayoutCommand.EditItem" xml:space="preserve"><value>&lt;Edit&gt;</value></data>
+  <data name="Dialog.ProjectOptions.Build.DLLBaseAddress" xml:space="preserve"><value>DLL Base Address:</value></data>
+  <data name="XML.MainMenu.DebugMenu.RunWithoutDebug" xml:space="preserve"><value>Run &amp;without debugger</value></data>
+  <data name="MainWindow.Windows.ClassBrowser.CommitSearch.ToolTip" xml:space="preserve"><value>Search</value></data>
+  <data name="XML.MainMenu.FormatMenu.VerticalSpacingMenu.VertSpaceMakeEqual" xml:space="preserve"><value>Make &amp;Equal</value></data>
+  <data name="MainWindow.Windows.ClassBrowser.ClassViewSettings.ShowOtherMembers.Label" xml:space="preserve"><value>Show &amp;Other Members</value></data>
+  <data name="Global.HelpButtonText" xml:space="preserve"><value>&amp;Help</value></data>
+  <data name="XML.MainMenu.HelpMenu.DynamicHelp" xml:space="preserve"><value>&amp;Dynamic Help</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.UserCredentialsDialog.DialogTitle" xml:space="preserve"><value>Discovery Credential</value></data>
+  <data name="MainWindow.XmlValidationMessages.ValidationFailed" xml:space="preserve"><value>Validation: failed</value></data>
+  <data name="Dialog.ExportProjectToHtml.FolderLabel" xml:space="preserve"><value>Folder:</value></data>
+  <data name="Icons.16x16.OpenFolderBitmap" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAArwIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAACxMAAAsTAQCanBgAAAIlSURBVDhP
+xZJdSNNRGMYXdtGVRVYUQpHlhTeDoOjrIqSIwhCMsiDpQ6hlUWEY4tS1qc19uaW10mVt6trmtFoZ
+hRWDQpGIWeooMTULikpZZujIj/36b4upFdhN9MDDgfec5znP+54j+peY9XOdEcvrrQZ+ZbAe3p4B
+wcNd7Rb8g3UhfvfZGOs346wq+TuTumo9Iz77NPHEx3LGvJnYr6mpqVBivliA6byMyzopF1TZQeNJ
+OCxaRj5bIuKAIKZLCl7JH/mbwfVKFd8+mCLixnptiPedGhpsKm7VKHGaC7GZFFQZz3K1NI8KvRSj
+NidsVmNSMvS2LBS7t0mOy65nolcBfUXT+Uao9eRCZxa8PE5bbSrWK8KwzcZCvnar4Z2O244SWh7o
+woemRn9xADy7GG9Owv8wkdfVYrIkKcFW1okqS+V8eaWgrzkfl01HoEcOHUfDwrZ0QbiX8ZZk/O6t
+DN3byED9KhQZ8UI70vAsyvX5DLTncMOqpfWJkKQzUzA4DK1pBJ6mMPp4O8ONm/C5VvPJkYDn3Dz2
+JcURFRUlCxkYNVI63DJuWjXQLYPnQtxnuxlt2sHwo0QGG9bS7xTz3rISry4GuWQFJzL2T75EWXE2
+dVVqvHeO4TGIImzRzcatmsPdgrnU5i3EnB3LpdPLSJt6exCGojMY5EcozjlI7sk9nEpP5lDqFnZu
+W8/mDWLWiONJiItl6ZIFLJofzeKY6On/4D9DJPoB3Ae6pCLZi3QAAAAASUVORK5CYIIL</value></data><data name="ICSharpCode.CodeCoverage.OptionsPanel.CommandLineLabel" xml:space="preserve"><value>&amp;Command:</value></data>
+  <data name="Dialog.About.label1Text" xml:space="preserve"><value>Version</value></data>
+  <data name="Dialog.About.label2Text" xml:space="preserve"><value>Build</value></data>
+  <data name="Dialog.DirtyFiles.SaveAllButton" xml:space="preserve"><value>Save &amp;all</value></data>
+  <data name="MainWindow.Windows.Debug.Threads.Priority.Normal" xml:space="preserve"><value>Normal</value></data>
+  <data name="Global.DeleteButtonText" xml:space="preserve"><value>&amp;Delete</value></data>
+  <data name="MainWindow.Windows.FileScout.LastModified" xml:space="preserve"><value>Last modified</value></data>
+  <data name="ICSharpCode.CodeCoverage.EndColumn" xml:space="preserve"><value>End Column</value></data>
+  <data name="MainWindow.Windows.ClassScoutLabel" xml:space="preserve"><value>Classes</value></data>
+  <data name="Global.OpenButtonText" xml:space="preserve"><value>&amp;Open</value></data>
+  <data name="CSharpBinding.InsertAnonymousMethod" xml:space="preserve"><value>Insert anonymous method without parameters.</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.AddWebReferenceDialog.GoButtonTooltip" xml:space="preserve"><value>Go</value></data>
+  <data name="Dialog.ProjectOptions.BuildOptions" xml:space="preserve"><value>Compiling</value></data>
+  <data name="ICSharpCode.NAntAddIn.CreateNAntBuildFileCommand.OverwriteBuildFileQuestion" xml:space="preserve"><value>NAnt build file already exists.  Overwrite?</value></data>
+  <data name="Global.RetryButtonText" xml:space="preserve"><value>Retry</value></data>
+  <data name="ICSharpCode.CodeCoverage.CodeCovered" xml:space="preserve"><value>Code Covered</value></data>
+  <data name="Dialog.Componnents.RichMenuItem.NoRecentFilesString" xml:space="preserve"><value>recent files</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.AddSidebarComponents.Components.Namespace" xml:space="preserve"><value>Namespace</value></data>
+  <data name="Dialog.Componnents.RichMenuItem.LoadFileDescription" xml:space="preserve"><value>load file ${File}</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.OptionPanels.GridOptionsPanel.PanelName" xml:space="preserve"><value>Grid Options</value></data>
+  <data name="Dialog.Goto.IntroText" xml:space="preserve"><value>Please enter an expression to jump to.
+You can enter line number, class names and file names.
+Examples: "120", "MainClass", "Main.cs, 120".</value></data>
+  <data name="XML.MainMenu.EditMenu.Cut" xml:space="preserve"><value>Cu&amp;t</value></data>
+  <data name="XML.MainMenu.FileMenu.Open.File" xml:space="preserve"><value>&amp;File…</value></data>
+  <data name="ICSharpCode.SharpDevelop.Internal.Project.ProjectReference.LocalCopy" xml:space="preserve"><value>Local copy</value></data>
+  <data name="ResourceEditor.ResourceEdit.ContentColumn" xml:space="preserve"><value>Content</value></data>
+  <data name="Dialog.Componnents.RichMenuItem.NoRecentProjectsString" xml:space="preserve"><value>recent projects</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.OptionPanels.RegisterFiletypesPanel.CaptionLabel" xml:space="preserve"><value>&amp;Select the file types you want to associate with SharpDevelop:</value></data>
+  <data name="Dialog.Options.TreeViewOptions.DialogName" xml:space="preserve"><value>Options</value></data>
+  <data name="Dialog.DirtyFiles.DialogName" xml:space="preserve"><value>Save dirty files?</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.ConfigureSideBarDialog.RemoveCategoryQuestion" xml:space="preserve"><value>Are you sure to remove this category?</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.SortOptionsDialog.DialogName" xml:space="preserve"><value>Sort Options</value></data>
+  <data name="XML.MainMenu.FormatMenu.VerticalSpacingMenu" xml:space="preserve"><value>&amp;Vertical Spacing</value></data>
+  <data name="XML.MainMenu.ProjectMenu.Options" xml:space="preserve"><value>Project &amp;Options…</value></data>
+  <data name="Dialog.WordCountDialog.CharsText" xml:space="preserve"><value>Chars</value></data>
+  <data name="ICSharpCode.SharpDevelop.Commands.ConvertVBNetProjectToBoo" xml:space="preserve"><value>From VB.NET to Boo</value></data>
+  <data name="Dialog.ProjectOptions.BuildOptions.NoCorlib" xml:space="preserve"><value>Do not reference &amp;mscorlib.dll</value></data>
+  <data name="Global.Location.allopenfiles" xml:space="preserve"><value>all open files</value></data>
+  <data name="XML.MainMenu.FileMenu.ClearRecentProjects" xml:space="preserve"><value>Clear recent projects list</value></data>
+  <data name="MainWindow.Windows.Debug.Breakpoints" xml:space="preserve"><value>Breakpoints</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Hosts.DefaultDesignerHost.ExceptionDuringComponentCreationError" xml:space="preserve"><value>Exception while creating the component for the Forms Designer (a component has thrown an exception in the constructor).
+THIS DOES NOT AFFECT THE SOURCE CODE.</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.ConfigureSidebarDialog.RenameButton" xml:space="preserve"><value>R&amp;ename</value></data>
+  <data name="ICSharpCode.SharpDevelop.Internal.Project.ProjectReference.WebReferenceUrl.Description" xml:space="preserve"><value>Web reference URL</value></data>
+  <data name="Dialog.ProjectOptions.RunPostBuildEvent.OnOutputUpdated" xml:space="preserve"><value>When the build updates the project output</value></data>
+  <data name="MainWindow.Windows.BookmarkPad.GotoPrev.ToolTip" xml:space="preserve"><value>Goto previous bookmark</value></data>
+  <data name="C#.ProjectIcon" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAA5AIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAACxMAAAsTAQCanBgAAAJaSURBVDhP
+pZPrS5NhGMb3ByRBEAVREEjCoKmJhmKSkqDiKVoaHjDRCiJECCIiiCLCL2ZBJyQ/VHQgqcjENLBG
+kBWZSco2d2jTzbmjG3NzHvn1vs+cOtC+dMPF/cB737/reh54Ff9dpz+cpKGrhrrOE1Q/PU5lx1HU
+90oobyuiuCWfwqt55F/KIfd8FjnnMshqTONgrYoDFUqSy5JQnOqr48yPNOq/pFD1aT/qPiWl75Io
+eJVI3rO9ZD/aQ0b7LlLu7ETZtp3Elm3svraVHZe3kFy6TwL01lH/tpral5VUPVFT8bCcY3eLKWst
+oPhGPgVXcjlyMZvDzZkcOptOZkMq6TUqUtVKVCUSQKPRINfy8hILC/NEInOEwyGCMzME/H58vmnc
+Hg9Op4tJhwO7zcb4uBWDwUBTUxOKrs96NpN/ehqv14vL5WLKMYXdbifhfgIWiwX92NgaIBLoZNbT
+Qdh+m5D1OkHDBTKKGiV3H2637D4lFm0TE6LL0ul1a4BZ54MNE8Qku8cWZZlMJrS6dQDZVe7Rt4DZ
++WVmwkv4g4siSWzRYrGunrVa7RogqGsWAHmx/b2bW89HaH08yNDouADYpIeLLcoak+4fBwj8qhGA
+QGgJb2ARm3sOsyPCwJApLoHZbBZdvn8cwD9QKABu/0Jcgo9fdQJgtUajG41G9PqoexzA158uABOu
+ecyTc4xYwgwZQ/RofgtA1DHqul6rAHlI7kZ7hPYej5RglJtSgjd9P8U3eXAzrfxSCgEa+RNG801H
+d/8wr3sHedH9XQBWRv5dsSQbaWVkg1Io/gKewHTTHy1c9AAAAABJRU5ErkJgggs=</value></data><data name="Icons.16x16.TextFileIcon" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAUAMAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAALbSURBVDhPbZNfSFNRHMct6KVe6z2DkCCCIOjP
+W28JEQVBRAVFD0UPgoX/s0ghmkUzvZvpVvZHS920TF0rRWqJtXA20621rmlzWNY23a66dF0/nV1X
+ZHXgw7kP9/M953fO76T9OerqvI8E1Nf7uH/fT2ODjMUyjNU6QnPzKC0tAR4+CJD6/d9x+9Yg/WGI
+/1jKbGIBz3sZe6dTC5Iqe/8fUnvTzYAImBXSTGIRZV7F1tbO0307GTeXUXYyi0Qi8f8Qs/kNg5NJ
+SSDkqe8q7fZOHt+pZUZ3ktCBHdi3rKe8vF2U84kHf5dTU+PCOyXEOYjEVTrsNrwOHXFliGg0ytCp
+w5g2rKW13YH/Y5Tkgil1cVy//hp/FL7NqrQJWX6ey8J0CwsBHWFfA01SJVVSFb6xCd5FfmAyuZYG
+GI2vkKdUWm2LsqpYmRu5wHfnEZy3MqmovsFr7zCj4RmGowtUV/ctDaiUerB2PEZ25KPGLMTls8R6
+D9JbtY2KKgO9gzL+rwpjisqnaTAanUsClhcXGYRcQCLWiOLPI+zYj8OwhXKjgRdC9k4ojMYW5fFZ
+kKSXvwOWHz2054T8ooD5aAOTvjN86d5Ld8Vmrholnr2VGfqsaOV9jMGwAhNxqLjWowUsy8zM3NX/
+zMRc1ErIk0Wgazed+k1cMUh0uWXc4wq+SRW/kJOHnCQkbkqvf64FrMjNzTUFg0FiYT8jXXux6zdS
+JuQnb2RcQYWhiKpd7zvRI8n511VfvtytBawym83BSCSCx+PBVp+NrlLC5pJxCnkgrGrN9Tcx0Wi6
+S52klZSUbE9PTxcHIpGfX0rt3Xra+mRejin0h1TcorXdkRSp72S7J9v84kU7aRkZGesEx8VOtp7O
+NvFhJEBPYJq+b6r2sFyC/pAgNbtSJB9ZaWmHVsJKwRrB6mPH9LacnHvk5TWK3TQJLBQUWCgsbKaw
+qJmzRS0UFz/knOD8+VbOnK579BOY57PgXr6PnAAAAABJRU5ErkJgggs=</value></data><data name="ICSharpCode.CodeAnalysis.ProjectOptions.SpecifyFxCopPath" xml:space="preserve"><value>You can specify the path to FxCop in the SharpDevelop options.</value></data>
+  <data name="Dialog.ProjectOptions.ApplicationSettings.ApplicationIcon" xml:space="preserve"><value>Application i&amp;con:</value></data>
+  <data name="MainWindow.Windows.TreeView.CollapseCurrent" xml:space="preserve"><value>Collapse current</value></data>
+  <data name="MainWindow.Windows.Debug.Threads.Priority" xml:space="preserve"><value>Priority</value></data>
+  <data name="ICSharpCode.SharpDevelop.Internal.Templates.ProjectDescriptor.OverwriteQuestion.InfoName" xml:space="preserve"><value>File already exists</value></data>
+  <data name="ICSharpCode.FiletypeRegisterer.XMLFormFileAssozisation" xml:space="preserve"><value>#Develop XML Form</value></data>
+  <data name="ICSharpCode.UnitTesting.RunInTestPad" xml:space="preserve"><value>Run in unit test pad</value></data>
+  <data name="XML.MainMenu.EditMenu.Delete.Description" xml:space="preserve"><value>Delete</value></data>
+  <data name="ICSharpCode.NAntAddIn.CreateBuildFileMenuLabel" xml:space="preserve"><value>Create &amp;Build File</value></data>
+  <data name="MainWindow.Windows.ErrorList.MessageButton.Label" xml:space="preserve"><value>${TaskService.Messages} Messages</value></data>
+  <data name="Dialog.ProjectOptions.Signing.CreateKey.Title" xml:space="preserve"><value>Create Strong Name Key</value></data>
+  <data name="Global.OKButtonText" xml:space="preserve"><value>OK</value></data>
+  <data name="AddIns.HtmlHelp2.Back" xml:space="preserve"><value>回退</value></data>
+  <data name="AddIns.HtmlHelp2.Stop" xml:space="preserve"><value>停止</value></data>
+  <data name="Dialog.HighlightingEditor.Change" xml:space="preserve"><value>Change...</value></data>
+  <data name="MainWindow.Windows.Debug.Threads.Priority.BelowNormal" xml:space="preserve"><value>Below normal</value></data>
+  <data name="Dialog.About.VersionInfoTabName.CopyButton" xml:space="preserve"><value>&amp;Copy</value></data>
+  <data name="ICSharpCode.CodeAnalysis.ProjectOptions.RunOnBuild" xml:space="preserve"><value>&amp;Run Code Analysis when compiling (defines CODE_ANALYSIS constant)</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.OptionPanels.GridOptionsPanel.PropertyGridGroupBox" xml:space="preserve"><value>Property pad settings</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.AddSidebarComponentsFileNameLabel" xml:space="preserve"><value>&amp;File Name</value></data>
+  <data name="Dialog.ProjectOptions.BuildEvents.RunPostBuild" xml:space="preserve"><value>&amp;Run the post-build event:</value></data>
+  <data name="ICSharpCode.PInvokeAddIn.InsertPInvokeSignaturesForm.NoSignatureFoundForLanguage" xml:space="preserve"><value>No signature found for language '{0}'.</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Hosts.DefaultDesignerHost.CyclicDependencyError" xml:space="preserve"><value>You're trying to add a component which will result into a cyclic dependency.</value></data>
+  <data name="Dialog.ProjectOptions.Build.TreatWarningsAsErrors.All" xml:space="preserve"><value>A&amp;ll</value></data>
+  <data name="Dialog.ProjectOptions.Build.TreatWarningsAsErrors.Specific" xml:space="preserve"><value>Sp&amp;ecific Warnings:</value></data>
+  <data name="Icons.16x16.ArrowUp" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAA4wAAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAACu8AAArvAX12ikgAAABZSURBVDhP
+7cxBCoAwEEPR3P/QVqMMpPqxFl0qvEXjJNKidzCcgWGR2o7+FQzNxdYOdyMcRnk0cg2gXGikf2wH
+KYup6+QjnQfoxjC0f8DfBwOJbgzDGRg+Jq1t6DIWMT5f5AAAAABJRU5ErkJgggs=</value></data><data name="Dialog.WordCountDialog.StartButton" xml:space="preserve"><value>&amp;Start</value></data>
+  <data name="XML.MainMenu.HelpMenu.About" xml:space="preserve"><value>&amp;About…</value></data>
+  <data name="XML.MainMenu.SearchMenu.ToggleBookmark.Description" xml:space="preserve"><value>Set/unset bookmark at current line</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Pads.PropertyPad.ContextMenu.Reset" xml:space="preserve"><value>&amp;Reset</value></data>
+  <data name="XML.MainMenu.HelpMenu.StyleGuide" xml:space="preserve"><value>Coding Style Guide</value></data>
+  <data name="XML.MainMenu.FormatMenu.AlignMenu.AlignHorizontalCenters" xml:space="preserve"><value>&amp;Centers</value></data>
+  <data name="Icons.16x16.BoldText" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAxgAAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAADsEAAA7BAbiRa+0AAAA8SURBVDhP
+7ctBCgAgEMPA/f+n9brKFD2LgV5CWm8yDrtCB7mIYrmIYrlIj/ddoYNcRLFcRLEc6aH2Waia7AQ6
+xrfvEL4AAAAASUVORK5CYIIL</value></data><data name="XML.MainMenu.EditMenu.Copy.Description" xml:space="preserve"><value>Copy selection to clipboard</value></data>
+  <data name="XML.MainMenu.EditMenu.FoldingMenu.ToggleFolding" xml:space="preserve"><value>&amp;Toggle fold</value></data>
+  <data name="Dialog.SelectReferenceDialog.GacTabPage" xml:space="preserve"><value>GAC</value></data>
+  <data name="MainWindow.Windows.TaskList" xml:space="preserve"><value>Task List</value></data>
+  <data name="ICSharpCode.Core.Services.ErrorDialogs.ExceptionGotDescription" xml:space="preserve"><value>Exception got</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.ShowComponentsButton" xml:space="preserve"><value>&amp;Show Components</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.ConfigureSidebarDialog.NewButton" xml:space="preserve"><value>&amp;New</value></data>
+  <data name="MainWindow.Windows.Debug.Modules" xml:space="preserve"><value>Loaded modules</value></data>
+  <data name="ICSharpCode.NAntAddIn.RunTargetMenuLabel" xml:space="preserve"><value>Run &amp;Target</value></data>
+  <data name="PadIcons.ProjectBrowser" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAHwMAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAEnMAABJzAYwiuQcAAAKVSURBVDhP
+rdHbS5NxGMBx/4T+gO6iqwK7qasCqaAkPBBYYUalVmQKKpqVaRoeSA0NNC3LA07NPJTmEZdmmUdE
+M03nYc7DPEyd25xu77u5b6/vUrCbEHrgudjg+3ng/bn8l0l9ryOxeJHYAi0PcmcIy9IQlDFJYOoE
+15JVXIofwfvxEO5Rg5wJ7+dUSB8n7vRwzL8LGUiRgATFAjH5Wu6/niVUBtQy4Jek4nL8rz3AyT+A
+6w5QoUhH8SaZt5lxiDYHFsGB2WLHtGHHsG5j1WhDp7exsCIwpxOZWbJS+3WM4+4BuJQVprHWeGh3
+s9Me7e52rDfZWDbYWNKLaJcFZpcENItWqttUTiBPuoqjenctc2mYej1RlRyW4xWDKMfzK6J0XWBa
+itXzVj62jjqBl9Il7OVsLr7CrI5lffAGxu9uNBX4Uln3hYrP/TxT1BGalCfFAlMLVia0FqpaRpxA
+ekI4jpUMOTZJsaHdjdEGXz40drJqNWMExje3KOpWcyUkhUkpHpvZpEI57ASSo4NY7/RmqtKVwYKD
+DOQeoLoqD9Wcji0H2CRgQQI6lrdIrR1gfNaCatpCefOQE3gY7EdYgA93r3oQ6HOO616nScouQ2ux
+IT0G5i0RjdFK27SVnG/zqKTrI5pN3jUNOoHtKarpwig92ZrJLj2ZSH6pktYpPVNWGDYI9Myb+DS6
+wZPSXjkeVm9Q0vBjL2Aw2+WvrlsTWVwVic6vQ6kVUM45qFELpDeruRj8nKfRN/k5uUFx/V9AW98s
+Lb3TKLs1NHWqqW+f4HZcITFFXUTmtOBx7wVpUefRjySjyAygqLZ/L7D941/r6X2Brpyj6EcTKc7y
+l/+Tgf2Ml5cHHdlHiLh1dv/xzkRGhP+JXVx+Ayhqb9X7eZgMAAAAAElFTkSuQmCCCw==</value></data><data name="FileIcons.XmlIcon" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAbwMAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAACxAAAAsQAa0jvXUAAALlSURBVDhP
+fdHLU1NnHMZx/x3/gS7qwhrsuHJh3Tl2xh06DDJqpwUC6gwdp0os98jNG0OG1nBCYlDDJSQkJAEL
+xJiLNhJJUrSDAZOgBHOBb9/zHku76HTxvGfz/D7nd857ADjgcqUZHo5hMr1kZCS+n19/WcFsTjA6
+uoqiJLFY0ljH0mIEOadGHvfvhVnehJ3K/yeR+iiQFN1d/n1EHnfvPCMkgIIobZe1rOeLRFM5rDO/
+E1vLsfGxJIFRZVUd3kckMDgYJJyFDyXIF/cIJTLU9f1G+0ScB8EXNFum0Q8GCCy/lRuMic/4OxLo
+718iloNcEdIb21wecBHZek6WJJGcjc5QDZc8Xi50+IjGN+UmatQXS6C39ynxPGQKu0wtJmmxv0JJ
+TGL7w0h78CRn7D9yzF7D6aG7+MJrZHb2ZH9gYEkDjMZ5Xm/Bmw9l+saW+H6iyAlzgTr3KU5YDlI3
+meWwcoiz1lru2IOyp/b7+hY1oLvHj9iIZLaI2RnmrPKOb57ARY+fr21fcNxyjNPWb6k2mbB6Y6Ry
+Jdk3Ghc0oLPLx9uCuKZsCW8kRc3PbjojYIpD8/wPnJv8EsN8kmqDm/mXayRyZdnv7g5oQHuHl/Ud
+WMnvspzOcn98gQtt0/Q41xkKBrlqc1JrcDHiWCQkrnRla0/2OzvmNKCtbZYNcQPqj4lmivjif2J2
+L3NL8aLvGqd3bA7F/YxAYp3YRkn21L46J4GbN13srN4iH20i/7yJzGIDSc93vHCcJ2yvJfa4jqTz
+Eu/m6tn063nvb2Q71ENr64wGGAwzlKPn2H1axW6gioqviuKsjoLzCNuTX1FwHOGTSOmJjuIjEbuO
+T7PVXP9pSgNaW50SqCyI4c9A2aOj7BbPGR2lKZEJERUY/we4ds2hATeuT1OJqMBRKn4BzIl4xLBL
+IM7PgONfwEOxkbualpZHGmA0Oqivf/AfMdPQYKaxUaFRr9Ckt9DcbOWyyJUrNm4PuvgLbGwsxetd
+V2MAAAAASUVORK5CYIIL</value></data><data name="ICSharpCode.CodeCoverage.NCoverNotFound" xml:space="preserve"><value>Unable to locate the NCover console application.
+
+If NCover is installed, please specify the location of the application in the Code Coverage options.</value></data>
+  <data name="ICSharpCode.SharpDevelop.Internal.Templates.ProjectDescriptor.CantCreateProjectWithTypeError" xml:space="preserve"><value>Can't create project with type '${type}'.</value></data>
+  <data name="Icons.16x16.BrowserBefore" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAIAMAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAEnMAABJzAYwiuQcAAAKWSURBVDhP
+pZJbSBRhGIb/RNvUrPVQK7rB6qbZQdM0C7WaUNFuguyi8EKU1NCgxg5KUY1YRJG6KXggKC2Xukit
+NXcVxZ08ZJbVRJKWKWMZZQQNRdqFF2/zz+Lk6kUXffAOM/O/7/N98zEEwH9p0QtxRjRw77liZoDh
+mR6HCl6wJn6KZxZ6qdQbaVbSsiOsac9gCipGL+LOWCkqhvLBDe5FFh+OWIsOKdZEXvgmRC4C0PCO
+pwlC8UgRmiZqUTtSiEsv03HicRyO9ESoyugKQ+hNf0n4+heiXGjnC8OnUD9agvLXuTg9kATzKIeZ
+2Z9oHL/iBMnmN2J9tVGUfktaBSBOi4YEexSq3hxHyfM0sH1b0fDurHzmKPsnsxMgvyccO+8G4Fqf
+iZWPCeGGueKc/iQUPtmlGOaHJ3+9xcn+eDWc270J6XwIDtiNiK+OFmQLIbs7Gf5ob/SiMC3a3fqh
+RpFlogqNYiX2dQUhuUMPX05DLTKgneFp+PyzVCX0r0rqCERcuw6BZR70UQZYHICFE0zP/lA6UjWM
+l+P2eBlujF1FTJsfNtu8oS1yozZCCrpZU0ZnmPqdt+ZB+M+NSOnUI7EjANvbVyHS5oMN1pVY0+KB
+dWeCRdlCyKOPPLPNrHNaUtVwoYMg172J64iy+SJC7hr00BP6Fnf41LghqzyzTj52/Aep5kR+f5sR
+B+1r1SVdHjqmAOxTVoS2rlC6+ls08Gp2gV+eVhK/iAYVIH4XDcZSnZRs06tLouOm9SYgvC0AgS3L
+4H3fFe5NBG6HCeptdZk0pwKoXk0KkbGlW4Tg2uXKkkJavZRxVz9YCs/mJdBUEPjlaKX5YSfAnOp7
+6zJjzkUJ7nku0GS7wDWDwHjIIBZUsqa5sf8K5A/InqPMDIZnKwAAAABJRU5ErkJgggs=</value></data><data name="XML.MainMenu.FormatMenu.ShowProperties" xml:space="preserve"><value>&amp;Properties</value></data>
+  <data name="Global.NextButtonText" xml:space="preserve"><value>Next &gt;</value></data>
+  <data name="ICSharpCode.NAntAddIn.NAntPadContent.StopCommandBarButtonText" xml:space="preserve"><value>Stops the current build</value></data>
+  <data name="MainWindow.Windows.ErrorList.WarningButton.ToolTip" xml:space="preserve"><value>Select whether warnings are displayed in the list.</value></data>
+  <data name="XML.MainMenu.BuildMenu.BuildSolution" xml:space="preserve"><value>&amp;Build Solution</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.UserCredentialsDialog.UrlLabel" xml:space="preserve"><value>Url:</value></data>
+  <data name="Icons.16.16.SharpReport.Textbox" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABNTeXN0
+ZW0uRHJhd2luZy5JY29uAgAAAAhJY29uRGF0YQhJY29uU2l6ZQcEAhNTeXN0ZW0uRHJhd2luZy5T
+aXplAgAAAAIAAAAJAwAAAAX8////E1N5c3RlbS5EcmF3aW5nLlNpemUCAAAABXdpZHRoBmhlaWdo
+dAAACAgCAAAAAAAAAAAAAAAPAwAAAD4BAAACAAABAAEAEBAQAAAAAAAoAQAAFgAAACgAAAAQAAAA
+IAAAAAEABAAAAAAAgAAAAAAAAAAAAAAAEAAAABAAAAAAAAAAAACAAACAAAAAgIAAgAAAAIAAgACA
+gAAAgICAAMDAwAAAAP8AAP8AAAD//wD/AAAA/wD/AP//AAD///8AAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAABwAHAAAAAAcAAABwAAAABwAAAAcAAABwAAcAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAABwAAAAAAAAAAcAAAAAAAAAAHAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//wAA
+//8AAP//AAAMCAAAnkUAAM5JAADgTAAA9mQAAPpyAAD8fwAA/H8AAP5/AAD/fwAA//8AAP//AAD/
+/wAACw==</value></data><data name="Icons.16x16.BrowserCancel" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAcgIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAEnMAABJzAYwiuQcAAAHoSURBVDhP
+pZDtS1NRHMf3J+xP6E8Y9N7e9zbJV9IokQpR1GzITIkCSaLyGQyC8iFFmUNFIo1RYYiC00vZNveg
+qMtWeufc9XLnvft6zu/uuB0SJPzB5xzuvXw/53uPA8CloKUnkEH7WPRCGtumoBuW8x9B17zKNntM
+00Qul4Ou69A0DYeHGaT201iN/CbBwHQ0qBvmmYSWzg8p5PN5onT403EOODIAZUsjQfn7ffSP/wiy
+T0XBy+ldWJZFiCkNpzRgJZ4lgYBNUfDcl+AvaE6YQ5+bRPqPir0skEyq2F4OIvwX+LII+P1AwyO2
+lAo6RsMUpPBiALjqwEmFC78iCRg3XbCuORFaS2AlyZow6r0+WdD+VkGWVeWkdVbd6yaJ4MDjpuC3
+bZva5glZ8PT1EgU5ojY/lYfNMidWN1QKft5kv7EF1DwclQWPe79SUIR5bR42rl+hPVvuwsK6irkY
+iPuNw7Kg9cU8djIg+IXx00XtVJMbmRsuBBQVM2EQd+veyYKWZ7OIHYDgty0ujNfmlUXY/9OmuuaN
+LGh+4qcgR9mzb1qEeWURHvtuU3VvQBZ42sYpeF54NlIMDynAION2dZ8saPKOnAnWCpIFJvkUBz4y
+yVQI8K0DwwXBrTvdsuCBZxD/Q6X7VUEAxylbbDepHQvO8QAAAABJRU5ErkJgggs=</value></data><data name="Dialog.ProjectOptions.Configuration" xml:space="preserve"><value>&amp;Configuration</value></data>
+  <data name="PadIcons.FindResults" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAEQMAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAEnMAABJzAYwiuQcAAAKHSURBVDhP
+rdFJT1NhFIBhdiZu/Cm60cREV65YmLhCjbpRo4kJcYwYAyYkqAhqAHUDIWhoCYHKULFAgQ6IMhYo
+nejtQCktBQotlA7cDrx+NBjSHQtPcjb3y3nOcIv+S9R2bPBaucarr0FeNPl5/MXHgzoPd2vd3Hrr
+pKTSwZVyK8VlC1x6MsfFUhPn7k9x5vYEeaBGAFWKEBUtQZ43rvAoD3jzwM03Tq5W2guAC4fA6X9A
+q3qCg8jl9kln9kmkcqxtJfEGYrj8MXzBOKGwTGhTJrCRxr++R9+oxNniO0eAqCWd3SeeymKRNvkx
+ukSL1kWT1kPbyBKG6VWB7bKyLuNb26PX6CwEMjmQ0/u4/TvicQn7Soy5aAZNIEuPO8E3o5+h8QCe
+QALv6h49+sVCQBajJ+Uc3XoveimKLQKjW6DdBEMMfvoTNGskzK5t3MEUXTpHIbAnig92b+i0Ygxn
+0InCyTRYxWoOkfNyVqzjYtoeQfInUQ3bCoGk2D2WyPJZZac/IKNZB3MWguK4UZGeVEbcRGJKjOZc
+TtE5ZC0E4skcO3Gxr2EZpSmcH9sq7iIcxCA4Q7soBxaZXYzi8CVpH1woBHZE991wENO8kw9KEx3m
+MBPbMk7RedoXRW30MjIRxOqJY/MmaOs3HwEK9TiJVRuysYzZxqcMDk/SPiBR32HhU6cFRb/EmGkt
+X2gT3S2eBErNIcB8/YkxbRcRzUNM1SWo6hrR/XGjGXPT90tCbXCKP+Pguzhah9YqYAttmnla++YO
+AVP19fXeUmZqbqCoqqX0WR3nL9/LPx4ni1zdFcMz1dfoevcx0qvQvbRbAifzex03BlWtzYr3DT61
+Ul8+9dt16vDzMaOo6C8Rq4w15SmQNAAAAABJRU5ErkJgggs=</value></data><data name="ICSharpCode.SharpDevelop.Internal.Project.ProjectFile.CustomTool" xml:space="preserve"><value>Custom Tool</value></data>
+  <data name="XML.MainMenu.SearchMenu.Find" xml:space="preserve"><value>&amp;Find…</value></data>
+  <data name="Dialog.ProjectOptions.Signing.ChangePassword" xml:space="preserve"><value>Change Pass&amp;word...</value></data>
+  <data name="FormsDesigner.DesignErrorPanel.ErrorText" xml:space="preserve"><value>Please correct all source code errors before designing</value></data>
+  <data name="Dialog.ProjectOptions.ReferencePaths" xml:space="preserve"><value>Reference Paths</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.SortOptionsDialog.SortDirectionGroupBox.Ascending" xml:space="preserve"><value>&amp;Ascending</value></data>
+  <data name="XML.MainMenu.FormatMenu.OrderMenu.SendToBack" xml:space="preserve"><value>&amp;Send to Back</value></data>
+  <data name="MainWindow.Windows.ClassBrowser.ClassViewSettings.ShowPublicMembers.Label" xml:space="preserve"><value>&amp;Show Public Members</value></data>
+  <data name="Dialog.ProjectOptions.Build.TargetCPU.Itanium" xml:space="preserve"><value>Intel 64-bit Itanium processor</value></data>
+  <data name="Dialog.ProjectOptions.ApplicationSettings.ProjectFolder" xml:space="preserve"><value>Project folder:</value></data>
+  <data name="XML.MainMenu.FormatMenu.HorizontalSpacingMenu.HorizSpaceConcatenate" xml:space="preserve"><value>&amp;Remove</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.AddSidebarComponents.NoComponentsFound" xml:space="preserve"><value>The assembly ${Name} does not contain any components.</value></data>
+  <data name="ICSharpCode.CodeCoverage.NoCodeCoverageResultsGenerated" xml:space="preserve"><value>No code coverage results file generated:</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.OptionPanels.RegisterFiletypesPanel.RegisterCheckBox" xml:space="preserve"><value>&amp;Register file types at application startup</value></data>
+  <data name="Dialog.SelectReferenceDialog.DialogName" xml:space="preserve"><value>Add Reference</value></data>
+  <data name="ICSharpCode.SharpDevelop.Internal.Project.ProjectReference.Version" xml:space="preserve"><value>Version</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.AddWebReferenceDialog.ValueColumnHeader" xml:space="preserve"><value>Value</value></data>
+  <data name="ICSharpCode.FiletypeRegisterer.Project" xml:space="preserve"><value>Project</value></data>
+  <data name="ICSharpCode.PInvokeAddIn.InsertPInvokeSignaturesForm.InsertButtonText" xml:space="preserve"><value>Insert</value></data>
+  <data name="XML.MainMenu.FileMenu.New.Project" xml:space="preserve"><value>&amp;Solution...</value></data>
+  <data name="XML.MainMenu.SearchMenu.ClrBookmark" xml:space="preserve"><value>&amp;Clear All Bookmarks</value></data>
+  <data name="Dialog.WordCountDialog.IsNotTextFile" xml:space="preserve"><value>The current file is not a text file and cannot be counted.</value></data>
+  <data name="XML.MainMenu.FormatMenu.CenterMenu" xml:space="preserve"><value>&amp;Center in Form</value></data>
+  <data name="ICSharpCode.SharpDevelop.Internal.Project.ProjectReference.WebReferenceUrl" xml:space="preserve"><value>Web Reference URL</value></data>
+  <data name="MainWindow.Windows.SearchResultPanel.OneFile" xml:space="preserve"><value>1 file</value></data>
+  <data name="MainWindow.Windows.Debug.CallStack.Language" xml:space="preserve"><value>Language</value></data>
+  <data name="PadIcons.FileBrowser" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAnwMAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAEnMAABJzAYwiuQcAAAMVSURBVDhP
+rdJbTJNnHMdxErILr4zZlefMbGYmiy42LIvTJZuJThez7QYPwYSgGxmbOsBjxVVEAUFjFySKJxQo
+DFDAWUSE0rRQqCZyqAqUArPUWqClIoJvz9+9vm918d5f8lx+P/+bJ+a9LL9qnBOaUf686uTgxRFS
+C5+Qoh5iZ/4g23OsxGf28WPGIzYcsLA2rYs1ux7wRfJ9Pk8yIwF5InC8zMWRYif7Lzj4QwKGJSAh
+28rmzN53gNVRYMUboPQfM68XDkcIBCMI/gjTQoipmRCTL4NMvAgy7g3i8vh5Oh5gZMyH1jhA3IYd
+/wNiSyAUwReI8EoI8zIae6eCuCeDjHkDON1+HGN+noz6uGmwysC2+O9nldXq8T6fYMIzwbjbg8c7
+/Tb2TAak+JknIF73Yxfj4Wc+6vT9MlBw+tChZm0hrU3nxXeOtruFmIwN2J+6xVi+7Hob+/nX5WPQ
+KVDT0icDt6r/wu3QIExW4feWE3RfwWbKoaWxBnN7G6ZWIwa9nhadDkuvnSExHhh5xfXmx1Gg6gyC
+p0yKQ2IccZwm0peG3ZiOTZfOQFMq/Y17qL+ajsHQgc0hYLULVDc9koHa8nxmRi9LsaPnLPfu5GHW
+ZmG6mYmhRoWuKoPGciWVRUpKL5xCU1xIyaWz/N1okYEbpTnMOAp4YVNjbshluCMbv+2Y/AaO4bMe
+xdd3GOHhXmY6f6PnegIVF09S3tAjA5WXs5iy5TJkzsNYn8/zLiU8ToGHv4AliciDLYQ6NiHovqW/
+ZCVq5Q9U1ujQ3I4CmvMqnJ0q2uuzGWrPgt7dYrgTOhMIm3/Cp1/H1O2vcFV8xqV9H6M6kMi12jZK
+tV0yUFxwGEuLijZtLtOWfdCdSPh+PIHWjUzf+RpvrQJnyVIMOQvI+FnBl99sRLE+UYol4NwpJc3V
+mXRXb2ZQs4TBkvn0X5lHd9E8TOr5NJ1cSN3RheQmL2bT2k874hTLl0nf983UJ/ZScPxXzmRsJWv3
+OvbvWENyvIIt3y1j/aqPWLV8Lis++ZCli+aweO7s32NjYz+IpuJiYv4D37ytoKJp/TkAAAAASUVO
+RK5CYIIL</value></data><data name="MainWindow.Windows.SearchResultPanel.OneOccurrence" xml:space="preserve"><value>1 occurrence</value></data>
+  <data name="MainWindow.Windows.SearchResultPanel.In" xml:space="preserve"><value>in</value></data>
+  <data name="ICSharpCode.CodeAnalysis.CheckWithFxCop" xml:space="preserve"><value>Check with FxCop</value></data>
+  <data name="Global.LargeIconToolTip" xml:space="preserve"><value>Large Icons</value></data>
+  <data name="Dialog.ProjectOptions.Signing.SNnotFound" xml:space="preserve"><value>sn.exe was not found. Make sure the .NET Framework SDK is installed on your computer.</value></data>
+  <data name="XML.MainMenu.FileMenu.Open.Project" xml:space="preserve"><value>&amp;Project/Solution…</value></data>
+  <data name="ICSharpCode.SharpDevelop.Internal.Project.ProjectReference.UrlBehaviour" xml:space="preserve"><value>URL Behaviour</value></data>
+  <data name="MainWindow.Windows.SearchResultPanel.BackToNormalView.ToolTip" xml:space="preserve"><value>Back to normal search results</value></data>
+  <data name="ICSharpCode.SharpDevelop.DefaultEditor.Gui.Editor.InsightWindow.NumberOfText" xml:space="preserve"><value>${CurrentMethodNumber} of ${NumberOfTotalMethods}</value></data>
+  <data name="AddIns.HtmlHelp2.Homepage" xml:space="preserve"><value>主页</value></data>
+  <data name="ICSharpCode.SharpDevelop.Commands.RunCompile.LanguageBindingCantCompileFileError" xml:space="preserve"><value>Language binding ${LanguageBinding} can't compile ${FileName}.</value></data>
+  <data name="MainWindow.Windows.Debug.HasSymbols" xml:space="preserve"><value>Symbols loaded.</value></data>
+  <data name="MainWindow.Windows.Debug.CallStack.ShowArgumentValues" xml:space="preserve"><value>Show argument values</value></data>
+  <data name="XML.MainMenu.ViewMenu" xml:space="preserve"><value>&amp;View</value></data>
+  <data name="ICSharpCode.UnitTesting.RunWithCoverage" xml:space="preserve"><value>Run with code coverage</value></data>
+  <data name="XML.MainMenu.ToolMenu.ConvertBufferToVBNET" xml:space="preserve"><value>Convert buffer C# to VB.NET</value></data>
+  <data name="Dialog.DirtyFiles.DirtyFiles" xml:space="preserve"><value>Dirty Files</value></data>
+  <data name="XML.MainMenu.FileMenu.Print" xml:space="preserve"><value>P&amp;rint</value></data>
+  <data name="MainWindow.DialogName" xml:space="preserve"><value>SharpDevelop</value></data>
+  <data name="MainWindow.Windows.ErrorList.MessageButton.ToolTip" xml:space="preserve"><value>Select whether messages are displayed in the list.</value></data>
+  <data name="XML.MainMenu.FileMenu.Close" xml:space="preserve"><value>&amp;Close</value></data>
+  <data name="XML.MainMenu.EditMenu.Redo.Description" xml:space="preserve"><value>Redo last undo action</value></data>
+  <data name="XML.MainMenu.FileMenu.SaveAll" xml:space="preserve"><value>Save A&amp;ll</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.ConfigureSidebarDialog.Assembly" xml:space="preserve"><value>Assembly</value></data>
+  <data name="MainWindow.Windows.ClassBrowser.ForwardButton.ToolTip" xml:space="preserve"><value>Forward</value></data>
+  <data name="PadIcons.LoadedModules" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAOAIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAEnMAABJzAYwiuQcAAAGuSURBVDhP
+pdFLSxtRGMZxv4X7foG6aUGoK7HgTlzYjVWwgrQgVMELVAWpWlAXBRVEoZVaLwgiSIhXvLSFTitB
+q0ZNTCTJOESjRquJyWSS+TszmoCQSNSB5wzM4flx3jMZwKNiLB1jPlqHDmgakKjv91DV4+LdZyfl
+HQ5ef7JR1LxNQcMm+XXr5FavklNp4XnFX7LKhGulXQNavntp/CpR2yfy3gD2DKC4zcar5q1bwIsb
+4GkcGJwUtBfEYioRRSUkqwRCUc6DUc4uFE7+K/j8Ct5jmX1fBM9hGNMPO8/y36QG/HnZDwf0Mv3d
+CE8yqezxUtopUfhxn5cfRHJqPHcD8TJtTfC2xEDcWsFiCyAeK0YpJZCsHAzH0gf0Ry9RcV1WVZVT
+7Q7sYgjBesGgafVuQB/hy+g0Qm8mshJjx+FmZG43kbQA/RK7vk0Zm6mSFDgLRPGfa7/rNMLBSQTp
+SEY8lHF5wzilMLvaGDvuEFbXJRvOIEPmf7eBZYvIwoqb+T8uZn7vYf7lwPTTzuSSjYnFbcbnrYzN
+bjI6vcGweS0xTgKIH+++MYDHJOnH9EPGFeROBysCN8k7AAAAAElFTkSuQmCCCw==</value></data><data name="XML.MainMenu.RunMenu.Compile.Description" xml:space="preserve"><value>Build active project or buffer (when no project is open) (does autosave)</value></data>
+  <data name="XML.MainMenu.FormatMenu.CenterMenu.CenterHorizontally" xml:space="preserve"><value>&amp;Horizontally</value></data>
+  <data name="Global.CloseButtonText" xml:space="preserve"><value>&amp;Close</value></data>
+  <data name="Dialog.Goto.GotoLine" xml:space="preserve"><value>Go to line</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.AddWebReferenceDialog.DocumentationProperty" xml:space="preserve"><value>Documentation</value></data>
+  <data name="XML.MainMenu.ToolMenu.ConvertBufferToCSharp" xml:space="preserve"><value>Convert buffer VB.NET to C#</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.SortOptionsDialog.IgnoreTrailingWhitespacesCheckBox" xml:space="preserve"><value>&amp;Ignore trailing whitespaces</value></data>
+  <data name="Icons.16x16.ArrowLeftRight" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAA8AAAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAACu8AAArvAX12ikgAAABmSURBVDhP
+rYxBCsAwCAT3/4+OsUJAzUqV9jDQjNsBFr5B5QQqJ3AJaTnzl9BhFaA+PHQgUgfY7RqcEcPfQ8Af
+u5zIP4Eceb4Z+ecQ8BE/eLuFhwkdVAHqszBZBLIzz+QEKidQ2QbYSrhGFMDMCO8AAAAASUVORK5C
+YIIL</value></data><data name="ICSharpCode.XmlEditor.XmlEditorOptionsPanel.ShowSchemaAnnotationLabel" xml:space="preserve"><value>Show schema anno&amp;tation</value></data>
+  <data name="Dialog.HighlightingEditor.Add" xml:space="preserve"><value>Add</value></data>
+  <data name="Dialog.ProjectOptions.DebugOptions.WorkingDir" xml:space="preserve"><value>&amp;Working directory:</value></data>
+  <data name="Icons.16x16.ArrowDown" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAA5AAAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAACu8AAArvAX12ikgAAABaSURBVDhP
+7YxBCoBADMTm/492ZSrCbIniInjykENDM9Kmd6BcAaWRxgT9GJTG0RgH/8CXA35MciCZmjxKRNjp
+cf13URJGKK5fkiZHrmKD8sThXWxQroDyMdIOMo8yFnhsyVgAAAAASUVORK5CYIIL</value></data><data name="XML.MainMenu.HelpMenu.GPL" xml:space="preserve"><value>&amp;GPL...</value></data>
+  <data name="XML.MainMenu.EditMenu.Undo.Description" xml:space="preserve"><value>Undo last action</value></data>
+  <data name="XML.TextAreaContextMenu.Paste" xml:space="preserve"><value>&amp;Paste</value></data>
+  <data name="XML.MainMenu.ToolsMenu.RegularExpressionToolkit" xml:space="preserve"><value>Regular Expressions Toolkit</value></data>
+  <data name="XML.MainMenu.EditMenu.Cut.Description" xml:space="preserve"><value>Cut selection to clipboard</value></data>
+  <data name="XML.MainMenu.BuildMenu.PublishSolution" xml:space="preserve"><value>&amp;Publish Solution</value></data>
+  <data name="XML.FormsDesigner.SideBar.CustomizeSidebar" xml:space="preserve"><value>Configure Sidebar...</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.DesignPanel.CantCreateRootDesignerError" xml:space="preserve"><value>Can't create root designer for component '${RootComponent}'.</value></data>
+  <data name="XML.MainMenu.FormatMenu.VerticalSpacingMenu.VertSpaceDecrease" xml:space="preserve"><value>&amp;Decrease</value></data>
+  <data name="XML.MainMenu.RunMenu.Run" xml:space="preserve"><value>&amp;Run</value></data>
+  <data name="ICSharpCode.SharpDevelop.Commands.Convert" xml:space="preserve"><value>Convert</value></data>
+  <data name="XML.MainMenu.FileMenu.Open.File.Description" xml:space="preserve"><value>Open buffer from disc</value></data>
+  <data name="MainWindow.Windows.ClassBrowser.ClassViewSettings.ShowProjectReferences.Label" xml:space="preserve"><value>Show &amp;Project References</value></data>
+  <data name="XML.MainMenu.BuildMenu.CleanSolution" xml:space="preserve"><value>&amp;Clean Solution</value></data>
+  <data name="Dialog.ProjectOptions.Platform" xml:space="preserve"><value>Platform</value></data>
+  <data name="Dialog.ProjectOptions.ConfigurationSpecific" xml:space="preserve"><value>Configuration-specific</value></data>
+  <data name="MainWindow.Windows.OutputWindow.DebugCategory" xml:space="preserve"><value>Debug</value></data>
+  <data name="Dialog.ProjectOptions.DebugOptions.Arguments" xml:space="preserve"><value>Co&amp;mmand line arguments:</value></data>
+  <data name="Dialog.ProjectOptions.Signing.PasswordTooShort" xml:space="preserve"><value>The password should be at least 6 characters long.</value></data>
+  <data name="ICSharpCode.NAntAddIn.NAntAddInOptionPanel.VerboseLabel" xml:space="preserve"><value>Ver&amp;bose</value></data>
+  <data name="C#.Project.WebProject" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAswYAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAIAAAACAIBgAAAHN6evQAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAACxMAAAsTAQCanBgAAAYpSURBVFhH
+zZd9TNR1HMfd/DdrtpZlapqWplNANDXn1JlpPmGiAhoakmlZuPqDtDWblopb6Xj0zKzZZtGymm0W
+rlYCB/fEPXLA8XTcAQcHx/EkT8LBu8/n+7s7Dk8E1La+22fH97jfvd6f7/v9/TDG/S/W/ht7Ef97
+LOKu7cbeX2IQ++NO7P5+B2IuRyLqm63YcWELIjM24fXkDYj4cj02n3kVG0+uwWvHV2PdsZVYe3QF
+1iQux+oPl2Hl+0uw4t3FWL5/IZbtC8OS2AVYHDMf4TvnImzbHIRseQFe7OBiAQc04YhXLsSbeaGI
+zVmAXX/PR9Sf8xCZNRdbr8/B5t9mY+Ovz2PdTzPxSuZzWH1lBlZ89yxe/nYqlnw9BeGyyQjLeBrz
+UyZh7rknMfuLJzDrzOOYfnIipp14DJM/nYBJnzwiBIwfPz7di5aWT8BbyjDEyUOxJycEu/+RBGy/
+4RVwbTY2sICrs0jADKy6Mp0ETJMEXJyCRReeQWjGU0LAPK+AmUkk4NRETP2MBTx6bwHx19+QLPiZ
+LYgiC7aTBdsQdSnAghSy4KzXglNkwQm2YBXWfhxgQQJZ8A5Z8DZZEEcW7AnB4l1DLQgScPPmTQwM
+DAxb/f396Ovrw+3bPeju6kJHRyfa29vR2tIKt7sZriYXGhsa4Kx3wuFwoKamBja7DVZrFSacnwBj
+nREWiwUlJSVISEgYm4BB+G10d3ejo7MTtxje2obm5mY0uZoEvJ7gdXUS3G63C3hlRaVXgAHFxcUo
+Lioeo4D+AXgC4J0Mv9WOttZWCe4meGOj6LzOUYfa2loBLHQWorKyEmXl5WJvcBiQrkqH2Vw0NgEe
+Tx96e3sD4LfQ1taGlpYWNDW5Ce6Cs4E7l+DV9moBNNWbUF5RgdLSUrFnuBBWWDh6AR5Pv4D39PSg
+U/jeQfB2grPvXrgzAF5dDZvN5hdQWlaGDHWG2HOlKVNhMplGJ8DnO8O7uiU4h65FHL0bLpcLDcL3
+eoI7UC1CR75XWQXsvOY8MjQBcFUa9Ho9jAbDyAIY3ivg5Htg4hkuEt+EBvKdQ+dPvM2OKgqdTCvz
+QyWwdPQGgmu1WuhHEnBn4jtF5+S7L3QE59AJOCW+tqYW9mqCU+eBcD569p2PnPdarU686nT6ewgQ
+ifcEhY6vW0sLJ56PnhLv9b2mlq4bwW1VNkq87+ilYzebzRQ4E1LJd95zJecni1MYVoDHI8Gl0DGc
+Qycl3k2JZ99F4usHQ1dFoau0WlFeXiF850HDMPacQxcIVyiVKCgoGF6AD95F8A6Ctws4Jd4bOqeT
+QkedO0TopMRbGU7XrYyum4Xg6WrJc1+l5KeIV41Ng/z8fKg16uEFSHCadMJ3grdS5+Q7j1lf4h3U
+uZh0InRWVDCcrlsJjdlAeKoiFSmKFKjVGrFXV6khl+dBpVINL6DLn3hv6CjxTTzjOXROgrPv/jFr
+Jd8r6OjLxIznMcugNGWaeNVWa6HRaASQ96oqFXJycqFU3kPAWEvASwlOR8+hY98NdM0YWGAvgJrg
+CoUCeXl5yM3NRXZ2ttg/NAE8Zjl05iIzTDRiDUYDXTPpumnsGup2KJyf4RzcVYDT2RMEGKlKLCUo
+KioS891oNEKn16FAS52r1QRXCphcLkdOdo7/GXmePFhAo8uNTHog8MtHU0XFBDcHwrWUcupcNQjP
+zhmEc+XSe0ECLNR9fNrxIR8cTfngeoM0ZjWUeBU1olDkI487vwPOxe8FCVAqe/BRZlvQh0cqk9FE
+odNDx3Bv4gdDFwzn4iwECcj8w31fAjjxOp2WphvByXeedHeG7m4VJECW5RQCDqc7sSVxExZd3icq
+/NIlRJ8uFMXvv3gyzF9RR0/f9ctHU0ECspROHJL1iGIRkQcTh4jYlKjH0pgDfhHhx/bjrCxTfNH9
+1tAQWpwCzAKivuoI6pjhLx38C+sPJomfI7ZGiGvGX/Ig5cVLS/aDRYjY9nmj6Ji79ME3RH8gBHCF
+RCTj0JFzwf9aPeiy0N/4w2eNovuw985hRlycgHPXgXAWw7Pf+9jDXSwiKdMiBEhwmQCH7riKpdFH
+ROf/GTxwKQkiy8xC9BEZoukEkpIuCs+9v37Ia9y4fwGu3XpQPnvHcAAAAABJRU5ErkJgggs=</value></data><data name="Dialog.About.DialogName" xml:space="preserve"><value>About SharpDevelop</value></data>
+  <data name="MainWindow.Windows.Debug.TimestampColumn" xml:space="preserve"><value>Timestamp</value></data>
+  <data name="XML.MainMenu.EditMenu.Paste" xml:space="preserve"><value>&amp;Paste</value></data>
+  <data name="XML.MainMenu.FileMenu.PrintPreview" xml:space="preserve"><value>Print &amp;Preview</value></data>
+  <data name="Dialog.ProjectOptions.Build.Advanced" xml:space="preserve"><value>Advanced</value></data>
+  <data name="XML.TextAreaContextMenu.Refactoring" xml:space="preserve"><value>Refactoring</value></data>
+  <data name="XML.MainMenu.SearchMenu.PrevBookmark" xml:space="preserve"><value>&amp;Prev Bookmark</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Pads.PropertyPadResetCommand" xml:space="preserve"><value>Reset failed. Reason: Reset value might now be invalid because another property changed.</value></data>
+  <data name="ICSharpCode.XmlEditor.XmlSchemasPanel.NoTargetNamespace" xml:space="preserve"><value>Schema '{0}' does not have a target namespace.</value></data>
+  <data name="ICSharpCode.SharpDevelop.Internal.Project.ProjectReference.UrlBehaviour.Description" xml:space="preserve"><value>Web reference URL behaviour</value></data>
+  <data name="XML.MainMenu.FormatMenu.SameSizeMenu.SizeToControl" xml:space="preserve"><value>&amp;Both</value></data>
+  <data name="MainWindow.Windows.SearchResultsLabel" xml:space="preserve"><value>Search Results</value></data>
+  <data name="XML.MainMenu.FormatMenu.ShowLargeIcons" xml:space="preserve"><value>&amp;Show large icons</value></data>
+  <data name="MainWindow.Windows.SearchResultPanel.ClearHistory" xml:space="preserve"><value>&lt;Clear History&gt;</value></data>
+  <data name="XML.MainMenu.EditMenu.FormatMenu.LdSpace2Tab" xml:space="preserve"><value>Leading Spaces to Tabs</value></data>
+  <data name="XML.MainMenu.FileMenu.SaveAs" xml:space="preserve"><value>Save &amp;As…</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.OptionPanels.GridOptionsPanel.SmartTagAutoShowCheckBox" xml:space="preserve"><value>Automatically open Smart Tags</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.AddWebReferenceDialog.WebServicesTabPageTitle" xml:space="preserve"><value>Available Web Services</value></data>
+  <data name="Icons.16x16.AboutIcon" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAaQMAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAEnMAABJzAYwiuQcAAALfSURBVDhP
+bZJZT1NREIBv4l/wF5ioifFNn9Qg0cQYjS9GE3GJMXGJdV9j4gYucUOkWHGjoAiuEFAwKRa8sloX
+ClZQLFyhAqUUihTastxyP6cYiSgPX+ack5lvJiejABOUlTvi272+497uHkKhEJFImHA4gr8viFvT
+9MJiu+nv/BgTh+bvnnP9wSC6rmMYBnUNGgkbE7FXujAkQY8ahEfGqKlzq/mFRfGTBF9aPHZ/Ty/R
+MQN9DCSw60AW0xc+YMn6HEblPhQFcdA7OEq5s5msew/HJcr7z9q8tnavPhodIzIKAyMwqENrV5Bb
+Re00egYIDIEvBP5ITGTg6RshPecl5WrpDMXhcid7AyEGpLhXEmLUa92k3CsdJz23Ar8IPEGR/oSO
+wVjUKaj8RrI5Q1VsVfV09I/QJR06ByRBaGgPsmxzDsrMNOLWZuETgTsAX3vhix+aAlHUBh+bdpxG
+sVV/0pt7hmntB60PWgRNzhkv6lBmmYlbn0tbGFzdMpnvN05vlJL6TlauO4ySX+bE6RkUKzT2SHfp
+0CidrufXjgsWJeTilqk+dMK7DkFihTbM46pWVsQEea+qeeloEbOBU+y1XdJBYsozEcw2s0AELpmq
+6gdUeqRYYr5Ydl/KY8O2kyhXs0vi7z6voehjB45Ogxrp8l4kJzPfMm3uTWYsu43DF+V1G5R+hycO
+H+bndcyO20lKmtU+vgep2cVqWl41jyo0SpqGKPgUZM3BUraltbLzZhuHrU0UfR0m680Prjz7wPzV
+J9hiSkIts8+b2MSk1AfqMUshqXkOLMUuMss9PK0NUNysY1WlUP5k+6UCZi42ye+fIjvn6e9F+iOI
+Yb6Rmbj9aAoJB6+zZv8NkrIryaz5ydYLhcxZuoe4lSZOn7eoNptt8ipPxQ7TIdYesZIhglV773D2
+Yvqkwj9MuvzLiTNX2W0pY/leKxeSbydOlfPfw7/sO35t+cY9l7Hcuj+FAOUXmuUeR3PhlpwAAAAA
+SUVORK5CYIIL</value></data><data name="XML.MainMenu.FormatMenu.VerticalSpacingMenu.VertSpaceIncrease" xml:space="preserve"><value>&amp;Increase</value></data>
+  <data name="ICSharpCode.XmlEditor.XmlEditorOptionsPanel.ShowAttributesWhenFoldedLabel" xml:space="preserve"><value>Show &amp;attributes when folded</value></data>
+  <data name="ICSharpCode.SharpDevelop.Internal.Templates.CombineDescriptor.OverwriteProjectQuestion" xml:space="preserve"><value>Solution file ${combineLocation} already exists, do you want to overwrite the existing file ?</value></data>
+  <data name="XML.TextAreaContextMenu.Cut" xml:space="preserve"><value>Cu&amp;t</value></data>
+  <data name="Dialog.ProjectOptions.Signing.CreateKey.ConfirmPassword" xml:space="preserve"><value>Con&amp;firm password:</value></data>
+  <data name="FileUtilityService.ErrorWhileLoading" xml:space="preserve"><value>Error while loading</value></data>
+  <data name="ICSharpCode.Services.FileUtilityService.CantSaveFileStandardText" xml:space="preserve"><value>Can't save file ${FileNameWithoutPath} under ${Path}.
+Choose another file name or check if the directory exists and that
+you have write permission in that path and file. (maybe a write protection problem?)
+</value></data>
+  <data name="Global.ChangeButtonText" xml:space="preserve"><value>&amp;Change</value></data>
+  <data name="XML.MainMenu.FormatMenu.AlignMenu" xml:space="preserve"><value>&amp;Align</value></data>
+  <data name="MainWindow.Windows.CompilerMessageView.ShowOutputFromComboBox.ToolTip" xml:space="preserve"><value>Show output from:</value></data>
+  <data name="ICSharpCode.SharpDevelop.DefaultEditor.Gui.Editor.CodeCompletionData.OverloadsCounter" xml:space="preserve"><value>(+${NumOverloads} overloads)</value></data>
+  <data name="ResourceEditor.ResourceEdit.ContextMenu.AddFiles" xml:space="preserve"><value>Add &amp;files...</value></data>
+  <data name="Dialog.ProjectOptions.Signing.CreateKey.EnterPassword" xml:space="preserve"><value>&amp;Enter password:</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.NewProjectDialog.CantCreateDirectoryError" xml:space="preserve"><value>Can't create output directory.
+Check if you've the required permission.</value></data>
+  <data name="Dialog.ProjectOptions.Signing.CreateKey.KeyName" xml:space="preserve"><value>Key file &amp;name:</value></data>
+  <data name="Dialog.ProjectOptions.BuildOptions.General" xml:space="preserve"><value>General</value></data>
+  <data name="XML.MainMenu.FileMenu.RecentProjects" xml:space="preserve"><value>Recent P&amp;rojects</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.AddSidebarComponents.DialogName" xml:space="preserve"><value>Add Components</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.OptionPanels.GeneralOptionsPanel.PanelName" xml:space="preserve"><value>General</value></data>
+  <data name="XML.MainMenu.FileMenu.ClearRecentFiles" xml:space="preserve"><value>Clear recent files list</value></data>
+  <data name="XML.MainMenu.FileMenu.Save.Description" xml:space="preserve"><value>Save current buffer</value></data>
+  <data name="ICSharpCode.CodeAnalysis.Rule" xml:space="preserve"><value>Rule</value></data>
+  <data name="Icons.16x16.BrowserWindow" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAA4gAAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAACxAAAAsQAa0jvXUAAABYSURBVDhP
+7U5bCgAgCOvoHs2b2QoGJkHpTz8NxkD2sH1EiOW5YGc40UFELANEHhYMLyK1AlWdiki+gJ7SB1wu
+feCXqYjcFcRl+hA5F/jFqIisBQCPl2zWAUeSybvIuVVhAAAAAElFTkSuQmCCCw==</value></data><data name="XML.MainMenu.FormatMenu.SameSizeMenu.SizeToControlHeight" xml:space="preserve"><value>&amp;Height</value></data>
+  <data name="XML.MainMenu.FormatMenu.SameSizeMenu.SizeToControlWidth" xml:space="preserve"><value>&amp;Width</value></data>
+  <data name="ResourceEditor.DeleteEntry.Title" xml:space="preserve"><value>Delete resource</value></data>
+  <data name="MainWindow.Windows.TreeView.ExpandCurrent" xml:space="preserve"><value>Expand current</value></data>
+  <data name="MainWindow.Windows.BookmarkPad.EnableDisableAll.ToolTip" xml:space="preserve"><value>Enable/Disable all</value></data>
+  <data name="Dialog.ProjectOptions.PlatformSpecific" xml:space="preserve"><value>Platform-specific</value></data>
+  <data name="Global.Name" xml:space="preserve"><value>Name</value></data>
+  <data name="Global.Path" xml:space="preserve"><value>Path</value></data>
+  <data name="Icons.16x16.ResourceEditor.icon" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABNTeXN0
+ZW0uRHJhd2luZy5JY29uAgAAAAhJY29uRGF0YQhJY29uU2l6ZQcEAhNTeXN0ZW0uRHJhd2luZy5T
+aXplAgAAAAIAAAAJAwAAAAX8////E1N5c3RlbS5EcmF3aW5nLlNpemUCAAAABXdpZHRoBmhlaWdo
+dAAACAgCAAAAAAAAAAAAAAAPAwAAAD4BAAACAAABAAEAEBAQAAAAAAAoAQAAFgAAACgAAAAQAAAA
+IAAAAAEABAAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAACAAAAAgIAAgAAAAIAAgACA
+gAAAwMDAAICAgAAAAP8AAP8AAAD//wD/AAAA/wD/AP//AAD///8AAAAAAAAAAAAABwBwBwBwAAAH
+AHAHAHAAB3d3d3d3d3AAB4h4h4hwAAAHiHiHiHAAB3d3d3d3d3AAB4h4h4hwAAAHiHiHiHAAB3d3
+d3d3d3AAB4h4hwAAAAAHiHiHCIAAB3d3d3cIAAAABwBwBwAAAAAHAHAHAAAAAAAAAAAAAAD//wAA
+gAEAAIABAACAAQAAgAEAAIABAACAAQAAgAEAAIABAACAAQAAgAEAAIADAACABwAAgA8AAIAfAAD/
+/wAACw==</value></data><data name="Dialog.ProjectOptions.ApplicationSettings.ProjectFile" xml:space="preserve"><value>Project &amp;file:</value></data>
+  <data name="MainWindow.CompilerMessages.BuildStartedOutput" xml:space="preserve"><value>------ Build started: Project: ${Project} Configuration: ${Config} ------</value></data>
+  <data name="ICSharpCode.PInvokeAddIn.InsertPInvokeSignaturesMenuLabel" xml:space="preserve"><value>Insert PInvoke signatures...</value></data>
+  <data name="Dialog.WordCountDialog.DialogName" xml:space="preserve"><value>Word Count</value></data>
+  <data name="Dialog.SelectReferenceDialog.ReferenceHeader" xml:space="preserve"><value>Reference Name</value></data>
+  <data name="ICSharpCode.UnitTesting.RunWithDebugger" xml:space="preserve"><value>Run with debugger</value></data>
+  <data name="Global.SmallIconToolTip" xml:space="preserve"><value>Small Icons</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Pads.ClassScout.LoadingNode" xml:space="preserve"><value>Loading...</value></data>
+  <data name="Icons.16x16.ASPFileIcon" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAWgMAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAACxAAAAsQAa0jvXUAAALQSURBVDhP
+fZLZTxNRFIf7J/lGMEYBX/TFd6KJ0QfA4EJsRGipikRkUUTAKosKWEAoLZsFWlqg7GixLEpNsRYI
+oCiigEWKy+fpDCJPPnx3ZjLz++45544G0PT0zGMyTVNT84a6Ov8u9U/fYjYHaGwMYrHMYrXO09w0
+LxGUXARlqaqc4uVn+P7z/wTmvolkjpLioV2Jsjx+NI730y/cAz4cvQE6HDP0uqfZCP8iJEGFH6qg
+0RKMhHcliqCwsI9HHX5c3jC9E9DshqziEEnXxnjlf896+DcbO4ImaWEviiDn7jTWAWgZUbnfDCm3
+4IAWThinmPu4ztewKthLRYUXTWXDC3LNUC0VPemT0pygrYLzNXCyCQ4/hOLSQYIfQ3zeQmFF8K9B
+efkYmlSTn0vdUDgGmR1wsV7CJsiTiq4Mw0EDpGW+Zm51k6AkIyx/h3frUFrqQXPkhoezXZAjHxsc
+cKpRgi7Z1Qu65xCbBmeSx7F1+3CPLjA8tcxiCKQDjMZRNAllL0nuEcEo1PogX2Zw3A4XRJgnA9U+
+kAqyPbxa/KKE5oXIdWlT2i0ZRlNQ7eaoTXaXYMMM2GZBL/NIkVmUvYAE+w8MN9todflwjizQP75M
+YAOljaK7A+opnLvdz7VBkB+RgQVoFVGVR33WV3poH/Ex+WETv/QdGV6EFTmVO3fcqkB7sZzLBU3o
+W1doCUhpUnqJfRFDQS3OykQCTi0rIzq+CKvDelaHdIQm7pGf360KMjLq6Xp8jHv6GK6nxJN5Pp6i
+1EO05+/DXxvNt/ZYtu1xbHfEEbYJbXFsuRPJzena+ZFy7HwYPI3fuh+vKQpvdRRv6qJZajlIyBFD
+2CHhv4Jn/wTZ2Z2qIGIKTyYR6o9jzRXDmjOGkCuWLWHbKcEuoXOPoFXe9SaSlWVTBUZjJ2lpDTvU
+7xC5N5Oebkans6DTW8jQWzEYmrkiXL3awsOKHv4AUSMwYPUmSZYAAAAASUVORK5CYIIL</value></data><data name="XML.MainMenu.SearchMenu.FindNext" xml:space="preserve"><value>Find &amp;Next</value></data>
+  <data name="Dialog.ProjectOptions.ReferencePaths.AddPath" xml:space="preserve"><value>&amp;Add path</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.AddWebReferenceDialog.RetrievalUriProperty" xml:space="preserve"><value>Retrieval URI</value></data>
+  <data name="MainWindow.Windows.ToolbarLabel" xml:space="preserve"><value>Tools</value></data>
+  <data name="XML.MainMenu.ToolMenu.InsColor" xml:space="preserve"><value>Insert Color…</value></data>
+  <data name="XML.MainMenu.FileMenu.Reload" xml:space="preserve"><value>R&amp;eload file</value></data>
+  <data name="Icons.16x16.FindIcon" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAUgIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAEnMAABJzAYwiuQcAAAHISURBVDhP
+pZJ9T1JhGMZP36CvZf3RlpvfJacb6BxTqxOrlsgYmsiLLwdXRDll7AQTOYBAwAGU3rbItUJmootj
+cnU9OPtDD7Xh2X7bvfu5r+u+n/s5EoBrYZoUdIAbG/EPEw/m0nWrI3k25kyd2T35+hv1vSzOLuqu
+CAWiwL1aSDiDOqKVBtKHBt42DCilBqa8Op4uZLIXJqYGG7FP8rO1MkPgoA1sHwK+XSD0Fdg6Bqb8
+OpRwySFqTQ0e+97Vw+y89xNY/wxEmkCUJjGK1RawwklsLo3ZHgZjs2nEmwY29yk4AjJMFolOSiR5
+ZMAyk2T0HwP/HjtzCiH8Qr6TOskfG+BiGfUweLRYaC4VGnjJ6i3uoMbkD3JKTkikxmW6NV6mh0Eo
+UvPcD1QQ551jVFSZ/EZ+EfHNhat4vpRRGJoYVL2WYi4ZtMrreLhcRlDnM7YMFDm26DxP8aw/WzZ/
+xh3Z3Xk9iNz0ENaWA9GVV0XF5kq1rA4N484U7N58K/CipJj/SDl7V5wavQXPyDi0eEX+e/YPzoOu
++C4Sw7e74qBvO9tu/755udgMCbpL7oTu9CUWSNqqLZq4N9CXWCCpqmp5MjH5sR8xAOkPcRAccSnj
+BWMAAAAASUVORK5CYIIL</value></data><data name="XML.MainMenu.DebugMenu.StepOver.Description" xml:space="preserve"><value>Step over</value></data>
+  <data name="XML.MainMenu.FormatMenu.OrderMenu" xml:space="preserve"><value>&amp;Order</value></data>
+  <data name="ICSharpCode.SharpDevelop.Internal.Project.ProjectReference.Name.Description" xml:space="preserve"><value>The reference name</value></data>
+  <data name="Global.Yes" xml:space="preserve"><value>Yes</value></data>
+  <data name="Gui.ProjectBrowser.FileInUseError" xml:space="preserve"><value>File or directory name is already in use, choose a different one.</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.OptionPanels.GridOptionsPanel.SnapModeGroupBox" xml:space="preserve"><value>Align Mode</value></data>
+  <data name="Icons.16x16.PreView" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAArAIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAEnMAABJzAYwiuQcAAAIiSURBVDhP
+pZJvT9NQFMb5CHwUP4YmvjZqjDHGGBN8oXHJghLYwPgHs2ULYtDgmIMM6IS5gaJjYRtBakNSWEfZ
+KsMtHVZfEP90TmFaHs6tTNbhEhNPcnJPnp7nd+89vS0A/iv/FP3zFdwezzfNa11R+F6q1NoE0Df3
+lZbDYewClR2YgMfiFzyKvGXyYYAntkWLNWpmffs3oD4prADX1AcmmvFqUYUntIYevwTvUwWReRVL
++TIi8TIGAzo6nCHWZgXcnSgyETMLKsbiBSwVdcS3DEyu63CF8+BIk0qAQDe43smxVivgVjDHRHgm
+FLzZIDM1L/wAkjoQLejoDcrIpQsQNcDeEWStVoDTlzbv3PNEwov3BvgqwJAFykzVQPdQGivrn7FI
+YFv7CKkNgM4HgjkwdoLRjA6B6k368J2SL+lwc7JpThDxqs1PagOg3Z0yp+2fzmMgruI5zeDdTwMy
+mblEEQPhLJI0ptkN4PKVwb8DvqXsGHU5cJ9bhSuUxc1ABn1hBT6Csp2ZeVoBLrU9bAD8qrRuTrWB
+v3EcAacXslbF65yOWfETksq2aY7tm59lgQsX++sAO+VWQ7AvLzuOYbjrHpKCBukjzGnX7lzbmZnH
+V4Fz570HAE2KOqTuo6Y5wZeammkEpnlEAs6cddcBNO3ITHBsyGYfhpitQKSHItD/49foHchAKgPM
+kSm2AkymAU4ETp3uPQDUCgb41zxx8s4+AC17FgwzW72igSIAAAAASUVORK5CYIIL</value></data><data name="XML.MainMenu.FileMenu" xml:space="preserve"><value>&amp;File</value></data>
+  <data name="ICSharpCode.XmlEditor.XmlEditorOptionsPanel.XmlCompletionGroupLabel" xml:space="preserve"><value>XML Completion</value></data>
+  <data name="XML.MainMenu.FormatMenu.OrderMenu.BringToFront" xml:space="preserve"><value>&amp;Bring to Front</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.AddWebReferenceDialog.RefreshButtonTooltip" xml:space="preserve"><value>Refresh</value></data>
+  <data name="XML.MainMenu.SearchMenu.GotoLineNr" xml:space="preserve"><value>&amp;Goto Line Number...</value></data>
+  <data name="MainWindow.Windows.Debug.HasNoSymbols" xml:space="preserve"><value>No symbols loaded.</value></data>
+  <data name="MainWindow.Windows.SearchResultPanel.Flat" xml:space="preserve"><value>Flat</value></data>
+  <data name="MainWindow.Windows.BookmarkPad.GotoNext.ToolTip" xml:space="preserve"><value>Goto next bookmark</value></data>
+  <data name="XML.MainMenu.FormatMenu.ShowTabOrder" xml:space="preserve"><value>Show &amp;tab order</value></data>
+  <data name="Dialog.ExportProjectToHtml.DialogName" xml:space="preserve"><value>Export to Html</value></data>
+  <data name="Dialog.DirtyFiles.Files" xml:space="preserve"><value>Files</value></data>
+  <data name="Dialog.ProjectOptions.BuildOptions.ConditionalSymbols" xml:space="preserve"><value>Con&amp;ditional Compilation Symbols:</value></data>
+  <data name="Dialog.ProjectOptions.Build.ErrorsAndWarnings" xml:space="preserve"><value>Errors and Warnings</value></data>
+  <data name="Dialog.ProjectOptions.BuildOptions.VBOptionsDefaultValues" xml:space="preserve"><value>Default values for VB Options:</value></data>
+  <data name="Icons.16x16.FullScreen" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAA2wIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAEnMAABJzAYwiuQcAAAJRSURBVDhP
+pdM9aJNBHAbwTKJmsjg4iAoVEUREJ6FDcEiGpkjI1CzSweAgiaG0JGkhbT7rkERopUnTEPNBqoSm
+KU2xHWqkST+hH1YakxYHN2cHVx+f/70GHRUPfuR9ee+eu/vfRQfgv6iWTCYxOzuLUqmEcrmMubk5
+FAoFZLNZpFIpJZfLIZPJIJFIYHJyUkZ2k16XTqfRbrfRbrVwenKCT80mPh4d4WB/H/t7e/hweIjD
+gwP1vLu7i63NTWxubCAYDEpIjwpoHh+r9JmZGcTjcUxMTCAUCiEQCKjnaDSKSCQCv9+P8fFxbDQa
+GBsbkwC3TpYnM8pgaT/oG32hPapSinz0mDoBIyMjEvBCJ3uXZUuQtJsszV26TTW+v6IAPaGHJAH1
+9XUMDg5qAfl8XtVgamoK39nhK32mLXpDz+kpWeg++Xw+vFtbg91u1wKk8rKCWCymBt/izA/oHl2j
+S3SRLtBlfh8eHsbqygpsNpsWUCwWVaXD4TBa7LBDq5SkZ2Sk69RFenK5XKguLcFisWgBcqY729uq
+wg12uMGZpA5XqIv0dI7O0xl+l72/5j0xGo1agByXVFWKU2EHOQs/PSLZ81WS2c8SM+BwOJBl4U0m
+kxbQORb5FbISIefs8XgwNDSk9u12u+F0OtHf34/E9PTvFXQC/tSo1/G+VsPb5WUsVipYXFhAeX4e
+RV7vFK/9S27bYDBoAWzdMpscz+joKLxer5p1YGAAZrNZsVqtqmh9fX3o7e3tzF4ltwToqefXiyT+
+Lekv41STEPl33fkH7K/T/wT4WWZ+tQekNAAAAABJRU5ErkJgggs=</value></data><data name="ICSharpCode.NAntAddIn.RunDefaultTargetMenuLabel" xml:space="preserve"><value>Run Default &amp;Target</value></data>
+  <data name="Icons.16x16.CancelIcon" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAA+gAAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAEnMAABJzAYwiuQcAAABwSURBVDhP
+pY9BEoAgDMR8Oj+vrCNIS6gyHnJo3C31MLNfoNwBJVFq9KKUOj7ehVasysINIoazspiEgr30UhYo
+45L4fQQlXREzDZS9eJ+eLZlEf334b3INN4jVa21J9G4QFMqYBJ2ZgXIHlDug/I4dJ/UJyneMq4uf
+AAAAAElFTkSuQmCCCw==</value></data><data name="Icons.16.16.SharpReport.Line" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABNTeXN0
+ZW0uRHJhd2luZy5JY29uAgAAAAhJY29uRGF0YQhJY29uU2l6ZQcEAhNTeXN0ZW0uRHJhd2luZy5T
+aXplAgAAAAIAAAAJAwAAAAX8////E1N5c3RlbS5EcmF3aW5nLlNpemUCAAAABXdpZHRoBmhlaWdo
+dAAACAgCAAAAAAAAAAAAAAAPAwAAAD4BAAACAAABAAEAEBAQAAAAAAAoAQAAFgAAACgAAAAQAAAA
+IAAAAAEABAAAAAAAgAAAAAAAAAAAAAAAEAAAABAAAAAAAAAAAACAAACAAAAAgIAAgAAAAIAAgACA
+gAAAgICAAMDAwAAAAP8AAP8AAAD//wD/AAAA/wD/AP//AAD///8AAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//wAA
+//8AAP//AAD/5wAA/8cAAP+PAAD/HwAA/j8AAPx/AAD4/wAA8f8AAOP/AADn/wAA//8AAP//AAD/
+/wAACw==</value></data><data name="ICSharpCode.SharpDevelop.Internal.Project.ProjectFile.CopyToOutputDirectory.Description" xml:space="preserve"><value>Specifies if the file should be copied to the output directory</value></data>
+  <data name="XML.MainMenu.DebugMenu.RunWithoutDebug.Description" xml:space="preserve"><value>Runs the program without attached debugger.</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.ConfigureSideBarDialog.RemoveComponentsQuestion" xml:space="preserve"><value>Are you sure to remove the selected components from the category?</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.AddSidebarComponents.Components.Assembly" xml:space="preserve"><value>Assembly</value></data>
+  <data name="Dialog.SelectReferenceDialog.GacReferencePanel.ReferenceHeader" xml:space="preserve"><value>Reference Name</value></data>
+  <data name="Dialog.About.ThrowExceptionButton" xml:space="preserve"><value>&amp;Throw Exception</value></data>
+  <data name="ICSharpCode.NAntAddIn.GotoErrorMenuLabel" xml:space="preserve"><value>&amp;Goto Error</value></data>
+  <data name="Icons.32x32.ResourceFileIcon" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAA6QQAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAIAAAACAIBgAAAHN6evQAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAACxMAAAsTAQCanBgAAARfSURBVFhH
+vZbLTxtXFMbZoWbVbJJNs+kildi1UkT+g5Z1uwi7LhDqhiqluy77khq1SRNEVVAVKWkT4YQmISS0
+QEiwm8SFQIINJnYNgZiHAdswNg87Vylfz3c94/oBHnv6sPQtZnR9f98595wztwZAgboDuxgIqpx+
+nVa45d/Suj6RyKnLG8PV+9GcLg9HtH4anNHP33Zeke0K995LJS+mll9CKVWgVGYX6UwaqVRSyzA2
+tBLxuNbKShQLC5GcbvjWcernMTQ3N8uWhfsXq+TFyHwh/MULhYwonVHYTitsiTZ3FJIiY1thY0th
+XRTfVIglFVZFzNB3QeDjjke2JkpeWAY0WKDUjgnfFKUIF7AhUMITAo6nFNZM+PKG0sfzxWPgvdu7
++OCHibImSl5YBqyoCddR58E3RIya8JjACV4RRQW+KDo/HMP7Q8CbLuD1iy/x7pn9M1HywjuzrQ20
+trZqnTz5kf5z44lGNLzTgPr6+mzUov3WnO1bwtsX1nG8PYq3Ts/i2KcBfHhqcE8TBQ9UvoH8n5E0
+EA6HUVdXh08u+3TKy63p7U2juzuNixd20NmZwZfnApUbYMXnb24YSb2xx+PGa0eOaANMud2a4IrC
+dFThnv9PfHZmunIDbLWWlhZ55MbZqDweD7pcXTh48FX51+da5dbQwPSywtRS1sBX7cHKDLgDCX0E
+TU1Nf2/sdsPlcuFcWxtqa2v15ovr9msmxYB/MWug4iOgAWagsfEEGhpYdMdx9I2jOHzoEF45cED+
+UaM3f55Qtmt8An+yUKWBu75VbSAh7cVNLDHl+c9zcYXZtcI1xXoSURgXOTKwZvZ31FBYkt6mgYhE
+PS96FsvCw6sKIVFQCi1gnrdfNCFRPzbhozJXqjLQPxrRBljlnGpLctY8bxqYl6hZ+dRe84HnzZQT
+/uh5Fv77nEMDVuQLEjHPmwZmJfJyvc+0M2rCRwTsFT185sAAv3SMOiJi1HMCpgHKrveL4b/NODTA
+82ah8bxn5LwJD8lgset9ptwr4AeEzyp4wlUauOkO6W+8rnITzkKjAU41u95n1PcJlsjdhP/h0ADh
+usolalY5DbDK7XqfcKbdgt8NOTRgwZ+aLUYDrHK2GEH7iSkfNuF3BH5HrnWODPBDYsEnBUwDHCzl
+2tAtkQ+bURM+KPD+p1UauDbg1wZyg8WMmgbGTAP5v+I2HDKjHhBwv1xofxFVbYCXzEkLLuJgoYFR
+aTG7NmTU+jYtBgjvCzg0YH1IrMFCA5RdGzLlvMoTflvgt6aqNHB1KKSv1hou4NxgMXvbrg0J78uD
+35ys0sCVvnFtgOfNWW5NNT1YpMjs2pBwgnspgff4qzTQ1ZM1wNsxp5o1WAjncLknLcYqJ2wvabiA
+GXmP6Ea1GbAMMOUPBWzBrd4eYn+bhWadNwvNSnkOLpFfF13zOTDAP/yb6hhD5QbafvSh41IAZ8+P
+43THCL753qv1dfuDf6SKL6UUF/5XKmYVPPz/Qs1fcLxuVUvc+YYAAAAASUVORK5CYIIL</value></data><data name="XML.MainMenu.HelpMenu.Tips" xml:space="preserve"><value>&amp;Tip of the Day…</value></data>
+  <data name="FileUtilityService.ErrorWhileSaving" xml:space="preserve"><value>Error while saving</value></data>
+  <data name="XML.MainMenu.SearchMenu" xml:space="preserve"><value>&amp;Search</value></data>
+  <data name="Dialog.ProjectOptions.Build.IntermediateOutputPath" xml:space="preserve"><value>Intermediate Output Path:</value></data>
+  <data name="MainWindow.Windows.Debug.Threads.Freeze" xml:space="preserve"><value>Freeze</value></data>
+  <data name="XML.MainMenu.BuildMenu.RebuildProject" xml:space="preserve"><value>R&amp;ebuild ${CurrentProjectName}</value></data>
+  <data name="MainWindow.Windows.Debug.Threads.Frozen" xml:space="preserve"><value>Frozen</value></data>
+  <data name="XML.MainMenu.SearchMenu.GotoBrace" xml:space="preserve"><value>Goto &amp;Matching Brace</value></data>
+  <data name="MainWindow.Windows.Debug.ExceptionHistory" xml:space="preserve"><value>Exception history</value></data>
+  <data name="XML.MainMenu.EditMenu.Delete" xml:space="preserve"><value>&amp;Delete</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.OptionPanels.GridOptionsPanel.WidthLabel" xml:space="preserve"><value>&amp;Width</value></data>
+  <data name="Dialog.ProjectOptions.RunPostBuildEvent.OnSuccessfulBuild" xml:space="preserve"><value>On successful build</value></data>
+  <data name="Global.QuestionText" xml:space="preserve"><value>Question</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.ConfigureSidebarDialog.RemoveComponentsButton" xml:space="preserve"><value>Re&amp;move Components</value></data>
+  <data name="XML.MainMenu.DebugMenu.Break.Description" xml:space="preserve"><value>Break the debugging process</value></data>
+  <data name="MainWindow.Windows.BookmarkPad.DeleteMark.ToolTip" xml:space="preserve"><value>Delete bookmark</value></data>
+  <data name="ICSharpCode.CodeCoverage.RunWithCodeCoverage" xml:space="preserve"><value>Run with code coverage</value></data>
+  <data name="Dialog.ProjectOptions.ProjectImports.Namespace" xml:space="preserve"><value>&amp;Namespace:</value></data>
+  <data name="XML.MainMenu.DebugMenu.StepOut" xml:space="preserve"><value>Step out</value></data>
+  <data name="Dialog.ProjectOptions.ProjectImports.RemoveImport" xml:space="preserve"><value>&amp;Remove import</value></data>
+  <data name="Icons.16x16.CopyIcon" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAGgIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAEnMAABJzAYwiuQcAAAGQSURBVDhP
+jZDrSgJBGIa9pC6lS+gaOmBZoh1MMoOCQAjsYKJtYZIVYUGR4A9NLM1QQwktWSFLxRYPbL3NzLqL
+tW72wTM7sPM9M++nA6BbPeVh5XIqxkwBPJaEYXpGC7asBJ7JBxBFEa1WC4IgoFqrM4HjsoRErjpC
+z/WDLXZfHh2R7LolfgH1FphAhpSqmcKWJW8GjTbZkZKb35pAmu9g+ag6WLDoSuJVgIL98KnvTChU
+Vn5vDv0QLDhjKNYAT1LCxmXR+SR/eqpNIta6scxcvspXBCZhgllHGNkKFKzuFD66kWjJzXxDPRcm
+MK1dIVEG9lISls04i0Krt7lAXpksAOchYHTGT39LAqM9iOgLFOY3IijWoYlKMG09QbgIeO8lzOsh
+FkWeyW9Ugqk5P24yUKACGkkLlUBv3MeEwaNgtJ0hWgIOHgCOzoW8it7sJuzc9RH8xmAJsEhaDBRM
+mn3sIJ0HvdWVALbJzVu3gDP+D4HeyCFEnk7nEUmD7a8JF0QSJJLj2AABncO4fvdPJAF034zcP4WQ
+dUGqAAAAAElFTkSuQmCCCw==</value></data><data name="Dialog.ProjectOptions.BuildOptions.CheckForOverflow" xml:space="preserve"><value>&amp;Check for arithmetic overflow/underflow</value></data>
+  <data name="MainWindow.CompilerMessages.ExecuteScript" xml:space="preserve"><value>Execute : ${Script}</value></data>
+  <data name="Dialog.ProjectOptions.BuildOptions.AllowUnsafeCode" xml:space="preserve"><value>Allow &amp;Unsafe code</value></data>
+  <data name="MainWindow.CompilerMessages.PerformingMainCompilationOutput" xml:space="preserve"><value>Performing main compilation...</value></data>
+  <data name="ICSharpCode.PInvokeAddIn.InsertPInvokeSignaturesForm.FindButtonText" xml:space="preserve"><value>Find</value></data>
+  <data name="ICSharpCode.XmlEditor.XmlEditorOptionsPanel.Title" xml:space="preserve"><value>XML Options</value></data>
+  <data name="XML.MainMenu.SearchMenu.PrevBookmark.Description" xml:space="preserve"><value>Goto previous bookmark</value></data>
+  <data name="MainWindow.Windows.Debug.AddressColumn" xml:space="preserve"><value>Address</value></data>
+  <data name="ICSharpCode.CodeAnalysis.ProjectOptions.CannotFindFxCop" xml:space="preserve"><value>Cannot find FxCop - Make sure FxCop is installed.</value></data>
+  <data name="Dialog.SelectReferenceDialog.LocationHeader" xml:space="preserve"><value>Location</value></data>
+  <data name="MainWindow.Windows.Debug.OrderColumn" xml:space="preserve"><value>Order</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.AddWebReferenceDialog.UrlAddressLabel" xml:space="preserve"><value>&amp;Address:</value></data>
+  <data name="XML.MainMenu.ToolMenu.GenerateCode" xml:space="preserve"><value>Auto code generation</value></data>
+  <data name="Dialog.ProjectOptions.Publish" xml:space="preserve"><value>Publish</value></data>
+  <data name="ICSharpCode.CodeAnalysis.ProjectOptions.Enable" xml:space="preserve"><value>&amp;Enable Code Analysis (defines CODE_ANALYSIS constant)</value></data>
+  <data name="Global.StartButtonText" xml:space="preserve"><value>Start</value></data>
+  <data name="Dialog.SelectReferenceDialog.ProjectReferencePanel.NameHeader" xml:space="preserve"><value>Project Name</value></data>
+  <data name="CompilerResultView.LineText" xml:space="preserve"><value>Line</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.AddSidebarComponents.ComponentsToAddLabel" xml:space="preserve"><value>C&amp;omponents to add</value></data>
+  <data name="MainWindow.Windows.ErrorList.ErrorButton.ToolTip" xml:space="preserve"><value>Select whether errors are displayed in the list.</value></data>
+  <data name="Dialog.WordCountDialog.LinesText" xml:space="preserve"><value>Lines</value></data>
+  <data name="ICSharpCode.SharpDevelop.Commands.Print.CantPrintWindowContentError" xml:space="preserve"><value>Can't print this window content.</value></data>
+  <data name="MainWindow.XmlValidationMessages.ValidationSuccess" xml:space="preserve"><value>Validation:  succeeded</value></data>
+  <data name="Global.FinishedCaptionText" xml:space="preserve"><value>Finished</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.OptionPanels.GridOptionsPanel.InPlaceEditCheckBox" xml:space="preserve"><value>Enable in-place editing of ToolStrips</value></data>
+  <data name="Dialog.ProjectOptions.BuildEvents.PostBuild" xml:space="preserve"><value>P&amp;ost-build event command line:</value></data>
+  <data name="Dialog.ProjectOptions.ApplicationSettings.InvalidIconFile" xml:space="preserve"><value>{0} is not a valid icon file.</value></data>
+  <data name="MainWindow.Windows.ErrorList.WarningButton.Label" xml:space="preserve"><value>${TaskService.Warnings} Warnings</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.RenameCategoryDialog.RenameCategoryDialogName" xml:space="preserve"><value>Rename Category</value></data>
+  <data name="Global.Location.wholeproject" xml:space="preserve"><value>whole project</value></data>
+  <data name="Dialog.ProjectOptions.Signing.EnterKeyName" xml:space="preserve"><value>You have to enter a key name.</value></data>
+  <data name="MainWindow.XmlValidationMessages.ValidationStarted" xml:space="preserve"><value>------ Validating XML ------</value></data>
+  <data name="XML.MainMenu.EditMenu.FormatMenu.LdTab2Space" xml:space="preserve"><value>Leading Tabs to Spaces</value></data>
+  <data name="XML.MainMenu.ViewMenu.DebugMenu" xml:space="preserve"><value>&amp;Debug</value></data>
+  <data name="MainWindow.Windows.SearchResultPanel.OccurrencesOf" xml:space="preserve"><value>Occurrences of '${Pattern}'</value></data>
+  <data name="XML.MainMenu.FormatMenu.LineUpIcons" xml:space="preserve"><value>&amp;Line up icons</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.OptionPanels.GridOptionsPanel.OptimizedCodeGenerationCheckBox" xml:space="preserve"><value>Use optimized code generation</value></data>
+  <data name="ICSharpCode.SharpDevelop.Commands.VBConvertProjectToCSharp" xml:space="preserve"><value>From VB.NET to C#</value></data>
+  <data name="BackendBindings.ExecutionManager.NoSingleFileCompilation" xml:space="preserve"><value>Compiling single files is not supported, please create a project!</value></data>
+  <data name="Dialog.SelectReferenceDialog.BrowserTabPage" xml:space="preserve"><value>.NET Assembly Browser</value></data>
+  <data name="MainWindow.Windows.Debug.Threads.Priority.Highest" xml:space="preserve"><value>Highest</value></data>
+  <data name="ICSharpCode.SharpDevelop.Commands.SaveFile.FileSaved" xml:space="preserve"><value>File saved</value></data>
+  <data name="XML.MainMenu.FormatMenu.AlignMenu.AlignVerticalCenters" xml:space="preserve"><value>&amp;Middles</value></data>
+  <data name="ICSharpCode.FiletypeRegisterer.XmlFileAssozisation" xml:space="preserve"><value>XML Document</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.CantDeserializeFormError" xml:space="preserve"><value>Can't deserialize form. Possible reason: Initialize component method was changed manually.</value></data>
+  <data name="XML.MainMenu.EditMenu.FoldingMenu.ToggleAllFoldings" xml:space="preserve"><value>Toggle &amp;all folds</value></data>
+  <data name="MainWindow.Windows.Debug.LocalVariables" xml:space="preserve"><value>Local variables</value></data>
+  <data name="Dialog.ProjectOptions.Build.Auto" xml:space="preserve"><value>Auto</value></data>
+  <data name="XML.MainMenu.BuildMenu.RebuildSolution" xml:space="preserve"><value>&amp;Rebuild Solution</value></data>
+  <data name="ICSharpCode.TextEditor.Document.SearchReplaceManager.MarkAllDone" xml:space="preserve"><value>Mark all done.</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.AddWebReferenceDialog.ReferenceNameLabel" xml:space="preserve"><value>&amp;Reference Name:</value></data>
+  <data name="AddIns.HtmlHelp2.NewWindow" xml:space="preserve"><value>打开新窗口</value></data>
+  <data name="Dialog.ProjectOptions.Signing.CreateKey.UsePassword" xml:space="preserve"><value>&amp;Protect my key file with a password</value></data>
+  <data name="CompilerResultView.FileText" xml:space="preserve"><value>File</value></data>
+  <data name="Dialog.ProjectOptions.Build.BaseIntermediateOutputPath" xml:space="preserve"><value>Base Intermediate Output Path:</value></data>
+  <data name="Global.RemoveButtonText" xml:space="preserve"><value>&amp;Remove</value></data>
+  <data name="ICSharpCode.CodeCoverage.ProjectOptionsPanel.AssemblyListLabel" xml:space="preserve"><value>&amp;Assemblies to watch:</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Pads.PropertyPad.ContextMenu.ShowDescription" xml:space="preserve"><value>&amp;Show Description</value></data>
+  <data name="XML.MainMenu.FileMenu.New" xml:space="preserve"><value>&amp;New</value></data>
+  <data name="Dialog.ProjectOptions.Build.TargetCPU.x64" xml:space="preserve"><value>AMD 64-bit processor</value></data>
+  <data name="Dialog.ProjectOptions.Build.TargetCPU.x86" xml:space="preserve"><value>32-bit Intel-compatible processor</value></data>
+  <data name="Dialog.ProjectOptions.Build.TargetCPU.Any" xml:space="preserve"><value>Any processor</value></data>
+  <data name="Gui.ProjectBrowser.IllegalCharactersInFileNameError" xml:space="preserve"><value>The file name you have chosen contains illegal characters. Please choose a different file name.</value></data>
+  <data name="XML.MainMenu.RunMenu.BuildProject.Description" xml:space="preserve"><value>Builds the current project.</value></data>
+  <data name="Dialog.ProjectOptions.ApplicationSettings.OutputName" xml:space="preserve"><value>Output name:</value></data>
+  <data name="Dialog.ProjectOptions.ApplicationSettings.OutputType" xml:space="preserve"><value>&amp;Output type:</value></data>
+  <data name="XML.MainMenu.SearchMenu.NextBookmark" xml:space="preserve"><value>Ne&amp;xt Bookmark</value></data>
+  <data name="XML.MainMenu.EditMenu.Copy" xml:space="preserve"><value>&amp;Copy</value></data>
+  <data name="XML.MainMenu.EditMenu.Undo" xml:space="preserve"><value>&amp;Undo</value></data>
+  <data name="XML.MainMenu.EditMenu.Redo" xml:space="preserve"><value>&amp;Redo</value></data>
+  <data name="PadIcons.Output" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAbgIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAEnMAABJzAYwiuQcAAAHkSURBVDhP
+xdFLaxNhFIfxfCPd6EpXrrpzpRvdaEEQBHWhLqxQvBRahIIoohSF2BKjrW0J0V5orBZslVBNE9OJ
+SZwkTXNpmluTuWby+E5oKuMqiOCBWczi/M75n9f1T2rEW+TueJ5bz7PceJrmykOZi6MJ+kfinB2S
+ODUY5eTNMH3XQ5y4us7xS0GOXvjM4XOrdIBhAdx5kWPgWZZrTzJc7gDJDnDmnsTpwe8O4Ng+cKgL
+uGdXscuy2hhmG1Vv01Bb1JstqnsmuzWTYtkkV9LZKhqkCxq+DzGO9J3/DYhe/IEQ0/NBvL413FMr
+jL0M8Mi9wOiYn+HHM9x+MMnAfQ9yXmNmWXICpgW60UbRLPYUi1qjRbluUqoaFMoG2yVDTNdJiebk
+tsZ0YNMJ6GL1Xjb4mdOIZ1WmlqJOQNMtmqpFXWlRaYjJdu6KSX7XILuji9w6smhOiOZYWuH1YsQJ
+KOJovd5ASqm8Wgg7gcZB7hY7VZNCxc5tX72bWyW+pSGJ6VFZwTMXcgI18WS9bGA3R5JNJt5+cwLV
+/asXxeRu7sxBbo0fGZVNsXpEABuJJuP+P4DlYIalLykW12TmPiXxr8TxfYwx+17iTSDKpDiadz6M
+590GE/6vuH3rTsD++ZuvA/zHcrl+AffAZbxmaYGBAAAAAElFTkSuQmCCCw==</value></data><data name="XML.MainMenu.HelpMenu" xml:space="preserve"><value>&amp;Help</value></data>
+  <data name="Dialog.ProjectOptions.BuildEvents.PreBuild" xml:space="preserve"><value>P&amp;re-build event command line:</value></data>
+  <data name="ICSharpCode.SharpDevelop.Internal.Templates.ProjectDescriptor.OverwriteProjectQuestion" xml:space="preserve"><value>Project file ${projectLocation} already exists, do you want to overwrite the existing file ?</value></data>
+  <data name="Dialog.ProjectOptions.Build.TreatWarningsAsErrors.None" xml:space="preserve"><value>&amp;None</value></data>
+  <data name="MainWindow.Windows.UnitTestsTreeView.ExpandCurrentIgnoredTests" xml:space="preserve"><value>Expand current ignored</value></data>
+  <data name="MainWindow.Windows.ErrorList" xml:space="preserve"><value>Errors</value></data>
+  <data name="AddIns.HtmlHelp2.Forward" xml:space="preserve"><value>前进</value></data>
+  <data name="Dialog.ProjectOptions.Signing.ErrorCreatingKey" xml:space="preserve"><value>There was an error creating the key file.</value></data>
+  <data name="ICSharpCode.XmlEditor.XmlSchemaPanel.SchemaLabelText" xml:space="preserve"><value>&amp;Schema:</value></data>
+  <data name="Dialog.ProjectOptions.Build.TreatWarningsAsErrors" xml:space="preserve"><value>Treat Warnings as Errors</value></data>
+  <data name="XML.MainMenu.HelpMenu.WebMenu" xml:space="preserve"><value>Web</value></data>
+  <data name="XML.MainMenu.EditMenu.FormatMenu.Tab2Space" xml:space="preserve"><value>Tabs to Spaces</value></data>
+  <data name="Icons.16x16.Assembly" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAALQEAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAEnMAABJzAYwiuQcAAACjSURBVDhP
+nZDBDYAwCAC7q2v5dYSu4Sp9+kRAIFChMZqcVeqdxgYAJXjQCS/zfSIfiridwKwi8WYSPVXkOTmx
+7SLI6skiLB/nFaRsNaYIB2hjjPErYgFiFXkhkRAgskgKeQ8xQCwjItJ/40+Qz4gPIT7CiNh7570Q
+WEVmUdG5BdJIItKbVWbHB3jgI3hdifa8v7GhRnCtROU1UFSqRCUdfgfaDYWhocEnE3hPAAAAAElF
+TkSuQmCCCw==</value></data><data name="ICSharpCode.NAntAddIn.NAntPadContent.RunCommandBarButtonText" xml:space="preserve"><value>Runs the selected target</value></data>
+  <data name="XML.MainMenu.BuildMenu.PublishProject" xml:space="preserve"><value>Publish ${CurrentProjectName}</value></data>
+  <data name="XML.TextAreaContextMenu.Indent" xml:space="preserve"><value>Indent</value></data>
+  <data name="Dialog.TipOfTheDay.button1Text" xml:space="preserve"><value>&amp;Next Tip</value></data>
+  <data name="Internal.Templates.CodeTemplateLoader.CantLoadTemplatesWarning" xml:space="preserve"><value>Can't load templates configuration file</value></data>
+  <data name="ICSharpCode.SharpDevelop.Internal.Project.ProjectReference.SpecificVersion.Description" xml:space="preserve"><value>Indicates if this reference is bound to a specific version of the assembly</value></data>
+  <data name="AddIns.HtmlHelp2.Refresh" xml:space="preserve"><value>刷新</value></data>
+  <data name="XML.MainMenu.EditMenu.FoldingMenu" xml:space="preserve"><value>F&amp;olding</value></data>
+  <data name="ICSharpCode.NAntAddIn.NAntAddInOptionPanel.DebugLabel" xml:space="preserve"><value>&amp;Debug</value></data>
+  <data name="ICSharpCode.SharpDevelop.Internal.Templates.ProjectDescriptor.OverwriteQuestion" xml:space="preserve"><value>File ${fileName} already exists, do you want to overwrite the existing file ?</value></data>
+  <data name="ICSharpCode.SharpDevelop.Internal.Project.ProjectReference.PublicKeyToken" xml:space="preserve"><value>Public Key Token</value></data>
+  <data name="Dialog.ProjectOptions.ProjectImports" xml:space="preserve"><value>Imports</value></data>
+  <data name="ICSharpCode.SharpDevelop.Internal.Project.ProjectFile.CopyToOutputDirectory" xml:space="preserve"><value>Copy to output directory</value></data>
+  <data name="Icons.16x16.FindNextIcon" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAIAIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAEnMAABJzAYwiuQcAAAGWSURBVDhP
+pZFLSwJhGIXdtQhMok2b8Ce4ae9PcNsfCIqCFpW1auGyhWEmgS6iyEslY6VFUVpgNyPHFDKNvGVB
+YDkVLTTl9L2m5Ix2oRbPx5wz53zz8o4MwL9oajZDY9Jwsl4Z5NoW+GI+tXJcmSS/afg7qNxt7kLn
+RBuTf7hAMaTIU7l9rJXJX15AYSpRWfpOJOpJpx/VNahMY9P40pxI1HDtxF1T9hB0lgD0jgjkgx0l
+KtMCaZG00Fq2obxzlDFYt+IIJQSsZ8uwhQUYPVfgti8tyVxSyWd4VX1eVCamHZF7LyvvPwAnReC8
+DGykBOhtIeaIs0SDoTOfljx3ZXjZuhLMyDFib2WQX5+r0WAY7eHUyoUA/wuQZQYbAnxGgMEaJNmQ
+FxtP16rNNXd0ciGI1biAOPvy8Y0ACxcpHJxlh0XZKp+ClYXlnrxL2wenh3fN2ENRnTlQMi2FU4f8
+bdMy8fFQLTtHB8At+vlCoaSQBr+ichT3xnzOkX7Mz+7mn58LSmnoOyqH227l5qac+VzuVfSPfway
+dxGe7iVCdugTAAAAAElFTkSuQmCCCw==</value></data><data name="ICSharpCode.ConsolePad.GotoProjectItem" xml:space="preserve"><value>Change to project directory</value></data>
+  <data name="ICSharpCode.SharpDevelop.Internal.Project.ProjectFile.BuildAction.Description" xml:space="preserve"><value>The build action of that file</value></data>
+  <data name="BackendBindings.ExecutionManager.CantExecuteDLLError" xml:space="preserve"><value>Project is configured as dll and no execution command is specified.
+You can specifiy an execution command in the project options.</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.RenameCategoryDialog.DuplicateNameError" xml:space="preserve"><value>Duplicate name, please choose another one.</value></data>
+  <data name="XML.MainMenu.SearchMenu.NextBookmark.Description" xml:space="preserve"><value>Goto next bookmark</value></data>
+  <data name="ResourceEditor.ResourceList.KeyAlreadyDefinedWarning" xml:space="preserve"><value>This key is already defined! Please choose another one.</value></data>
+  <data name="Global.FinishButtonText" xml:space="preserve"><value>Finish</value></data>
+  <data name="Fileutility.CantFindFileError" xml:space="preserve"><value>Can't load ${File}.File not found.</value></data>
+  <data name="ResourceEditor.ResourceEdit.ContextMenu.AddStringEntry" xml:space="preserve"><value>Add string e&amp;ntry</value></data>
+  <data name="XML.MainMenu.DebugMenu.Stop" xml:space="preserve"><value>Stop process</value></data>
+  <data name="XML.MainMenu.DebugMenu.Step" xml:space="preserve"><value>Step</value></data>
+  <data name="ICSharpCode.XmlEditor.XmlSchemaPanel.FileExtensionLabelText" xml:space="preserve"><value>&amp;Extension:</value></data>
+  <data name="Icons.16x16.Desktop" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAACgIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAACxAAAAsQAa0jvXUAAAGASURBVDhP
+hZMhkIMwEEWRJ5G1yEokFolExiKRSGxkZSQWiUTGRkYiayuRyL39m6bA0ZmD+UwK+17Chib0z1mO
+K/3NPE/knSU8l6JhsjRbT2Zyl+Jh2Wj0m4w7ZnL9pL7vRCKCjG/EYoxRbJ8bfTtQA4FSiqZp3AV2
+JYGJAIZAUs4McYref+5/FQSYLZx83EEgL74EQZgdMdmNBmOkDyJYXi+USiDAEeEneyPouWRRN9r0
+nWye0jgOQcBln0AQYQSgYxAw+oPfgKuqJK37t2BbPoEgwkY3AhsXQCRpPJVFQW3T7CtY16sg/Ukk
+EUTwHIK6rs89sAs3aQuBAMs9Rpr4fg7BdRtF4CQQxHcGGAMYPbgIUjWzIMDICVp5L98RuJ4lFwHi
+F/5ON84Bynte0SFZoagsa+q6dv+UASfVRGk1XoB7UfN2VTxjLbO2bUMPrWV2F/9M3WOirDJc3FJR
+KunwCXho2S5AmNVZS97z6zIsAlywJbrvxY7xCeCZjsD5pOQXUpjYzrfTZf8AAAAASUVORK5CYIIL</value></data><data name="XML.MainMenu.BuildMenu.SetConfiguration" xml:space="preserve"><value>Set configuration</value></data>
+  <data name="Global.ErrorText" xml:space="preserve"><value>Error</value></data>
+  <data name="AddIns.HtmlHelp2.EnterURL" xml:space="preserve"><value>跳转</value></data>
+  <data name="Global.UpdateButtonText" xml:space="preserve"><value>&amp;Update</value></data>
+  <data name="ResourceEditor.BitmapView.UpdateBitmap" xml:space="preserve"><value>Update bitmap ...</value></data>
+  <data name="MainWindow.SaveChangesMessage" xml:space="preserve"><value>Do you want to save the current changes?</value></data>
+  <data name="ICSharpCode.PInvokeAddIn.InsertPInvokeSignaturesForm.NoSignaturesFound" xml:space="preserve"><value>No signatures found.</value></data>
+  <data name="ICSharpCode.BooInterpreter" xml:space="preserve"><value>Boo Interpreter</value></data>
+  <data name="XML.MainMenu.FormatMenu.AlignMenu.AlignHorizontalRight" xml:space="preserve"><value>&amp;Rights</value></data>
+  <data name="Global.ID" xml:space="preserve"><value>ID</value></data>
+  <data name="Global.No" xml:space="preserve"><value>No</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.AddSidebarComponents.GACTabPage" xml:space="preserve"><value>GAC</value></data>
+  <data name="MainWindow.Windows.SearchResultPanel.PerFile" xml:space="preserve"><value>Per file</value></data>
+  <data name="Dialog.SelectReferenceDialog.ProjectReferencePanel.DirectoryHeader" xml:space="preserve"><value>Project Directory</value></data>
+  <data name="XML.MainMenu.FormatMenu.VerticalSpacingMenu.VertSpaceConcatenate" xml:space="preserve"><value>&amp;Remove</value></data>
+  <data name="Dialog.ProjectOptions.DebugOptions.StartBrowser" xml:space="preserve"><value>Start browser in &amp;URL:</value></data>
+  <data name="ICSharpCode.CodeAnalysis.ProjectOptions.AddRemoveRuleAssembly" xml:space="preserve"><value>Add/Remove rule assembly</value></data>
+  <data name="ICSharpCode.NAntAddIn.AbstractRunNAntCommand.TerminateNAntQuestion" xml:space="preserve"><value>This will terminate the NAnt process.  Are you sure?</value></data>
+  <data name="ICSharpCode.NAntAddIn.NAntAddInOptionPanel.BuildFileGenerationGroupBoxName" xml:space="preserve"><value>Build File Generation</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.OptionPanels.GridOptionsPanel.HeightLabel" xml:space="preserve"><value>&amp;Height</value></data>
+  <data name="ICSharpCode.NAntAddIn.NAntPadContent.RefreshCommandBarButtonText" xml:space="preserve"><value>Reloads the build files</value></data>
+  <data name="Icons.16x16.CSSIcon" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAuwIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAJGSURBVDhPjZJdTxNREIbPT/GnmHhn4g0h3hhv
+lERiiL0g0kBIACkRKm2Xbotpg20aaKlpSWWprGhXLVFLCFSDigkgalsBS6yVyIeW5XXO6Ra7yoWT
+PJnZycx75pwdVrPBwemM3a5Bkmbh9c4J/P5FhEJvEI2uwuHQ9pPJzdNG+b82NPwcyRXgCCfjCmTh
+dGr65VbPWaPFbH19KtRV4BdVVzg6xYSIib7IMhTlM/rdaf1a99gZo42xZA7gTH0ClI/AJJFYBybe
+A/E1gN3awF6FJggvIZHIga4Bp+uxLklqgxCYoubAqyPcXjyEI3OAG09/4PpMGVcmt3EhtgU2kEN0
+QoEceS1E+CTSnXnY7apO7afYvQ/ASFaHPF9B/7N9dGo7sEyXcClRxPnxDTDbCkZjCoq7QHGPID9X
+oEMD8yCBTsbH9S0cwpn5id70LqwPy7iqfMXF+Bc0hAtgve8QvKugsANBnni5CfpDGS7QzZhnD8y9
+AyaVwBxFcWd2c12czJs5/oiCtRKw9o0g/3YbCAaXDIGqnWtstMI/rsA7VseoAcXLxWojh4v4fAsm
+AdbWFj0eL1vPVjUn8hTzHK+T5RdmgdbW8PEDcTJ5gsfkxbeR5/DHdDrTZgGLJYTyATBL+5Am/va1
+mPOd6gYGUmaBlpaAWJgU/ZWT0OpiXmezqWaB5ma/WF2Vto+vtPDEgzpfg695V9ekWaCnJ5bp6IjA
+5boPaUgVuN0zkD2P4PGm4BnWiCeQifb2OKzWkTy1/REwrIngyf+ENf0Gc1CVar+BtgEAAAAASUVO
+RK5CYIIL</value></data><data name="XML.MainMenu.EditMenu.FormatMenu.SortLines" xml:space="preserve"><value>Sort Lines...</value></data>
+  <data name="Dialog.ProjectOptions.DebugSymbolType.None" xml:space="preserve"><value>No debug information</value></data>
+  <data name="Dialog.ProjectOptions.DebugSymbolType.Full" xml:space="preserve"><value>Full debug information</value></data>
+  <data name="ICSharpCode.FiletypeRegisterer.BinaryResourceFilesFileAssozisation" xml:space="preserve"><value>.NET Resource File (binary)</value></data>
+  <data name="ICSharpCode.FiletypeRegisterer.VBNetSourceFileAssozisation" xml:space="preserve"><value>VB.NET Source File</value></data>
+  <data name="ICSharpCode.SharpDevelop.Commands.ProjectBrowser.AddFilesToProject.MoveOrCopyMessageBox.CopyButton" xml:space="preserve"><value>&amp;Copy</value></data>
+  <data name="XML.MainMenu.WindowMenu" xml:space="preserve"><value>&amp;Window</value></data>
+  <data name="ICSharpCode.CodeCoverage.OptionsPanel.ItemForegroundLabel" xml:space="preserve"><value>Item fo&amp;reground:</value></data>
+  <data name="XML.MainMenu.FormatMenu.HorizontalSpacingMenu.SendToBack" xml:space="preserve"><value>&amp;Send to Back</value></data>
+  <data name="Dialog.ProjectOptions.Build.DebugInfo" xml:space="preserve"><value>Debug &amp;Info:</value></data>
+  <data name="Dialog.ProjectOptions.Build.WarningLevel" xml:space="preserve"><value>&amp;Warning Level:</value></data>
+  <data name="ResourceEditor.ResourceEdit.TypeColumn" xml:space="preserve"><value>Type</value></data>
+  <data name="XML.MainMenu.FormatMenu.SameSizeMenu" xml:space="preserve"><value>&amp;Make Same Size</value></data>
+  <data name="ICSharpCode.SharpDevelop.Commands.ChooseLayoutCommand.DefaultItem" xml:space="preserve"><value>Default</value></data>
+  <data name="Dialog.ProjectOptions.Signing.ClickOnce" xml:space="preserve"><value>ClickOnce signing</value></data>
+  <data name="Dialog.ProjectOptions.StoreInUserFile" xml:space="preserve"><value>Store in .user-file</value></data>
+  <data name="ICSharpCode.CodeAnalysis.ProjectOptions.WarningErrorMixed" xml:space="preserve"><value>Mixed</value></data>
+  <data name="ICSharpCode.CodeCoverage.VisitCount" xml:space="preserve"><value>Visit Count</value></data>
+  <data name="XML.MainMenu.FormatMenu.AlignMenu.AlignBottom" xml:space="preserve"><value>&amp;Bottoms</value></data>
+  <data name="Icons.16x16.AddInIcon" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAqwIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAACxMAAAsTAQCanBgAAAIhSURBVDhP
+rZFNTNJhHMdpNWtjdujF6bFLbdVqtWatY+vEWrV16dDRS8XMmsXStdXKQ5e2IqdZYUbrxRCFFMQh
+GGgI8iaRYga4VaIGBviSmtsn/oRzDXEe+m7f0+/5fPb8nkf036O1BFCb/Lzt8PJS50SptfGsuZvH
+jWZqXhm5W9tE5ujKaTZ/Ij69yGRykWj8NxM/FxibXGA0Nk+10oD8uX51icrYTyz5FxxPNZICv/2Y
+5+vEXBoWWiwpyS15Y/CkwbHYAgGnklDLHgLDIcKRuXSXBEvNYMsR9haua+2280F9ge+ajXSpy3Ho
+ZAT0p/G4Lf/cJIMtR6ntxW+pIqDegObBXrQNMvzvzuFoPMls6zpGVEX4gjPIG9pWFtSnXnzEcIpf
+bSJC1WIaK0+gunaY7hsH8NVuwqs6TrvmHkFDHldKj2YL6soleO5vY1ydR1SRT0uFBGPZbiKVhZgv
+FmB7uh9Hj57ZPhGupvxsQfB1AZbS7egu7aNDuhN5VQWesqK0oFW6lb4aMQ6blRm7CPOLgmyBou4m
+1su7aL9+jM47Z1JwIWFZIbelZ/lyawvhR2I0KgXWpkNUXi3OFjxU6rH5RnEPJeh1uojUb8b5ZAd6
++cHUWusZ1B6h0z6U+xeEgWd4GtfnVE3nGTBIsHoimO2DdLmjvO9P0OVNrC5wBqawD07ROzBFjz+J
+9WMyA8YxuRMYXfHcAiHCcC3NKRAGa2sJfwBH6uoZrBRjtQAAAABJRU5ErkJgggs=</value></data><data name="XML.MainMenu.ViewMenu.ShowStartPage" xml:space="preserve"><value>&amp;Show start page</value></data>
+  <data name="ICSharpCode.NAntAddIn.NAntAddInOptionPanel.ShowLogoLabel" xml:space="preserve"><value>Show &amp;Logo</value></data>
+  <data name="XML.MainMenu.DebugMenu.Continue" xml:space="preserve"><value>&amp;Continue debugging</value></data>
+  <data name="MainWindow.Windows.CompilerMessageView.ToggleWordWrapButton.ToolTip" xml:space="preserve"><value>Toggle Word Wrap</value></data>
+  <data name="Dialog.ViewGPL.DialogName" xml:space="preserve"><value>GNU General Public License</value></data>
+  <data name="XML.MainMenu.BuildMenu.BuildProject" xml:space="preserve"><value>B&amp;uild ${CurrentProjectName}</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.AddWebReferenceDialog.BackButtonTooltip" xml:space="preserve"><value>Back</value></data>
+  <data name="ICSharpCode.Core.Services.ErrorDialogs.DescriptionLabel" xml:space="preserve"><value>Description</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.NewProjectDialog.IllegalProjectNameError" xml:space="preserve"><value>Illegal project name.
+Only use letters, digits, space, '.' or '_' are allowed.</value></data>
+  <data name="Internal.ExternalTool.CantLoadToolConfigWarining" xml:space="preserve"><value>Can't load external tools configuration file</value></data>
+  <data name="Icons.16x16.Enum" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAVgIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAEnMAABJzAYwiuQcAAAHMSURBVDhP
+lZJJL0NhGIXfpH/Ef0CtkZg3CHZiiCmalGhVaHdYG0NClB0LgpIYuiDW9LbsSHVKjKFFJW3J8X7f
+vS3iEpUciy99znmfppR6PKbATgkFd0vpLarQW8wr8/7kQ2i/AmERdyUi7iqcrRXIHMzn4PpiG/xH
+lIqeMKwWBHfLKLhXTiERBhMxF5J3i0jeLyEemsJreArJSwdeLi2wNhfBYDBM86onA0tQhUksCzjF
+sHl4Be12JxotMwxb8ah0ob+lOF2gfIMZJN+qkSJ8toBfQ5OZZQGKPB/XfSmIecGgjPTlnK4acSpc
+53LgP2xD7+gKOhxONPXPInDUjpuDKpjqjWqBABOxTSRu2ZVPjgd5kVeTfgeepWsx4gErorx8zaCA
+vxfsc4EGm4eX0Ta0oLla5LmiYMJeCxufbGtVI2Cf4lIL0l9WXLhqyw+en66/hcLuigzcM5J2nZGu
+4uRu7VRepoHWIrJxTPX55PVskPwdRLgg4bezbx+vdsrlF16WroefrqYGo1ZQyAV5XLCuFlydb2Fs
+sBrjQzXsWiNPzrg2sKtXdWVn8imbZGsppO663M8C8S/t81fE5/Si+5hNdB+zie5jNtF9/H9AH54d
+jN4cLVpLAAAAAElFTkSuQmCCCw==</value></data><data name="ICSharpCode.SharpDevelop.Gui.Dialogs.AddWebReferenceDialog.BindingProperty" xml:space="preserve"><value>Binding</value></data>
+  <data name="ICSharpCode.NAntAddIn.NAntAddInOptionPanel.CommandLabel" xml:space="preserve"><value>&amp;Command</value></data>
+  <data name="Dialog.ProjectOptions.DebugOptions.StartAction" xml:space="preserve"><value>Start Action</value></data>
+  <data name="C#.FileIcon" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAHAIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAACxMAAAsTAQCanBgAAAGSSURBVDhP
+rY9LSwJRGIb7A/6SNrWpbW1b9QuCQHAZtGvdqk2bCrsQSIJhWYaLxBJNy1LSvKfmNS1LSdNxxlvC
+2znjyGQ45qIPXs7Amef53jP272OwR3FqCeH4wgfNuRtqwx1U+hvsHVmhPDRjbfsEwq+DR28No8J2
+UGY6+Kh8QaaU4b3cRr7UwpbahI0D43CJzuxHiemChc82f9Lkik0eppmak0tLtCZvH0iTLbSQfmvy
+6Ql6ETBx6Lt/gr3vxGsD8VwD0Wy9r4mAiaM2OEldEaSJvzQQy9URea4jnOYQTHUlAwWqM4cIkq30
+5MFMFwwkOfgSnLRgX2fn61KQ1qVwiMDTSylMKgIYX7DBE6tJC3a1VrFupk62cvAnWXjjLDxPLO6j
+NbgiQwRKzaUAduvOrxYxs5LnG0wo/HyD2/AQwabaiADZSt/pJRvdMbqVheuxRkAGjmAV9kBVWkAv
+aN3lnSIW14t8g9lfDa58fwjcwjudZKsjxOA6yMDmrxKwAstDFWZPRVpAh16OEkkBvRgtcnwDrmf0
+GRGlV30AAAAASUVORK5CYIIL</value></data><data name="Dialog.DirtyFiles.SaveButton" xml:space="preserve"><value>&amp;Save</value></data>
+  <data name="MainWindow.Windows.SearchResultPanel.FileCount" xml:space="preserve"><value>${Count} files</value></data>
+  <data name="XML.MainMenu.DebugMenu.Stop.Description" xml:space="preserve"><value>Stops the current process and terminates debugging.</value></data>
+  <data name="FormsDesigner.DesignTabPages.SourceTabPage" xml:space="preserve"><value>Source</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.UserCredentialsDialog.InformationLabel" xml:space="preserve"><value>Please supply the credentials to access the specified url.</value></data>
+  <data name="Global.IgnoreButtonText" xml:space="preserve"><value>Ignore</value></data>
+  <data name="Dialog.Options.TreeViewOptions.SharpDevelopOptionsText" xml:space="preserve"><value>General</value></data>
+  <data name="MainWindow.Windows.ProjectScoutLabel" xml:space="preserve"><value>Projects</value></data>
+  <data name="XML.MainMenu.SearchMenu.ToggleBookmark" xml:space="preserve"><value>&amp;Toggle Bookmark</value></data>
+  <data name="ICSharpCode.CodeAnalysis.ProjectOptions.WarningOrError" xml:space="preserve"><value>Warning or Error</value></data>
+  <data name="Dialog.ProjectOptions.ProjectImports.AddImport" xml:space="preserve"><value>&amp;Add import</value></data>
+  <data name="XML.MainMenu.FormatMenu.HorizontalSpacingMenu.HorizSpaceIncrease" xml:space="preserve"><value>&amp;Increase</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.UserCredentialsDialog.PasswordLabel" xml:space="preserve"><value>&amp;Password:</value></data>
+  <data name="ICSharpCode.SharpDevelop.Commands.ChooseLayoutCommand.DebugItem" xml:space="preserve"><value>Debug</value></data>
+  <data name="ICSharpCode.XmlEditor.XmlEditorOptionsPanel.FoldingGroupLabel" xml:space="preserve"><value>Folding</value></data>
+  <data name="XML.TextAreaContextMenu.CommentUncommentSelection" xml:space="preserve"><value>Comment region</value></data>
+  <data name="Icons.16x16.ResourceEditor.cursor" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABNTeXN0
+ZW0uRHJhd2luZy5JY29uAgAAAAhJY29uRGF0YQhJY29uU2l6ZQcEAhNTeXN0ZW0uRHJhd2luZy5T
+aXplAgAAAAIAAAAJAwAAAAX8////E1N5c3RlbS5EcmF3aW5nLlNpemUCAAAABXdpZHRoBmhlaWdo
+dAAACAgCAAAAAAAAAAAAAAAPAwAAAD4BAAACAAABAAEAEBAQAAAAAAAoAQAAFgAAACgAAAAQAAAA
+IAAAAAEABAAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAACAAAAAgIAAgAAAAIAAgACA
+gAAAwMDAAICAgAAAAP8AAP8AAAD//wD/AAAA/wD/AP//AAD///8AAAAAAAAAAAAAAAAAAAAAAAAO
+7u7gAAAAAAD4eAAAAAAAAI+HAADwAAAA/3cADwAAAAAPcAAPAAAAAAAAAPAAAAAAD3D/8AAAAAD/
+cP//AAAAAP+A//AAAAAA+HD/AAAAAA7u4PAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//wAA
+wD8AAMA/AADgZwAA4GMAAOBHAADwxwAA+A8AAPADAADgBwAA4A8AAOAfAADAPwAAwD8AAP7/AAD/
+/wAACw==</value></data><data name="Dialog.ProjectOptions.Signing.SignAssembly" xml:space="preserve"><value>Sign the &amp;assembly</value></data>
+  <data name="Dialog.ProjectOptions.DebugOptions" xml:space="preserve"><value>Debug</value></data>
+  <data name="Dialog.ProjectOptions.Signing.ClickOnceNotSupported" xml:space="preserve"><value>ClickOnce signing is currently not supported.</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.AddWebReferenceDialog.NamespaceLabel" xml:space="preserve"><value>&amp;Namespace:</value></data>
+  <data name="XML.MainMenu.FileMenu.Close.Project" xml:space="preserve"><value>&amp;Solution</value></data>
+  <data name="ICSharpCode.NAntAddIn.AbstractRunNAntCommand.NoBuildFileErrorText" xml:space="preserve"><value>Project does not contain a '.build' file.</value></data>
+  <data name="XML.MainMenu.EditMenu.FoldingMenu.ShowDefinitions" xml:space="preserve"><value>Show &amp;definitions only</value></data>
+  <data name="MainWindow.Windows.Debug.VersionColumn" xml:space="preserve"><value>Version</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.OptionPanels.GridOptionsPanel.SmartTagsCheckBox" xml:space="preserve"><value>Use Smart Tags</value></data>
+  <data name="MainWindow.Windows.SearchResultPanel.ExpandAll.ToolTip" xml:space="preserve"><value>Expand all</value></data>
+  <data name="MainWindow.Windows.Debug.InformationColumn" xml:space="preserve"><value>Information</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.AddWebReferenceDialog.PropertyColumnHeader" xml:space="preserve"><value>Property</value></data>
+  <data name="ICSharpCode.XmlEditor.XmlSchemasPanel.UnableToAddSchema" xml:space="preserve"><value>Unable to add schema.</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.SortOptionsDialog.SortDirectionGroupBox.Descending" xml:space="preserve"><value>&amp;Descending</value></data>
+  <data name="ICSharpCode.CodeCoverage.RunTestsWithCodeCoverage" xml:space="preserve"><value>Run tests with code coverage</value></data>
+  <data name="Gui.ProjectBrowser.ShowAllFiles" xml:space="preserve"><value>Show all files</value></data>
+  <data name="ICSharpCode.CodeCoverage.Column" xml:space="preserve"><value>Column</value></data>
+  <data name="Icons.16x16.ResourceFileIcon" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAVQEAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAACxMAAAsTAQCanBgAAADLSURBVDhP
+pZHBDcIwDEXZChiBM1NU4oA4MQCHLoDUETyCDwzgEcICKOLGLVIPpr9VQlvcEiDSk6xYft9KFqr6
+F+blN6SiJK9j9ueO7emeWB1uLaaAJGjFL0oKeqRHy64KiWVxsQURDPSTY2rEFBCL1nWtIk65ATWo
+SAZ4H3S9KaYFYzAUD2rITQGaU4I+MwI2BQBrA9fwUcB8VeLuDXxofmO0AXrZGyAVQ/F0AskTIB0r
+99OzBM55FefSd2LlITMCNHJ5E/yKeZmPLp6ZlxK8il7LmAAAAABJRU5ErkJgggs=</value></data><data name="ResourceEditor.ResourceEdit.ContextMenu.Rename" xml:space="preserve"><value>&amp;Rename</value></data>
+  <data name="XML.TextAreaContextMenu.Copy" xml:space="preserve"><value>&amp;Copy</value></data>
+  <data name="ICSharpCode.SharpDevelop.Commands.CharpConvertProjectToVB" xml:space="preserve"><value>From C# to VB.NET</value></data>
+  <data name="ICSharpCode.SharpDevelop.Services.AmbienceService.AmbienceNotFoundError" xml:space="preserve"><value>Current ambience not found.
+Goto 'Options-&gt;Visual Style' and change the current language ambience.</value></data>
+  <data name="XML.MainMenu.ToolMenu" xml:space="preserve"><value>&amp;Tools</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.OptionPanels.GridOptionsPanel.SnapLinesRadioButton" xml:space="preserve"><value>Snap Lines</value></data>
+  <data name="Global.Location.directories" xml:space="preserve"><value>Directories</value></data>
+  <data name="Dialog.ProjectOptions.Build.XmlDocumentationFile" xml:space="preserve"><value>&amp;XML documentation:</value></data>
+  <data name="ICSharpCode.SharpDevelop.Internal.Project.ProjectReference.Culture.Description" xml:space="preserve"><value>The culture supported by the reference</value></data>
+  <data name="Dialog.About.VersionInfoTabName.VersionColumn" xml:space="preserve"><value>Version</value></data>
+  <data name="Dialog.DirtyFiles.DiscardAllButton" xml:space="preserve"><value>&amp;Discard all</value></data>
+  <data name="Global.ChooseLocationButtonText" xml:space="preserve"><value>Choose location</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.AddWebReferenceDialog.ParametersProperty" xml:space="preserve"><value>Parameters</value></data>
+  <data name="MainWindow.Windows.OutputWindow.BuildCategory" xml:space="preserve"><value>Build</value></data>
+  <data name="XML.MainMenu.FormatMenu.HorizontalSpacingMenu.BringToFront" xml:space="preserve"><value>&amp;Bring to Front</value></data>
+  <data name="Dialog.ProjectOptions.Build.On" xml:space="preserve"><value>On</value></data>
+  <data name="Icons.16x16.ClosedFolderBitmap" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAjwIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAACxMAAAsTAQCanBgAAAIFSURBVDhP
+zZLvS1NRGMfvHyARSJJkuVEUqIMKJUh6ob0aFhQpCTYIRiH9QItkMJRZzmSTXA025g/c1Jt4Z4jI
+iEIxwUoQrVCsRGX4I112rVuTbd574dvOOYlMkHxXD3zfnPt8Ps99Dof7L0r7jHdge8g5+/yXIs3i
+Uh9ia89pIqKA8LwT/rZHu5OQxu3p8tajs8WGzmYb+KY6dDQ+hM9tZXHV0DisFWQAx3X56rEhDSYk
+9isARfRD+eqD+sUFNWiH8tmC2MQ9rI+W4ueQAeZyIxOQSRT6s0JU6oYstkNZjoPzNqizVZAnyxAd
+MyI8XIQfL/V435i6JSC/tymQv/dC/sYnwBtTdxAdv4bw62IKrwg5GHEk4abxMhN44/sQAZmsiE+h
+rHgorMxZEmCpvwBi3xks8ll4ZU/ClUt6Jmh5Uk2n051DzVAXHXH4PoPflWL9TQmkgfMUDgknsdB6
+BIEHe1FwNpcJPA1ViKz2xi/MC3XJSWH5YwWD3xoYHMhDyJ+D5Y4MzLoPQqjch9xsHRO47GZEQn56
+20rQyuAPNxg8eGEL5jMRbNLg0+MUeE0HoDumYQJnnQlSsB2r4+VYeKHHTM8pTAs6TLQdxYhHi4EG
+DXpqDqHbkkonE9h9Nx3atBQmIA+i1nwLpttXcd1wEYXn8pF3+gSOZxymTfuT9+wYKvjHxXG/AWZ4
+zz/zJ1gqAAAAAElFTkSuQmCCCw==</value></data><data name="XML.MainMenu.ToolMenu.QuickXmlDoc" xml:space="preserve"><value>Quick XML doc</value></data>
+  <data name="ICSharpCode.XmlEditor.XmlSchemaPanel.NamespacePrefixLabelText" xml:space="preserve"><value>&amp;Prefix:</value></data>
+  <data name="Icons.16x16.FindInFiles" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAFAMAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAACxAAAAsQAa0jvXUAAAKKSURBVDhP
+nZNdTFJhGMcPcNN9ttmlW1tza61VF9104203rVtXXbS+rLU518woQ8u1OY1wWoAEraCEjFQEZXKG
+EGAoUoaAiqFZREnm9zCW/nvew6BcrrXO9tvO3vf9/Z/nfXYOB2BLNgBRnyde1/gwkKhR+ddrW4fW
+FfqRRK/rnZzt5c5tkugRMW7IZGLd89BA64sInGNzCCxm4J7LwByeQ/2TCFoeD7/OheTlgOoAhpT7
+4b+3D/3mJtzviNIy8O078GoReDoBdH8CfKtAfVsEZltYxby8/PujJdlGlWNLgP09wM8DTgp5SbJr
+BWinTm4/GKRVCvgls8AsteoAPPMZOJIkLAPDtDpKRIgw4V/OQKb00xsFsLaRVgArd/LkAtpiVJm6
+YOJHIkUkiJHVDGiwbGgijt0ZqTok+WPwaQoF9I/ksLiMsAet8MWsCE9ZMU3MEkmif8AIlbKBBRRx
+A817gemrghjnL1A+EJ9ZQKd3BtE1qk5DZFUXiAzbTEfhHE5Ar7gIiURymfM27aELXhIC0ukGYEmH
+1JdOmCwd6PJ54P8QwuTaJGaIt8kQnH0d8A7aoLm2kwU0c255MeLWEgQNRcCsBhuBc5gylyH6Rofx
+sS50Onph6rHjmd2OHrcDg71yBPlSGCq2sYAWrr9xtyAnvaewESzDpO44XNqbSE3ogeStP5jnS4Ru
+Necl2QC+fhfiXUfww3cS44bTJMsQ8hiAzzUkSDcTlwrdaqSFUJ8VZQNGDUfxtf1wVlZJEXJogbFy
+mh4NdAt4TbHQvuoMl51Bt/pKk6PyIPRVpTDdLYexartw4G8wWSwWWymgmrNYLCdkFZXm65Vyb0HB
+DjVr6x+ppu/gUP5n+j/A/QRcjNeOAst2KAAAAABJRU5ErkJgggs=</value></data><data name="MainWindow.Windows.OutputWindow" xml:space="preserve"><value>Output</value></data>
+  <data name="ICSharpCode.XmlEditor.XmlSchemasPanel.Title" xml:space="preserve"><value>XML Schemas</value></data>
+  <data name="XML.MainMenu.FormatMenu.HorizontalSpacingMenu.HorizSpaceDecrease" xml:space="preserve"><value>&amp;Decrease</value></data>
+  <data name="ICSharpCode.NAntAddIn.CreateNAntBuildFileCommand.CreateBuildFileErrorText" xml:space="preserve"><value>Unable to create NAnt build file.</value></data>
+  <data name="MainWindow.DiscardChangesMessage" xml:space="preserve"><value>Do you really want to discard your changes ?</value></data>
+  <data name="Dialog.ProjectOptions.StorageLocationHelp" xml:space="preserve"><value>With the small button in front of each configuration setting, you can choose where a setting is stored.
+Configuration-specific means the setting can have a different value in each configuration (Debug/Release).
+Platform-specific means the setting can have a different value on each platform.
+You can also choose to store the setting in the .user-file instead of the project file, so every developer can use a different value without getting conflicts in source control systems.</value></data>
+  <data name="ICSharpCode.SharpDevelop.Commands.ReloadFile.ReloadFileQuestion" xml:space="preserve"><value>Are you sure that you want to reload the file ?
+All changes get lost.</value></data>
+  <data name="ICSharpCode.SharpDevelop.Commands.ProjectBrowser.AddFilesToProject.FileIsReadOnly" xml:space="preserve"><value>A write protected file with this name already exists at this location.</value></data>
+  <data name="MainWindow.Windows.Debug.SetCurrentStatement" xml:space="preserve"><value>Set current statement</value></data>
+  <data name="Global.BackButtonText" xml:space="preserve"><value>&lt; Back</value></data>
+  <data name="ICSharpCode.XmlEditor.SelectXmlSchema.DialogTitle" xml:space="preserve"><value>Select XML Schema</value></data>
+  <data name="Dialog.ProjectOptions.ApplicationSettings.AssemblyName" xml:space="preserve"><value>Assembly &amp;name:</value></data>
+  <data name="MainWindow.Windows.ClassBrowser.ClearSearch.ToolTip" xml:space="preserve"><value>Clear Search</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.OptionPanels.GeneralOptionsPanel.InitializeComponentesReadOnlyCheckBox" xml:space="preserve"><value>mark InitializeComponents method in code view as readonly</value></data>
+  <data name="Dialog.ProjectOptions.RunPostBuildEvent.Always" xml:space="preserve"><value>Always</value></data>
+  <data name="ICSharpCode.SharpDevelop.Commands.ConvertCSharpProjectToBoo" xml:space="preserve"><value>From C# to Boo</value></data>
+  <data name="MainWindow.Windows.Debug.ExceptionHistory.Exception" xml:space="preserve"><value>Exception</value></data>
+  <data name="ICSharpCode.SharpDevelop.Internal.Project.ProjectReference.Culture" xml:space="preserve"><value>Culture</value></data>
+  <data name="MainWindow.Windows.Debug.Threads" xml:space="preserve"><value>Threads</value></data>
+  <data name="MainWindow.Windows.UnitTestsTreeView.ExpandAllIgnoredTests" xml:space="preserve"><value>Expand all ignored</value></data>
+  <data name="ResourceEditor.ResourceEdit.ContextMenu.CopyResourceName" xml:space="preserve"><value>Copy resource name</value></data>
+  <data name="XML.MainMenu.ViewMenu.ToolsMenu" xml:space="preserve"><value>&amp;Tools</value></data>
+  <data name="XML.MainMenu.EditMenu.FormatMenu.UpperCase" xml:space="preserve"><value>To Upper Case</value></data>
+  <data name="MainWindow.CompilerMessages.ProjectStatsOutput" xml:space="preserve"><value>Build complete -- ${Errors} errors, ${Warnings} warnings</value></data>
+  <data name="PadIcons.Toolbar" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAA+QIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAEnMAABJzAYwiuQcAAAJvSURBVDhP
+rdHdS1NxGAdw/4Cu6iaKILoYdZUECUFRMRqIhEYgERamvVAw2Bqsl2UYpLEc1M0YoVji3NKtw3TD
+Gg3XlIazxJy6eVa2Nzd1Oc2DZzp1fDu/n/Pl6G0PPDzn9/J8Hvidgv8SDR0p1LVN4+m7BB42xqDU
+R3Dv9QRuNvzCtRcsyp8FUfZkFMUP/JDeH8IZ+SCK7gygsKofFHgpAM+NU6h5m0C1skaUFfUsrRsA
++T6dB45vAK1d/QgEAmhubobRaKSVYRjY7Xb4fD6YzWak5lYxNZtFLBpFlc4KR28IJ4urtwClUkkR
+lmWhUCjgdDrh8Xig1Wrh9XrR0tICnU6HaCRMa6eH3Q2QZrn8MfR6PZ1qMBjoZZ7n6dnPUAiJyTjd
+s7nHxUA6naYICVI1Gg3cbjc4jqMNJEf8w7QOjCfB9ATFwHI2B34ph1OV9SjV+SBT9wpv8B3T6RXM
+zMzTxmQigQ+dLoRiGVhdY2Igs7QGjl+jwMU3CUjULMzMAJKzK3DoXsGlrUD9lbNoqr4ONroEy+dR
+MbCYyWFhcQs4pAoIzVlMprJof1QLGE4AfTdgvVqMYCSD906/GFgQps9z60BpY5ICk3+E3za9DAsB
+6o4CzCXYLssw9puH6eOwGPgrTJ/jVilQaZrFPtUI4jNZRKaW0aEWAPURoEkKW9kFjEzwaOveAXgG
+4+j5FhUBjr4Qur6wYAhw+wDQUAR7iRSm7h9odQyJAbIgSYBb7WnsV68/EkmLSgDK9wKaY3DIzm/u
+k6TA9iCAys5BUstuHlKgZA9w9yA+Sc/tbtoeAhDeCZD4Wng47JdKwvllPgoK/gHZ6E7JZxnrmQAA
+AABJRU5ErkJgggs=</value></data><data name="Dialog.ProjectOptions.Signing.DelaySignWarning" xml:space="preserve"><value>When delay signed, the project will not run or be debuggable.</value></data>
+  <data name="Dialog.ProjectOptions.BuildOptions.RemoveOverflowChecks" xml:space="preserve"><value>Remove integer overflow &amp;checks</value></data>
+  <data name="XML.MainMenu.HelpMenu.ReadMe" xml:space="preserve"><value>&amp;ReadMe…</value></data>
+  <data name="MainWindow.StatusBar.ReadyMessage" xml:space="preserve"><value>Ready</value></data>
+  <data name="ICSharpCode.CodeCoverage.OptionsPanel.DisplayItemsLabel" xml:space="preserve"><value>&amp;Display Items:</value></data>
+  <data name="ICSharpCode.FiletypeRegisterer.JavaSourceFileAssozisation" xml:space="preserve"><value>Java Source File</value></data>
+  <data name="Global.CreateButtonText" xml:space="preserve"><value>Create</value></data>
+  <data name="ICSharpCode.CodeCoverage.OptionsPanel.CodeCoverageColoursGroupBoxText" xml:space="preserve"><value>Code Coverage Colours</value></data>
+  <data name="Dialog.TipOfTheDay.DidYouKnowText" xml:space="preserve"><value>Did you know...</value></data>
+  <data name="Global.EditButtonText" xml:space="preserve"><value>&amp;Edit</value></data>
+  <data name="XML.MainMenu.BuildMenu.CleanProject" xml:space="preserve"><value>Clea&amp;n ${CurrentProjectName}</value></data>
+  <data name="MainWindow.Windows.SearchResultPanel.SelectViewMode.ToolTip" xml:space="preserve"><value>Select search list mode</value></data>
+  <data name="ResourceEditor.DeleteEntry.Confirm" xml:space="preserve"><value>Do you really want to delete the selected resource(s)?</value></data>
+  <data name="XML.MainMenu.FormatMenu.Lock" xml:space="preserve"><value>&amp;Lock Controls</value></data>
+  <data name="MainWindow.Windows.SearchResultPanel.OccurrencesCount" xml:space="preserve"><value>${Count} occurrences</value></data>
+  <data name="XML.MainMenu.ViewMenu.FullScreen" xml:space="preserve"><value>&amp;Fullscreen</value></data>
+  <data name="ICSharpCode.SharpDevelop.Commands.ProjectBrowser.RefreshWebReference.ReadServiceDescriptionError" xml:space="preserve"><value>Unable to read web service description.  Url='{0}'</value></data>
+  <data name="MainWindow.Windows.UnitTestsTreeView.ExpandAllFailures" xml:space="preserve"><value>Expand all failures</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.OptionPanels.GridOptionsPanel.SnapToGridRadioButton" xml:space="preserve"><value>Snap to Grid</value></data>
+  <data name="XML.MainMenu.FileMenu.Close.File" xml:space="preserve"><value>&amp;File</value></data>
+  <data name="Icons.16x16.BrowserAfter" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAA9wIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAEnMAABJzAYwiuQcAAAJtSURBVDhP
+pZFdSBRhFIYncdvUrLWkldxgdVuzH03TDMxqRMW6CSqiElrWUkODGI2Ughix6AfMdaPUq/RCrIu0
+1txVFHdytT/MJqt1w6wpLSqKBrTswou3nW/aicmIoAPvxXzf+z7nfGcoAP+lPx4K04KRfcFW0vdp
+jvbIKh1ibNwHjv7dq/oQZ0Qd42Ns2wZzYR89jZaxatifloAd3I58LgFpDj1ynVkc/4lPmgWQwpse
+ZPCVvgq0vm5Ag68cZx7l4eiddBz2JCqy9MYj7kqUyH+UIQpA6nxq5BiaRqtQ86RICTjf1KsAkgq4
+1VhZZxLE76KOhIVvgjHDnYzL3jJUPdwJZmA9MQ5/dvuvgYmvz1WAEk8CNl9ditoBG0MA7AhbWXg3
+G+X3tqiMZ4d2Y3pmUgUp6luDPM6MPW4TNtal8ASQ2UNzR/pTVOGArr88TwBSjU/5yNmO3hjkdBuw
+mNXK78/sojnponb4gOz8S72a8iK7OxrpXXpEXwj9CXD8O8D17hpSOyOx1hUBXYVGBpT2MTZLT7wy
+dm6PgWif24z6kXI56S/H2xYSXuVciGXtoVhxIlYggNvjHL2hWU/CgSVJgEv+3xooKZzo7xpzKwyG
+9hAsqtcgv8baSACStjZncbs6TdjrXq4saWzymRKO61hAukY5tAhvC0JksU4U3gtGBSB8EYymar2Y
+4zIoSyob2o9z3uOka3T7PETcCEZIKwXNIQpNrkarlFMAkh5P8Elp1ev42Ib5ZEnmjnAy7pKbcxHW
+NgdaO4XIQp0YCM8CBNTU32hNPZnMhxQHQVsQhGALBdNBo1B6kbFJY//ygvoB3jWjYdagSV8AAAAA
+SUVORK5CYIIL</value></data><data name="Dialog.SelectReferenceDialog.ProjectTabPage" xml:space="preserve"><value>Projects</value></data>
+  <data name="Dialog.ProjectOptions.Signing.ChooseKeyFile" xml:space="preserve"><value>Choose a strong name key file:</value></data>
+  <data name="MainWindow.Windows.DefinitionViewLabel" xml:space="preserve"><value>Definition View</value></data>
+  <data name="Icons.SharpDevelopIcon" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABNTeXN0
+ZW0uRHJhd2luZy5JY29uAgAAAAhJY29uRGF0YQhJY29uU2l6ZQcEAhNTeXN0ZW0uRHJhd2luZy5T
+aXplAgAAAAIAAAAJAwAAAAX8////E1N5c3RlbS5EcmF3aW5nLlNpemUCAAAABXdpZHRoBmhlaWdo
+dAAACAgCAAAAAAAAAAAAAAAPAwAAAL8MAAACAAABAAEAICAAAAAAAACoDAAAFgAAACgAAAAgAAAA
+QAAAAAEAGAAAAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABwcHBw
+cHBwcHBwcHBwcHAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAyP8AyP8AYP8AAABwcHBwcHBwcHBwcHBwcHAAAAAg
+ICAICAhQUFAQEBAAAAAgICAgICAgICAgICCQkJAAAAAAAAA4ODgICAggICAgICAYGBgQEBAICAgQ
+EBAQEBAICAggICAAsNgAYP8AYP8AAABwcHBwcHBwcHBwcHAAAAAAAABVVVWqqqqAgIBwcHBwcHBo
+aGhgYGBVVVU4ODhwcHAAAAAAAABAQECgoKCQkJCAgIBwcHBgYGBgYGBoaGhgYGBVVVUoKCgISKgA
+YP8AYP8AAABwcHBwcHAAAAAAAAAAAABwcHDY2NjAwMCwsLCqqqqqqqp4eHiAgIBoaGhYWFgAAAAA
+AAC4uLiYmJjY2NjIyMi4uLiqqqqwsLDIyMjAwMCoqKhwcHBVVVUIULgAYP8AAAAAAAAAAAAAAAAA
+AAAAAACqqqr////o6Ojg4ODg4OD///9VVVUgICCQkJCIiIiQkJAAAAAAAAAAAAC4uLj////o6Oi4
+uLhQUFAg0P9gqLj/8PDAwMCAgIBISEgIWOAAAAAAAAAAAAAAAAAAAAAAAADIyMj////////g4OCI
+iIgoKCgAAABVVVWwsLCoqKiwsLAAAAAAAAAAAAC4uLj///////+oqKhYWFhQUFAAyP9AWFj////A
+wMBwcHAoKCgAAAAAAAAAAAAAAAAAAAAAAAD///////+qqqoAAAAoKCh4eHjQ0NDg4ODg4ODAwMDQ
+0NAgICAAAAAAAAC4uLj///////+oqKhQUFBVVVVVVVUAYHDIyMj/8PCQkJBYWFgAAAAAAAAAAAAA
+AAAAAAAAAAAQEBBAQECIiIjY2Nj////w8PD/////8PDg4ODQ0NDgwMD/0NC4uLgAAAC4uLj/////
+//+YmJgAyP9QUFBQUFAoKCh4eHj////AwMCAgIAAAAAAAAAAAAAAAAAAAAAQEBAQEBDIyMj/////
+///o6Ojw8PDw8PDw8PDg4OCwmJj/oKD/yMi4uLgAAAC4uLj////Q0NBwcHAAyP8AyP9QUFAgICBw
+cHD////Q0NCYmJgAAABwcHAAAAAAAAAAAAAAAACIiIj///////////////////+oqKhYWFhYWFiQ
+eHjwoKD/0NC4uLgAAAC4uLj////AwMBoaGhVVVUAyP8AyP8ICAiqqqr////g4OCgqLgAAABwcHBw
+cHAAAAAAAAAAAAC4uLj///////////9gYGCQWFgYGBgwMDDg4ODQ0NDguLj/yMi4uLgAAAC4uLj/
+///g4OB4eHhVVVVQUFAAaIgwMDD////////w8PB4oOAAAABwcHAAAAAAAAAAAAAAAACqqqr/////
+///QsLAAAAAYGBhISEjo6Oj////g4OBwcHAAAAAAAAAAAAC4uLj///////+YmJg4ODggICBISEjg
+4OD///////////9AQEAAAAAAAAAAAAAAAAAAAAAgICBAQED////////////IyMjY2Nj/////////
+////////0NA4ODgwMDC4uLj///////////////////////////////////////9wcHAAAAAAAABw
+cHBwcHAAAAAAAAAAAAAAAABgYGDw8PD///////////////////////////////9AMDBISEj/////
+///////////////////////////////o6OhQkP8AYP8AAAAAAABwcHBwcHAAAAAAAABgMDBgMDAA
+AAAQEBDQwMDYyMhwcHDAoKCgaGhISEj/0ND/0ND/////yMj/2Nj///9ISEj/sLBISEhA2P9A2P94
+eHioqKiYmJj///8AYP8AYP8AAABwcHBwcHAAAAAAAABgMDBgMDAAAAD/yMj/0ND/yMj/yMgAAACY
+YGAAAAD/0ND/yMj/0ND/////yMj/yMgAAAD/mJgAAAD///////8A//+YmJigoKCYmJj///8AYP8A
+AABwcHBwcHAAAAAAAABgMDBgMDBgMDAAAAD/yMj/0ND/0ND/yMgAAAD/yMj/yMj/0ND/yMj/0ND/
+////0NAAAAAAAAAAAACYmJgA//8A//8A//+YmJigoKCYmJj///8AAABwcHBwcHAAAAAAAABgMDBg
+MDBgMDBgMDAAAAD/yMj/0ND/yMj/yMj/oKD/yMj/0ND/yMj/yMj/yMj/////yMj/0ND///8AAACY
+mJgA//8A//8A//+YmJiYmJiYmJgAAABwcHBwcHAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/yMj/
+0ND/0ND/yMj/yMgAAAAAAAAAAAAAAAD/yMj/////yMj/0ND///8AAACYmJgA//8A//8AAAAAAAAA
+AABwcHBwcHBwcHAAAAAAAACYYGD/mJj/mJj/oKD/mJj/mJj/oKD/yMj/yMiYYGAAAABgMDBgMDCY
+YGCYYGAAAACgaGj/////yMj/0ND///8AAAAAAAAAAAD/mJj/mJgAAAAAAAAAAAAAAAAAAAAAAAD/
+mJigaGj/mJj/mJj/oKD/mJj/mJj/mJj/0NAAAABgMDBgMDBgMDCYYGCgaGiYYGAAAAD/yMj/////
+yMj/0ND/////mJj/mJj/mJj/oKAAAAAAAAAAAAAAAAAAAAAAAAD/mJj/mJigaGj/mJj/mJj/mJj/
+oKD/mJj/mJigaGgAAABgMDBgMDBgMDBgMDAAAACYYGD/0ND/yMj/////yMj/0ND/////mJj/mJj/
+mJgAAAAAAAAAAAAAAAAAAAAAAAD/mJj/mJj/mJiYYGD/mJj/mJj/mJj/oKD/mJj/mJj/0NAAAAAA
+AAAAAAAAAAD/yMj/0ND/yMj/0ND/0ND/////yMj/0ND/////mJj/mJgAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAD/mJj/mJj/mJj/mJj/mJj/yMj/0ND/yMj/0ND/mJj/yMj/0ND/
+yMj/yMgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/mJj/mJgA
+AAD/oKD/mJj/oKD/mJj/mJj/oKD/yMj/0ND/yMj/0ND/mJj/yMj/0ND/yMj/yMgAAAD/mJgAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/mJgAAAD/mJiYYGD/mJj/mJgAAAD/mJj/
+mJj/mJj/0ND/yMj/0NAAAAAAAAD/yMj/0ND/yMj/yMgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAD/mJj/mJj/oKCYYGAAAAAAAAD/mJj/mJj/mJj/mJj/0ND/yMgAAAAA
+AAAAAAD/yMj/0ND/yMj/0NAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/mJj/
+mJj/mJj/mJgAAAAAAAAAAAD/mJj/mJj/mJj/mJj/mJj/yMgAAAAAAAAAAAAAAAD/yMj/yMgAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/mJj/mJgAAAAAAAAAAAAAAAD/
+mJj/oKD/mJj/oKD/mJj/oKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/mJj/mJj/mJj/mJj/mJj/mJgA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///4B///4AIAYAACADAABgAwAB4AGAAeABgAHwAAA
+B8AAAAeAAAADgAAAAYAAAAOAAAAHgAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAA8AAAAP
+AAAADwAAAA8AAAAP4AAAf+AAAH/gACB/4EAwf/DAOf/5wD///8A//xoL</value></data><data name="Icons.16x16.ResourceEditor.bin" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABNTeXN0
+ZW0uRHJhd2luZy5JY29uAgAAAAhJY29uRGF0YQhJY29uU2l6ZQcEAhNTeXN0ZW0uRHJhd2luZy5T
+aXplAgAAAAIAAAAJAwAAAAX8////E1N5c3RlbS5EcmF3aW5nLlNpemUCAAAABXdpZHRoBmhlaWdo
+dAAACAgCAAAAAAAAAAAAAAAPAwAAAD4BAAACAAABAAEAEBAQAAAAAAAoAQAAFgAAACgAAAAQAAAA
+IAAAAAEABAAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAACAAAAAgIAAgAAAAIAAgACA
+gAAAwMDAAICAgAAAAP8AAP8AAAD//wD/AAAA/wD/AP//AAD///8AAAAAAAAAAACAAAAAAAAAAI93
+d3j3d3cAj3cHePdwdwCPcHB493B3AI93B3j3cHcAj3d3ePd3dwCP///4////AIiIiIiIiIgAj3d3
+ePd3dwCPdwd493B3AI93B3j3BwcAj3cHePdwdwCPd3d493d3AIzMzMzMzMwAiIiIiIiIiAD//wAA
+AAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAA
+AQAACw==</value></data><data name="Icons.16x16.ResourceEditor.bmp" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABNTeXN0
+ZW0uRHJhd2luZy5JY29uAgAAAAhJY29uRGF0YQhJY29uU2l6ZQcEAhNTeXN0ZW0uRHJhd2luZy5T
+aXplAgAAAAIAAAAJAwAAAAX8////E1N5c3RlbS5EcmF3aW5nLlNpemUCAAAABXdpZHRoBmhlaWdo
+dAAACAgCAAAAAAAAAAAAAAAPAwAAAD4BAAACAAABAAEAEBAQAAAAAAAoAQAAFgAAACgAAAAQAAAA
+IAAAAAEABAAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAACAAAAAgIAAgAAAAIAAgACA
+gAAAwMDAAICAgAAAAP8AAP8AAAD//wD/AAAA/wD/AP//AAD///8AAAAAAAAAAAAAAAAAAAAAAAg4
+ODg4ODgwA4AAAwAAA4AIOAoIB3A4MAODCgOAA4OACDgKoDg4ODAAAAoKAAAAAA7gqgCg/v7wDwoK
+AKDv7+AOCgoADv4A8A/gCg/v4LsADv4KDv7wuwAP7+Dv7+8A4A7+/v7+/v7wAAAAAAAAAAD//wAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAACw==</value></data><data name="Icons.16x16.ResourceEditor.obj" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABNTeXN0
+ZW0uRHJhd2luZy5JY29uAgAAAAhJY29uRGF0YQhJY29uU2l6ZQcEAhNTeXN0ZW0uRHJhd2luZy5T
+aXplAgAAAAIAAAAJAwAAAAX8////E1N5c3RlbS5EcmF3aW5nLlNpemUCAAAABXdpZHRoBmhlaWdo
+dAAACAgCAAAAAAAAAAAAAAAPAwAAAD4BAAACAAABAAEAEBAQAAAAAAAoAQAAFgAAACgAAAAQAAAA
+IAAAAAEABAAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAACAAAAAgIAAgAAAAIAAgACA
+gAAAwMDAAICAgAAAAP8AAP8AAAD//wD/AAAA/wD/AP//AAD///8AAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAC7u7u7u7u7ALu7u7u7u7sAu7sAuwC7uwC7ALu7uwC7ALC7u7u7uwsAuwC7u7sAuwC7uw
+C7ALu7ALu7u7u7u7sAu7u7u7u7uwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//wAA
+//8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//8AAP//AAD/
+/wAACw==</value></data><data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.OptionPanels.GridOptionsPanel.PropertyGridSortCheckBox" xml:space="preserve"><value>Sort properties alphabetically</value></data>
+  <data name="ICSharpCode.CodeCoverage.OptionsPanel.ItemBackgroundLabel" xml:space="preserve"><value>Item bac&amp;kground:</value></data>
+  <data name="ResourceEditor.Messages.CantLoadResource" xml:space="preserve"><value>Can't load resource</value></data>
+  <data name="Global.WarningText" xml:space="preserve"><value>Warning</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.AddSidebarComponents.GAC.Version" xml:space="preserve"><value>Version</value></data>
+  <data name="XML.MainMenu.ToolMenu.ConvertBufferToBoo" xml:space="preserve"><value>Convert buffer to Boo</value></data>
+  <data name="Global.AddButtonText" xml:space="preserve"><value>&amp;Add</value></data>
+  <data name="Dialog.TipOfTheDay.DialogName" xml:space="preserve"><value>Tip of the Day</value></data>
+  <data name="Global.BrowseText" xml:space="preserve"><value>Browse</value></data>
+  <data name="ICSharpCode.XmlEditor.XmlSchemasPanel.UnableToSaveChanges" xml:space="preserve"><value>Unable to save changes.</value></data>
+  <data name="ICSharpCode.NAntAddIn.RunCleanTargetMenuLabel" xml:space="preserve"><value>Run &amp;Clean Target</value></data>
+  <data name="ICSharpCode.PInvokeAddIn.InsertPInvokeSignaturesForm.FunctionNameLabel" xml:space="preserve"><value>Function:</value></data>
+  <data name="XML.MainMenu.FormatMenu.AlignMenu.AlignToGrid" xml:space="preserve"><value>To &amp;Grid</value></data>
+  <data name="XML.MainMenu.EditMenu.FormatMenu.InvertCase" xml:space="preserve"><value>Invert Case</value></data>
+  <data name="ICSharpCode.SharpDevelop.Internal.Project.ProjectFile.CustomTool.Description" xml:space="preserve"><value>Specifies the tool that converts the file to the output.</value></data>
+  <data name="ICSharpCode.SharpDevelop.Internal.Templates.ProjectDescriptor.FileCouldntBeWrittenError" xml:space="preserve"><value>File ${fileName} could not be written.</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.AddWebReferenceDialog.InvalidReferenceNameError" xml:space="preserve"><value>Reference name contains invalid characters.</value></data>
+  <data name="ICSharpCode.CodeCoverage.ToggleCodeCoverage" xml:space="preserve"><value>Toggle Code Coverage</value></data>
+  <data name="ICSharpCode.SharpDevelop.Internal.Project.ProjectReference.LocalCopy.Description" xml:space="preserve"><value>If true the referenced assembly is copied to the output path</value></data>
+  <data name="XML.MainMenu.HelpMenu.Topics" xml:space="preserve"><value>&amp;Help Topics</value></data>
+  <data name="Dialog.ProjectOptions.Signing.StrongName" xml:space="preserve"><value>Strong name signing</value></data>
+  <data name="ICSharpCode.NAntAddIn.ProcessRunner.NoProcessRunningErrorText" xml:space="preserve"><value>No process running.</value></data>
+  <data name="Global.CancelButtonText" xml:space="preserve"><value>Cancel</value></data>
+  <data name="MainWindow.Windows.ErrorList.ErrorButton.Label" xml:space="preserve"><value>${TaskService.Errors} Errors</value></data>
+  <data name="Icons.16x16.ResourceEditor.string" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABNTeXN0
+ZW0uRHJhd2luZy5JY29uAgAAAAhJY29uRGF0YQhJY29uU2l6ZQcEAhNTeXN0ZW0uRHJhd2luZy5T
+aXplAgAAAAIAAAAJAwAAAAX8////E1N5c3RlbS5EcmF3aW5nLlNpemUCAAAABXdpZHRoBmhlaWdo
+dAAACAgCAAAAAAAAAAAAAAAPAwAAAD4BAAACAAABAAEAEBAQAAAAAAAoAQAAFgAAACgAAAAQAAAA
+IAAAAAEABAAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAACAAAAAgIAAgAAAAIAAgACA
+gAAAwMDAAICAgAAAAP8AAP8AAAD//wD/AAAA/wD/AP//AAD///8AAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAiIiIiIiIiIiAAAgAAAgACAzMzMzMAMzAzAzAzAzMwMwMzMDMDMzAAMwMwMwMzMDMDMwA
+zMwAzMAAAADMAAAAAAAAAMwAAAAAgAAIAAAIAAiIiIiIiIiIiAAAAAAAAAAAAAAAAAAAAAD//wAA
+//8AAP//AAAAAAAAe+4AAIAxAAAkhAAAhIcAACSEAACMMQAA/P8AAPz/AAB77gAAAAAAAP//AAD/
+/wAACw==</value></data><data name="XML.MainMenu.FormatMenu.CenterMenu.CenterVertically" xml:space="preserve"><value>&amp;Vertically</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.AddWebReferenceDialog.InvalidNamespaceError" xml:space="preserve"><value>The namespace contains invalid characters.  A namespace can only contain letters, digits or underscores.</value></data>
+  <data name="Dialog.ProjectOptions.BuildEvents" xml:space="preserve"><value>Build Events</value></data>
+  <data name="XML.MainMenu.FileMenu.Save" xml:space="preserve"><value>&amp;Save</value></data>
+  <data name="XML.MainMenu.FileMenu.Open" xml:space="preserve"><value>&amp;Open</value></data>
+  <data name="XML.MainMenu.FileMenu.Exit" xml:space="preserve"><value>E&amp;xit</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.OptionPanels.RegisterFiletypesPanel.PanelName" xml:space="preserve"><value>File Format Associations</value></data>
+  <data name="MainWindow.Windows.ClassBrowser.SearchButton.ToolTip" xml:space="preserve"><value>Class View Search</value></data>
+  <data name="ICSharpCode.TextEditor.Document.SearchReplaceManager.ReplaceAllDone" xml:space="preserve"><value>Replace all done.</value></data>
+  <data name="Icons.16x16.PersonalFiles" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAuQEAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAACxAAAAsQAa0jvXUAAAEvSURBVDhP
+nZOtkoMwFEYjKytrK1ci+wo8Qi0yEomNRCKxSCQyFhkZGbsSibx7v0uA0imU2TBnMpDvnuavit6e
+vOppj2dHFEKgcRxpzsdufRDcaxAA59wiWQpdnZCrEtKlJR6iLmzBt6RZmSVL8dy06Wjg9CfcMIGM
+MUaW81JcCxkP/nL4fQYzGENGa03eexbwtGmsmFLIilZCRyCzFQyGZA8YDHa2O0Qy5kbWWlJ99cPa
+QorRAhb7pSHT5BfZh0ngdRTUbHUSaHm9n8AYMo2+yDJUX7LAZXKEr4IjkKm12gpkJv8R2PIuAumj
+4AyrwEQBehZgP3z73Kd5SK7OogC3CUciFDdqi+tEfpWdFnjD8IsLXJym6XQKuM+413iB8SzIo07+
+C5BgJrhZZ0GeFKk/6twWNp4813IAAAAASUVORK5CYIIL</value></data><data name="XML.MainMenu.ToolMenu.Options" xml:space="preserve"><value>O&amp;ptions…</value></data>
+  <data name="ICSharpCode.SharpDevelop.Commands.ProjectBrowser.AddFilesToProject.MoveOrCopyMessageBox.Name" xml:space="preserve"><value>Move or copy</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.SortOptionsDialog.SortDirectionGroupBox" xml:space="preserve"><value>Sort Direction</value></data>
+  <data name="ICSharpCode.NAntAddIn.NAntAddInOptionPanel.QuietLabel" xml:space="preserve"><value>&amp;Quiet</value></data>
+  <data name="MainWindow.Windows.Debug.CallStack.ShowArgumentNames" xml:space="preserve"><value>Show argument names</value></data>
+  <data name="MainWindow.Windows.Debug.CallStack.ShowExternalMethods" xml:space="preserve"><value>Show external methods</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.OptionPanels.PanelName" xml:space="preserve"><value>Windows Forms Designer</value></data>
+  <data name="AddIns.HtmlHelp2.Search" xml:space="preserve"><value>搜索</value></data>
+  <data name="XML.MainMenu.FormatMenu.AlignMenu.AlignHorizontalLeft" xml:space="preserve"><value>&amp;Lefts</value></data>
+  <data name="Dialog.ProjectOptions.ApplicationSettings.ProjectInformation" xml:space="preserve"><value>Project Information</value></data>
+  <data name="XML.MainMenu.EditMenu.FormatMenu.RlWs" xml:space="preserve"><value>Remove Leading Ws</value></data>
+  <data name="XML.MainMenu.EditMenu.FormatMenu.RtWs" xml:space="preserve"><value>Remove Trailing Ws</value></data>
+  <data name="ICSharpCode.FiletypeRegisterer.SolutionFileAssozisation" xml:space="preserve"><value>SharpDevelop Solution</value></data>
+  <data name="XML.MainMenu.FormatMenu.HorizontalSpacingMenu" xml:space="preserve"><value>&amp;Horizontal Spacing</value></data>
+  <data name="Icons.16x16.BrowserHome" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAADAQAAAJHSUY4OWEQABAA
+hwAA/wD/TU16jo7phoTia2rajIzcg4Lelpbpvb3/lpbgmprwi4vjgYDcXFzBQEB6KSlISkp3l5fa
+p6f2l5fqgYDddnbZZmbEQUF4QEBWYGBwKChESEh1v7//o6Pwg4LicHDMODhQy8vQ////l5ehLS1G
+RkZyRkZmh4bHqan4mJjrjo7nennQRER7NzdQycnO/Pz8q6uyLCxER0dyg4SGQUFZVFSKlpbqhoba
+RUV7OTlT9vb06enp7+/unp6l6efnbm5+OztjOztrycnM5ufuqqzCfYCjt7rH4ODex8fGUFBW/v7+
+sbG4f3+P0NDUra/FP0R3QER3p6m62dnYurq6W1xb+/v7/v76ra/ESE1+RUp9o6S20NDPsrS0W1xc
+19fX8/Pz9PTwqaq/Rkt9np+xzMzKsrKyf4CBwsLE+vr66+vr7e3po6W6R01+RUp+mJmrsrGwdXZ2
+XV5efX5/tLS0+Pj45+fn5+bjnqC1TVJ7WFt1dnZ4qqqr5eXlxMXFbG1tdHV2AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAEtqAAAAAlwAAd/R8H7hoZ+EAeHf0ABUT9Gf5AAB35QAAd/RmAAAAjBAAjAGyASgK
+AABV2gwAAgASAAAACgAIrpAAAnf4AAAApACi7AAAQX/9AXUEEtqcAAAAGgAAAAACAAAAAKIAvAAA
+ABLXEttouHAAKAAfAAACEtewAywATAGwABLb9Fo0rnB3/3f4////9LBSscZ3AXf0AAAAEtpg2uQA
+AAASAAAAFQAA7AAARX/9AAAAAZgQ2cwAgAASwBAAEttMWjQAWHf0d/iU////Z/n/AHf0AAAA9Gbl
+mGB3AHfkAAAAt6DI//8ByAAAAbegAAAYAAAA5AAAABLaAABAAAAAyAAAABLaAAAAAAAAAAAAAAAA
+AAAAAAwAAgAAAAAA9AEB7AB3on/9AAAAAAAAAAIAqgAAAhoAH7hw//8AAAAAAAAAH7hwAAUAIAAA
+ABLb5JpxM4N3IXf0d+SSAAHo20QATAASABLbAAAIIf8LTkVUU0NBUEUyLjADAQEAACH5BAEAAAAA
+LAAAAAAQABAAAAjWAAEIFBggAICCAxMODCBgQEECBhUSLCDAwAEEECUeTKBgAQMDCBo4eAAhYYAI
+EiYsoFDBwgUMGTRsWMihg0oPHy6ACCFiBIkSAk2cQJFCxQoWLVyIeCECRgwZAGbQqGHjBo4cSkXo
+2MGjB4ioPn4ACZJDiIghRIoYOYIkSVQlIpYwaSJChJMnUKJImUIlKtO6IqpYuYIli5YtXLpE9QL4
+xRcwYbCIGUOmjGIAZs7URZNGzRo2bdy8gRNnoJw5IujUsXMHTx44cCTq2cOnD2w/Ggf+gZ07IAA7
+Cw==</value></data><data name="Dialog.WordCountDialog.TotalText" xml:space="preserve"><value>total</value></data>
+  <data name="ICSharpCode.SharpDevelop.Commands.ProjectBrowser.AddFilesToProject.MoveOrCopyMessageBox.Question" xml:space="preserve"><value>Do you want to copy or move the files?</value></data>
+  <data name="ICSharpCode.CodeAnalysis" xml:space="preserve"><value>Code Analysis</value></data>
+  <data name="ICSharpCode.SharpDevelop.Internal.Project.ProjectReference.Name" xml:space="preserve"><value>(Name)</value></data>
+  <data name="ICSharpCode.UnitTesting.CodeCoverage" xml:space="preserve"><value>Code Coverage</value></data>
+  <data name="Dialog.SelectReferenceDialog.GacReferencePanel.VersionHeader" xml:space="preserve"><value>Version</value></data>
+  <data name="ICSharpCode.NAntAddIn.GotoDefinitionMenuLabel" xml:space="preserve"><value>&amp;Goto Definition</value></data>
+  <data name="Dialog.About.License" xml:space="preserve"><value>Released under the terms of the ${License}.</value></data>
+  <data name="Dialog.WordCountDialog.MustBeInProtectedModeWarning" xml:space="preserve"><value>You must be in project mode</value></data>
+  <data name="MainWindow.Windows.Debug.ProgramColumn" xml:space="preserve"><value>Program</value></data>
+  <data name="XML.MainMenu.FileMenu.SaveAll.Description" xml:space="preserve"><value>Save all buffers currently open</value></data>
+  <data name="Icons.16x16.MyComputer" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAALwIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAACxAAAAsQAa0jvXUAAAGlSURBVDhP
+dVOrluwgEJxfunLtypWRYyMjI2ORyEgsEonEIpFIbGRkZG1VHnN2907Sp0/z6Co6dPHAH9u2Dcuy
+oLUFtS7IuSGlCucySmngNn7mvwa1VgIqAWX3EDK8T3CxwJFkTg1m8iSpv0jOgIc2rI9MrPA8OTEp
+M08x0OcFGAfHajIJuHDiznAQuLLCNsAxWaB4gjXX+jh6xJDuCTwJpnok60QBFTXX+mgSvIvY1jcE
+urSYFwzlSDYEXa651ntTMFuPdV3/J1BVIRR0/PGeyQJcrrnWnyzHTO49gUzt6sKKr3QALtf8K5KM
+/zIO9p5APe/9gn9M/jh9ZBtsWDBNEf3TwozzPYGEIwIBp7zBh4ZhSPj89AQbzMbvGnmrA5kIrCuI
+sVFEFfNcCHa7D9TA3sIfHZC9BuqCSmttPWMjUUXfe3SdgzEUmY27xC+M7DWote1vQOCLIGeq0yY8
+nweBpQeq9VYHEpOAchEejyixfL8TDb2Fm8PNJfLLiQ+HCXpIMeY9isCYQLDBxBbevgWZNgrLltoE
+eHbj7n03sXy3H/D7EvH4Bra72GCwgO5UAAAAAElFTkSuQmCCCw==</value></data><data name="MainWindow.Windows.ClassBrowser.ClassViewSettings.ShowPrivateMembers.Label" xml:space="preserve"><value>Show P&amp;rivate Members</value></data>
+  <data name="ICSharpCode.SharpDevelop.Internal.Project.ProjectReference.SpecificVersion" xml:space="preserve"><value>Specific Version</value></data>
+  <data name="Icons.16x16.HTMLIcon" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAgwMAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAMOSURBVDhPbZNdSNNrGMB3Eeeqq9Au7KIgTtFF
+QTdFHxaaZKVFVBQVceRUMM5OCoWZmi2yxBJc2sfRkuMR/zJ1btNpa7WydLUh6Vybipna/Kh0+THd
+7IPV+Z13f+Vg1AM/3pv3+fE+z/s8ivkhSV0mARUV3Wi1PVRV9qLT9VFT8wa93ovBMEitcZC56z9G
+2T8enOPw6evP6RsICskAN2/Yfy4p/duF3Ruk0zOA29nPyHiQGZEoE5oV1OjfEI4fJMlJlyIqDB5s
+7g46/W7s78sprFeRX1vAuw8BAnMCoyhhPnLy0XjVYslc6++cGMU700H3VAvPhaDYdYyE6gTisjrw
+jkzJgvmUlLTLggUqzRVti68at/8JLwWPhyWK3L+TYo0hvjSW1XkaMsusjAZDjH+GMUHPFNy924Zi
+xYq4JQm5A1y3NVDR3YjOm8OVF4monm5mv3SEQyaI1Zawo2ANLu8wo5+Q6Z+G4uJWFMe3ndobUwx7
+K+HPh0Ocd8RyumkjScb1KBtcHDHDZklJXFkE96xOhoLfeDsDogJu325BkbRVeeBEFSRoIcUC6c1q
+ErUrSazcQLLVh7IRNknL2Fkehc7cQr8/JCe/+yh+4qYDRVTUmlWH870cNAqBuHzDCWqbmTjjr8TX
+beRUk4t9ZceIvhiN/pmD1xMh+gKzZRQWPJObGBl9sr5hazkcEM+9JgS33KJuw1piKpfymzaGRAMc
+ym7A3jtC9+Q3uYFjX0CjaZIFC6Mil6/bo24PHBavKGiFB/2ivrY8VJZNnLO9YldOO7qnTlqHpumc
+/JcuP/iFIC+vcfYbw6+IWLR0y+6UOrZrekm1i6aa/2BX/iVOFjYjWRw09Yzi+hDCM4nMtBisq7nW
+2UES8YsgMjW1lPuPmsn9y8DVIj1FJitGRxdPeny8GPmCS+yJawJeijM82jk5lv8F4VhwObueofc+
+7nuGsXQM8/iVD9tgQCSH5CVzjkHbHOHlys6+951AoVTeMaWlVXH2rFYmLa2a9HQdGRl6MjL1nM80
+kJVVywWBWl3HmdOS6T/pzq8qZTOt5wAAAABJRU5ErkJgggs=</value></data><data name="MainWindow.Windows.UnitTestsTreeView.ExpandCurrentFailures" xml:space="preserve"><value>Expand current failures</value></data>
+  <data name="ICSharpCode.PInvokeAddIn.InsertPInvokeSignaturesForm.LanguageLabel" xml:space="preserve"><value>Language:</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.RenameCategoryDialog.CategoryNameLabel" xml:space="preserve"><value>&amp;Category Name</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.AddSidebarComponents.CustomTabPage" xml:space="preserve"><value>Custom</value></data>
+  <data name="Dialog.ProjectOptions.Build.TargetFramework" xml:space="preserve"><value>Target Framework:</value></data>
+  <data name="MainWindow.Windows.CompilerMessageView.ClearAllButton.ToolTip" xml:space="preserve"><value>Clear All</value></data>
+  <data name="MainWindow.Windows.ClassBrowser.ClassViewSettings.ShowProtectedMembers.Label" xml:space="preserve"><value>Show Pr&amp;otected Members</value></data>
+  <data name="Dialog.ProjectOptions.DebugOptions.StartProject" xml:space="preserve"><value>&amp;Start project</value></data>
+  <data name="XML.MainMenu.WindowMenu.PrvWindow" xml:space="preserve"><value>&amp;Prev Window</value></data>
+  <data name="Dialog.ProjectOptions.DebugOptions.StartProgram" xml:space="preserve"><value>Start e&amp;xternal program:</value></data>
+  <data name="Dialog.Componnents.RichMenuItem.LoadProjectDescription" xml:space="preserve"><value>load project ${Project}</value></data>
+  <data name="Dialog.ProjectOptions.ContinueSwitchConfiguration" xml:space="preserve"><value>Changing the configuration will save the current values. Continue?</value></data>
+  <data name="XML.MainMenu.SearchMenu.Replace" xml:space="preserve"><value>&amp;Replace…</value></data>
+  <data name="XML.TextAreaContextMenu.UncommentSelection" xml:space="preserve"><value>Uncomment region</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Components.BooleanTypeConverter.FalseString" xml:space="preserve"><value>False</value></data>
+  <data name="ICSharpCode.NAntAddIn.AbstractRunNAntCommand.NAntStoppedMessage" xml:space="preserve"><value>NAnt build stopped.</value></data>
+  <data name="ICSharpCode.CodeCoverage.RunningCodeCoverage" xml:space="preserve"><value>Running code coverage...</value></data>
+  <data name="Global.Location.currentfile" xml:space="preserve"><value>current file</value></data>
+  <data name="Dialog.ProjectOptions.Build.TargetCPU" xml:space="preserve"><value>&amp;Target CPU:</value></data>
+  <data name="Icons.16x16.ClosedReferenceFolder" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAgAEAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAACxMAAAsTAQCanBgAAAD2SURBVDhP
+YxgUQHHNkv7/Tx7e+o9Mg8Qh0gQASPG7Ny/+o4NVC3uJMwRk486NC/8/un8TTi+f1/n/7avnYPrh
+3ev/509p+n/31lU4vWBq8//rl8+ALGBgWLGgG2onaaCrPg9iwMP7N6BCpIGHd29CDFg8qw0qRBoo
+zYiEGHAf6EdywOljByEGzJnYABUiDYR62kAMAIUqOeDIwb0QA6Z2VUGFSAOW+uoQA25fvwQVIg3s
+2rENYkB/S+n/W1fP/m+vTPh/5cKJ//lJfv9Pnzj4P8jD8v/Bfbv+m+qp/t+5bct/OUmR/5s3bvwv
+IcwHp8EGDDBgYAAAlm1L2Sz7G38AAAAASUVORK5CYIIL</value></data><data name="XML.MainMenu.BuildMenu" xml:space="preserve"><value>B&amp;uild</value></data>
+  <data name="Dialog.ProjectOptions.Build.Output" xml:space="preserve"><value>Output</value></data>
+  <data name="XML.MainMenu.EditMenu.FormatMenu.Space2Tab" xml:space="preserve"><value>Spaces to Tabs</value></data>
+  <data name="ICSharpCode.SharpDevelop.Commands.ChooseLayoutCommand.ResetToDefaultItem" xml:space="preserve"><value>&lt;Reset to defaults&gt;</value></data>
+  <data name="ICSharpCode.CodeCoverage.CodeNotCovered" xml:space="preserve"><value>Code Not Covered</value></data>
+  <data name="Dialog.WordCountDialog.SaveTheFileWarning" xml:space="preserve"><value>You must save the file</value></data>
+  <data name="XML.TextAreaContextMenu.FileMode" xml:space="preserve"><value>File mode</value></data>
+  <data name="Internal.Templates.ProjectTemplate.LoadingError" xml:space="preserve"><value>Error while loading project template:</value></data>
+  <data name="Icons.16x16.FLOPPY" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAJAEAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAEnMAABJzAYwiuQcAAACaSURBVDhP
+nZDRDcAgCETd2RUco2u4gp+uRD0SzNVctC3JKwrcSZrM7EgpxRToSQGTc7ZrHBRpyKWIgYEKF/8x
+6MRrAxYx7w16t9aa51qrn5EfBuovAxhAsNZRmwZRUMQGyBAgI+YGEJ/CBwXe2r3OjFHPmI9tpAHu
+DPeiLw1CwCuCqPPcdoM1uAekwVdC7Ab+GekLIZ4G/7F0Azz3w+8x1vePAAAAAElFTkSuQmCCCw==</value></data><data name="ICSharpCode.SharpDevelop.Gui.Dialogs.SortOptionsDialog.CaseSensitiveCheckBox" xml:space="preserve"><value>&amp;Case sensitive</value></data>
+  <data name="ICSharpCode.SharpDevelop.Commands.Print.CreatePrintDocumentError" xml:space="preserve"><value>Couldn't create PrintDocument</value></data>
+  <data name="Dialog.SelectReferenceDialog.TypeHeader" xml:space="preserve"><value>Type</value></data>
+  <data name="ICSharpCode.SharpDevelop.Commands.ProjectBrowser.AddFilesToProject.MoveOrCopyMessageBox.MoveButton" xml:space="preserve"><value>&amp;Move</value></data>
+  <data name="XML.MainMenu.EditMenu.Paste.Description" xml:space="preserve"><value>Paste text from clipboard</value></data>
+  <data name="ICSharpCode.XmlEditor.CreateSchemaMenuLabel" xml:space="preserve"><value>&amp;Create Schema</value></data>
+  <data name="ICSharpCode.SharpDevelop.DefaultEditor.Gui.Editor.TextEditorDisplayBinding.FileAlteredMessage" xml:space="preserve"><value>The file
+${File}
+has been changed externally do you want to reload it?</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.DesignPanel.RootDesignerNotWindowsFormsError" xml:space="preserve"><value>Root designer does not support Windows Forms view technology.</value></data>
+  <data name="Dialog.ProjectOptions.Build.GenerateSerializationAssembly" xml:space="preserve"><value>&amp;Generate serialization assembly:</value></data>
+  <data name="ICSharpCode.XmlEditor.XmlSchemasPanel.NamespaceExists" xml:space="preserve"><value>Unable to add schema.  The namespace '{0}' already exists.</value></data>
+  <data name="ICSharpCode.NAntAddIn.NAntAddInOptionPanel.NAntConfigGroupBoxName" xml:space="preserve"><value>NAnt Configuration</value></data>
+  <data name="ICSharpCode.NAntAddIn.NAntAddInOptionPanel.ArgumentsLabel" xml:space="preserve"><value>&amp;Arguments</value></data>
+  <data name="ICSharpCode.NAntAddIn.AbstractRunNAntCommand.BuildRunningErrorText" xml:space="preserve"><value>A NAnt build is currently running.</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.UserCredentialsDialog.DomainLabel" xml:space="preserve"><value>&amp;Domain:</value></data>
+  <data name="ICSharpCode.CodeCoverage.OptionsPanel.SampleText" xml:space="preserve"><value>AaBbCcXxYyZz</value></data>
+  <data name="ICSharpCode.CodeAnalysis.ProjectOptions.ChooseRuleAssemblyDirectory" xml:space="preserve"><value>Choose directory containing rule assemblies:</value></data>
+  <data name="Dialog.ExportProjectToHtml.SelectTargetDirInfo" xml:space="preserve"><value>Select target directory.</value></data>
+  <data name="Dialog.ProjectOptions.ProjectImports.Title" xml:space="preserve"><value>Project-wide Imports</value></data>
+  <data name="Dialog.About.ChangeLogTabName" xml:space="preserve"><value>ChangeLog</value></data>
+  <data name="Dialog.ProjectOptions.DebugSymbolType.PdbOnly" xml:space="preserve"><value>Only .pdb files</value></data>
+  <data name="CompilerResultView.DescriptionText" xml:space="preserve"><value>Description</value></data>
+  <data name="ICSharpCode.SharpDevelop.Commands.OpenCombine.InvalidProjectOrCombine" xml:space="preserve"><value>Can't open file '${FileName}'. It is no valid solution or project file.</value></data>
+  <data name="ICSharpCode.SharpDevelop.Internal.Project.ProjectReference.Version.Description" xml:space="preserve"><value>The major, minor, revision and build numbers of the reference</value></data>
+  <data name="Dialog.ProjectOptions.Signing.DelaySignOnly" xml:space="preserve"><value>Dela&amp;y Sign only</value></data>
+  <data name="ICSharpCode.FiletypeRegisterer.ResXResourceFilesFileAssozisation" xml:space="preserve"><value>.NET Resource File</value></data>
+  <data name="XML.MainMenu.ProjectMenu" xml:space="preserve"><value>&amp;Project</value></data>
+  <data name="Dialog.ProjectOptions.Signing" xml:space="preserve"><value>Signing</value></data>
+  <data name="Dialog.ProjectOptions.ApplicationSettings.StartupObject" xml:space="preserve"><value>&amp;Startup object:</value></data>
+  <data name="ICSharpCode.ConsolePad.PadName" xml:space="preserve"><value>Console</value></data>
+  <data name="Icons.16x16.SharpReport.Function" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABNTeXN0
+ZW0uRHJhd2luZy5JY29uAgAAAAhJY29uRGF0YQhJY29uU2l6ZQcEAhNTeXN0ZW0uRHJhd2luZy5T
+aXplAgAAAAIAAAAJAwAAAAX8////E1N5c3RlbS5EcmF3aW5nLlNpemUCAAAABXdpZHRoBmhlaWdo
+dAAACAgCAAAAAAAAAAAAAAAPAwAAAD4BAAACAAABAAEAEBAQAAAAAAAoAQAAFgAAACgAAAAQAAAA
+IAAAAAEABAAAAAAAgAAAAAAAAAAAAAAAEAAAABAAAAAAAAAAAACAAACAAAAAgIAAgAAAAIAAgACA
+gAAAgICAAMDAwAAAAP8AAP8AAAD//wD/AAAA/wD/AP//AAD///8AAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//wAA
+//8AAN//AADn/wAA9ycAAPOLAADzRwAA8ZMAAPn/AAD5/wAA8H8AAPz/AAD8nwAA/j8AAP//AAD/
+/wAACw==</value></data><data name="Dialog.WordCountDialog.FileText" xml:space="preserve"><value>file</value></data>
+  <data name="XML.MainMenu.EditMenu" xml:space="preserve"><value>&amp;Edit</value></data>
+  <data name="Dialog.ProjectOptions.Build.RegisterForCOM" xml:space="preserve"><value>&amp;Register for COM Interop</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.OptionPanels.GridOptionsPanel.SnapToGridComboBox" xml:space="preserve"><value>S&amp;nap to Grid</value></data>
+  <data name="Dialog.SelectReferenceDialog.ReferencesLabel" xml:space="preserve"><value>Selected References</value></data>
+  <data name="Dialog.ProjectOptions.ApplicationSettings.RootNamespace" xml:space="preserve"><value>&amp;Root namespace:</value></data>
+  <data name="XML.MainMenu.FormatMenu" xml:space="preserve"><value>F&amp;ormat</value></data>
+  <data name="Icons.16x16.CloseAllDocuments" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAzwEAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAACxMAAAsTAQCanBgAAAFFSURBVDhP
+nZIhbsQwEEVzBB/BZYWBhTmCj5AjGC4MXBi4RWupUhu1qmRQaVcqCVwYuNBwoW/wO2PHTtrNtkpH
++lJkz/vzJ0mxtiqlkTQerasEP+732eDOdi3m4rN4dV0MP792weTl7QkFA/5iAW/hWY5MzO8mXB+H
+97gGNy/JsHas5kqfB5pMlQ3g+x+KiXAxJLqnVDg3wKDpukaj6+kF8qQ5xGvAz0A3gkNNbQrDTgaD
+nIQfbk5l+DzCJ9JRoW8FdK2mJMlgmky6AXtbod8K1GpKUpiWDWbTv8Ekhik6w74rYRsBVZHRmCQY
+hM+Yoy/Axwg7Ew2qhzInKdptMvgDZlFss5Eo72VOQgbU7EyAHO3pbGwejERPQN9yc5JAqyWkFDlJ
+MGg2GppeSE07KVWFC57CjVIsKyUZ/4bi30lGPBqsTyLwBcKcLook3sOeAAAAAElFTkSuQmCCCw==</value></data><data name="ICSharpCode.PInvokeAddIn.InsertPInvokeSignaturesForm.AllLanguages" xml:space="preserve"><value>All</value></data>
+  <data name="XML.MainMenu.FormatMenu.AlignMenu.AlignTop" xml:space="preserve"><value>Top&amp;s</value></data>
+  <data name="ICSharpCode.SharpDevelop.Commands.SaveFileAs.FileSavedCaption" xml:space="preserve"><value>File Saved</value></data>
+  <data name="XML.MainMenu.WindowMenu.NxtWindow" xml:space="preserve"><value>&amp;Next Window</value></data>
+  <data name="Icons.16x16.Delegate" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAKgMAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAEnMAABJzAYwiuQcAAAKgSURBVDhP
+nZLrT9JRGMd/G39SL9py9abeNGur+crVlpuma3nZaitdzbZWc63MCyFpeQMv8COlKYjgvWGmoHgB
+kQQkC0NA0dBQCL4955CUq1ed7bv99tv5fJ7znOcInzfCwtCkXfi6GRECLEEe9I3M4c2gFUqtGZuh
+HYxOLQtHefaqX7AsegUAwr8EUPWNokk1hNpWHe5UtaK4UsYEGUk1CaxLGcEWFwxn4sDTpl5IJBLZ
+UeSdJuQWP+T/6tuMQvVrHQnW/hYMjC8IhvEF1LTo+Ga2gYUgXCq4d0wwa/8tAAlAApAAb01WaAYt
+UOunoaD+m8UJNGsmIO8yob7dCCnlebMOJCCeBGaLi30cW4kUsBeLYSe6h6AtBE+JB8H5EKZsHzE2
+7YTJbMflwvv8RLznP1cqlcRBPI7Itz1EfVEOJ8UkvKUerOn9MBKsG7Uh+1p5WmAYX+Sg3ylidkYF
+cVCETCkiQKNzl7g5nNQkgUbAW+bFZO8KeoxWZOf9EvSN2LiArQTti36PcXjNH8TKDSfC0hBSjdRT
+E22gqM53o6t/Cmdzb6UFGnosh9tqXp1FQydo6BDh84ewlL8EDx09/GSLw4pTCiizFGiny80IRP0M
+flDlg3gCO9T3l8A2h+ddPtjz7fzYLAxWEKzMUnLB6ZzitICN6jCRQDwiYs6i5ulW90DeqYG5ZwWO
+AgdWb7o4LD0hxQtKQ8cwzhwJlNpJ7McO6L3vwh+IwOH2Y8H1iUa2irEZJ95rXVi+vswrM/hlnQF1
+bQacvFiUFrSI77Ab3ccGwesbYSy61jHr8OHDvBsmGrGWLlmvnMvArPoxAb1p3K1qQ8kDOQrLa1BU
+UYsrpY9wtewxcooqcSGvgl/YudzbvG8GsrSoB9ICGo7APv4vEtlPXJy/kSDSUKAAAAAASUVORK5C
+YIIL</value></data><data name="XML.MainMenu.WindowMenu.Split" xml:space="preserve"><value>&amp;Split</value></data>
+  <data name="Dialog.WordCountDialog.Label1Text" xml:space="preserve"><value>&amp;Count where</value></data>
+  <data name="ICSharpCode.SharpDevelop.FormDesigner.Gui.OptionPanels.GridOptionsPanel.GridPropertiesGroupBox" xml:space="preserve"><value>Grid Properties</value></data>
+  <data name="ICSharpCode.FiletypeRegisterer.CSharpSourceFileAssozisation" xml:space="preserve"><value>C# Source File</value></data>
+  <data name="Dialog.ProjectOptions.ApplicationSettings" xml:space="preserve"><value>Application</value></data>
+  <data name="MainWindow.Windows.FileScoutLabel" xml:space="preserve"><value>Files</value></data>
+  <data name="Dialog.About.VersionInfoTabName" xml:space="preserve"><value>Version Info</value></data>
+  <data name="XML.MainMenu.FileMenu.CloseAll" xml:space="preserve"><value>C&amp;lose All Documents</value></data>
+  <data name="MainWindow.Windows.ClassBrowser.BackButton.ToolTip" xml:space="preserve"><value>Back</value></data>
+  <data name="ICSharpCode.SharpDevelop.Gui.Dialogs.AddWebReferenceDialog.ForwardButtonTooltip" xml:space="preserve"><value>Forward</value></data>
+  <data name="XML.MainMenu.FormatMenu.SameSizeMenu.SizeToGrid" xml:space="preserve"><value>Size to Gri&amp;d</value></data>
+  <data name="MainWindow.Windows.UnitTestsTreeView.TreeMenu" xml:space="preserve"><value>Tree</value></data>
+  </root>

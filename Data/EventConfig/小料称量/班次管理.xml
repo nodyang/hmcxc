@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<ActionService>
+    <Design>
+        <Path path="班次管理">
+            <Action action="36431483893E4647BABBE608BC62C35E">
+              <Caption>初始化班次</Caption>
+              <Remark>初始化班次</Remark>
+            </Action>
+            <Action action="EB95C658753F41C0ADD8348BD003FDFF">
+              <Caption>新增班次</Caption>
+              <Remark>新增班次</Remark>
+            </Action>
+            <Action action="0AA41E2213D245CA899BFE45B5698A68">
+              <Caption>修改班次时间</Caption>
+              <Remark>修改班次时间</Remark>
+            </Action>
+            <Action action="5CF98034948B459A886D109B093948B6">
+              <Caption>删除班次</Caption>
+              <Remark>删除班次</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <Design action="36431483893E4647BABBE608BC62C35E">
+          <Runtime action="451D49ABB11141A3B80290C7DD424EDD"/>
+        </Design>
+        <Design action="EB95C658753F41C0ADD8348BD003FDFF">
+          <Runtime action="27FB469C1B51491881E9431E2FAAA876"/>
+        </Design>
+        <Design action="0AA41E2213D245CA899BFE45B5698A68">
+          <Runtime action="11BF204F22824030B2CCB6F9A95B4CC1"/>
+        </Design>
+        <Design action="5CF98034948B459A886D109B093948B6">
+          <Runtime action="45D641D5872B435B951C5EB9456692A5"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/ChemicalWeighing/Mesnac.Action.ChemicalWeighing.dll">
+          <Action action="451D49ABB11141A3B80290C7DD424EDD" class="Mesnac.Action.ChemicalWeighing.ShiftManage.InitFormAction"/>
+          <Action action="11BF204F22824030B2CCB6F9A95B4CC1" class="Mesnac.Action.ChemicalWeighing.ShiftManage.ModifyShiftTimeAction"/>
+          <Action action="27FB469C1B51491881E9431E2FAAA876" class="Mesnac.Action.ChemicalWeighing.ShiftManage.InsertShiftAction"/>
+          <Action action="45D641D5872B435B951C5EB9456692A5" class="Mesnac.Action.ChemicalWeighing.ShiftManage.DeleteShiftAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

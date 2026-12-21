@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<ActionService>
+    <Design>
+        <Path path="报表/批报表">
+            <Action action="1ACD0520950E4F949A95C0257D72E517">
+                <Caption>窗体初始化</Caption>
+                <Remark>车报表查询条件初始化</Remark>
+            </Action>
+            <Action action="87CC188674AC4BA6B96198CB0FF1A64F">
+                <Caption>查询</Caption>
+                <Remark>车报表查询</Remark>
+            </Action>
+            <Action action="129EAEBDD93D4FEF881DD9BDCB027341">
+                <Caption>显示明细</Caption>
+                <Remark>显示明细</Remark>
+            </Action>
+            <Action action="915D421CB95946ECB9FF2B0B9646DC21">
+                <Caption>显示重量明细信息</Caption>
+                <Remark>显示重量明细信息</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="1ACD0520950E4F949A95C0257D72E517">
+            <Runtime action="0736AE86379547B8BC7962BA89A8D365"/>
+            <Runtime action="2807A50EA361431CACE834002488AA92"/> <!--刷新配方列表-->
+        </Design>
+        <Design action="87CC188674AC4BA6B96198CB0FF1A64F">
+            <Runtime action="9021DF70E5084287A8A0DBEEE77C3C3B"/>
+        </Design>
+        <Design action="129EAEBDD93D4FEF881DD9BDCB027341">
+            <Runtime action="564F13EF2E5E43F9A42CB4CC54FC99E9"/>
+        </Design>
+        <Design action="915D421CB95946ECB9FF2B0B9646DC21">
+            <Runtime action="C470EDE1D94C440CA25CDF8888F757CE"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="0736AE86379547B8BC7962BA89A8D365" class="Mesnac.Action.Feeding.Report.PlanLotReportLoad"/>
+            <Action action="9021DF70E5084287A8A0DBEEE77C3C3B" class="Mesnac.Action.Feeding.Report.PlanLotReportSelect"/>
+            <Action action="564F13EF2E5E43F9A42CB4CC54FC99E9" class="Mesnac.Action.Feeding.Report.PlanLotReportDetail"/>
+            <Action action="C470EDE1D94C440CA25CDF8888F757CE" class="Mesnac.Action.Feeding.Report.PlanLotFastReport"/>
+        </Import>
+    </Runtime>
+</ActionService>

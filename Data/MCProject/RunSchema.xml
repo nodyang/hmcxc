@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+  <!--工厂ID-->
+  <add key="FactoryID" value="1" />
+  <!--单机/网络：0为单机，1为网络-->
+  <add key="NetType" value="0" />
+  <!--网络服务器连接检测模式:0-网络库检测，1-Ping检测-->
+  <add key="CheckConnectMode" value="1" />
+  <!--网络数据库服务器IP地址-->
+  <add key="NetDbServerIP" value="127.0.0.1" />
+  <!--本地数据库-->
+  <add key="DataSource.Local" value="DataSource1" />
+  <!--本地曲线库-->
+  <add key="DataSource.Curve" value="DataSource2" />
+  <!--MES中间数据库-->
+  <add key="DataSource.MesInterface" value="DataSource3" />
+  <!--工艺回溯数据库-->
+  <!--
+  <add key="DataSource.BackView" value="DataSource3" />-->
+  <!--上辅机自定义设备名称，用于更新SysKeyValue表后进行界面数据更新-->
+  <add key="Customer.EquipName" value="FeedingCustomer" />
+  <!--机台编码-->
+  <add key="EquipCode" value="1" />
+  <!--是否开启本地测试，一旦开启，则在配方下传、报表存盘时会增加支持测试的逻辑处理。正式发布时请设置为false-->
+  <add key="IsLocalTest" value="true" />
+  <!--PLC交互最大超时次数（每次500毫秒）-->
+  <add key="MaxReadPlcCount" value="10" />
+  <!--消息窗口显示模式，0-显示3秒自动关闭，1-手动关闭-->
+  <add key="MessageDialogMode" value="0" />
+  <!--最后一次登录上辅机的本地用户-->
+  <add key="LocalUserGUID" value="00000002-0000-0000-0000-000000000003" />
+  <!--默认小数精度，即保留几位小数，最大3位小数-->
+  <add key="DefaultPrecision" value="3" />
+  <!--工艺回溯系统路径-->
+  <add key="BackViewAppPath" value="E:\工艺回溯\MCBackView.exe" />
+  <!--条码扫描串口名称-->
+  <add key="PortName" value="" />
+  <!--条码扫描串口波特率-->
+  <add key="BaudRate" value="" />
+  <!--是否启用校秤功能-->
+  <add key="CheckScale" value="True" />
+  <!--是否允许忽略校秤-->
+  <add key="allowIgnoreFlag" value="True" />
+  <!--校秤方式-->
+  <add key="CheckScaleType" value="0" />
+  <!--秤数量设置-->
+  <add key="BaCount" value="11" />
+  <!--校秤砝码数量-->
+  <add key="weightCount" value="1" />
+  <!--校秤砝码1重量误差值-->
+  <add key="weightScale1" value="415" />
+  <add key="weightError1" value="10" />
+  <!--校秤砝码2重量误差值-->
+  <add key="weightScale2" value="0" />
+  <add key="weightError2" value="0" />
+  <!--校秤砝码3重量误差值-->
+  <add key="weightScale3" value="0" />
+  <add key="weightError3" value="0" />
+  <!--是否启用条码打印功能-->
+  <add key="BarcodeFlag" value="false" />
+  <!--上次校秤日期-->
+  <add key="ScaleLastDate" value="2022-05-30" />
+  <!--上次校秤班次-->
+  <add key="ScaleLastShiftId" value="2" />
+  <!--一键启动标志-->
+  <add key="AutoStartFlag" value="True" />
+  <!--自动登出标志-->
+  <add key="AutoLogoutFlag" value="True" />
+  <!--自动登出时间-->
+  <add key="AutoLogoutTime" value="15" />
+  <add key="BinCount" value="20" />
+  <add key="EnableBarcode" value="True" />
+  <add key="ConnectType" value="TCP" />
+  <add key="BarStart" value="0" />
+  <add key="BarLength" value="5" />
+  <add key="InfoPrintFlag" value="False" />
+  <add key="PrintType" value="" />
+  <add key="SubpackageFlag" value="False" />
+  <add key="AutoBagWeight" value="21000" />
+  <add key="GetMesPlanFlag" value="False" />
+  <add key="StationErrorShowFlag" value="False" />
+  <add key="CheckStationErrorShowFlag" value="False" />
+  <add key="EnableFormulaFlag" value="False" />
+  <add key="WeightingParamAutoFlag" value="False" />
+  <add key="SaveCurveDataFlag" value="True" />
+  <add key="AutoAddPlanFromMCSFlag" value="False" />
+  <add key="AlarmToPHMFlag" value="False" />
+  <add key="WMSAutoLogisticsFlag" value="False" />
+  <add key="WMSIP" value="LocalHost" />
+  <add key="PreStateCode" value="3" />
+  <add key="PreStateGUID" value="F92F77E025D94812A2A26DABF62A7F10" />
+  <add key="allowAutoShowFlag" value="True" />
+  <add key="checkScale1" value="415" />
+  <add key="checkError1" value="10" />
+  <add key="checkScale2" value="0" />
+  <add key="checkError2" value="0" />
+  <add key="checkScale3" value="0" />
+  <add key="checkError3" value="0" />
+  <add key="ALLScaleResult" value="True" />
+  <add key="OEEEnableFlag" value="False" />
+</configuration>

@@ -1,0 +1,96 @@
+<?xml version="1.0"?>
+<ActionService>
+    <Design>
+        <Path path="配方管理">
+            <Action action="C7FCBE32D9564909AE6CCC5F6849EB7C">
+              <Caption>配方管理初始化</Caption>
+              <Remark>配方管理初始化</Remark>
+            </Action>
+            <Action action="F1091376D11B4443B105B5920E9A2E28">
+              <Caption>配方管理刷新</Caption>
+              <Remark>配方管理刷新</Remark>
+            </Action>
+            <Action action="621DB7F5C0D445CE815F09DDC19574CC">
+              <Caption>添加配方</Caption>
+              <Remark>添加配方</Remark>
+            </Action>
+            <Action action="3719C6AF72034C7E99BB6B8CA24ACA10">
+              <Caption>修改配方</Caption>
+              <Remark>修改配方</Remark>
+            </Action>
+            <Action action="8FF87B6FA3D04608A940F069B4057B46">
+              <Caption>删除配方</Caption>
+              <Remark>删除配方</Remark>
+            </Action>
+            <Action action="5DDE79F6BF4C4BA3A687A64018E5ED48">
+              <Caption>选择配方</Caption>
+              <Remark>选择配方</Remark>
+            </Action>
+            <Action action="947B32886A42477FA316222C84F9E3F8">
+              <Caption>快速查找配方</Caption>
+              <Remark>快速查找配方</Remark>
+            </Action>
+            <Action action="6FBEC450A6754A94BA7C76228160EA1A">
+              <Caption>配方误差配置</Caption>
+              <Remark>配方误差配置</Remark>
+            </Action>
+            <Action action="7FBA5B168E4246BE90B1D333118B603F">
+              <Caption>配方导出</Caption>
+              <Remark>配方导出</Remark>
+            </Action>
+            <Action action="8D85ED118DBD4F98A370925ADE83E38E">
+              <Caption>配方导入</Caption>
+              <Remark>配方导入</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <Design action="C7FCBE32D9564909AE6CCC5F6849EB7C">
+          <Runtime action="A020FDEF0FA3472FAAC0C63C4095F475"/>
+          <Runtime action="278CBB3921674EFFA882A108C6339BDD"/>
+        </Design>
+        <Design action="F1091376D11B4443B105B5920E9A2E28">
+          <Runtime action="278CBB3921674EFFA882A108C6339BDD"/>
+        </Design>
+        <Design action="621DB7F5C0D445CE815F09DDC19574CC">
+          <Runtime action="BA24B39B322A4AC9A95955C882ECD3FA"/>
+        </Design>
+        <Design action="3719C6AF72034C7E99BB6B8CA24ACA10">
+          <Runtime action="DC59ABA0F3CE4AB6A7518C1266539ACF"/>
+        </Design>
+        <Design action="8FF87B6FA3D04608A940F069B4057B46">
+          <Runtime action="02014E07B71C4C5180BAC8A706598106"/>
+        </Design>
+        <Design action="5DDE79F6BF4C4BA3A687A64018E5ED48">
+          <Runtime action="F6FDDA1EF9DB4A239BD1C125BA9D5B60"/>
+        </Design>
+        <Design action="947B32886A42477FA316222C84F9E3F8">
+          <Runtime action="92560EDE6E834C8FB95798062D44628F"/>
+        </Design>
+        <Design action="6FBEC450A6754A94BA7C76228160EA1A">
+          <Runtime action="AD483836D0124CD9B017932D274981F2"/>
+        </Design>
+        <Design action="7FBA5B168E4246BE90B1D333118B603F">
+          <Runtime action="00392490005748DAB92192D5C24576AD"/>
+        </Design>
+        <Design action="8D85ED118DBD4F98A370925ADE83E38E">
+          <Runtime action="A8C9A49B0B324631BBDA30AD9D99DA79"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/ChemicalWeighing/Mesnac.Action.ChemicalWeighing.dll">
+          <Action action="A020FDEF0FA3472FAAC0C63C4095F475" class="Mesnac.Action.ChemicalWeighing.Technical.PmtRecipe.InitFormAction"/>
+          <Action action="278CBB3921674EFFA882A108C6339BDD" class="Mesnac.Action.ChemicalWeighing.Technical.PmtRecipe.RefreshAction"/>
+          <Action action="BA24B39B322A4AC9A95955C882ECD3FA" class="Mesnac.Action.ChemicalWeighing.Technical.PmtRecipe.InsertAction"/>
+          <Action action="DC59ABA0F3CE4AB6A7518C1266539ACF" class="Mesnac.Action.ChemicalWeighing.Technical.PmtRecipe.ModifyRecipeAction"/>
+          <Action action="02014E07B71C4C5180BAC8A706598106" class="Mesnac.Action.ChemicalWeighing.Technical.PmtRecipe.DeleteAction"/>
+          <Action action="F6FDDA1EF9DB4A239BD1C125BA9D5B60" class="Mesnac.Action.ChemicalWeighing.Technical.PmtRecipe.SelectRecipe"/>
+          <Action action="92560EDE6E834C8FB95798062D44628F" class="Mesnac.Action.ChemicalWeighing.Technical.PmtRecipe.RecipeTextChangeAction"/>
+          <Action action="AD483836D0124CD9B017932D274981F2" class="Mesnac.Action.ChemicalWeighing.Technical.PmtRecipe.SetToleranceAction"/>
+          <Action action="00392490005748DAB92192D5C24576AD" class="Mesnac.Action.ChemicalWeighing.Technical.PmtRecipe.ExportRecipeAction"/>
+          <Action action="A8C9A49B0B324631BBDA30AD9D99DA79" class="Mesnac.Action.ChemicalWeighing.Technical.PmtRecipe.ImportRecipeAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

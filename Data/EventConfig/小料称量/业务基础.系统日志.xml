@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="业务基础/系统日志">
+            <Action action="85B0789AE1584DEC81A9EEC1919997B7">
+                <Caption>窗体初始化</Caption>
+                <Remark>窗体初始化</Remark>
+            </Action>
+          <Action action="141C623ABABF4785A0A4F938C15593F6">
+            <Caption>查询</Caption>
+            <Remark>查询操作日志</Remark>
+          </Action>
+            <Action action="D8D5CFC8E6F0410E8587111C59D07697">
+                <Caption>导出</Caption>
+                <Remark>导出操作日志</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="85B0789AE1584DEC81A9EEC1919997B7">
+            <Runtime action="90B034E11C4B4795A97C6F3006E99320"/>
+        </Design>
+      <!--查询-->
+      <Design action="141C623ABABF4785A0A4F938C15593F6">
+        <Runtime action="5165A35B68F84B1794DCB0883B26F0E8"/>
+      </Design>
+        <!--导出-->
+        <Design action="D8D5CFC8E6F0410E8587111C59D07697">
+            <Runtime action="0E19635098B0452992B57575BCA18EB0"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>                                            
+        <Import assembly = "Data/Action/ChemicalWeighing/Mesnac.Action.ChemicalWeighing.dll">
+            <Action action="90B034E11C4B4795A97C6F3006E99320" class="Mesnac.Action.ChemicalWeighing.Basic.SysLog.InitFormAction"/>
+            <Action action="5165A35B68F84B1794DCB0883B26F0E8" class="Mesnac.Action.ChemicalWeighing.Basic.SysLog.SelectAction"/>
+            <Action action="0E19635098B0452992B57575BCA18EB0" class="Mesnac.Action.ChemicalWeighing.Basic.SysLog.ExportAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

@@ -1,0 +1,54 @@
+﻿<?xml version="1.0"?>
+<ActionService>
+    <Design>
+        <Path path="系统设置/运行方式">
+            <Action action="A9A234EE0D7F4C759C56271ED8A87114">
+                <Caption>设置为网络方式运行</Caption>
+                <Remark>设置为网络方式运行</Remark>
+            </Action>
+            <Action action="C76499E7E406482CB806A2DFFC5EAE5F">
+                <Caption>设置为单机方式运行</Caption>
+                <Remark>设置为网络方式运行</Remark>
+            </Action>
+        </Path>
+        <Path path="系统设置/清除历史存盘数据">
+            <Action action="AD4A7E601CA2457E836D8F245A24D410">
+                <Caption>窗体初始化</Caption>
+                <Remark>清除历史存盘数据界面初始化</Remark>
+            </Action>
+            <Action action="FF4605C660594D70AAC6DC73AF958F4F">
+                <Caption>清除历史存盘数据</Caption>
+                <Remark>执行清除历史存盘数据操作</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--设置为网络方式运行-->
+        <Design action="A9A234EE0D7F4C759C56271ED8A87114">
+            <Runtime action="AF7A7A43BC72478EBE7069D78D11413A"/>
+        </Design>
+        <!--设置为单机方式运行-->
+        <Design action="C76499E7E406482CB806A2DFFC5EAE5F">
+            <Runtime action="1D1FFB434D47479181EDCAB4E481F62C"/>
+        </Design>
+
+        <!--清除历史存盘数据界面初始化-->
+        <Design action="AD4A7E601CA2457E836D8F245A24D410">
+            <Runtime action="7C69D9B651324049982D2FF142D937CF"/>
+        </Design>
+        <!--执行清除历史存盘数据操作-->
+        <Design action="FF4605C660594D70AAC6DC73AF958F4F">
+            <Runtime action="D9E076938D364041AD12E7478546CF10"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="AF7A7A43BC72478EBE7069D78D11413A" class="Mesnac.Action.Feeding.Sys.SetNetRunAction"/>
+            <Action action="1D1FFB434D47479181EDCAB4E481F62C" class="Mesnac.Action.Feeding.Sys.SetLocalRunAction"/>
+            <Action action="7C69D9B651324049982D2FF142D937CF" class="Mesnac.Action.Feeding.Sys.InitClearHistoryDataUI"/>
+            <Action action="D9E076938D364041AD12E7478546CF10" class="Mesnac.Action.Feeding.Sys.ClearHistoryDataAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

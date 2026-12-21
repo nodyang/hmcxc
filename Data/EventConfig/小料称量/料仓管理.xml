@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<ActionService>
+    <Design>
+        <Path path="料仓管理">
+            <Action action="2BF7BE599CE34F12AC5E4A4E58FA6F5E">
+              <Caption>初始化料仓</Caption>
+              <Remark>初始化料仓</Remark>
+            </Action>
+            <Action action="12F751933CAC4C959F996A57569FDAB7">
+              <Caption>修改料仓</Caption>
+              <Remark>修改料仓</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <Design action="2BF7BE599CE34F12AC5E4A4E58FA6F5E">
+          <Runtime action="C2D8A08355894F6A9AC10D37EE1103D2"/>
+        </Design>
+        <Design action="12F751933CAC4C959F996A57569FDAB7">
+          <Runtime action="9F1677365E63452BBB5956CDFCEB21EB"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/ChemicalWeighing/Mesnac.Action.ChemicalWeighing.dll">
+          <Action action="C2D8A08355894F6A9AC10D37EE1103D2" class="Mesnac.Action.ChemicalWeighing.BinManage.InitBinFormAction"/>
+          <Action action="9F1677365E63452BBB5956CDFCEB21EB" class="Mesnac.Action.ChemicalWeighing.BinManage.ModifyBinAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

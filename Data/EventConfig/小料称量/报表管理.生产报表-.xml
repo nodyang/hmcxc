@@ -1,0 +1,70 @@
+﻿<?xml version="1.0"?>
+<ActionService>
+  <Design>
+    <Path path="报表管理/生产报表">
+      <Action action="3C9AC8A7895B400EAC3883847713BB53">
+        <Caption>初始化生产报表</Caption>
+        <Remark>初始化生产报表</Remark>
+      </Action>
+      <Action action="B2BD4CFA9701439E9AA6D37523C6CD8A">
+        <Caption>查询生产计划</Caption>
+        <Remark>查询生产计划</Remark>
+      </Action>
+      <Action action="C34C0F87FCB74E3ABC1A2B20BFBDC3D5">
+        <Caption>称量明细</Caption>
+        <Remark>称量明细</Remark>
+      </Action>
+      <Action action="D0AA7FF35ADA404F8CDBA8786D91181D">
+        <Caption>导出生产报表</Caption>
+        <Remark>导出生产报表</Remark>
+      </Action>
+      <Action action="3216374BF4974688A5C569B9F2C710E7">
+        <Caption>导出计划报表</Caption>
+        <Remark>导出计划报表</Remark>
+      </Action>
+      <Action action="B19D822B400340EA9282402D99666890">
+        <Caption>导出配方汇总报表</Caption>
+        <Remark>导出配方汇总报表</Remark>
+      </Action>
+    </Path>
+  </Design>
+
+  <DesignToRuntime>
+    <!--初始化生产报表-->
+    <Design action="3C9AC8A7895B400EAC3883847713BB53">
+      <Runtime action="E4EF870A16CF48F4ABBA64A788140D33"/>
+    </Design>
+    <!--查询生产计划-->
+    <Design action="B2BD4CFA9701439E9AA6D37523C6CD8A">
+      <Runtime action="293BB9BC1AA54BFEA788803FEA93D174"/>
+    </Design>
+    <!--多维表头称量明细-->
+    <Design action="C34C0F87FCB74E3ABC1A2B20BFBDC3D5">
+      <Runtime action="E2C77EA13C04436EA079309A9D7A9BBC"/>
+    </Design>
+    <!--导出生产报表-->
+    <Design action="D0AA7FF35ADA404F8CDBA8786D91181D">
+      <Runtime action="04C54D3415B045E4A1B467F1BAA63694"/>
+    </Design>
+    <!--导出计划报表-->
+    <Design action="3216374BF4974688A5C569B9F2C710E7">
+      <Runtime action="E5B83E96E67E4F0F8D161C9DE388DFCE"/>
+      <!--<Runtime action="293BB9BC1AA54BFEA788803FEA93D174"/>-->
+    </Design>
+    <!--导出配方汇总报表-->
+    <Design action="B19D822B400340EA9282402D99666890">
+      <Runtime action="5D59B03AC9BF42AE9679DF49E89DC35C"/>
+    </Design>
+  </DesignToRuntime>
+
+  <Runtime>
+    <Import assembly = "Data/Action/ChemicalWeighing/Mesnac.Action.ChemicalWeighing.dll">
+      <Action action="E4EF870A16CF48F4ABBA64A788140D33" class="Mesnac.Action.ChemicalWeighing.Report.ProductionReport.InitFormAction"/>
+      <Action action="293BB9BC1AA54BFEA788803FEA93D174" class="Mesnac.Action.ChemicalWeighing.Report.ProductionReport.SelectPlanAction"/>
+      <Action action="E2C77EA13C04436EA079309A9D7A9BBC" class="Mesnac.Action.ChemicalWeighing.Report.ProductionReport.SelectRowAction"/>
+      <Action action="04C54D3415B045E4A1B467F1BAA63694" class="Mesnac.Action.ChemicalWeighing.Report.ProductionReport.ExportAction"/>
+      <Action action="E5B83E96E67E4F0F8D161C9DE388DFCE" class="Mesnac.Action.ChemicalWeighing.Report.ProductionReport.ExportPlanAction"/>
+      <Action action="5D59B03AC9BF42AE9679DF49E89DC35C" class="Mesnac.Action.ChemicalWeighing.Report.ProductionReport.ExportRecipeInfoAction"/>
+    </Import>
+  </Runtime>
+</ActionService>

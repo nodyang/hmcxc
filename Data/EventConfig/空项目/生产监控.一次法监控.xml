@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="生产监控/一次法监控">
+          <Action action="FD3E1C87-8279-4A5D-8CED-9BE0EBC520B5">
+            <Caption>加载</Caption>
+            <Remark>加载业务代码</Remark>
+          </Action>
+          <Action action="67d80887-57b1-4f24-bcb1-08414beb44da">
+            <Caption>点击</Caption>
+            <Remark>选择曲线与表格</Remark>
+          </Action>
+          <Action action="73CD0DC3-54E8-4EFA-8D00-0F12347B3CB4">
+            <Caption>隐藏与显示曲线</Caption>
+            <Remark>隐藏与显示曲线</Remark>
+          </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+      <!--加载-->
+      <Design action="FD3E1C87-8279-4A5D-8CED-9BE0EBC520B5">
+        <Runtime action="2FB4F43C-505F-4851-88D6-B378977E9BF1"/>
+      </Design>
+      <!--查询-->
+      <Design action="67d80887-57b1-4f24-bcb1-08414beb44da">
+        <Runtime action="0daa49df-f99b-4420-9447-b30f4d467301"/>
+      </Design>
+      <!--隐藏与显示曲线-->
+      <Design action="73CD0DC3-54E8-4EFA-8D00-0F12347B3CB4">
+        <Runtime action="0daa49df-f99b-6655-9447-b30f4d467301"/>
+      </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+      <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+        <Action action="2FB4F43C-505F-4851-88D6-B378977E9BF1" class="Mesnac.Action.Feeding.MillMonitor.InitAction"/>
+      </Import>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="0daa49df-f99b-4420-9447-b30f4d467301" class="Mesnac.Action.Feeding.MillMonitor.ClickAction"/>
+        </Import>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+          <Action action="0daa49df-f99b-6655-9447-b30f4d467301" class="Mesnac.Action.Feeding.MillMonitor.MultiCurveMoveClickAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<ActionService>
+    <Design>
+        <Path path="测试">
+            <Action action="3AF2FD2A3D8046E1A74BAAEEF8108CBC">
+                <Caption>业务测试</Caption>
+                <Remark>业务测试</Remark>
+            </Action>
+            <Action action="6DE8DC87FD7142C284A940C54E1AEB33">
+                <Caption>上辅机业务测试</Caption>
+                <Remark>上辅机业务测试</Remark>
+            </Action>
+            <Action action="BFF212917E7643B3879716619C06C869">
+                <Caption>胶料称变量测试</Caption>
+                <Remark>胶料称监控画面变量测试</Remark>
+            </Action>
+            <Action action="BFF212917E7643B3879716619C06C880">
+                <Caption>浮点数写入测试</Caption>
+                <Remark>浮点数写入测试</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <Design action="3AF2FD2A3D8046E1A74BAAEEF8108CBC">
+            <Runtime action="4EF541839A5D489D93A871F4CBFEC9DA"/>
+        </Design>
+        <Design action="6DE8DC87FD7142C284A940C54E1AEB33">
+            <Runtime action="CCEAB5FAD4E34EB5B6C457BC4351E843"/>
+        </Design>
+        <Design action="BFF212917E7643B3879716619C06C869">
+            <Runtime action="9C6A82E659E842A4A006965C1AB8D966"/>
+        </Design>
+        <Design action="BFF212917E7643B3879716619C06C880">
+            <Runtime action="9C6A82E659E842A4A006965C1AB8D980"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Default/Mesnac.Action.Default.dll">
+            <Action action="4EF541839A5D489D93A871F4CBFEC9DA" class="Mesnac.Action.Default.Test.TestAction"/>
+        </Import>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="CCEAB5FAD4E34EB5B6C457BC4351E843" class="Mesnac.Action.Feeding.Sys.TestFeedingAction"/>
+            <Action action="9C6A82E659E842A4A006965C1AB8D966" class="Mesnac.Action.Feeding.ProducingPlan.TestAction"/>
+            <Action action="9C6A82E659E842A4A006965C1AB8D980" class="Mesnac.Action.Feeding.Test.TestPlcWriteFloatAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

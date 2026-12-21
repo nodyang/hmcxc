@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+  <Design>
+    <Path path="设备管理/基础数据维护/维修记录">
+      <Action action="D29589A4-266C-4432-B1B2-7850E911F8EE">
+        <Caption>窗体初始化</Caption>
+        <Remark>窗体初始化</Remark>
+      </Action>
+      <Action action="1AE6FE63-8238-4F1F-9D25-77512C4D8419">
+        <Caption>查询</Caption>
+        <Remark>查询</Remark>
+      </Action>
+      <Action action="A9C0584D-40A4-473E-9CC3-F4427D6D3F2A">
+        <Caption>修改</Caption>
+        <Remark>修改</Remark>
+      </Action>
+      <Action action="28C9801B-49AF-4234-BDEF-D8999892C10D">
+        <Caption>导出</Caption>
+        <Remark>导出</Remark>
+      </Action>
+    </Path>
+  </Design>
+
+  <DesignToRuntime>
+    <!--窗体初始化-->
+    <Design action="D29589A4-266C-4432-B1B2-7850E911F8EE">
+      <Runtime action="AE399607-FB32-463C-BA4B-96464DEBB064"/>
+      <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+    </Design>
+    <!--查询-->
+    <Design action="1AE6FE63-8238-4F1F-9D25-77512C4D8419">
+      <Runtime action="C223561A-67D5-4B3A-8416-3D2CD34E56C0"/>
+    </Design>
+    <!--修改-->
+    <Design action="A9C0584D-40A4-473E-9CC3-F4427D6D3F2A">
+      <Runtime action="A5BE2232-1899-48DB-BD74-CB6C0B280184"/>
+    </Design>
+    <!--导出-->
+    <Design action="28C9801B-49AF-4234-BDEF-D8999892C10D">
+      <Runtime action="C5368AA2-4977-4483-BC6A-EC2E50B7502F"/>
+    </Design>
+  </DesignToRuntime>
+  <Runtime>
+    <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+      <Action action="AE399607-FB32-463C-BA4B-96464DEBB064" class="Mesnac.Action.Feeding.Equip.EqmMaintainRecord.InitFormAction"/>
+      <Action action="C223561A-67D5-4B3A-8416-3D2CD34E56C0" class="Mesnac.Action.Feeding.Equip.EqmMaintainRecord.SelectAction"/>
+      <Action action="A5BE2232-1899-48DB-BD74-CB6C0B280184" class="Mesnac.Action.Feeding.Equip.EqmMaintainRecord.UpdateAction"/>
+      <Action action="C5368AA2-4977-4483-BC6A-EC2E50B7502F" class="Mesnac.Action.Feeding.Equip.EqmMaintainRecord.ExportAction"/>
+    </Import>
+  </Runtime>
+</ActionService>

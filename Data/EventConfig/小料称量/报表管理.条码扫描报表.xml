@@ -1,0 +1,43 @@
+﻿<?xml version="1.0"?>
+<ActionService>
+  <Design>
+    <Path path="报表管理/条码扫描报表">
+      <Action action="F6C34994FEDC4BEF8335BB3DC070DBDC">
+        <Caption>查询条码扫描记录</Caption>
+        <Remark>查询条码扫描记录</Remark>
+      </Action>
+      <Action action="CBA837F483D4427AB40EAEFFAED0C695">
+        <Caption>初始化条码扫描报表</Caption>
+        <Remark>初始化条码扫描报表</Remark>
+      </Action>
+      <Action action="4054BD9BD4FD46C0B59BBFBE4F4B2A48">
+        <Caption>导出条码扫描报表</Caption>
+        <Remark>导出条码扫描报表</Remark>
+      </Action>
+    </Path>
+  </Design>
+
+  <DesignToRuntime>
+    <!--查询条码扫描记录-->
+    <Design action="F6C34994FEDC4BEF8335BB3DC070DBDC">
+      <Runtime action="95278859DAC74E11B4A572A5F5719E26"/>
+    </Design>
+    <!--初始化条码扫描报表-->
+    <Design action="CBA837F483D4427AB40EAEFFAED0C695">
+      <Runtime action="E16B021E4CBB41129C4459AF89895353"/>
+    </Design>
+    <!--导出条码扫描报表-->
+    <Design action="4054BD9BD4FD46C0B59BBFBE4F4B2A48">
+      <Runtime action="12D6178B7BC64A9F911878398111503C"/>
+      <Runtime action="95278859DAC74E11B4A572A5F5719E26"/>
+    </Design>
+  </DesignToRuntime>
+
+  <Runtime>
+    <Import assembly = "Data/Action/ChemicalWeighing/Mesnac.Action.ChemicalWeighing.dll">
+      <Action action="95278859DAC74E11B4A572A5F5719E26" class="Mesnac.Action.ChemicalWeighing.Report.BarcodeReport.SelectBarcodeAction"/>
+      <Action action="E16B021E4CBB41129C4459AF89895353" class="Mesnac.Action.ChemicalWeighing.Report.BarcodeReport.InitBarcodeFormAction"/>
+      <Action action="12D6178B7BC64A9F911878398111503C" class="Mesnac.Action.ChemicalWeighing.Report.BarcodeReport.ExportAction"/>
+    </Import>
+  </Runtime>
+</ActionService>

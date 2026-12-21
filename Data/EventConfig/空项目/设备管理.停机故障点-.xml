@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+  <Design>
+    <Path path="设备管理/基础数据维护/停机故障点">
+      <Action action="8056B14E-3D76-4E9D-9E68-F230B2F2B4A6">
+        <Caption>窗体初始化</Caption>
+        <Remark>窗体初始化</Remark>
+      </Action>
+      <Action action="E46E79E2-4D2B-41B9-823F-5088268DA905">
+        <Caption>查询</Caption>
+        <Remark>查询停机故障点信息</Remark>
+      </Action>
+      <Action action="3F2E2E78-5598-4E8A-934E-B079100BCFA1">
+        <Caption>添加</Caption>
+        <Remark>添加细类</Remark>
+      </Action>
+    </Path>
+  </Design>
+
+  <DesignToRuntime>
+    <!--窗体初始化-->
+    <Design action="8056B14E-3D76-4E9D-9E68-F230B2F2B4A6">
+      <Runtime action="6FF10C0A-BCF3-495B-AB03-15409B7D7C34"/>
+      <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+    </Design>
+    <!--查询-->
+    <Design action="E46E79E2-4D2B-41B9-823F-5088268DA905">
+      <Runtime action="F629A2E3-D765-46E0-9E60-964003E37304"/>
+    </Design>
+    <!--添加-->
+    <Design action="3F2E2E78-5598-4E8A-934E-B079100BCFA1">
+      <Runtime action="BBFE5AA4-D331-4580-B5B7-061DD4F82E2D"/>
+      <!--<Runtime action="E0A3994A-AFAE-44A7-A274-DC723453EF2B"/>-->
+    </Design>
+  </DesignToRuntime>
+
+  <Runtime>
+    <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+      <Action action="6FF10C0A-BCF3-495B-AB03-15409B7D7C34" class="Mesnac.Action.Feeding.Equip.EqmStopFault.InitFormAction"/>
+      <Action action="F629A2E3-D765-46E0-9E60-964003E37304" class="Mesnac.Action.Feeding.Equip.EqmStopFault.SelectAction"/>
+      <Action action="BBFE5AA4-D331-4580-B5B7-061DD4F82E2D" class="Mesnac.Action.Feeding.Equip.EqmStopFault.InsertAction"/>
+    </Import>
+  </Runtime>
+</ActionService>

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+  <Design>
+    <Path path="设备管理/基础数据维护/停机分析">
+      <Action action="9EB930A5-E5F4-4BBD-9B70-52C8D234C191">
+        <Caption>窗体初始化</Caption>
+        <Remark>窗体初始化</Remark>
+      </Action>
+      <Action action="3CADE03C-555D-4D9C-9465-BC2AA32913F6">
+        <Caption>查询</Caption>
+        <Remark>查询</Remark>
+      </Action>
+    </Path>
+  </Design>
+
+  <DesignToRuntime>
+    <!--窗体初始化-->
+    <Design action="9EB930A5-E5F4-4BBD-9B70-52C8D234C191">
+      <Runtime action="2108CAE4-4CC3-4AD8-AFC2-38F73A3FF463"/>
+      <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+    </Design>
+    <!--查询-->
+    <Design action="3CADE03C-555D-4D9C-9465-BC2AA32913F6">
+      <Runtime action="B321B7CD-EF58-4041-ADFF-0F277876CB1A"/>
+    </Design>
+  </DesignToRuntime>
+
+  <Runtime>
+    <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+      <Action action="2108CAE4-4CC3-4AD8-AFC2-38F73A3FF463" class="Mesnac.Action.Feeding.Equip.EqmFaultDesc.InitFormAction"/>
+      <Action action="B321B7CD-EF58-4041-ADFF-0F277876CB1A" class="Mesnac.Action.Feeding.Equip.EqmFaultDesc.SelectAction"/>
+    </Import>
+  </Runtime>
+</ActionService>

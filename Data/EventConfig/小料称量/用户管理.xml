@@ -1,0 +1,55 @@
+<?xml version="1.0"?>
+<ActionService>
+    <Design>
+        <Path path="用户管理">
+          <Action action="4AF2FD2A3D8046E1A74BAAEEF8108CBF">
+            <Caption>初始化用户页面</Caption>
+            <Remark>初始化用户页面</Remark>
+          </Action>
+          <Action action="5AF2FD2A3D8046E1A74BAAEEF8108CBF">
+            <Caption>新增用户</Caption>
+            <Remark>新增用户</Remark>
+          </Action>
+          <Action action="96A7C17E87054056A454D9BFFD3B7035">
+            <Caption>删除用户</Caption>
+            <Remark>删除用户</Remark>
+          </Action>
+          <Action action="F82981085E504543ACF861DB7DB5275E">
+            <Caption>修改用户信息</Caption>
+            <Remark>修改用户信息</Remark>
+          </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+      <!--操作树中的初始化用户页面 绑定initUserFormAction 以及IniForm页面初始化-->
+      <Design action="4AF2FD2A3D8046E1A74BAAEEF8108CBF">
+        <Runtime action="5EF541839A5D489D93A871F4CBFEC9DD"/>
+        <Runtime action="E8C7B0AC66C9412892A5FA3406DED365"/>
+      </Design>
+      <!--操作树中的新增用户 绑定insertUserAction-->
+      <Design action="5AF2FD2A3D8046E1A74BAAEEF8108CBF">
+        <Runtime action="6EF541839A5D489D93A871F4CBFEC9DD"/>
+      </Design>
+      <!--操作树中的删除用户 绑定DeleteUserAction-->
+      <Design action="96A7C17E87054056A454D9BFFD3B7035">
+        <Runtime action="488FA83DC4404BB2927CEB603EF7B67C"/>
+      </Design>
+      <!--操作树中的修改用户信息 绑定ModifyUserAction-->
+      <Design action="F82981085E504543ACF861DB7DB5275E">
+        <Runtime action="245CD8C3A30E4D0D9D4F18271BE6D0B4"/>
+      </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/ChemicalWeighing/Mesnac.Action.ChemicalWeighing.dll">
+          <Action action="5EF541839A5D489D93A871F4CBFEC9DD" class="Mesnac.Action.ChemicalWeighing.UserManage.initUserFormAction"/>
+          <Action action="6EF541839A5D489D93A871F4CBFEC9DD" class="Mesnac.Action.ChemicalWeighing.UserManage.insertUserAction"/>
+          <Action action="488FA83DC4404BB2927CEB603EF7B67C" class="Mesnac.Action.ChemicalWeighing.UserManage.DeleteUserAction"/>
+          <Action action="245CD8C3A30E4D0D9D4F18271BE6D0B4" class="Mesnac.Action.ChemicalWeighing.UserManage.ModifyUserAction"/>
+        </Import>
+      <Import assembly = "Data/Action/Default/Mesnac.Action.Default.dll">
+        <Action action="E8C7B0AC66C9412892A5FA3406DED365" class="Mesnac.Action.Default.SynchroData.IniForm"/>
+      </Import>
+    </Runtime>
+</ActionService>

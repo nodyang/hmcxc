@@ -1,0 +1,1664 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+<resheader name="resmimetype"><value>text/microsoft-resx</value></resheader><resheader name="version"><value>1.3</value></resheader><resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><data name="Mesnac_Action_Feeding_Technical_JarMillPowder_FrmInsert_groupBox1_Text_Query" xml:space="preserve"><value>查询条件</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMixOil_FrmInsert_groupBox1_Text" xml:space="preserve"><value>油料日罐信息</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasIkind_FrmInsert_groupBox1_Text" xml:space="preserve"><value>物料细类信息</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_ExportAction_msg1" xml:space="preserve"><value>导出物料数据至Excel成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_ExportAction_msg2" xml:space="preserve"><value>导出物料数据至Excel失败:{0}!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillRubber_FrmInsert_label5_Text" xml:space="preserve"><value>预关门重量值</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmMaintainRecord_ExportAction_msg1" xml:space="preserve"><value>导出维修记录数据至Excel成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmMaintainRecord_ExportAction_msg2" xml:space="preserve"><value>导出维修记录数据至Excel失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubInfo_FrmInsert_label4_Text" xml:space="preserve"><value>胶料类别</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_FrmInsert_lblCurrentRub_Text" xml:space="preserve"><value>当前胶料</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_OverTempMark" xml:space="preserve"><value>超温排胶标志</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasUnit_FrmInsert_label4_Text" xml:space="preserve"><value>是否有罐</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_SaveAction_msgInvalidWeightList1" xml:space="preserve"><value>请确保各秤称量配方有[称量]动作的步骤，物料不能为空!{0}以下秤的称量配方不合法：{1}</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_SaveAction_msgInvalidWeightList3" xml:space="preserve"><value>请确保各秤称量配方有[称量]动作的步骤，上误差不能为空并&gt;0，下误差不能为空并&lt;0!{0}以下秤的称量配方不合法：{1}</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_SaveAction_msgInvalidWeightList2" xml:space="preserve"><value>请确保各秤称量配方有[称量]动作的步骤，设定值不能为空并&gt;0!{0}以下秤的称量配方不合法：{1}</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colMillRubberTemp" xml:space="preserve"><value>胶温</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_Mix_Success" xml:space="preserve"><value>上辅机计划执行成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_FrmInsert_label2_Text" xml:space="preserve"><value>秤类别</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMixOil_FrmInsert_label1_Text" xml:space="preserve"><value>日罐号</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubInfo_FrmInsert_label3_Text" xml:space="preserve"><value>胶料别名</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcPlanHelper_ExecModifyPlanNum_Err2" xml:space="preserve"><value>向上辅机PLC下传新计划数[{0}]失败!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcPlanHelper_ExecModifyPlanNum_Err3" xml:space="preserve"><value>向上辅机PLC下传修改计划数命令ExchPlanUpd_Req={0}失败!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcPlanHelper_ExecModifyPlanNum_Err1" xml:space="preserve"><value>向上辅机PLC下传计划编号失败!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcPlanHelper_ExecModifyPlanNum_Err6" xml:space="preserve"><value>向上辅机PLC下传修改计划数命令已经成功,清除请求信号时失败!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcPlanHelper_ExecModifyPlanNum_Err4" xml:space="preserve"><value>读取上辅机PLC应答信号超时!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcPlanHelper_ExecModifyPlanNum_Err5" xml:space="preserve"><value>上辅机PLC不允许修改计划数，PLC应答值={0}!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytBig_FrmInsert_Text_Query" xml:space="preserve"><value>查询大罐物料参数</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_ContextMenu_Delete" xml:space="preserve"><value>删除</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_FrmInsert_groupBox1_Text" xml:space="preserve"><value>日罐物料参数信息</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasUnit_FrmInsert_label5_Text" xml:space="preserve"><value>罐的类型</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_FrmInsert_label1_Text" xml:space="preserve"><value>罐号</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubInfo_FrmInsert_label6_Text" xml:space="preserve"><value>备注</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillRubber_FrmInsert_label8_Text" xml:space="preserve"><value>高速设定值</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_FrmFastInsert_Text" xml:space="preserve"><value>快速添加胶料物料</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_FrmFastInsert_msg1" xml:space="preserve"><value>请选择胶料名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_FrmFastInsert_msg2" xml:space="preserve"><value>请选择物料类别!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_FrmFastInsert_msg3" xml:space="preserve"><value>{0}对应的胶料物料已存在!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubInfo_FrmInsert_label5_Text" xml:space="preserve"><value>胶料部件</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillRubber_FrmInsert_label9_Text" xml:space="preserve"><value>中速设定值</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ExportAllAction_msg8" xml:space="preserve"><value>导出下辅机称量物料数据失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ExportAllAction_msg9" xml:space="preserve"><value>导出开炼机头数据失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ExportAllAction_msg6" xml:space="preserve"><value>导出密炼步骤数据失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ExportAllAction_msg7" xml:space="preserve"><value>导出下辅机称量头数据失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ExportAllAction_msg4" xml:space="preserve"><value>导出上辅机称量物料数据失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ExportAllAction_msg5" xml:space="preserve"><value>导出密炼机头数据失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ExportAllAction_msg2" xml:space="preserve"><value>导出配方主数据失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ExportAllAction_msg3" xml:space="preserve"><value>导出上辅机称量头数据失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ExportAllAction_msg1" xml:space="preserve"><value>确定要导出本机台的所有配方吗？</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasUnit_FrmInsert_Text_Query" xml:space="preserve"><value>查询设备单元</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixRubber_FrmInsert_groupBox1_Text" xml:space="preserve"><value>胶料称量参数信息</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsType_FrmInsert_Text_Query" xml:space="preserve"><value>查询零部件类型</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixRubber_FrmInsert_msg5" xml:space="preserve"><value>高中转换重量值必须为合法小数!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixRubber_FrmInsert_msg4" xml:space="preserve"><value>此设备单元的参数序号已存在!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixRubber_FrmInsert_msg7" xml:space="preserve"><value>预关门重量值必须为合法小数!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixRubber_FrmInsert_msg6" xml:space="preserve"><value>中低转换重量值必须为合法小数!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixRubber_FrmInsert_msg1" xml:space="preserve"><value>参数序号不能为空!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixRubber_FrmInsert_msg3" xml:space="preserve"><value>参数序号必须为整数!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixRubber_FrmInsert_msg2" xml:space="preserve"><value>设备单元不能为空!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixRubber_FrmInsert_msg9" xml:space="preserve"><value>高速设定值必须为合法小数!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixRubber_FrmInsert_msg8" xml:space="preserve"><value>点动时间必须为合法小数!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixRubber_FrmInsert_Text" xml:space="preserve"><value>添加胶料称量参数</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopFault_FrmInsert_label1_Text" xml:space="preserve"><value>故障点名称</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyAction_msg1" xml:space="preserve"><value>计划号：{0} 已完成，不能修改!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyAction_msg3" xml:space="preserve"><value>请选择一条要修改的计划!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyAction_msg2" xml:space="preserve"><value>计划号：{0} 正在生产，不能修改!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colActionCode" xml:space="preserve"><value>动作</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_InPolyMinTemp" xml:space="preserve"><value>进料最低温度</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_NotifyText_65" xml:space="preserve"><value>下传挤出压片配方...</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_NotifyText_75" xml:space="preserve"><value>下传自动采样配方...</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_NotifyText_70" xml:space="preserve"><value>下传胶片冷却配方...</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_NotifyText_80" xml:space="preserve"><value>下传标准曲线配方...</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_NotifyText_85" xml:space="preserve"><value>下传炼胶质量配方...</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_FrmInsert_groupBox1_Text" xml:space="preserve"><value>物料基本信息</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubInfo_FrmInsert_label2_Text" xml:space="preserve"><value>胶料名称</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_InitFormAction_colSetValue" xml:space="preserve"><value>设定值</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_InitAction_MixRam" xml:space="preserve"><value>上顶栓</value></data>
+  <data name="Mesnac_Action_Feeding_Product_Mill_msg_UnAllowModifyPlanNum" xml:space="preserve"><value>下辅机PLC不允许修改计划数，PLC应答值={0}!</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmMaintainRecord_FrmUpdate_Text" xml:space="preserve"><value>修改维修记录</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_logContent_30" xml:space="preserve"><value>计划编号：{0}，执行成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubInfo_FrmInsert_label1_Text" xml:space="preserve"><value>胶料代码</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopFault_FrmInsert_label2_Text" xml:space="preserve"><value>停机类型</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMixPowder_FrmInsert_Text" xml:space="preserve"><value>添加粉料日罐信息</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMixPowder_FrmInsert_msg4" xml:space="preserve"><value>盛放物料不能为空,请选择盛放物料!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMixPowder_FrmInsert_msg1" xml:space="preserve"><value>日罐号不能为空，请输入粉料日罐号!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMixPowder_FrmInsert_msg2" xml:space="preserve"><value>日罐号必须为数字!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMixPowder_FrmInsert_msg3" xml:space="preserve"><value>已存在此粉料日罐号，请输入新的粉料日罐号!</value></data>
+  <data name="Mesnac_Action_Feeding_Report_PlanLotReport_StandardDeviation" xml:space="preserve"><value>标准差</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colTermCode" xml:space="preserve"><value>条件</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_InitAction_MixRealRamPosition" xml:space="preserve"><value>实际位置</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubInfo_FrmInsert_Text_Query" xml:space="preserve"><value>查询胶料</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_FrmInsert_Text_Query" xml:space="preserve"><value>查询报警参数</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_WeightMode" xml:space="preserve"><value>称量模式</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubInfo_FrmRubFinder_lblRubType_Text" xml:space="preserve"><value>胶料类型</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMillPowder_FrmInsert_Text_Query" xml:space="preserve"><value>查询粉料日罐信息</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_PlanHelper_Terminated" xml:space="preserve"><value>终止</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_SetWeight" xml:space="preserve"><value>设定重量</value></data>
+  <data name="Mesnac_Action_Feeding_Report_msg1" xml:space="preserve"><value>没有符合条件的数据！</value></data>
+  <data name="Mesnac_Action_Feeding_Report_msg3" xml:space="preserve"><value>请选择一条明细数据!</value></data>
+  <data name="Mesnac_Action_Feeding_Report_msg2" xml:space="preserve"><value>当前没有明细！</value></data>
+  <data name="Mesnac_Action_Feeding_Report_MaterialWeight_ReportAction_msg2" xml:space="preserve"><value>导出称量报表数据至Excel失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Report_MaterialWeight_ReportAction_msg3" xml:space="preserve"><value>未查询到数据！</value></data>
+  <data name="Mesnac_Action_Feeding_Report_MaterialWeight_ReportAction_msg1" xml:space="preserve"><value>导出称量报表数据至Excel成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtMillAction_FrmInsert_msg9" xml:space="preserve"><value>开炼动作地址长度最大为10位！</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtMillAction_FrmInsert_msg8" xml:space="preserve"><value>开炼动作序号必须小于等于99!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtMillAction_FrmInsert_msg1" xml:space="preserve"><value>开炼动作序号不能为空，请输入动作序号!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtMillAction_FrmInsert_msg3" xml:space="preserve"><value>开炼动作地址不能为空，请输入动作地址!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtMillAction_FrmInsert_msg2" xml:space="preserve"><value>已存在此开炼动作序号，请输入新的动作序号!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtMillAction_FrmInsert_msg5" xml:space="preserve"><value>开炼动作名称不能为空，请输入动作名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtMillAction_FrmInsert_msg4" xml:space="preserve"><value>已存在此开炼动作地址，请输入新的动作地址!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtMillAction_FrmInsert_msg7" xml:space="preserve"><value>开炼动作序号必须为数字!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtMillAction_FrmInsert_msg6" xml:space="preserve"><value>已存在此开炼动作名称，请输入新的条件名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtMillAction_FrmInsert_Text" xml:space="preserve"><value>添加开炼动作</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasIkind_FrmInsert_groupBox1_Text_Query" xml:space="preserve"><value>查询条件</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_SetExecuteTypeAction_logContent_10" xml:space="preserve"><value>计划执行方式设置为：{0}</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_InitFormAction_colSeqIndex" xml:space="preserve"><value>序号</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyPlanNumAction_msg11" xml:space="preserve"><value>当前计划设定次数不能低于油2称量完成数量!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyPlanNumAction_msg10" xml:space="preserve"><value>当前计划设定次数不能低于油1称量完成数量!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyPlanNumAction_msg13" xml:space="preserve"><value>当前计划设定次数不能[低于]最大完成数 + [1]!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyPlanNumAction_msg12" xml:space="preserve"><value>当前计划设定次数不能低于粉料称量完成数量!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyPlanNumAction_msg14" xml:space="preserve"><value>确认修改设定次数为{0}?</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyPlanNumAction_msg30" xml:space="preserve"><value>新计划数的值[{0}]不能低于完成数[{1}]!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyPlanNumAction_msg40" xml:space="preserve"><value>当前计划设定数[{0}]不能低于下位机允许的最小车数[{1}]!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmPlan_msg1" xml:space="preserve"><value>请选择配方名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmPlan_msg3" xml:space="preserve"><value>份数只能为整型数字!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmPlan_msg2" xml:space="preserve"><value>请输入份数!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmPlan_msg5" xml:space="preserve"><value>请选择运行方式!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmPlan_msg4" xml:space="preserve"><value>份数必须大于0!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_Mill_CMD_Stop_Err" xml:space="preserve"><value>向下辅机PLC下传终止命令PCcmd={0}失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_InitAction_MixRealRollerGap" xml:space="preserve"><value>实际辊距</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_SaveAction_msgTotalWeightError" xml:space="preserve"><value>您输入的配方总重{0:F3}与自动计算的配方总重{1:F3}不相等!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_Mix_FrmInsert_Text_Query" xml:space="preserve"><value>查询秤罐映射信息</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_DeleteAction_logContent_10" xml:space="preserve"><value>删除配方成功，配方GUID：{0}，配方物料编码：{1}，配方物料名称：{2}，配方版本：{3}</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_SaveAction_msg2" xml:space="preserve"><value>操作失败，操作界面存在数据验证失败的控件!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_SaveAction_msg3" xml:space="preserve"><value>物料名称不能为空，请选择物料名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_SaveAction_msg1" xml:space="preserve"><value>请先新建或编辑配方，再执行保存操作!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_RecipeResetAction_msg3_1" xml:space="preserve"><value>请选择一条要重传的计划!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_RecipeResetAction_msg4_1" xml:space="preserve"><value>当前计划{0}设定{1}车,{2}您确认要重传吗?</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptClass_FrmInsert_label2_Text" xml:space="preserve"><value>班组名称</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmUpdate_label14_Text" xml:space="preserve"><value>备注</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colMixTimeLimit" xml:space="preserve"><value>时间限制</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixRubber_FrmInsert_label8_Text" xml:space="preserve"><value>高速设定值</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmUpdate_label13_Text" xml:space="preserve"><value>检修周期[天](或者开关次数)</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_DownloadPlanRecipe_NotifyText_2" xml:space="preserve"><value>下传计划配方头数据...</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_DownloadPlanRecipe_NotifyText_3" xml:space="preserve"><value>下传胶料小料称量数据...</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_DownloadPlanRecipe_NotifyText_1" xml:space="preserve"><value>收集计划配方数据...</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_DownloadPlanRecipe_NotifyText_6" xml:space="preserve"><value>读取应答信号...</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_DownloadPlanRecipe_NotifyText_7" xml:space="preserve"><value>计划配方数据下传完成...</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_DownloadPlanRecipe_NotifyText_4" xml:space="preserve"><value>下传粉料油料称量数据...</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_DownloadPlanRecipe_NotifyText_5" xml:space="preserve"><value>下传密炼数据...</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_DownloadPlanRecipe_NotifyText_8" xml:space="preserve"><value>计划配方数据下传失败...</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_FrmFastInsert_groupBox1_Text" xml:space="preserve"><value>请选择胶料名称和物料类别</value></data>
+  <data name="Mesnac_Action_Feeding_Sys_MillPlc_OnlineMsg" xml:space="preserve"><value>下辅机PLC在线</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg20" xml:space="preserve"><value>添加批报表失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg31" xml:space="preserve"><value>下传计划配方失败：PLC校验配方不通过[CheckStatus={0},CheckCode={1}]，请重新执行计划!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg19" xml:space="preserve"><value>把开始密炼信号下传至PLC失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg18" xml:space="preserve"><value>把开始称量信号下传至PLC失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg13" xml:space="preserve"><value>下传上辅机称量配方失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg12" xml:space="preserve"><value>下传主配方失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg11" xml:space="preserve"><value>下传时间至PLC失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg10" xml:space="preserve"><value>手动下传计划失败：有计划正在运行。</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg16" xml:space="preserve"><value>下传开炼机配方失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg15" xml:space="preserve"><value>下传下辅机称量配方失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg14" xml:space="preserve"><value>下传密炼机配方失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Report_PlanLotReport_PlanLotFastReportAction_Msg1" xml:space="preserve"><value>该批次没有完成车数</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmUpdate_label12_Text" xml:space="preserve"><value>下次检修设定时间</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_TargetNumName" xml:space="preserve"><value>目标设备</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmInsert_Text" xml:space="preserve"><value>录入停机记录</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmInsert_msg8" xml:space="preserve"><value>请选择是否报修！</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmInsert_msg5" xml:space="preserve"><value>请选择停机类型！</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmInsert_msg4" xml:space="preserve"><value>请选择故障类型！</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmInsert_msg7" xml:space="preserve"><value>请选择停机原因！</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmInsert_msg6" xml:space="preserve"><value>请选择故障点名称！</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmInsert_msg1" xml:space="preserve"><value>请选择机台！</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmInsert_msg3" xml:space="preserve"><value>请选择班组！</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmInsert_msg2" xml:space="preserve"><value>请选择班次！</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubTyrePart_FrmInsert_Text" xml:space="preserve"><value>添加胶料部件</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubTyrePart_FrmInsert_msg3" xml:space="preserve"><value>已存在此部件代码，请输入新的部件代码!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubTyrePart_FrmInsert_msg2" xml:space="preserve"><value>部件名称不能为空，请输入部件名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubTyrePart_FrmInsert_msg1" xml:space="preserve"><value>部件代码不能为空，请输入部件代码!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubTyrePart_FrmInsert_msg6" xml:space="preserve"><value>部件代码必须小于等于9999!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubTyrePart_FrmInsert_msg5" xml:space="preserve"><value>部件代码必须为数字!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubTyrePart_FrmInsert_msg4" xml:space="preserve"><value>已存在此部件名称，请输入新的部件名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_MixSerialNum" xml:space="preserve"><value>密炼车次</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubInfo_FrmRubFinder_lblRubName_Text" xml:space="preserve"><value>胶料名称</value></data>
+  <data name="Mesnac_Action_Feeding_Product_Mix_Download_Req_Err" xml:space="preserve"><value>向上辅机PLC下传请求信号失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmUpdate_label10_Text" xml:space="preserve"><value>本次检修录入时间</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_InsertAction_logContent_10" xml:space="preserve"><value>计划编号：{0}，添加完毕!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmMaterialBudget_colRecipeVersion" xml:space="preserve"><value>配方版本</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillRubber_FrmInsert_label10_Text" xml:space="preserve"><value>低速设定值</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptClass_FrmInsert_label1_Text" xml:space="preserve"><value>班组编号</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixRubber_FrmInsert_label9_Text" xml:space="preserve"><value>中速设定值</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_RedoAction_msg1" xml:space="preserve"><value>无可恢复操作!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubInfo_FrmInsert_groupBox1_Text" xml:space="preserve"><value>胶料信息</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InsertAction_msg1" xml:space="preserve"><value>请先在机台设置中勾选相应的设备单元，再进行配方维护!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmMaterialBudget_colMaterialWeight" xml:space="preserve"><value>预算重量</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_MixStartTime" xml:space="preserve"><value>开始时间</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmFaultReason_FrmInsert_Text" xml:space="preserve"><value>添加故障原因与处理措施</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmFaultReason_FrmInsert_msg4" xml:space="preserve"><value>请选择停机类型！</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmFaultReason_FrmInsert_msg2" xml:space="preserve"><value>已存在此故障原因名称，请输入新的故障原因名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmFaultReason_FrmInsert_msg3" xml:space="preserve"><value>请选择故障点！</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmFaultReason_FrmInsert_msg1" xml:space="preserve"><value>故障原因名称不能为空，请输入故障原因名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtMillSysParam_DownloadAction_msg1" xml:space="preserve"><value>下传下系统参数完毕!</value></data>
+  <data name="Mesnac_Action_Feeding_Report_PlanLotReport_MaxValue" xml:space="preserve"><value>最大值</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmPlan_Text_Add" xml:space="preserve"><value>添加新计划</value></data>
+  <data name="Mesnac_Action_Feeding_Product_Mix_CMD_Stop_Err" xml:space="preserve"><value>向上辅机PLC下传终止命令PCcmd={0}失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_PlanHelper_SplitPlan_msg10" xml:space="preserve"><value>还未到换班时间，不能换班!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_PlanHelper_SplitPlan_msg30" xml:space="preserve"><value>换班拆分计划，源计划号：{0}</value></data>
+  <data name="Mesnac_Action_Feeding_Sys_ClearHistoryDataAction_msg1" xml:space="preserve"><value>没有获取到选定日期之前的数据，请重新选择截止日期！</value></data>
+  <data name="Mesnac_Action_Feeding_Sys_ClearHistoryDataAction_msg2" xml:space="preserve"><value>获取历史数据中的最小日期失败，没有可删除数据！</value></data>
+  <data name="Mesnac_Action_Feeding_Sys_ClearHistoryDataAction_msg3" xml:space="preserve"><value>是否要删除选定日期之前的历史数据？删除后数据不可恢复，请谨慎操作！</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixRubber_FrmInsert_label3_Text" xml:space="preserve"><value>高中转换重量值</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcWeightParHelper_MixPowder_msg50" xml:space="preserve"><value>上辅机-粉料称量参数下传PLC失败...</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcWeightParHelper_MixPowder_msg30" xml:space="preserve"><value>上辅机-粉料称量参数下传PLC失败：读取PLC应答信号(and=0)超时!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcWeightParHelper_MixPowder_msg40" xml:space="preserve"><value>上辅机-粉料称量参数下传PLC失败：PLC应答信号(and={0})，PLC不允许下传参数!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcWeightParHelper_MixPowder_msg10" xml:space="preserve"><value>上辅机-粉料称量参数下传PLC失败：在PlcSchema.xml中没有ParMixPowder配置节!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcWeightParHelper_MixPowder_msg20" xml:space="preserve"><value>上辅机-粉料称量参数下传PLC失败：向PLC下传请求信号失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colMillStep" xml:space="preserve"><value>序号</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colMillTime" xml:space="preserve"><value>时间</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmSelect_button1" xml:space="preserve"><value>查询</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_InitFormAction_colSetWeight" xml:space="preserve"><value>设定重量</value></data>
+  <data name="Mesnac_Action_Feeding_Product_Mill_msg_UnAllowStop" xml:space="preserve"><value>下辅机PLC不允许终止计划，PLC应答值={0}!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_FrmInsert_groupBox1_Text_Query" xml:space="preserve"><value>查询条件</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptShift_DownloadAction_msg2" xml:space="preserve"><value>下传班次时间失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptShift_DownloadAction_msg1" xml:space="preserve"><value>下传班次时间完毕!</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_EquipUnitName" xml:space="preserve"><value>秤标识</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmFaultDesc_InitAction_msg1" xml:space="preserve"><value>未查询到数据</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_DdoorRealAvgTemp" xml:space="preserve"><value>卸料门温度(实际平均)</value></data>
+  <data name="Mesnac_Action_Feeding_Product_Verify_JarSerial" xml:space="preserve"><value>[{0}]中的[{1}]对应的罐号为0，请检查并修正配方数据!";</value></data>
+  <data name="Mesnac_Action_Feeding_Report_MaterialWeight_Text1" xml:space="preserve"><value>查询完成！</value></data>
+  <data name="Mesnac_Action_Feeding_Report_MaterialWeight_Text2" xml:space="preserve"><value>未查询到车次数据！</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixRubber_FrmInsert_label2_Text" xml:space="preserve"><value>设备单元</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasEquipUnit_msg4" xml:space="preserve"><value>IP地址不能为空!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasEquipUnit_msg1" xml:space="preserve"><value>机台设置成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasEquipUnit_msg2" xml:space="preserve"><value>机台编号不能为空!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasEquipUnit_msg3" xml:space="preserve"><value>机台名称不能为空!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_FrmInsert_groupBox2_Text" xml:space="preserve"><value>请选择物料</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsType_FrmInsert_groupBox1_Text_Query" xml:space="preserve"><value>查询条件</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_FrmRecipeFinder_msg2" xml:space="preserve"><value>请选择版本!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_FrmRecipeFinder_msg1" xml:space="preserve"><value>请选择配方!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_FrmRecipeFinder_Text" xml:space="preserve"><value>配方查询放大器</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillPowder_msg3" xml:space="preserve"><value>下辅机-粉料称量参数下传PLC失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillPowder_msg2" xml:space="preserve"><value>下辅机-粉料称量参数下传PLC成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillPowder_msg1" xml:space="preserve"><value>确定要下传下辅机-粉料称量参数吗?</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_WeightStartTime" xml:space="preserve"><value>称量开始时间</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_Mix_FrmInsert_label2_Text" xml:space="preserve"><value>秤内罐号</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_MoveDownAction_msg1" xml:space="preserve"><value>计划号：{0} 目前已是最后一个计划!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixRubber_FrmInsert_label7_Text" xml:space="preserve"><value>点动时间</value></data>
+  <data name="Mesnac_Action_Feeding_Product_Mix_Download_PlanNum_Err" xml:space="preserve"><value>向上辅机PLC下传新计划数[{0}]失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopType_FrmInsert_groupBox1_Text_Query" xml:space="preserve"><value>查询条件</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyPlanNumAction_logContent" xml:space="preserve"><value>修改计划数，计划号{0}的计划数从{1}车改到{2}车!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_Mix_FrmInsert_label3_Text" xml:space="preserve"><value>总罐号</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_WeightDiscTime" xml:space="preserve"><value>称量卸料时间</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixRubber_FrmInsert_label4_Text" xml:space="preserve"><value>中低转换重量值</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillRubber_FrmInsert_Text" xml:space="preserve"><value>添加胶料称量参数</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillRubber_FrmInsert_msg9" xml:space="preserve"><value>高速设定值必须为合法小数!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillRubber_FrmInsert_msg8" xml:space="preserve"><value>点动时间必须为合法小数!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillRubber_FrmInsert_msg5" xml:space="preserve"><value>高中转换重量值必须为合法小数!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillRubber_FrmInsert_msg4" xml:space="preserve"><value>此设备单元的参数序号已存在!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillRubber_FrmInsert_msg7" xml:space="preserve"><value>预关门重量值必须为合法小数!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillRubber_FrmInsert_msg6" xml:space="preserve"><value>中低转换重量值必须为合法小数!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillRubber_FrmInsert_msg1" xml:space="preserve"><value>参数序号不能为空!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillRubber_FrmInsert_msg3" xml:space="preserve"><value>参数序号必须为整数!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillRubber_FrmInsert_msg2" xml:space="preserve"><value>设备单元不能为空!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_InitFormAction_colSetUpTolerance" xml:space="preserve"><value>设定误差</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_SetUpTolerance" xml:space="preserve"><value>设定上误差</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmInsert_label6_num_Text" xml:space="preserve"><value>开关次数[次]</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcWeightParHelper_MixOil_msg50" xml:space="preserve"><value>上辅机-油料称量参数下传PLC失败...</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcWeightParHelper_MixOil_msg40" xml:space="preserve"><value>上辅机-油料称量参数下传PLC失败：PLC应答信号(and={0})，PLC不允许下传参数!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcWeightParHelper_MixOil_msg30" xml:space="preserve"><value>上辅机-油料称量参数下传PLC失败：读取PLC应答信号(and=0)超时!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcWeightParHelper_MixOil_msg20" xml:space="preserve"><value>上辅机-油料称量参数下传PLC失败：向PLC下传请求信号失败!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcWeightParHelper_MixOil_msg10" xml:space="preserve"><value>上辅机-油料称量参数下传PLC失败：在PlcSchema.xml中没有ParMixOil配置节!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixRubber_FrmInsert_label1_Text" xml:space="preserve"><value>参数序号</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcWeightParHelper_MillRubber_msg50" xml:space="preserve"><value>下辅机-胶料称量参数下传PLC失败...</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcWeightParHelper_MillRubber_msg40" xml:space="preserve"><value>下辅机-胶料称量参数下传PLC失败：PLC应答信号(and={0})，PLC不允许下传参数!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcWeightParHelper_MillRubber_msg10" xml:space="preserve"><value>下辅机-胶料称量参数下传PLC失败：在PlcSchema.xml中没有ParMillRubber配置节!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcWeightParHelper_MillRubber_msg30" xml:space="preserve"><value>下辅机-胶料称量参数下传PLC失败：读取PLC应答信号(and=0)超时!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcWeightParHelper_MillRubber_msg20" xml:space="preserve"><value>下辅机-胶料称量参数下传PLC失败：向PLC下传请求信号失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_PlanHelper_Completed" xml:space="preserve"><value>完成</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_OverTempMinTime" xml:space="preserve"><value>超温排胶最短时间</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_Mix_FrmInsert_label1_Text" xml:space="preserve"><value>选择秤</value></data>
+  <data name="Mkind_ico_5" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABNTeXN0
+ZW0uRHJhd2luZy5JY29uAgAAAAhJY29uRGF0YQhJY29uU2l6ZQcEAhNTeXN0ZW0uRHJhd2luZy5T
+aXplAgAAAAIAAAAJAwAAAAX8////E1N5c3RlbS5EcmF3aW5nLlNpemUCAAAABXdpZHRoBmhlaWdo
+dAAACAgCAAAAAAAAAAAAAAAPAwAAAH4FAAACAAABAAEAEBAAAAEACABoBQAAFgAAACgAAAAQAAAA
+IAAAAAEACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEBAP8A/wCEhIQAAISEAAD//wAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEBAQAAAAAAAAAAAAABAQAABAUB
+AQAAAAAAAAADBAQABAAEBQQBAAAAAAAAAwQFAAAEBQQEAQAAAAAAAAMEBAAEAAQFBAEAAAAAAAAD
+BAUAAAQFBAQBAAAAAAAAAwQEAAQABAUEAQAAAAAAAAMEBQAABAUEBAEAAAAAAAADBAQABAAEBQQB
+AAAAAAAAAwQFAAAEBQQEAQAAAAAAAAMEBAAEAAQABAEAAAAAAAADBAAFAAUABQABAAAAAAAAAwAF
+AAUABQAFAQAAAAAAAAADAAUABQAFAwAAAAAAAAAAAAMDAwMDAwAAAAAAAAAAAAAAAAAAAAAAAAAA
+APw/AADzDwAA4ocAAOMHAADihwAA4wcAAOKHAADjBwAA4ocAAOMHAADipwAA5VcAAOqnAAD1TwAA
++B8AAP//AAAL</value></data><data name="Mkind_ico_4" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABNTeXN0
+ZW0uRHJhd2luZy5JY29uAgAAAAhJY29uRGF0YQhJY29uU2l6ZQcEAhNTeXN0ZW0uRHJhd2luZy5T
+aXplAgAAAAIAAAAJAwAAAAX8////E1N5c3RlbS5EcmF3aW5nLlNpemUCAAAABXdpZHRoBmhlaWdo
+dAAACAgCAAAAAAAAAAAAAAAPAwAAAH4FAAACAAABAAEAEBAAAAEACABoBQAAFgAAACgAAAAQAAAA
+IAAAAAEACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEBAP8A/wCEhIQAAISEAAD//wAA
+QkIA9/f3AJycnAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEBAQAAAAAAAAAAAAABAQAABAUB
+AQAAAAAAAAADBAQABAAEBQQBAAAAAAAAAwQFAAAEBQQEAQAAAAAAAAMEBAAEAAQFBAEAAAAAAAAD
+BAUAAAQFBAQBAAAAAAAAAwQEBgYGBgcEAQAAAAAAAAMGBgAACAcGBgEAAAAAAAADCAgACAAIBwgB
+AAAAAAAAAwgHAAAIBwgIAQAAAAAAAAMICAAIAAgACAEAAAAAAAADCAAHAAcABwABAAAAAAAAAwAH
+AAcABwAHAQAAAAAAAAADAAcABwAHAwAAAAAAAAAAAAMDAwMDAwAAAAAAAAAAAAAAAAAAAAAAAAAA
+APw/AADzDwAA4ocAAOMHAADihwAA4wcAAOAHAADjBwAA4ocAAOMHAADipwAA5VcAAOqnAAD1TwAA
++B8AAP//AAAL</value></data><data name="Mkind_ico_7" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABNTeXN0
+ZW0uRHJhd2luZy5JY29uAgAAAAhJY29uRGF0YQhJY29uU2l6ZQcEAhNTeXN0ZW0uRHJhd2luZy5T
+aXplAgAAAAIAAAAJAwAAAAX8////E1N5c3RlbS5EcmF3aW5nLlNpemUCAAAABXdpZHRoBmhlaWdo
+dAAACAgCAAAAAAAAAAAAAAAPAwAAAH4FAAACAAABAAEAEBAAAAEACABoBQAAFgAAACgAAAAQAAAA
+IAAAAAEACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEBAP8A/wCEhIQAAADOAHNz/wAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEBAQAAAAAAAAAAAAABAQAABAUB
+AQAAAAAAAAADBAQABAAEBQQBAAAAAAAAAwQFAAAEBQQEAQAAAAAAAAMEBAAEAAQFBAEAAAAAAAAD
+BAUAAAQFBAQBAAAAAAAAAwQEAAQABAUEAQAAAAAAAAMEBQAABAUEBAEAAAAAAAADBAQABAAEBQQB
+AAAAAAAAAwQFAAAEBQQEAQAAAAAAAAMEBAAEAAQABAEAAAAAAAADBAAFAAUABQABAAAAAAAAAwAF
+AAUABQAFAQAAAAAAAAADAAUABQAFAwAAAAAAAAAAAAMDAwMDAwAAAAAAAAAAAAAAAAAAAAAAAAAA
+APw/AADzDwAA4ocAAOMHAADihwAA4wcAAOKHAADjBwAA4ocAAOMHAADipwAA5VcAAOqnAAD1TwAA
++B8AAP//AAAL</value></data><data name="Mkind_ico_6" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABNTeXN0
+ZW0uRHJhd2luZy5JY29uAgAAAAhJY29uRGF0YQhJY29uU2l6ZQcEAhNTeXN0ZW0uRHJhd2luZy5T
+aXplAgAAAAIAAAAJAwAAAAX8////E1N5c3RlbS5EcmF3aW5nLlNpemUCAAAABXdpZHRoBmhlaWdo
+dAAACAgCAAAAAAAAAAAAAAAPAwAAAH4FAAACAAABAAEAEBAAAAEACABoBQAAFgAAACgAAAAQAAAA
+IAAAAAEACAAAAAAAAAEAAAAAAAAAAAAAAAEAAAABAAAAAAAAAQEBAP8A/wCEhIQACE2EAACf/wAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAUA
+AAAAAAAAAAADBAQABAAEBQQBAAAAAAAAAwQFAAAEBQQEAQAAAAAAAAMEBAAEAAUFBAEAAAAAAAAD
+BAUAAAQFBAQBAAAAAAAAAwQFAAUABAUEAQAAAAAAAAMEBQAABAUEBQEAAAAAAAADBAQABQAEBQQB
+AAAAAAAAAwQFAAAEBQQEAQAAAAAAAAMEBQAEAAUABQEAAAAAAAADBAAFAAUABQABAAAAAAAAAwAF
+AAUABQAFAQAAAAAAAAADAAUABQAFAwAAAAAAAAAAAAMDAwMDAwAAAAAAAAAAAAAAAAAAAAAAAAAA
+APw/AADzDwAA4ocAAOMHAADihwAA4wcAAOKHAADjBwAA4ocAAOMHAADipwAA5VcAAOqnAAD1TwAA
++B8AAP//AAAL</value></data><data name="Mkind_ico_1" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABNTeXN0
+ZW0uRHJhd2luZy5JY29uAgAAAAhJY29uRGF0YQhJY29uU2l6ZQcEAhNTeXN0ZW0uRHJhd2luZy5T
+aXplAgAAAAIAAAAJAwAAAAX8////E1N5c3RlbS5EcmF3aW5nLlNpemUCAAAABXdpZHRoBmhlaWdo
+dAAACAgCAAAAAAAAAAAAAAAPAwAAAH4FAAACAAABAAEAEBAAAAEACABoBQAAFgAAACgAAAAQAAAA
+IAAAAAEACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEBAP8A/wCEhIQAnGP/AO/e/wAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAABQAwBTzLECAMQANQB4/jUAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEBAQAAAAAAAAAAAAABAQAABAUB
+AQAAAAAAAAADBAQABAAEBQQBAAAAAAAAAwQFAAAEBQQEAQAAAAAAAAMEBAAEAAQFBAEAAAAAAAAD
+BAUAAAQFBAQBAAAAAAAAAwQEAAQABAUEAQAAAAAAAAMEBQAABAUEBAEAAAAAAAADBAQABAAEBQQB
+AAAAAAAAAwQFAAAEBQQEAQAAAAAAAAMEBAAEAAQFBAEAAAAAAAADBAAFAAUABQABAAAAAAAAAwAF
+AAUABQAFAQAAAAAAAAADAAUABQAFAwAAAAAAAAAAAAMDAwMDAwAAAAAAAAAAAAAAAAAAAAAAAAAA
+APw/AADzDwAA4ocAAOMHAADihwAA4wcAAOKHAADjBwAA4ocAAOMHAADihwAA5VcAAOqnAAD1TwAA
++B8AAP//AAAL</value></data><data name="Mkind_ico_0" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABNTeXN0
+ZW0uRHJhd2luZy5JY29uAgAAAAhJY29uRGF0YQhJY29uU2l6ZQcEAhNTeXN0ZW0uRHJhd2luZy5T
+aXplAgAAAAIAAAAJAwAAAAX8////E1N5c3RlbS5EcmF3aW5nLlNpemUCAAAABXdpZHRoBmhlaWdo
+dAAACAgCAAAAAAAAAAAAAAAPAwAAAH4FAAACAAABAAEAEBAAAAEACABoBQAAFgAAACgAAAAQAAAA
+IAAAAAEACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEBAP8A/wAA//8AxsbGAISEhAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAQEBAQEBAQEBAQEBAAAAAAEBAAMAAwADAAMAAQAAAAABBAEAAwADAAMAAwABAAAAAQMB
+AwADAAMAAwADAQAAAAEEAwEDAAMAAwADAAMBAAABAwQBAAMAAwADAAMAAQAAAQQDBAEBAQEBAQMA
+AwABAAEDBAMEAwQDBAEBAQEBAQABBAMEAwQDBAMEAwEAAAAAAQUFBQUFBQMBAQEBAAAAAAEAAAAA
+AAABAAAAAAAAAAAAAQEBAQEBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AP//AAD//wAAgAcAAJVXAACKqwAAhVMAAIKpAACFVQAAgAoAAIAAAACABwAAgAcAAL9/AADA/wAA
+//8AAP//AAAL</value></data><data name="Mkind_ico_3" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABNTeXN0
+ZW0uRHJhd2luZy5JY29uAgAAAAhJY29uRGF0YQhJY29uU2l6ZQcEAhNTeXN0ZW0uRHJhd2luZy5T
+aXplAgAAAAIAAAAJAwAAAAX8////E1N5c3RlbS5EcmF3aW5nLlNpemUCAAAABXdpZHRoBmhlaWdo
+dAAACAgCAAAAAAAAAAAAAAAPAwAAAH4FAAACAAABAAEAEBAAAAEACABoBQAAFgAAACgAAAAQAAAA
+IAAAAAEACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEBAP8A/wCEhIQAnJycAPf39wAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEBAQAAAAAAAAAAAAABAQAABAUB
+AQAAAAAAAAADBAQABAAEBQQBAAAAAAAAAwQFAAAEBQQEAQAAAAAAAAMEBAAEAAQFBAEAAAAAAAAD
+BAUAAAQFBAQBAAAAAAAAAwQEAAQABAUEAQAAAAAAAAMEBQAABAUEBAEAAAAAAAADBAQABAAEBQQB
+AAAAAAAAAwQFAAAEBQQEAQAAAAAAAAMEBAAEAAQABAEAAAAAAAADBAAFAAUABQABAAAAAAAAAwAF
+AAUABQAFAQAAAAAAAAADAAUABQAFAwAAAAAAAAAAAAMDAwMDAwAAAAAAAAAAAAAAAAAAAAAAAAAA
+APw/AADzDwAA4ocAAOMHAADihwAA4wcAAOKHAADjBwAA4ocAAOMHAADipwAA5VcAAOqnAAD1TwAA
++B8AAP//AAAL</value></data><data name="Mkind_ico_2" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABNTeXN0
+ZW0uRHJhd2luZy5JY29uAgAAAAhJY29uRGF0YQhJY29uU2l6ZQcEAhNTeXN0ZW0uRHJhd2luZy5T
+aXplAgAAAAIAAAAJAwAAAAX8////E1N5c3RlbS5EcmF3aW5nLlNpemUCAAAABXdpZHRoBmhlaWdo
+dAAACAgCAAAAAAAAAAAAAAAPAwAAAH4FAAACAAABAAEAEBAAAAEACABoBQAAFgAAACgAAAAQAAAA
+IAAAAAEACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEBAP8A/wCEhIQAAJwxABj/YwAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEBAQAAAAAAAAAAAAABAQAABAUB
+AQAAAAAAAAADBAQABAAEBQQBAAAAAAAAAwQFAAAEBQQEAQAAAAAAAAMEBAAEAAQFBAEAAAAAAAAD
+BAUAAAQFBAQBAAAAAAAAAwQEAAQABAUEAQAAAAAAAAMEBQAABAUEBAEAAAAAAAADBAQABAAEBQQB
+AAAAAAAAAwQFAAAEBQQEAQAAAAAAAAMEBAAEAAQABAEAAAAAAAADBAAFAAUABQABAAAAAAAAAwAF
+AAUABQAFAQAAAAAAAAADAAUABQAFAwAAAAAAAAAAAAMDAwMDAwAAAAAAAAAAAAAAAAAAAAAAAAAA
+APw/AADzDwAA4ocAAOMHAADihwAA4wcAAOKHAADjBwAA4ocAAOMHAADipwAA5VcAAOqnAAD1TwAA
++B8AAP//AAAL</value></data><data name="Mkind_ico_9" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABNTeXN0
+ZW0uRHJhd2luZy5JY29uAgAAAAhJY29uRGF0YQhJY29uU2l6ZQcEAhNTeXN0ZW0uRHJhd2luZy5T
+aXplAgAAAAIAAAAJAwAAAAX8////E1N5c3RlbS5EcmF3aW5nLlNpemUCAAAABXdpZHRoBmhlaWdo
+dAAACAgCAAAAAAAAAAAAAAAPAwAAAH4FAAACAAABAAEAEBAAAAEACABoBQAAFgAAACgAAAAQAAAA
+IAAAAAEACAAAAAAAAAEAAAAAAAAAAAAAAAEAAAABAAAAAAAAAQEBAP8A/wCEhIQA/zFqAP+UrQAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAUB
+AAAAAAAAAAADBAQABAAEBQQBAAAAAAAAAwQFAAAEBQQEAQAAAAAAAAMEBAAFAAQFBQEAAAAAAAAD
+BAUAAAQFBQQBAAAAAAAAAwQFAAUABAUFAQAAAAAAAAMEBQAABAUFBAEAAAAAAAADBAUABQAEBQUB
+AAAAAAAAAwQFAAAEBQUEAQAAAAAAAAMEBQAFAAQABAEAAAAAAAADBAAFAAUABQABAAAAAAAAAwAF
+AAUABQAFAQAAAAAAAAADAAUABQAFAwAAAAAAAAAAAAMDAwMDAwAAAAAAAAAAAAAAAAAAAAAAAAAA
+APw/AADzDwAA4ocAAOMHAADihwAA4wcAAOKHAADjBwAA4ocAAOMHAADipwAA5VcAAOqnAAD1TwAA
++B8AAP//AAAL</value></data><data name="Mkind_ico_8" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABNTeXN0
+ZW0uRHJhd2luZy5JY29uAgAAAAhJY29uRGF0YQhJY29uU2l6ZQcEAhNTeXN0ZW0uRHJhd2luZy5T
+aXplAgAAAAIAAAAJAwAAAAX8////E1N5c3RlbS5EcmF3aW5nLlNpemUCAAAABXdpZHRoBmhlaWdo
+dAAACAgCAAAAAAAAAAAAAAAPAwAAAH4FAAACAAABAAEAEBAAAAEACABoBQAAFgAAACgAAAAQAAAA
+IAAAAAEACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEBAP8A/wCEhIQA/2MxAP+tlAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEBAQAAAAAAAAAAAAABAQAABAUB
+AQAAAAAAAAADBAQABAAEBQQBAAAAAAAAAwQFAAAEBQQEAQAAAAAAAAMEBAAEAAQFBAEAAAAAAAAD
+BAUAAAQFBAQBAAAAAAAAAwQEAAQABAUEAQAAAAAAAAMEBQAABAUEBAEAAAAAAAADBAQABAAEBQQB
+AAAAAAAAAwQFAAAEBQQEAQAAAAAAAAMEBAAEAAQABAEAAAAAAAADBAAFAAUABQABAAAAAAAAAwAF
+AAUABQAFAQAAAAAAAAADAAUABQAFAwAAAAAAAAAAAAMDAwMDAwAAAAAAAAAAAAAAAAAAAAAAAAAA
+APw/AADzDwAA4ocAAOMHAADihwAA4wcAAOKHAADjBwAA4ocAAOMHAADipwAA5VcAAOqnAAD1TwAA
++B8AAP//AAAL</value></data><data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colNeedMaterialCode" xml:space="preserve"><value>扫码</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixRubber_FrmInsert_label6_Text" xml:space="preserve"><value>校正值</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmInsert_label2_Text" xml:space="preserve"><value>零部件类型</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_Mill_Success" xml:space="preserve"><value>下辅机计划执行成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_InitAction_MixRealTime" xml:space="preserve"><value>实际时间</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_InitAction_MixRealTemp" xml:space="preserve"><value>实际温度</value></data>
+  <data name="Mesnac_Action_Feeding_Product_Mix_Download_PlanID_Err" xml:space="preserve"><value>向上辅机PLC下传计划编号失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_UseMode" xml:space="preserve"><value>使用类型</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_FrmInsert_msg13" xml:space="preserve"><value>报警PLC、报警数据块、报警地址字和报警地址位不能都相同!</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_FrmInsert_msg12" xml:space="preserve"><value>报警数据块应为数字!</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_FrmInsert_msg10" xml:space="preserve"><value>报警数据块不能为空，请输入报警数据块!</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_InitAction_MixStep" xml:space="preserve"><value>自动步序</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ImportAction_msg11" xml:space="preserve"><value>导入配方主数据失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ImportAction_msg10" xml:space="preserve"><value>导入上辅机称量头数据失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_MillSerialNum" xml:space="preserve"><value>开炼车次</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmMaintainRecord_FrmSelect_Text" xml:space="preserve"><value>查询维修记录</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmMaintainRecord_FrmUpdate_label5_Text" xml:space="preserve"><value>停机类型</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmFaultReason_FrmInsert_groupBox1_Text_Query" xml:space="preserve"><value>查询条件</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtAction_FrmInsert_msg9" xml:space="preserve"><value>密炼动作地址长度最大为10位！</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtAction_FrmInsert_msg8" xml:space="preserve"><value>密炼动作序号必须小于等于99!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtAction_FrmInsert_msg5" xml:space="preserve"><value>密炼动作名称不能为空，请输入动作名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtAction_FrmInsert_msg4" xml:space="preserve"><value>已存在此密炼动作地址，请输入新的动作地址!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtAction_FrmInsert_msg7" xml:space="preserve"><value>密炼动作序号必须为数字!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtAction_FrmInsert_msg6" xml:space="preserve"><value>已存在此密炼动作名称，请输入新的条件名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtAction_FrmInsert_msg1" xml:space="preserve"><value>密炼动作序号不能为空，请输入动作序号!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtAction_FrmInsert_msg3" xml:space="preserve"><value>密炼动作地址不能为空，请输入动作地址!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtAction_FrmInsert_msg2" xml:space="preserve"><value>已存在此密炼动作序号，请输入新的动作序号!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtAction_FrmInsert_Text" xml:space="preserve"><value>添加密炼动作</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg8" xml:space="preserve"><value>当前计划{0}设定{1}车,{2}您确认要执行吗?</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg9" xml:space="preserve"><value>计划执行失败：{0}!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg2" xml:space="preserve"><value>请选择班次!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg3" xml:space="preserve"><value>计划号：{0}，正在执行，不能执行新计划!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg1" xml:space="preserve"><value>当班计划还未初始化，请先打开当班计划，再进行此操作!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg6" xml:space="preserve"><value>没有要执行的计划!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg7" xml:space="preserve"><value>当前计划不是首次执行，不能执行计划!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg4" xml:space="preserve"><value>当前计划{0}.{1}配方名称{2}.{3}设定{4}车.{5}您确认要进行重传吗?</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg5" xml:space="preserve"><value>下位机正在处理报表，稍后再执行计划!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixRubber_FrmInsert_label5_Text" xml:space="preserve"><value>预关门重量值</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_FrmRecipeSaveAs_lblRecipeMaterialName_Text" xml:space="preserve"><value>配方名称</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmInsert_label1_Text" xml:space="preserve"><value>零部件名称</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtTerm_FrmInsert_groupBox1_Text_Query" xml:space="preserve"><value>查询条件</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmFaultReason_FrmInsert_label3_Text" xml:space="preserve"><value>处理措施</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_RollTemp" xml:space="preserve"><value>转子温度(设定)</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtAction_FrmInsert_Text_Query" xml:space="preserve"><value>查询密炼动作</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_FrmInsert_label7_Text" xml:space="preserve"><value>物料大类</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmUpdate_groupBox1_Text" xml:space="preserve"><value>详细信息</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmInsert_label6_Text" xml:space="preserve"><value>检修周期[天](或者开关次数)</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colMixPower" xml:space="preserve"><value>功率</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colMixPress" xml:space="preserve"><value>压力</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colMixSpeed" xml:space="preserve"><value>转速</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmMaintainRecord_FrmUpdate_label14_Text" xml:space="preserve"><value>备注</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmMaintainRecord_FrmUpdate_groupBox1_Text" xml:space="preserve"><value>维修记录信息</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_SerialNum" xml:space="preserve"><value>第几车称量</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_Mix_FrmInsert_Text" xml:space="preserve"><value>添加秤罐映射信息</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_Mix_FrmInsert_msg5" xml:space="preserve"><value>秤内罐号重复，请重新输入!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_Mix_FrmInsert_msg4" xml:space="preserve"><value>请选择总罐号!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_Mix_FrmInsert_msg3" xml:space="preserve"><value>秤内罐号必须为数字!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_Mix_FrmInsert_msg2" xml:space="preserve"><value>请输入秤内罐号!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_Mix_FrmInsert_msg1" xml:space="preserve"><value>请选择秤!</value></data>
+  <data name="Material_16x16" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAgwIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAr8g3BYrpAAAAGXRFWHRTb2Z0d2FyZQBB
+ZG9iZSBJbWFnZVJlYWR5ccllPAAAAhVJREFUOE+NUsmKGlEUrVUW+YBeJJ+QVX4iu3xGlvmMZJeV
+84yKgiOIuBLFEREnVBxQnFBwxJSK0Elp39zz6Crabhd5cKpe3brn3PPufRIRvUEul/sZj8cXHo/n
+CcAesXu5bwKRSOQhEAj85f3NQszv93/g7U2+eDxXnHC1K4NisRh1u126Xq90uVyo3W6LGP4hB7mq
+IyHA6o/81tZ0OqVwOEzNZlMgFAqJ2Mv1zJGkaDTqYlCn0xEVgVKpRIlEgrxerwD2iMGNoijUarUI
+HIfD4Ze4ktLv96lWq1G9XhcVUf31Uh1Vq1XKZrOUTqfJZrMpEtuTT6cTrddrGo1GNB6Pic9Hg8FA
+c4R9Pp+nXq9HyWRSoNFokNVqlaVgMCgEDocD7fd7ms1mwm6lUtF6gKpoIoiZTEYAbi0Wi4wGCgFZ
+lmm329Fms6HFYiGq4miFQkEQYRnO4AQCKGA2m2WJZ/vnfD7T8Xik5XIpyJPJhIbDoRglkkFUkUql
+hFi5XCaDwfAo+Xy+JALz+VwcAyLoBRxAAP/QNABOUBmiXJj0en1W4jG948vxze12D5G0Wq1ou92K
+ZkJAbRqI6A3uBBOnjO86ne69diVdLteD0+n8wbP9XSwWhQjE0ECMmG8fLJ+Y+IuJH1WeJqDCbrd/
+4vn6eERPIOLM7A7kMJM/v86/+XgJ7vAXk8mUNhqNBSZ/vZcD3A3+P0j6B1xvLRxuRQNYAAAAAElF
+TkSuQmCCCw==</value></data><data name="Mesnac_Action_Feeding_Report_LotReport_ActionName" xml:space="preserve"><value>动作</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcCheckScaleHelper_MillCheckScale_msg40" xml:space="preserve"><value>下辅机-校秤配方下传PLC失败：PLC应答信号(and={0})，PLC不允许下传参数!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcCheckScaleHelper_MillCheckScale_msg50" xml:space="preserve"><value>下辅机-校秤配方下传失败...</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcCheckScaleHelper_MillCheckScale_msg20" xml:space="preserve"><value>下辅机-校秤配方下传PLC失败：向PLC下传请求信号失败!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcCheckScaleHelper_MillCheckScale_msg30" xml:space="preserve"><value>下辅机-校秤配方下传PLC失败：读取PLC应答信号(and=0)超时!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcCheckScaleHelper_MillCheckScale_msg10" xml:space="preserve"><value>下辅机-校秤配方下传PLC失败：在PlcSchema.xml中没有PmtMillCheckScale配置节!</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmMaintainRecord_FrmUpdate_label6_Text" xml:space="preserve"><value>停机故障点</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmMaintainRecord_FrmUpdate_label15_Text" xml:space="preserve"><value>故障原因</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmInsert_label3_Text" xml:space="preserve"><value>本次检修录入时间</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsType_FrmInsert_label2_Text" xml:space="preserve"><value>零部件类型名称</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtMillAction_FrmInsert_groupBox1_Text_Query" xml:space="preserve"><value>查询条件</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmFaultReason_FrmInsert_label1_Text" xml:space="preserve"><value>故障点</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_ImportAction_msg3" xml:space="preserve"><value>从Excel导入报警参数数据失败:{0}!</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_ImportAction_msg2" xml:space="preserve"><value>从Excel中导入报警参数数据失败：Excel中没有数据!</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_ImportAction_msg1" xml:space="preserve"><value>从Excel导入报警参数数据完毕!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubType_FrmInsert_groupBox1_Text_Query" xml:space="preserve"><value>查询条件</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmModifyPlanNum_label1_Text" xml:space="preserve"><value>当前配方设定次数为：</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_SaveAction_logContent_10" xml:space="preserve"><value>保存配方成功，配方物料编码：{0}，配方物料名称：{1}，配方版本：{2}</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_TargetNum" xml:space="preserve"><value>目标号</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_FrmInsert_label4_Text" xml:space="preserve"><value>物料简称</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmInsert_label5_Text" xml:space="preserve"><value>检修标志</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcWeightParHelper_MillPowder_msg40" xml:space="preserve"><value>下辅机-粉料称量参数下传PLC失败：PLC应答信号(and={0})，PLC不允许下传参数!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcWeightParHelper_MillPowder_msg50" xml:space="preserve"><value>下辅机-粉料称量参数下传PLC失败...</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcWeightParHelper_MillPowder_msg20" xml:space="preserve"><value>下辅机-粉料称量参数下传PLC失败：向PLC下传请求信号失败!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcWeightParHelper_MillPowder_msg30" xml:space="preserve"><value>下辅机-粉料称量参数下传PLC失败：读取PLC应答信号(and=0)超时!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcWeightParHelper_MillPowder_msg10" xml:space="preserve"><value>下辅机-粉料称量参数下传PLC失败：在PlcSchema.xml中没有ParMillPowder配置节!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMkind_InsertAction_msg1" xml:space="preserve"><value>大类代号最大为9，不能添加更多大类信息了!</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmMaintainRecord_FrmUpdate_groupBox2_Text" xml:space="preserve"><value>停机信息</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_InitAction_MixAllStep" xml:space="preserve"><value>总步序</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_FrmInsert_label3_Text" xml:space="preserve"><value>物料别名</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_FrmRecipeFinder_label1_Text" xml:space="preserve"><value>选择版本</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_OverTempSetTemp" xml:space="preserve"><value>超温排胶温度</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmMaintainRecord_FrmUpdate_label10_Text" xml:space="preserve"><value>维修时间</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmMaintainRecord_FrmUpdate_label7_Text" xml:space="preserve"><value>停机时间</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsType_FrmInsert_label3_Text" xml:space="preserve"><value>规格型号</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmFaultReason_FrmInsert_label2_Text" xml:space="preserve"><value>原因描述</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmMaterialBudget_cboIsSelect" xml:space="preserve"><value>是否选择</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopFault_FrmInsert_Text_Query" xml:space="preserve"><value>查询停机故障点</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_SaveAction_msgInvalidMixHeadtList" xml:space="preserve"><value>请确保密炼配方中进料最低温度要低于进料最高温度!{0}以下密炼设备配方不合法：{1}</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_FrmInsert_label6_Text" xml:space="preserve"><value>产生物料</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_FrmImport_Text" xml:space="preserve"><value>导入配方</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcMillSysParamHelper_MillCheckScale_msg20" xml:space="preserve"><value>下系统参数下传PLC失败：向PLC下传请求信号失败!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcMillSysParamHelper_MillCheckScale_msg30" xml:space="preserve"><value>下系统参数下传PLC失败：读取PLC应答信号(and=0)超时!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcMillSysParamHelper_MillCheckScale_msg10" xml:space="preserve"><value>下系统参数下传PLC失败：在PlcSchema.xml中没有PmtMillSysParam配置节!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcMillSysParamHelper_MillCheckScale_msg40" xml:space="preserve"><value>下系统参数下传PLC失败：PLC应答信号(and={0})，PLC不允许下传参数!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcMillSysParamHelper_MillCheckScale_msg50" xml:space="preserve"><value>下系统参数下传失败</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmInsert_label7_Text" xml:space="preserve"><value>备注</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colMixEnergyLimit" xml:space="preserve"><value>能量限制</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubType_FrmInsert_msg6" xml:space="preserve"><value>胶料类别编号必须小于等于9999!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubType_FrmInsert_msg4" xml:space="preserve"><value>已存在此胶料类别名称，请输入新的胶料类别名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubType_FrmInsert_msg5" xml:space="preserve"><value>胶料类别编号必须为数字!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubType_FrmInsert_msg2" xml:space="preserve"><value>胶料类别名称不能为空，请输入类别名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubType_FrmInsert_msg3" xml:space="preserve"><value>已存在此胶料类别编号，请输入新的胶料类别编号!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubType_FrmInsert_msg1" xml:space="preserve"><value>胶料类别编号不能为空，请输入类别编号!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubType_FrmInsert_Text" xml:space="preserve"><value>添加胶料类别</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_OverEnergyMark" xml:space="preserve"><value>超能量排胶标志</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_FrmInsert_label5_Text" xml:space="preserve"><value>胶料段数</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasUnit_FrmInsert_groupBox1_Text_Query" xml:space="preserve"><value>查询条件</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_DiscPower" xml:space="preserve"><value>开门功率</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytBig_FrmInsert_label2_Text" xml:space="preserve"><value>盛放物料</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmInsert_label4_Text" xml:space="preserve"><value>下次检修设定时间</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsType_FrmInsert_label5_Text" xml:space="preserve"><value>检修标志</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_FrmInsert_groupBox1_Text_Query" xml:space="preserve"><value>查询条件</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colMixRamPosition" xml:space="preserve"><value>上顶栓位置</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colSetUpTolerance" xml:space="preserve"><value>上误差</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubTyrePart_FrmInsert_groupBox1_Text_Query" xml:space="preserve"><value>查询条件</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMillPowder_FrmInsert_msg4" xml:space="preserve"><value>盛放物料不能为空,请选择盛放物料!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMillPowder_FrmInsert_msg5" xml:space="preserve"><value>日罐号必须小于等于99!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMillPowder_FrmInsert_msg1" xml:space="preserve"><value>日罐号不能为空，请输入粉料日罐号!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMillPowder_FrmInsert_msg2" xml:space="preserve"><value>日罐号必须为数字!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMillPowder_FrmInsert_msg3" xml:space="preserve"><value>已存在此粉料日罐号，请输入新的粉料日罐号!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMillPowder_FrmInsert_Text" xml:space="preserve"><value>添加粉料日罐信息</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmMaterialBudget_Text" xml:space="preserve"><value>物料预算</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytBig_FrmInsert_label3_Text" xml:space="preserve"><value>备注</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colActCode" xml:space="preserve"><value>动作</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptShift_FrmInsert_groupBox1_Text" xml:space="preserve"><value>班次信息</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmModifyPlanNum_label2_Text" xml:space="preserve"><value>请重新输入设定车次：</value></data>
+  <data name="Mesnac_Action_Feeding_Product_Mill_Download_PlanNum_Err" xml:space="preserve"><value>向下辅机PLC下传新计划数[{0}]失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_Mix_Download_RecipeName_Err" xml:space="preserve"><value>向上辅机PLC下传配方名称失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_InPolyRealTemp" xml:space="preserve"><value>进料实际温度</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmMaintainRecord_FrmUpdate_label3_Text" xml:space="preserve"><value>机台&amp;&amp;班次</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopFault_FrmInsert_Text" xml:space="preserve"><value>添加停机故障点</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsType_FrmInsert_label7_Text" xml:space="preserve"><value>备注</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopFault_FrmInsert_msg2" xml:space="preserve"><value>该停机类型已存在此故障点名称，请输入新的故障点名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopFault_FrmInsert_msg3" xml:space="preserve"><value>请选择停机类型！</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopFault_FrmInsert_msg1" xml:space="preserve"><value>故障点名称不能为空，请输入故障点名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ReDownloadAction_Mix_Success" xml:space="preserve"><value>上辅机配方重传成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_DiscFeedTime" xml:space="preserve"><value>卸料投料时间</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_FrmInsert_label2_Text" xml:space="preserve"><value>物料名称</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_Par_Sync_logContent" xml:space="preserve"><value>同步参数完毕!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_Mill_FrmInsert_groupBox1_Text" xml:space="preserve"><value>秤罐映射信息</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmMaintainRecord_FrmSelect_label4_Text" xml:space="preserve"><value>停机大类</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmMaterialBudget_tabPage1_Text" xml:space="preserve"><value>未完成计划</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_ExportAction_msg2" xml:space="preserve"><value>导出报警参数数据至Excel失败:{0}!</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_ExportAction_msg1" xml:space="preserve"><value>导出报警参数数据至Excel成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colMixTempLimit" xml:space="preserve"><value>温度限制</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsType_FrmInsert_Text" xml:space="preserve"><value>添加零部件类型</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsType_FrmInsert_msg4" xml:space="preserve"><value>已存在此零部件类型名称，请输入新的类型名称！</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsType_FrmInsert_msg5" xml:space="preserve"><value>请选择检修标志！</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsType_FrmInsert_msg1" xml:space="preserve"><value>零部件类型编号不能为空，请输入类型编号！</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsType_FrmInsert_msg2" xml:space="preserve"><value>已存在此零部件类型编号，请输入新的类型编号！</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsType_FrmInsert_msg3" xml:space="preserve"><value>零部件类型名称不能为空，请输入类型名称！</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubTyrePart_FrmInsert_groupBox1_Text" xml:space="preserve"><value>胶料部件信息</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyAction_logContent_11" xml:space="preserve"><value>计划编号：{0}，配方修改为{1}，计划数修改为{2}，运行方式修改为{3}，用户编号修改为{4}!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyAction_logContent_10" xml:space="preserve"><value>计划编号：{0}，计划数由{1}改为{2}!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_FrmInsert_label1_Text" xml:space="preserve"><value>胶料名称</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmMaintainRecord_FrmUpdate_label9_Text" xml:space="preserve"><value>报修时间</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmInsert_label8_Text" xml:space="preserve"><value>检修结束标志</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_SideRealAvgTemp" xml:space="preserve"><value>侧壁温度(实际平均)</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_OverToleranceFlag" xml:space="preserve"><value>超差标志</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmMaintainRecord_FrmUpdate_label12_Text" xml:space="preserve"><value>故障类型</value></data>
+  <data name="Mesnac_Action_Feeding_Product_Mill_Download_Req_Err" xml:space="preserve"><value>向下辅机PLC下传请求信号失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_Mill_Download_PlanID_Err" xml:space="preserve"><value>向下辅机PLC下传计划编号失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillRubber_FrmInsert_groupBox1_Text" xml:space="preserve"><value>胶料称量参数信息</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmMaintainRecord_FrmUpdate_label13_Text" xml:space="preserve"><value>维修人</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsType_FrmInsert_label4_Text" xml:space="preserve"><value>生产厂家</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_Mill_FrmInsert_Text_Query" xml:space="preserve"><value>查询秤罐映射信息</value></data>
+  <data name="Mesnac_Action_Feeding_technical_PmtRecipe_SaveAsAction_msg3" xml:space="preserve"><value>配方另存异常:{0}!</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_FrmInsert_label1_Text" xml:space="preserve"><value>报警地址字</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmMaterialBudget_tabPage2_Text" xml:space="preserve"><value>全部计划</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmUpdate_Text" xml:space="preserve"><value>零部件维护</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_FrmFastInsert_lblRub_Text" xml:space="preserve"><value>胶料名称</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmModifyPlanNum_Text" xml:space="preserve"><value>修改计划数</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmModifyPlanNum_msg2" xml:space="preserve"><value>设定车次必须为数字，请重新输入!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmModifyPlanNum_msg1" xml:space="preserve"><value>设定车次不能为空，请输入!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubType_FrmInsert_label3_Text" xml:space="preserve"><value>备注</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytBig_FrmInsert_label1_Text" xml:space="preserve"><value>大罐号</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_FrmInsert_label10_Text" xml:space="preserve"><value>是否等同物料</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colMillWaterTemp" xml:space="preserve"><value>水温</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_TCU4Val" xml:space="preserve"><value>胶料测量温度4</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_TCU2Val" xml:space="preserve"><value>胶料测量温度2</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_TCU3Val" xml:space="preserve"><value>胶料测量温度3</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_TCU1Val" xml:space="preserve"><value>胶料测量温度1</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtAction_FrmInsert_label2_Text" xml:space="preserve"><value>动作地址</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg31_2" xml:space="preserve"><value>读取PLC校验结果超时，终止本次计划下传!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg31_1" xml:space="preserve"><value>正在读取PLC校验结果...</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg10_4" xml:space="preserve"><value>PLC不允许下传计划配方[Authorize={0}, AuthorizeCode={1}]，稍后再执行计划!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg10_5" xml:space="preserve"><value>下传Download至PLC失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg10_6" xml:space="preserve"><value>下传DownloadCode至PLC失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg10_7" xml:space="preserve"><value>下传Download=2至PLC失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg10_2" xml:space="preserve"><value>下位机PLCok={0}处于非空闲状态，稍后再执行计划!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg10_8" xml:space="preserve"><value>下传DownloadCode=2至PLC失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg10_9" xml:space="preserve"><value>下传Download=3至PLC失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubType_FrmInsert_label2_Text" xml:space="preserve"><value>胶料类别名称</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colMillSpeed" xml:space="preserve"><value>开炼机速度</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmMaintainRecord_FrmSelect_label5_Text" xml:space="preserve"><value>停机类型</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_FrmInsert_label11_Text" xml:space="preserve"><value>是否投罐</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_FrmInsert_label8_Text" xml:space="preserve"><value>物料细类</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ExportAllAction_msg11" xml:space="preserve"><value>导出开炼步骤数据失败！</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ExportAllAction_msg10" xml:space="preserve"><value>配方导出完毕!</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmMaintainRecord_FrmSelect_label6_Text" xml:space="preserve"><value>停机故障点</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubType_FrmInsert_label1_Text" xml:space="preserve"><value>胶料类别编号</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_FrmInsert_label12_Text" xml:space="preserve"><value>上辅机可用</value></data>
+  <data name="Mesnac_Action_Feeding_Report_PptMillCheckScale_ReportAction_msg3" xml:space="preserve"><value>未查询到数据！</value></data>
+  <data name="Mesnac_Action_Feeding_Report_PptMillCheckScale_ReportAction_msg2" xml:space="preserve"><value>导出下校秤报表数据至Excel失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Report_PptMillCheckScale_ReportAction_msg1" xml:space="preserve"><value>导出下校秤报表数据至Excel成功!</value></data>
+  <data name="Finder_16x16" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABNTeXN0
+ZW0uRHJhd2luZy5JY29uAgAAAAhJY29uRGF0YQhJY29uU2l6ZQcEAhNTeXN0ZW0uRHJhd2luZy5T
+aXplAgAAAAIAAAAJAwAAAAX8////E1N5c3RlbS5EcmF3aW5nLlNpemUCAAAABXdpZHRoBmhlaWdo
+dAAACAgCAAAAAAAAAAAAAAAPAwAAAJYnAAACAAABAAYAICAQAAEABADoAgAAZgAAABAQEAABAAQA
+KAEAAE4DAAAgIAAAAQAIAKgIAAB2BAAAEBAAAAEACABoBQAAHg0AACAgAAABACAAqBAAAIYSAAAQ
+EAAAAQAgAGgEAAAuIwAAKAAAACAAAABAAAAAAQAEAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAIAAAIAAAACAgACAAAAAgACAAICAAACAgIAAwMDAAAAA/wAA/wAAAP//AP8AAAD/AP8A//8A
+AP///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/////////////wAAAAAA//
+/4///4///4///wAAAAD/cHBwcAcHBwcHB/8AAAAA/wcHBwdwcHBwcHD/AAAAAP9w///4////j/8H
+/wAAAAD4cP+P/4+Pj/+PcP8AAAAA/wf/BwcHBweP/wf/AAAAAP9w/0OHB3hS9D9DjwAAAAD4cP80
+j3f3YfNPNP8AAAAA/wePQ3j/9xb4/wf/AAAAAP9w/zR/+Pdh//9DjwAAAAD4cP8I+P/4gP+PFv8A
+AAAA/wf/Q0ePcHH0P2H/AAAAAP9w/xYSiBYW8lhw/wAAAAD4cP8lJXBwcP//B/8AAAAA/weP//j/
+///4/wePAAAAAP9w/4//+Pj4//9D/wAAAAD4cP//j/////j/B48AAAAA/wf48Hj4Q4Q0NDT/AAAA
+AP9w//Uv/zTzQ0NH/wAAAAD4cP+P/4//9DQ0f/8AAAAA/wf4/4//j4cHCP/wAAAAAP9w////j//w
+cI/4AAAAAAD4cP+Pj/+P9Sf/8AAAAAAA/wcHBwcFJSV//wAAAAAAAP93BwcHBwcH//AAAAAAAAAP
+//////////8AAAAAAAAAAP+P//////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAP///////////AAAH/gAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/w
+AAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAH/AAAD/wAAB/8AAA//AA
+Af/4AAP//AAP////////////KAAAABAAAAAgAAAAAQAEAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAIAAAIAAAACAgACAAAAAgACAAICAAACAgIAAwMDAAAAA/wAA/wAAAP//AP8AAAD/AP8A
+//8AAP///wAAAAAAAAAAAAD///////8AAPBwcHBweAAA94//j/h/AADw94f4eA8AAPeHd/+PfwAA
+8PcHj/8PAAD3j3j4Tz8AAPD/j///DwAA94/4/494AADw8PeDQ08AAPf/+PQ0fwAA8P+P80fwAAD3
+BwcHfwAAAPj////wAAAAAAAAAAAAAP//AADAAwAAwAMAAMADAADAAwAAwAMAAMADAADAAwAAwAMA
+AMADAADAAwAAwAMAAMAHAADADwAAwB8AAP//AAAoAAAAIAAAAEAAAAABAAgAAAAAAAAEAAAAAAAA
+AAAAAAABAAAAAQAAAAAAAEJCQgBYWFgAY2JjAG5tbgB5eHgAhoaGAJGRkQCamZkApKOkAK+urwC6
+uboAxcTFAPHv8AD29vYA+fn5AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAA////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAODg4ODg4ODg4ODg4ODg4ODg4ODg8AAAAAAAAAAAAADg4O
+Dg4ODg4ODg4ODg4ODg4ODg4ODg8AAAAAAAAAAA4OBwEBAQEBAQEBAQEBAQEBAQEBAQcODgAAAAAA
+AAAADg4BAQEBAQEBAQEBAQEBAQEBAQEBAQ4OAAAAAAAAAAAODgEBDQ0NDQ0NDQ0NDQ0NDQ0NDQEB
+Dg4AAAAAAAAAAA4OAQENDQ0NDQ0NDQ0NDQ0NDQ0NAQEODgAAAAAAAAAADg4BAQ0NAQEBAQEBAQEB
+AQ0NDQ0BAQ4OAAAAAAAAAAAODgEBDQ0BAQwDAQEDDAEBDQEBDQEBDg4AAAAAAAAAAA4OAQENDQEB
+Cg0ICA0KAQENAQENAQEODgAAAAAAAAAADg4BAQ0NAQEEDQ0NDQQBAQ0NDQ0BAQ4OAAAAAAAAAAAO
+DgEBDQ0BAQUNDQ0NBQEBDQ0NDQEBDg4AAAAAAAAAAA4OAQENDQEJDQ0NDQ0NCQENDQ0NAQEODgAA
+AAAAAAAADg4BAQ0NAQEBAg0NAgEBAQ0BAQ0BAQ4OAAAAAAAAAAAODgEBDQ0BAQEBCwwBAQEBDQEB
+DQEBDg4AAAAAAAAAAA4OAQENDQEBAQEBAQEBAQENDQ0NAQEODgAAAAAAAAAADg4BAQ0NDQ0NDQ0N
+DQ0NDQ0NDQ0BAQ4OAAAAAAAAAAAODgEBDQ0NDQ0NDQ0NDQ0NDQ0NDQEBDg4AAAAAAAAAAA4OAQEN
+DQ0NDQ0NDQ0NDQ0NDQ0NAQEODgAAAAAAAAAADg4BAQ0NDQEBDQ0NAQENAQEBAQEBAQ4OAAAAAAAA
+AAAODgEBDQ0NAQENDQ0BAQ0BAQEBAQEGDg4AAAAAAAAAAA4OAQENDQ0NDQ0NDQ0NDQEBAQEBBg4O
+DwAAAAAAAAAADg4BAQ0NDQ0NDQ0NDQ0NAQEBAQYODg8AAAAAAAAAAAAODgEBDQ0NDQ0NDQ0NDQ0B
+AQEGDg4PAAAAAAAAAAAAAA4OAQENDQ0NDQ0NDQ0NDQEBBg4ODwAAAAAAAAAAAAAADg4BAQEBAQEB
+AQEBAQEBAQYODg8AAAAAAAAAAAAAAAAODgYBAQEBAQEBAQEBAQEGDg4PAAAAAAAAAAAAAAAAAAAO
+Dg4ODg4ODg4ODg4ODg4ODwAAAAAAAAAAAAAAAAAAAAAODg4ODg4ODg4ODg4ODgAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAD///////////wAAB/4AAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/w
+AAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAB/wAAA/8AAAf/AA
+AP/wAAH/+AAD//wAD////////////ygAAAAQAAAAIAAAAAEACAAAAAAAAAEAAAAAAAAAAAAAAAEA
+AAABAAAAAAAAQkJCAFhYWACGhoYAmpmZAJycnACko6QA0M/PAObk5QDx7/AA9vb2AAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/
+//8AAAAAAAAAAAAAAAAAAAAAAAAACgoKCgoKCgoKCgoKAAAAAAoBAQEBAQEBAQEBCgAAAAAKAQkJ
+CQkJCQkJAQoAAAAACgEJAgkCCQkBCQEKAAAAAAoBCQQBBgkJCQkBCgAAAAAKAQgCAQIHCQkJAQoA
+AAAACgEJCQIJCQkBCQEKAAAAAAoBCQkICQkJCQkBCgAAAAAKAQkJCQkJCQkJAQoAAAAACgEJAQkB
+CQEBAQEKAAAAAAoBCQkJCQkBAQEDCgAAAAAKAQkJCQkJAQEDCgAAAAAACgEBAQEBAQEECgAAAAAA
+AAoKCgoKCgoKCgAAAAAAAAAAAAAAAAAAAAAAAAAAAP//AADAAwAAwAMAAMADAADAAwAAwAMAAMAD
+AADAAwAAwAMAAMADAADAAwAAwAMAAMAHAADADwAAwB8AAP//AAAoAAAAIAAAAEAAAAABACAAAAAA
+AIAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA9vb2YPb29t/29vb/9vb2//b29v/29vb/9vb2//b29v/29vb/9vb2//b29v/2
+9vb/9vb2//b29v/29vb/9vb2//b29v/29vb/9vb2//b29v/29vbv9vb2gAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAPb29lD29vb/9vb2//b29v/29vb/9vb2//b29v/29vb/9vb2
+//b29v/29vb/9vb2//b29v/29vb/9vb2//b29v/29vb/9vb2//b29v/29vb/9vb2//b29v/29vb/
+9vb2gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA9vb23/b29v+RkZH/QkJC/0JCQv9C
+QkL/QkJC/0JCQv9CQkL/QkJC/0JCQv9CQkL/QkJC/0JCQv9CQkL/QkJC/0JCQv9CQkL/QkJC/0JC
+Qv9CQkL/kZGR//b29v/29vbvAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD29vb/9vb2
+/0JCQv9CQkL/QkJC/0JCQv9CQkL/QkJC/0JCQv9CQkL/QkJC/0JCQv9CQkL/QkJC/0JCQv9CQkL/
+QkJC/0JCQv9CQkL/QkJC/0JCQv9CQkL/9vb2//b29v8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAPb29v/29vb/QkJC/0JCQv/x7/D/8e/w//Hv8P/x7/D/8e/w//Hv8P/x7/D/8e/w//Hv
+8P/x7/D/8e/w//Hv8P/x7/D/8e/w//Hv8P/x7/D/QkJC/0JCQv/29vb/9vb2/wAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAA9vb2//b29v9CQkL/QkJC//Hv8P/x7/D/8e/w//Hv8P/x7/D/
+8e/w//Hv8P/x7/D/8e/w//Hv8P/x7/D/8e/w//Hv8P/x7/D/8e/w//Hv8P9CQkL/QkJC//b29v/2
+9vb/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD29vb/9vb2/0JCQv9CQkL/8e/w//Hv
+8P9CQkL/QkJC/0JCQv9CQkL/QkJC/0JCQv9CQkL/QkJC/0JCQv9CQkL/8e/w//Hv8P/x7/D/8e/w
+/0JCQv9CQkL/9vb2//b29v8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPb29v/29vb/
+QkJC/0JCQv/x7/D/8e/w/0JCQv9CQkL/xcTF/2NiY/9CQkL/QkJC/2NiY//FxMX/QkJC/0JCQv/x
+7/D/QkJC/0JCQv/x7/D/QkJC/0JCQv/29vb/9vb2/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAA9vb2//b29v9CQkL/QkJC//Hv8P/x7/D/QkJC/0JCQv+vrq//8e/w/5qZmf+amZn/8e/w
+/6+ur/9CQkL/QkJC//Hv8P9CQkL/QkJC//Hv8P9CQkL/QkJC//b29v/29vb/AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAD29vb/9vb2/0JCQv9CQkL/8e/w//Hv8P9CQkL/QkJC/25tbv/x
+7/D/8e/w//Hv8P/x7/D/bm1u/0JCQv9CQkL/8e/w//Hv8P/x7/D/8e/w/0JCQv9CQkL/9vb2//b2
+9v8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPb29v/29vb/QkJC/0JCQv/x7/D/8e/w
+/0JCQv9CQkL/eXh4//Hv8P/x7/D/8e/w//Hv8P95eHj/QkJC/0JCQv/x7/D/8e/w//Hv8P/x7/D/
+QkJC/0JCQv/29vb/9vb2/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA9vb2//b29v9C
+QkL/QkJC//Hv8P/x7/D/QkJC/6SjpP/x7/D/8e/w//Hv8P/x7/D/8e/w//Hv8P+ko6T/QkJC//Hv
+8P/x7/D/8e/w//Hv8P9CQkL/QkJC//b29v/29vb/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAD29vb/9vb2/0JCQv9CQkL/8e/w//Hv8P9CQkL/QkJC/0JCQv9YWFj/8e/w//Hv8P9YWFj/
+QkJC/0JCQv9CQkL/8e/w/0JCQv9CQkL/8e/w/0JCQv9CQkL/9vb2//b29v8AAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAPb29v/29vb/QkJC/0JCQv/x7/D/8e/w/0JCQv9CQkL/QkJC/0JC
+Qv+6ubr/xcTF/0JCQv9CQkL/QkJC/0JCQv/x7/D/QkJC/0JCQv/x7/D/QkJC/0JCQv/29vb/9vb2
+/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA9vb2//b29v9CQkL/QkJC//Hv8P/x7/D/
+QkJC/0JCQv9CQkL/QkJC/0JCQv9CQkL/QkJC/0JCQv9CQkL/QkJC//Hv8P/x7/D/8e/w//Hv8P9C
+QkL/QkJC//b29v/29vb/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD29vb/9vb2/0JC
+Qv9CQkL/8e/w//Hv8P/x7/D/8e/w//Hv8P/x7/D/8e/w//Hv8P/x7/D/8e/w//Hv8P/x7/D/8e/w
+//Hv8P/x7/D/8e/w/0JCQv9CQkL/9vb2//b29v8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAPb29v/29vb/QkJC/0JCQv/x7/D/8e/w//Hv8P/x7/D/8e/w//Hv8P/x7/D/8e/w//Hv8P/x
+7/D/8e/w//Hv8P/x7/D/8e/w//Hv8P/x7/D/QkJC/0JCQv/29vb/9vb2/wAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAA9vb2//b29v9CQkL/QkJC//Hv8P/x7/D/8e/w//Hv8P/x7/D/8e/w
+//Hv8P/x7/D/8e/w//Hv8P/x7/D/8e/w//Hv8P/x7/D/8e/w//Hv8P9CQkL/QkJC//b29v/29vb/
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD29vb/9vb2/0JCQv9CQkL/8e/w//Hv8P/x
+7/D/QkJC/0JCQv/x7/D/8e/w//Hv8P9CQkL/QkJC//Hv8P9CQkL/QkJC/0JCQv9CQkL/QkJC/0JC
+Qv9CQkL/9vb2//b29v8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPb29v/29vb/QkJC
+/0JCQv/x7/D/8e/w//Hv8P9CQkL/QkJC//Hv8P/x7/D/8e/w/0JCQv9CQkL/8e/w/0JCQv9CQkL/
+QkJC/0JCQv9CQkL/QkJC/4aGhv/29vb/9vb2/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAA9vb2//b29v9CQkL/QkJC//Hv8P/x7/D/8e/w//Hv8P/x7/D/8e/w//Hv8P/x7/D/8e/w//Hv
+8P/x7/D/QkJC/0JCQv9CQkL/QkJC/0JCQv+Ghob/9vb2//b29v/29vafAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAD29vb/9vb2/0JCQv9CQkL/8e/w//Hv8P/x7/D/8e/w//Hv8P/x7/D/
+8e/w//Hv8P/x7/D/8e/w//Hv8P9CQkL/QkJC/0JCQv9CQkL/hoaG//b29v/29vb/9vb2nwAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPb29v/29vb/QkJC/0JCQv/x7/D/8e/w//Hv
+8P/x7/D/8e/w//Hv8P/x7/D/8e/w//Hv8P/x7/D/8e/w/0JCQv9CQkL/QkJC/4aGhv/29vb/9vb2
+//b29p8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA9vb2//b29v9CQkL/
+QkJC//Hv8P/x7/D/8e/w//Hv8P/x7/D/8e/w//Hv8P/x7/D/8e/w//Hv8P/x7/D/QkJC/0JCQv+G
+hob/9vb2//b29v/29vafAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAD29vb/9vb2/0JCQv9CQkL/QkJC/0JCQv9CQkL/QkJC/0JCQv9CQkL/QkJC/0JCQv9CQkL/QkJC
+/0JCQv9CQkL/hoaG//b29v/29vb/9vb2nwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAPb29t/29vb/hoaG/0JCQv9CQkL/QkJC/0JCQv9CQkL/QkJC/0JCQv9C
+QkL/QkJC/0JCQv9CQkL/QkJC/4aGhv/29vb/9vb2//b29p8AAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA9vb2YPb29v/29vb/9vb2//b29v/29vb/9vb2
+//b29v/29vb/9vb2//b29v/29vb/9vb2//b29v/29vb/9vb2//b29v/29vaPAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA9vb2UPb29t/2
+9vb/9vb2//b29v/29vb/9vb2//b29v/29vb/9vb2//b29v/29vb/9vb2//b29v/29vb/9vb2YAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAP//////////+AAAH/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP
+8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAH/AAAD/w
+AAB/8AAA//AAAf/wAAP/+AAH////////////KAAAABAAAAAgAAAAAQAgAAAAAABABAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPb29v/29vb/9vb2//b29v/29vb/9vb2//b29v/29vb/
+9vb2//b29v/29vb/9vb2/wAAAAAAAAAAAAAAAAAAAAD29vb/QkJC/0JCQv9CQkL/QkJC/0JCQv9C
+QkL/QkJC/0JCQv9CQkL/QkJC//b29v8AAAAAAAAAAAAAAAAAAAAA9vb2/0JCQv/x7/D/8e/w//Hv
+8P/x7/D/8e/w//Hv8P/x7/D/8e/w/0JCQv/29vb/AAAAAAAAAAAAAAAAAAAAAPb29v9CQkL/8e/w
+/1hYWP/x7/D/WFhY//Hv8P/x7/D/QkJC//Hv8P9CQkL/9vb2/wAAAAAAAAAAAAAAAAAAAAD29vb/
+QkJC//Hv8P+amZn/QkJC/6SjpP/x7/D/8e/w//Hv8P/x7/D/QkJC//b29v8AAAAAAAAAAAAAAAAA
+AAAA9vb2/0JCQv/m5OX/WFhY/0JCQv9YWFj/0M/P//Hv8P/x7/D/8e/w/0JCQv/29vb/AAAAAAAA
+AAAAAAAAAAAAAPb29v9CQkL/8e/w//Hv8P9YWFj/8e/w//Hv8P/x7/D/QkJC//Hv8P9CQkL/9vb2
+/wAAAAAAAAAAAAAAAAAAAAD29vb/QkJC//Hv8P/x7/D/5uTl//Hv8P/x7/D/8e/w//Hv8P/x7/D/
+QkJC//b29v8AAAAAAAAAAAAAAAAAAAAA9vb2/0JCQv/x7/D/8e/w//Hv8P/x7/D/8e/w//Hv8P/x
+7/D/8e/w/0JCQv/29vb/AAAAAAAAAAAAAAAAAAAAAPb29v9CQkL/8e/w/0JCQv/x7/D/QkJC//Hv
+8P9CQkL/QkJC/0JCQv9CQkL/9vb2/wAAAAAAAAAAAAAAAAAAAAD29vb/QkJC//Hv8P/x7/D/8e/w
+//Hv8P/x7/D/QkJC/0JCQv9CQkL/hoaG//b29u8AAAAAAAAAAAAAAAAAAAAA9vb2/0JCQv/x7/D/
+8e/w//Hv8P/x7/D/8e/w/0JCQv9CQkL/hoaG//b29u/29vYwAAAAAAAAAAAAAAAAAAAAAPb29v9C
+QkL/QkJC/0JCQv9CQkL/QkJC/0JCQv9CQkL/nJyc//b29s/29vYgAAAAAAAAAAAAAAAAAAAAAAAA
+AAD29vb/9vb2//b29v/29vb/9vb2//b29v/29vb/9vb2//b29s/29vYQAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAD//wAAwAMAAMADAADAAwAAwAMAAMADAADAAwAAwAMAAMADAADAAwAAwAMAAMADAADA
+AwAAwAcAAMAPAAD//wAACw==</value></data><data name="Mesnac_Action_Feeding_Report_LotReport_RecordTime" xml:space="preserve"><value>记录时间</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_AbstractMoveAction_msg40" xml:space="preserve"><value>计划号：{0} 正在生产，不能移动!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_AbstractMoveAction_msg41" xml:space="preserve"><value>上一计划{0}正在生产，不能上移!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_AbstractMoveAction_msg60" xml:space="preserve"><value>计划号：{0} 已下传，不能移动!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_AbstractMoveAction_msg61" xml:space="preserve"><value>上一计划{0}已下传，不能上移!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_AbstractMoveAction_msg51" xml:space="preserve"><value>上一计划{0}未启动，不能上移!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_AbstractMoveAction_msg50" xml:space="preserve"><value>计划号：{0} 未启动，不能移动!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_AbstractMoveAction_msg70" xml:space="preserve"><value>计划号：{0} 只有在未启动的状态下才能进行上移!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_AbstractMoveAction_msg20" xml:space="preserve"><value>计划号：{0} 已终止，不能移动!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_AbstractMoveAction_msg21" xml:space="preserve"><value>上一计划{0}已终止，不能上移!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_AbstractMoveAction_msg11" xml:space="preserve"><value>上一计划{0}已完成，不能上移!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_AbstractMoveAction_msg10" xml:space="preserve"><value>计划号：{0} 已完成，不能移动!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_AbstractMoveAction_msg31" xml:space="preserve"><value>上一计划{0}正在终止，不能上移!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_AbstractMoveAction_msg30" xml:space="preserve"><value>计划号：{0} 正在终止，不能移动!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_AbstractMoveAction_msg80" xml:space="preserve"><value>计划号：{0} 上移时，交换位置的计划也必须是未启动状态!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_AbstractMoveAction_msg90" xml:space="preserve"><value>计划号：{0} 下移时，交换位置的计划也必须是未启动状态!</value></data>
+  <data name="Mesnac_Action_Feeding_Sys_CommonConfigSave_msg1" xml:space="preserve"><value>信息修改成功！</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_FrmInsert_label5_Text" xml:space="preserve"><value>报警位置</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_FrmInsert_label13_Text" xml:space="preserve"><value>下辅机可用</value></data>
+  <data name="Mesnac_Action_Feeding_Product_ProductHelper_PlanDateVerify_msg" xml:space="preserve"><value>请将日期班次调整正确:{0}当前生产日期:{1}当前生产班次:{2}!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtAlarmInfo_FrmInsert_msg8" xml:space="preserve"><value>已存在此报警名称，请输入新的报警名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtAlarmInfo_FrmInsert_msg9" xml:space="preserve"><value>已存在此报警地址的报警位信息!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtAlarmInfo_FrmInsert_msg6" xml:space="preserve"><value>已存在此报警代码，请输入新的报警代码!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtAlarmInfo_FrmInsert_msg7" xml:space="preserve"><value>报警名称不能为空，请输入报警名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtAlarmInfo_FrmInsert_msg4" xml:space="preserve"><value>报警位应为整数!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtAlarmInfo_FrmInsert_msg5" xml:space="preserve"><value>报警代码不能为空，请输入代码名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtAlarmInfo_FrmInsert_msg2" xml:space="preserve"><value>报警地址应为整数!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtAlarmInfo_FrmInsert_msg3" xml:space="preserve"><value>报警位不能为空，请输入报警位!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtAlarmInfo_FrmInsert_msg1" xml:space="preserve"><value>报警地址不能为空，请输入报警地址!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_FrmRecipeSaveAs_lblRecipeMaterialCode_Text" xml:space="preserve"><value>配方编码</value></data>
+  <data name="Mesnac_Action_Feeding_Product_Mix_msg_UnAllowStop" xml:space="preserve"><value>上辅机PLC不允许终止计划，PLC应答值={0}!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtAction_FrmInsert_label1_Text" xml:space="preserve"><value>动作序号</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_RealWeight" xml:space="preserve"><value>实际重量</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubInfo_FrmRubFinder_Text" xml:space="preserve"><value>胶料查询放大器</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_ChamberRealAvgTemp" xml:space="preserve"><value>室温(实际平均)</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptShift_FrmInsert_groupBox1_Text_Query" xml:space="preserve"><value>查询条件</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_FrmInsert_label4_Text" xml:space="preserve"><value>报警名称</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_FrmInsert_label9_Text" xml:space="preserve"><value>胶料称量类型</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_DiscEnergy" xml:space="preserve"><value>开门能量</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmMaintainRecord_FrmSelect_label1_Text" xml:space="preserve"><value>开始时间</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_FrmInsert_label3_Text" xml:space="preserve"><value>报警代码</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtAction_FrmInsert_label3_Text" xml:space="preserve"><value>动作名称</value></data>
+  <data name="Mesnac_Action_Feeding_SystemHelper_msg1" xml:space="preserve"><value>PLC时间[{0:yyyy-MM-dd HH:mm:ss}] PC时间[{1:yyyy-MM-dd HH:mm:ss}] 时差:{2} &gt; 10秒，发起校准请求!</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmMaintainRecord_FrmSelect_label2_Text" xml:space="preserve"><value>结束时间</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_FrmInsert_label2_Text" xml:space="preserve"><value>报警位</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopFault_FrmInsert_groupBox1_Text" xml:space="preserve"><value>停机故障点信息</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_InsertAction_msg2" xml:space="preserve"><value>请选择班组!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_InsertAction_msg1" xml:space="preserve"><value>请选择班次!</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmInsert_groupBox1_Text_Query" xml:space="preserve"><value>查询条件</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_ReportDetailAction_Msg1" xml:space="preserve"><value>请在左侧车次列表选择具体车次</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InsertAction_logContent_10" xml:space="preserve"><value>新建配方，配方界面进入编辑状态!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_ImportAction_msg1" xml:space="preserve"><value>从Excel导入物料数据完毕!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_ImportAction_msg3" xml:space="preserve"><value>从Excel导入物料数据失败:{0}!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_ImportAction_msg2" xml:space="preserve"><value>从Excel中导入数据失败：Excel中没有数据!</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_FrmInsert_label8_Text" xml:space="preserve"><value>报警PLC</value></data>
+  <data name="Mesnac_Action_Feeding_Sys_SystemInitAutoAction_logContent_30" xml:space="preserve"><value>用户登录成功，用户名：{0}，班次：{1}，班组：{2}，用户名已下传至PLC!</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_FrmInsert_label7_Text" xml:space="preserve"><value>报警数据块</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixPowder_msg3" xml:space="preserve"><value>上辅机-粉料称量参数下传PLC失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixPowder_msg2" xml:space="preserve"><value>上辅机-粉料称量参数下传PLC成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixPowder_msg1" xml:space="preserve"><value>确定要下传上辅机-粉料称量参数吗?</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_DeleteAction_logContent_10" xml:space="preserve"><value>计划编号：{0}，删除完毕!</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_FrmInsert_label6_Text" xml:space="preserve"><value>备注</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtAction_FrmInsert_label4_Text" xml:space="preserve"><value>备注</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_PlanHelper_Download" xml:space="preserve"><value>已下传</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_ContextMenu_MoveDown" xml:space="preserve"><value>下移</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_FrmInsert_msg8" xml:space="preserve"><value>此报警PLC中已存在此报警名称，请输入新的报警名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_FrmInsert_msg9" xml:space="preserve"><value>已存在此报警地址的报警位信息!</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_FrmInsert_msg6" xml:space="preserve"><value>已存在此报警代码，请输入新的报警代码!</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_FrmInsert_msg7" xml:space="preserve"><value>报警名称不能为空，请输入报警名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_FrmInsert_msg4" xml:space="preserve"><value>报警位应为整数!</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_FrmInsert_msg5" xml:space="preserve"><value>报警代码不能为空，请输入代码名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_FrmInsert_msg2" xml:space="preserve"><value>报警地址应为整数!</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_FrmInsert_msg3" xml:space="preserve"><value>报警位不能为空，请输入报警位!</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_FrmInsert_msg1" xml:space="preserve"><value>报警地址不能为空，请输入报警地址!</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_FrmInsert_Text" xml:space="preserve"><value>添加报警参数</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_InitAction_MixStepTime" xml:space="preserve"><value>单步时间</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtMillAction_FrmInsert_groupBox1_Text" xml:space="preserve"><value>开炼动作信息</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colMixRollerGap" xml:space="preserve"><value>辊距</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMillPowder_FrmInsert_groupBox1_Text" xml:space="preserve"><value>粉料日罐信息</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcShiftHelper_Mill_msg40" xml:space="preserve"><value>下辅机-系统参数-班次时间下传PLC失败：PLC应答信号(and={0})，PLC不允许下传参数!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcShiftHelper_Mill_msg50" xml:space="preserve"><value>下辅机-系统参数-[{0}]-班次时间下传失败...</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcShiftHelper_Mill_msg20" xml:space="preserve"><value>下辅机-系统参数-班次时间下传PLC失败：向PLC下传请求信号失败!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcShiftHelper_Mill_msg30" xml:space="preserve"><value>下辅机-系统参数-班次时间下传PLC失败：读取PLC应答信号(and=0)超时!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcShiftHelper_Mill_msg10" xml:space="preserve"><value>下辅机-系统参数-班次时间下传PLC失败：在PlcSchema.xml中没有PptShift配置节!</value></data>
+  <data name="Folder_ico" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABNTeXN0
+ZW0uRHJhd2luZy5JY29uAgAAAAhJY29uRGF0YQhJY29uU2l6ZQcEAhNTeXN0ZW0uRHJhd2luZy5T
+aXplAgAAAAIAAAAJAwAAAAX8////E1N5c3RlbS5EcmF3aW5nLlNpemUCAAAABXdpZHRoBmhlaWdo
+dAAACAgCAAAAAAAAAAAAAAAPAwAAAH4FAAACAAABAAEAEBAAAAEACABoBQAAFgAAACgAAAAQAAAA
+IAAAAAEACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEBAP8A/wAA//8AxsbGAISEhAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAQEBAQEBAQEBAQEBAAAAAAEBAAMAAwADAAMAAQAAAAABBAEAAwADAAMAAwABAAAAAQMB
+AwADAAMAAwADAQAAAAEEAwEDAAMAAwADAAMBAAABAwQBAAMAAwADAAMAAQAAAQQDBAEBAQEBAQMA
+AwABAAEDBAMEAwQDBAEBAQEBAQABBAMEAwQDBAMEAwEAAAAAAQUFBQUFBQMBAQEBAAAAAAEAAAAA
+AAABAAAAAAAAAAAAAQEBAQEBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AP//AAD//wAAgAcAAJVXAACKqwAAhVMAAIKpAACFVQAAgAoAAIAAAACABwAAgAcAAL9/AADA/wAA
+//8AAP//AAAL</value></data><data name="Mesnac_Action_Feeding_Product_PptPlan_ShowSelectRecipeAction_msg1" xml:space="preserve"><value>请选择一条计划!</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_UnitNum" xml:space="preserve"><value>设备号</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMixOil_FrmInsert_Text" xml:space="preserve"><value>添加油料日罐信息</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMixOil_FrmInsert_msg4" xml:space="preserve"><value>盛放物料不能为空,请选择盛放物料!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMixOil_FrmInsert_msg1" xml:space="preserve"><value>日罐号不能为空，请输入油料日罐号!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMixOil_FrmInsert_msg3" xml:space="preserve"><value>已存在此油料日罐号，请输入新的油料日罐号!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMixOil_FrmInsert_msg2" xml:space="preserve"><value>日罐号必须为数字!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMkind_FrmInsert_Text_Query" xml:space="preserve"><value>查询物料大类</value></data>
+  <data name="Mesnac_Action_Feeding_Report_PlanLotReport_PlanLotReportSelectAction_Msg1" xml:space="preserve"><value>查询完成</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmMaterialBudget_colMaterialName" xml:space="preserve"><value>物料名称</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmMaterialBudget_colMaterialCode" xml:space="preserve"><value>物料代码</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillRubber_msg1" xml:space="preserve"><value>确定要下传下辅机-胶料称量参数吗?</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillRubber_msg2" xml:space="preserve"><value>下辅机-胶料称量参数下传PLC成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillRubber_msg3" xml:space="preserve"><value>下辅机-胶料称量参数下传PLC失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_FrmInsert_groupBox1_Text_Query" xml:space="preserve"><value>查询条件</value></data>
+  <data name="Mesnac_Action_Feeding_Sys_MixPlc_OnlineMsg" xml:space="preserve"><value>上辅机PLC在线</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptClass_FrmInsert_Text_Query" xml:space="preserve"><value>查询班组</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmPlan_label8_Text" xml:space="preserve"><value>用户计划编号</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_InsertAction_msg2" xml:space="preserve"><value>请先在类别树中选择物料细类!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_InsertAction_msg1" xml:space="preserve"><value>当前选中的是物料大类，请选择物料细类!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_Jar_logContent" xml:space="preserve"><value>罐号：{0}</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubType_FrmInsert_Text_Query" xml:space="preserve"><value>查询胶料类别</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasUnit_FrmInsert_Text" xml:space="preserve"><value>添加设备单元</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasUnit_FrmInsert_msg5" xml:space="preserve"><value>已存在此设备单元名称，请输入新的设备单元名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasUnit_FrmInsert_msg4" xml:space="preserve"><value>设备单元名称不能为空，请输入设备单元名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasUnit_FrmInsert_msg7" xml:space="preserve"><value>请选择罐的类型!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasUnit_FrmInsert_msg6" xml:space="preserve"><value>请设置是否有罐!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasUnit_FrmInsert_msg1" xml:space="preserve"><value>设备单元编号不能为空，请输入设备单元编号!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasUnit_FrmInsert_msg3" xml:space="preserve"><value>已存在此设备单元编号，请输入新的设备单元编号!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasUnit_FrmInsert_msg2" xml:space="preserve"><value>设备单元编号必须为数字!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasUnit_FrmInsert_msg9" xml:space="preserve"><value>请选择工艺分组!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasUnit_FrmInsert_msg8" xml:space="preserve"><value>请选择设备分类!</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_ChamberTemp" xml:space="preserve"><value>室温(设定)</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopType_FrmInsert_label2_Text" xml:space="preserve"><value>停机大类</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg10_10" xml:space="preserve"><value>下传DownloadCode=3至PLC失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_IntervalTime" xml:space="preserve"><value>间隔时间</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmPlan_label2_Text" xml:space="preserve"><value>配方版本</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtCheckScale_SaveAction_msg0" xml:space="preserve"><value>确定要保存吗?</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtCheckScale_SaveAction_msg1" xml:space="preserve"><value>数据验证失败，存在重复项[{0}]!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtCheckScale_SaveAction_msg2" xml:space="preserve"><value>保存成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_Mix_FrmInsert_groupBox1_Text" xml:space="preserve"><value>秤罐映射信息</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmPlan_label3_Text" xml:space="preserve"><value>份    数</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcWeightParHelper_MixRubber_msg40" xml:space="preserve"><value>上辅机-胶料称量参数下传PLC失败：PLC应答信号(and={0})，PLC不允许下传参数!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcWeightParHelper_MixRubber_msg50" xml:space="preserve"><value>上辅机-胶料称量参数下传PLC失败...</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcWeightParHelper_MixRubber_msg20" xml:space="preserve"><value>上辅机-胶料称量参数下传PLC失败：向PLC下传请求信号失败!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcWeightParHelper_MixRubber_msg10" xml:space="preserve"><value>上辅机-胶料称量参数下传PLC失败：在PlcSchema.xml中没有ParMixRubber配置节!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcWeightParHelper_MixRubber_msg30" xml:space="preserve"><value>上辅机-胶料称量参数下传PLC失败：读取PLC应答信号(and=0)超时!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcShiftHelper_Mix_msg40" xml:space="preserve"><value>上辅机-系统参数-班次时间下传PLC失败：PLC应答信号(and={0})，PLC不允许下传参数!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcShiftHelper_Mix_msg50" xml:space="preserve"><value>上辅机-系统参数-[{0}]-班次时间下传失败...</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcShiftHelper_Mix_msg20" xml:space="preserve"><value>上辅机-系统参数-班次时间下传PLC失败：向PLC下传请求信号失败!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcShiftHelper_Mix_msg30" xml:space="preserve"><value>上辅机-系统参数-班次时间下传PLC失败：读取PLC应答信号(and=0)超时!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcShiftHelper_Mix_msg10" xml:space="preserve"><value>上辅机-系统参数-班次时间下传PLC失败：在PlcSchema.xml中没有PptShift配置节!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptShift_FrmInsert_label3_Text" xml:space="preserve"><value>开始时间</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmInsert_msg5" xml:space="preserve"><value>请选择检修是否结束标志！</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmInsert_msg4" xml:space="preserve"><value>请选择检修标志！</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmInsert_msg7" xml:space="preserve"><value>零部件类型检修周期[天](或者开关次数)必须为数字！</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmInsert_msg6" xml:space="preserve"><value>零部件类型检修周期[天](或者开关次数)不能为空，请输入检修周期[天](或者开关次数)！</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmInsert_msg1" xml:space="preserve"><value>零部件名称不能为空，请输入零部件名称！</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmInsert_msg3" xml:space="preserve"><value>请选择零部件类型！</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmInsert_msg2" xml:space="preserve"><value>已存在此零部件名称，请输入新的零部件名称！</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmInsert_Text" xml:space="preserve"><value>添加零部件</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmSelect_Text" xml:space="preserve"><value>零部件维护历史记录</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmPlan_label4_Text" xml:space="preserve"><value>运行模式</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmSelect_groupBox1_Text" xml:space="preserve"><value>停机记录信息</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ReDownloadAction_Mill_Success" xml:space="preserve"><value>下辅机配方重传成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptShift_FrmInsert_label1_Text" xml:space="preserve"><value>班次编号</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_MixRubTime" xml:space="preserve"><value>炼胶时间</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptShift_FrmInsert_label4_Text" xml:space="preserve"><value>结束时间</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopType_FrmInsert_label1_Text" xml:space="preserve"><value>类型名称</value></data>
+  <data name="Mesnac_Action_Feeding_Product_Mill_msg_AnsExpire" xml:space="preserve"><value>读取下辅机PLC应答信号超时!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyAction_msg2_0" xml:space="preserve"><value>计划号：{0}已下传，未启动状态，请使用[修改计划数]进行修改!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyAction_msg2_1" xml:space="preserve"><value>计划号：{0} 已下传，不能修改!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyAction_msg1_3" xml:space="preserve"><value>计划号：{0} 正在终止，不能修改!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyAction_msg1_2" xml:space="preserve"><value>计划号：{0} 已终止，不能修改!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmSelectRecipeVersion_groupBox1_Text" xml:space="preserve"><value>选择配方版本</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcRecipeHelper_msg1" xml:space="preserve"><value>下一个计划的称量信息已下传，不允许配方重传!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMixOil_FrmInsert_Text_Query" xml:space="preserve"><value>查询油料日罐信息</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_InitAction_MixRealSpeed" xml:space="preserve"><value>实际转速</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_InitAction_MixRealPower" xml:space="preserve"><value>实际功率</value></data>
+  <data name="Mesnac_Action_Feeding_Product_FrmRecipeReset_label1_Text" xml:space="preserve"><value>当前配方</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_ExportAction_msg1" xml:space="preserve"><value>导出停机记录数据至Excel成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_ExportAction_msg2" xml:space="preserve"><value>导出停机记录数据至Excel失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptShift_FrmInsert_label2_Text" xml:space="preserve"><value>班次名称</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmPlan_btnSelect_Text" xml:space="preserve"><value>筛选</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmPlan_label1_Text" xml:space="preserve"><value>配方名称</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptClass_FrmInsert_groupBox1_Text" xml:space="preserve"><value>班组信息</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ImportAction_msg6" xml:space="preserve"><value>导入下辅机称量头数据失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ImportAction_msg7" xml:space="preserve"><value>导入密炼步骤数据失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ImportAction_msg4" xml:space="preserve"><value>导入开炼机头数据失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ImportAction_msg5" xml:space="preserve"><value>导入下辅机称量物料数据失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ImportAction_msg2" xml:space="preserve"><value>导入失败，配方备份目录不存在!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ImportAction_msg3" xml:space="preserve"><value>导入开炼步骤数据失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ImportAction_msg1" xml:space="preserve"><value>导入配方会先清除原有配方数据，确定要执行此操作吗?</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ImportAction_msg8" xml:space="preserve"><value>导入密炼机头数据失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ImportAction_msg9" xml:space="preserve"><value>导入上辅机称量物料数据失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_MixCycleTime" xml:space="preserve"><value>循环时间</value></data>
+  <data name="Mesnac_Action_Feeding_DownloadPlc_ErrorText" xml:space="preserve"><value>写入PLC失败!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcPlanHelper_Mill_msg50" xml:space="preserve"><value>下辅机-计划信息下传PLC[{0}]失败...</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcPlanHelper_Mill_msg40" xml:space="preserve"><value>下辅机-计划信息下传PLC失败：PLC应答信号(and={0})，PLC不允许下传参数!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcPlanHelper_Mill_msg15" xml:space="preserve"><value>下辅机-计划信息下传PLC失败：当班计划列表为空!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcPlanHelper_Mill_msg10" xml:space="preserve"><value>下辅机-计划信息下传PLC失败：在PlcSchema.xml中没有PptPlan配置节!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcPlanHelper_Mill_msg30" xml:space="preserve"><value>下辅机-计划信息下传PLC失败：读取PLC应答信号(and=0)超时!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcPlanHelper_Mill_msg20" xml:space="preserve"><value>下辅机-计划信息下传PLC失败：向PLC下传请求信号失败!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_DownloadPlanRecipe_NotifyText_Error2" xml:space="preserve"><value>下传计划配方头数据失败!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_DownloadPlanRecipe_NotifyText_Error3" xml:space="preserve"><value>下传胶料小料称量数据失败!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_DownloadPlanRecipe_NotifyText_Error1" xml:space="preserve"><value>收集计划配方数据失败</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_DownloadPlanRecipe_NotifyText_Error4" xml:space="preserve"><value>下传粉料油料称量数据失败!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_DownloadPlanRecipe_NotifyText_Error5" xml:space="preserve"><value>下传密炼数据失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_DeleteAction_msg50" xml:space="preserve"><value>计划号：{0} 正在生产，不能删除!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_DeleteAction_msg55" xml:space="preserve"><value>计划号：{0}已下传PLC，未启动状态，不能删除!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_DeleteAction_msg40" xml:space="preserve"><value>计划号：{0} 正在终止，不能删除!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_DeleteAction_msg60" xml:space="preserve"><value>计划号：{0} 已下传，不能删除!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_DeleteAction_msg30" xml:space="preserve"><value>计划号：{0} 已终止，不能删除!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_DeleteAction_msg20" xml:space="preserve"><value>计划号：{0} 已完成，不能删除!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_mill_msg10_3_21" xml:space="preserve"><value>向下辅机PLC下传配方名称失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_mill_msg10_3_31" xml:space="preserve"><value>向下辅机PLC下传计划编号失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_FrmImport_label1_Text" xml:space="preserve"><value>选择备份日期</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubInfo_FrmInsert_groupBox1_Text_Query" xml:space="preserve"><value>查询条件</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtTerm_FrmInsert_groupBox1_Text" xml:space="preserve"><value>密炼条件信息</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmPlan_msg1_1" xml:space="preserve"><value>请选择配方版本!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixRubber_FrmInsert_msg10" xml:space="preserve"><value>中速设定值必须为合法小数!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixRubber_FrmInsert_msg11" xml:space="preserve"><value>低速设定值必须为合法小数!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixRubber_FrmInsert_msg12" xml:space="preserve"><value>校正值必须为合法小数!</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmInsert_groupBox1_Text" xml:space="preserve"><value>零部件信息</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmInsert_label6_day_Text" xml:space="preserve"><value>检修周期[天]</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubInfo_FrmInsert_Text" xml:space="preserve"><value>添加胶料</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubInfo_FrmInsert_msg1" xml:space="preserve"><value>胶料代码不能为空，请输入胶料代码!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubInfo_FrmInsert_msg2" xml:space="preserve"><value>已存在此胶料代码，请输入新的胶料代码!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubInfo_FrmInsert_msg3" xml:space="preserve"><value>胶料名称不能为空，请输入胶料名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubInfo_FrmInsert_msg4" xml:space="preserve"><value>已存在此胶料名称，请输入新的胶料名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubInfo_FrmInsert_msg5" xml:space="preserve"><value>胶料类别不能为空，请选择胶料类别!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubInfo_FrmInsert_msg6" xml:space="preserve"><value>胶料代码必须为数字!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubInfo_FrmInsert_msg7" xml:space="preserve"><value>胶料代码必须小于等于9999!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmMaterialBudget_cBoxAllPlan_Text" xml:space="preserve"><value>全选</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_OverTimeSetTime" xml:space="preserve"><value>超时排胶时间</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmMaintainRecord_FrmSelect_groupBox1_Text" xml:space="preserve"><value>维修记录信息</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmMaterialBudget_colRealNum" xml:space="preserve"><value>密炼完成</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubInfo_FrmRubFinder_groupBox1_Text" xml:space="preserve"><value>查询条件</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmInsert_label1_Text" xml:space="preserve"><value>机台</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcPlanHelper_Mix_msg40" xml:space="preserve"><value>上辅机-计划信息下传PLC失败：PLC应答信号(and={0})，PLC不允许下传参数!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcPlanHelper_Mix_msg50" xml:space="preserve"><value>上辅机-计划信息下传PLC[{0}]失败...</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcPlanHelper_Mix_msg20" xml:space="preserve"><value>上辅机-计划信息下传PLC失败：向PLC下传请求信号失败!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcPlanHelper_Mix_msg15" xml:space="preserve"><value>上辅机-计划信息下传PLC失败：当班计划列表为空!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcPlanHelper_Mix_msg10" xml:space="preserve"><value>上辅机-计划信息下传PLC失败：在PlcSchema.xml中没有PptPlan配置节!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcPlanHelper_Mix_msg30" xml:space="preserve"><value>上辅机-计划信息下传PLC失败：读取PLC应答信号(and=0)超时!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_Mill_Download_RecipeName_Err" xml:space="preserve"><value>向下辅机PLC下传配方名称失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_FrmImport_groupBox1_Text" xml:space="preserve"><value>此操作会先清除原有配方，请谨慎操作!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_Mill_FrmInsert_groupBox1_Text_Query" xml:space="preserve"><value>查询条件</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcCheckScaleHelper_MixCheckScale_msg40" xml:space="preserve"><value>上辅机-校秤配方下传PLC失败：PLC应答信号(and={0})，PLC不允许下传参数!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcCheckScaleHelper_MixCheckScale_msg50" xml:space="preserve"><value>上辅机-校秤配方下传失败...</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcCheckScaleHelper_MixCheckScale_msg20" xml:space="preserve"><value>上辅机-校秤配方下传PLC失败：向PLC下传请求信号失败!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcCheckScaleHelper_MixCheckScale_msg30" xml:space="preserve"><value>上辅机-校秤配方下传PLC失败：读取PLC应答信号(and=0)超时!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcCheckScaleHelper_MixCheckScale_msg10" xml:space="preserve"><value>上辅机-校秤配方下传PLC失败：在PlcSchema.xml中没有PmtMixCheckScale配置节!</value></data>
+  <data name="Mesnac_Action_Feeding_Caption_ChangeShift" xml:space="preserve"><value>换班</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_InsertAction_msg1" xml:space="preserve"><value>信息录入成功</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_UndoAction_msg1" xml:space="preserve"><value>无可撤销操作!</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmInsert_label2_Text" xml:space="preserve"><value>班次</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptShift_FrmInsert_Text_Query" xml:space="preserve"><value>查询班次</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_FrmInsert_Text" xml:space="preserve"><value>添加物料</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_FrmInsert_msg1" xml:space="preserve"><value>物料名称不能为空，请输入物料名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_FrmInsert_msg2" xml:space="preserve"><value>数据库中已存在此名称的物料，请使用新的物料名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_FrmInsert_msg3" xml:space="preserve"><value>请选择胶料名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_FrmInsert_msg4" xml:space="preserve"><value>请选择胶料段数!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_FrmInsert_msg5" xml:space="preserve"><value>请选择产生物料!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_RecipeReportAction_msg1" xml:space="preserve"><value>配方编码或版本为空，请重新选择配方</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyPlanNumAction_msg1" xml:space="preserve"><value>没有正在执行的计划！{0}不允许执行此操作!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyPlanNumAction_msg2" xml:space="preserve"><value>当前计划还未下传PLC，不能执行此操作，请点击[修改]进行操作!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyPlanNumAction_msg3" xml:space="preserve"><value>当前计划油1已经称量完成!{0}请当前计划完毕后操作!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyPlanNumAction_msg4" xml:space="preserve"><value>当前计划油2已经称量完成!{0}请当前计划完毕后操作!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyPlanNumAction_msg5" xml:space="preserve"><value>当前计划胶料已经称量完成!{0}请当前计划完毕后操作!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyPlanNumAction_msg6" xml:space="preserve"><value>当前计划炭黑已经称量完成!{0}请当前计划完毕后操作!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyPlanNumAction_msg7" xml:space="preserve"><value>当前计划粉料已经称量完成!{0}请当前计划完毕后操作!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyPlanNumAction_msg8" xml:space="preserve"><value>当前计划设定次数不能低于炭黑称量完成数量!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyPlanNumAction_msg9" xml:space="preserve"><value>当前计划设定次数不能低于胶料称量完成数量!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytBig_FrmInsert_Text" xml:space="preserve"><value>添加大罐物料参数</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytBig_FrmInsert_msg1" xml:space="preserve"><value>大罐号不能为空，请输入大罐号!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytBig_FrmInsert_msg3" xml:space="preserve"><value>已存在此大罐号，请输入新的大罐号!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytBig_FrmInsert_msg2" xml:space="preserve"><value>大罐号必须为数字!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytBig_FrmInsert_msg5" xml:space="preserve"><value>大罐号必须小于等于99!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytBig_FrmInsert_msg4" xml:space="preserve"><value>盛放物料不能为空,请选择盛放物料!</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmInsert_label3_Text" xml:space="preserve"><value>班组</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_PlanHelper_Producting" xml:space="preserve"><value>正在运行</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmSelect_label4_Text" xml:space="preserve"><value>停机大类</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmSelectRecipeVersion_label4_Text" xml:space="preserve"><value>配方版本</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg9_1" xml:space="preserve"><value>手动计划下传失败：{0}!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg8_1" xml:space="preserve"><value>当前计划编号:{0}，下传PLC超过3次，停止下传，请检测通讯是否正常!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg8_0" xml:space="preserve"><value>当前计划编号:{0}，开始第{1}次下传PLC...</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg8_2" xml:space="preserve"><value>当前计划{0}.{1}配方名称{2}.{3}设定{4}车.{5}您确认要下传吗?</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg090" xml:space="preserve"><value>下传自动取样配方失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg080" xml:space="preserve"><value>下传挤出压片配方失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg085" xml:space="preserve"><value>下传胶片冷却配方失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg510" xml:space="preserve"><value>下传炼胶质量配方失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg500" xml:space="preserve"><value>下传标准曲线配方失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmInsert_label4_Text" xml:space="preserve"><value>开始时间</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_RealTolerance" xml:space="preserve"><value>实际误差</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsType_InsertAction_msg1" xml:space="preserve"><value>零部件类型编号最大为99，不能再添加更多零部件类型信息了！</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmSelectRecipeVersion_label3_Text" xml:space="preserve"><value>配方名称</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_SetLowTolerance" xml:space="preserve"><value>设定下误差</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_SerialNumFinish" xml:space="preserve"><value>完成车次</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMkind_FrmInsert_Text" xml:space="preserve"><value>添加物料大类</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMkind_FrmInsert_msg2" xml:space="preserve"><value>此大类名称已存在，请使用新的大类名称！</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMkind_FrmInsert_msg1" xml:space="preserve"><value>大类名称不能为空！</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixOil_msg2" xml:space="preserve"><value>上辅机-油料称量参数下传PLC成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixOil_msg3" xml:space="preserve"><value>上辅机-油料称量参数下传PLC失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixOil_msg1" xml:space="preserve"><value>确定要下传上辅机-油料称量参数吗?</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmInsert_label5_Text" xml:space="preserve"><value>结束时间</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasIkind_FrmInsert_Text_Query" xml:space="preserve"><value>查询物料细类</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptClass_FrmInsert_groupBox1_Text_Query" xml:space="preserve"><value>查询条件</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmInsert_label6_Text" xml:space="preserve"><value>故障类型</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubTyrePart_FrmInsert_label2_Text" xml:space="preserve"><value>部件名称</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_OverEnergySetValue" xml:space="preserve"><value>超能量设定值</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmSelect_label5_Text" xml:space="preserve"><value>停机类型</value></data>
+  <data name="Mesnac_Action_Feeding_Report_PptCool_ReportAction_msg2" xml:space="preserve"><value>导出胶片冷却报表数据至Excel失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Report_PptCool_ReportAction_msg3" xml:space="preserve"><value>未查询到数据！</value></data>
+  <data name="Mesnac_Action_Feeding_Report_PptCool_ReportAction_msg1" xml:space="preserve"><value>导出胶片冷却报表数据至Excel成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_RecipeResetAction_msg1" xml:space="preserve"><value>生产计划还未初始化，请先打开生产计划界面，再进行此操作!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_RecipeResetAction_msg2" xml:space="preserve"><value>没有正在生产的计划，不能进行配方重传!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_RecipeResetAction_msg3" xml:space="preserve"><value>当前计划还未下传PLC，不能进行配方重传!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_RecipeResetAction_msg4" xml:space="preserve"><value>下一个计划的称量信息已下传，不允许配方重传!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_RecipeResetAction_msg5" xml:space="preserve"><value>配方重传成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasIkind_FrmInsert_Text" xml:space="preserve"><value>添加物料细类</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasIkind_FrmInsert_msg2" xml:space="preserve"><value>已存在此细类名称，请输入新的细类名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasIkind_FrmInsert_msg3" xml:space="preserve"><value>所属大类不能为空，请选择所属大类!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasIkind_FrmInsert_msg1" xml:space="preserve"><value>细类名称不能为空，请输入细类名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasIkind_FrmInsert_msg4" xml:space="preserve"><value>统计类别不能为空，请选择统计类别!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMixPowder_FrmInsert_groupBox1_Text" xml:space="preserve"><value>粉料日罐信息</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmInsert_label7_Text" xml:space="preserve"><value>停机类型</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubTyrePart_FrmInsert_label3_Text" xml:space="preserve"><value>备注</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_QualityVal" xml:space="preserve"><value>质量评分</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_Mill_FrmInsert_label3_Text" xml:space="preserve"><value>总罐号</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmInsert_label8_Text" xml:space="preserve"><value>故障点名称</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_CleanDataAction_msg1" xml:space="preserve"><value>确定要删除所有物料数据吗？删除后数据不可恢复，请谨慎操作！</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_CleanDataAction_msg3" xml:space="preserve"><value>清空物料数据失败：{0}!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_CleanDataAction_msg2" xml:space="preserve"><value>清空物料数据完毕!</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmSelect_label3_Text" xml:space="preserve"><value>机台</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_FrmInsert_msg101" xml:space="preserve"><value>请选择报警PLC!</value></data>
+  <data name="Mesnac_Action_Feeding_Sys_MillPlc_OfflineMsg" xml:space="preserve"><value>下辅机PLC离线</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmInsert_label9_Text" xml:space="preserve"><value>停机原因</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colMixEnergy" xml:space="preserve"><value>能量</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_DdoorTemp" xml:space="preserve"><value>卸料门温度(设定)</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_FrmInsert_Text_Query" xml:space="preserve"><value>查询日罐物料参数</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubTyrePart_FrmInsert_label1_Text" xml:space="preserve"><value>部件代码</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMkind_FrmInsert_label1_Text" xml:space="preserve"><value>大类名称</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmSelect_label6_Text" xml:space="preserve"><value>停机故障点</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmSelectRecipeVersion_label2_Text" xml:space="preserve"><value>设定车数</value></data>
+  <data name="Mesnac_Action_Feeding_Product_Mix_msg_AnsExpire" xml:space="preserve"><value>读取上辅机PLC应答信号超时!</value></data>
+  <data name="Mesnac_Action_Feeding_Msg_MixPlcOffLine" xml:space="preserve"><value>上辅机PLC离线!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_Mill_FrmInsert_label1_Text" xml:space="preserve"><value>选择秤</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptClass_FrmInsert_msg1" xml:space="preserve"><value>班组编号不能为空，请输入班组编号!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptClass_FrmInsert_msg2" xml:space="preserve"><value>班组编号必须为数字!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptClass_FrmInsert_msg3" xml:space="preserve"><value>已存在此班组编号，请输入新的班组编号!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptClass_FrmInsert_msg4" xml:space="preserve"><value>班组名称不能为空，请输入班组名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptClass_FrmInsert_msg5" xml:space="preserve"><value>已存在此班组名称，请输入新的班组名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptClass_FrmInsert_Text" xml:space="preserve"><value>添加班组</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubTyrePart_FrmInsert_Text_Query" xml:space="preserve"><value>查询胶料部件</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_MixEndTime" xml:space="preserve"><value>结束时间</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmSelect_label1_Text" xml:space="preserve"><value>开始时间</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmSelectRecipeVersion_label1_Text" xml:space="preserve"><value>当前计划</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtTerm_FrmInsert_msg9" xml:space="preserve"><value>密炼条件地址长度最大为10位！</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtTerm_FrmInsert_msg8" xml:space="preserve"><value>密炼条件序号必须小于等于99!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtTerm_FrmInsert_msg5" xml:space="preserve"><value>密炼条件名称不能为空，请输入条件名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtTerm_FrmInsert_msg4" xml:space="preserve"><value>已存在此密炼条件地址，请输入新的条件地址!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtTerm_FrmInsert_msg7" xml:space="preserve"><value>密炼条件序号必须为数字!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtTerm_FrmInsert_msg6" xml:space="preserve"><value>已存在此密炼条件名称，请输入新的条件名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtTerm_FrmInsert_msg1" xml:space="preserve"><value>密炼条件序号不能为空，请输入条件序号!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtTerm_FrmInsert_msg3" xml:space="preserve"><value>密炼条件地址不能为空，请输入条件地址!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtTerm_FrmInsert_msg2" xml:space="preserve"><value>已存在此密炼条件序号，请输入新的条件序号!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtTerm_FrmInsert_Text" xml:space="preserve"><value>添加密炼条件</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_Mill_FrmInsert_label2_Text" xml:space="preserve"><value>秤内罐号</value></data>
+  <data name="Mesnac_Action_Feeding_OperateType_SystemJob" xml:space="preserve"><value>系统任务</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_MaterialName" xml:space="preserve"><value>物料名称</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_MaterialCode" xml:space="preserve"><value>物料编码</value></data>
+  <data name="Mesnac_Action_Feeding_Report_PptMixCheckScale_ReportAction_msg3" xml:space="preserve"><value>未查询到数据！</value></data>
+  <data name="Mesnac_Action_Feeding_Report_PptMixCheckScale_ReportAction_msg2" xml:space="preserve"><value>导出上校称报表数据至Excel失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Report_PptMixCheckScale_ReportAction_msg1" xml:space="preserve"><value>导出上校称报表数据至Excel成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMillPowder_FrmInsert_label3_Text" xml:space="preserve"><value>备注</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_PlanHelper_UnStart" xml:space="preserve"><value>未执行</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMixPowder_FrmInsert_label3_Text" xml:space="preserve"><value>备注</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_AbstractMoveAction_logContent_10" xml:space="preserve"><value>操作的计划编号：{0}，操作类型：{1}!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_SaveAsAction_msg1" xml:space="preserve"><value>请先选择一个配方!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_SaveAsAction_msg2" xml:space="preserve"><value>配方另存成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMkind_FrmInsert_label2_Text" xml:space="preserve"><value>备注</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmUpdate_label5_Text" xml:space="preserve"><value>检修结束标志</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMillPowder_FrmInsert_label2_Text" xml:space="preserve"><value>盛放物料</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colMillSpeedRatio" xml:space="preserve"><value>速差比</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopType_FrmInsert_msg1" xml:space="preserve"><value>类型名称不能为空，请输入类型名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopType_FrmInsert_msg2" xml:space="preserve"><value>已存在此类型名称，请输入新的类型名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopType_FrmInsert_msg3" xml:space="preserve"><value>请选择停机大类！</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopType_FrmInsert_Text" xml:space="preserve"><value>添加停机类型</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmSelect_label2_Text" xml:space="preserve"><value>结束时间</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmUpdate_label2_Text" xml:space="preserve"><value>零部件类型</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcPlanHelper_ExecStop_Err5" xml:space="preserve"><value>向上辅机PLC下传终止命令已经成功,清除请求信号时失败!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcPlanHelper_ExecStop_Err4" xml:space="preserve"><value>上辅机PLC不允许终止计划，PLC应答值={0}!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcPlanHelper_ExecStop_Err3" xml:space="preserve"><value>读取上辅机PLC应答信号超时!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcPlanHelper_ExecStop_Err2" xml:space="preserve"><value>向上辅机PLC下传终止命令ExchPlanUpd_Req={0}失败!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_PlcPlanHelper_ExecStop_Err1" xml:space="preserve"><value>向上辅机PLC下传计划编号失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtAction_FrmInsert_groupBox1_Text" xml:space="preserve"><value>密炼动作信息</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_ReportAction_msg3" xml:space="preserve"><value>报修成功</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_ReportAction_msg2" xml:space="preserve"><value>该停机记录已经报修，无法重复上报</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_ReportAction_msg1" xml:space="preserve"><value>报修失败</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_DiscTime" xml:space="preserve"><value>开门时间</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_DiscTemp" xml:space="preserve"><value>开门温度</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_UsefulMixTime" xml:space="preserve"><value>有效炼胶时间</value></data>
+  <data name="Mesnac_Action_Feeding_Sys_MixPlc_OfflineMsg" xml:space="preserve"><value>上辅机PLC离线</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colWeightID" xml:space="preserve"><value>序号</value></data>
+  <data name="Mesnac_Action_Feeding_Report_PlanLotReport_AvgValue" xml:space="preserve"><value>平均值</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixRubber_msg1" xml:space="preserve"><value>确定要下传上辅机-胶料称量参数吗?</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixRubber_msg2" xml:space="preserve"><value>上辅机-胶料称量参数下传PLC成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixRubber_msg3" xml:space="preserve"><value>上辅机-胶料称量参数下传PLC失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colMaterialIKindName" xml:space="preserve"><value>物料类型</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ExportAllAction_msg0_1" xml:space="preserve"><value>导出挤出压片配方数据失败！</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ExportAllAction_msg0_3" xml:space="preserve"><value>导出自动取样配方数据失败！</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ExportAllAction_msg0_2" xml:space="preserve"><value>导出胶片冷却配方数据失败！</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ExportAllAction_msg0_5" xml:space="preserve"><value>导出质量参数配方数据失败！</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ExportAllAction_msg0_4" xml:space="preserve"><value>导出标准曲线配方数据失败！</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_InitFormAction_colScaleCode" xml:space="preserve"><value>秤设备</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ModifyAction_logContent_10" xml:space="preserve"><value>开始修改配方-&gt;配方物料编码：{0}，配方物料名称：{1}，配方版本：{2}，配方进入编辑状态!</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_InitAction_MixState" xml:space="preserve"><value>状态</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptShift_FrmInsert_Text" xml:space="preserve"><value>添加班次</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptShift_FrmInsert_msg4" xml:space="preserve"><value>班次名称不能为空，请输入班次名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptShift_FrmInsert_msg5" xml:space="preserve"><value>已存在此班次名称，请输入新的班次名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptShift_FrmInsert_msg2" xml:space="preserve"><value>班次编号必须为数字!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptShift_FrmInsert_msg3" xml:space="preserve"><value>已存在此班次编号，请输入新的班次编号!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptShift_FrmInsert_msg1" xml:space="preserve"><value>班次编号不能为空，请输入班次编号!</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmUpdate_label1_Text" xml:space="preserve"><value>检修标志</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ImportAction_logContent_10" xml:space="preserve"><value>导入配方完毕!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_Mix_CMD_ModifyPlanNum_Err" xml:space="preserve"><value>向上辅机PLC下传修改计划数命令PCcmd={0}失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmSelectRecipeVersion_Text" xml:space="preserve"><value>配方重传</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmSelectRecipeVersion_msg1" xml:space="preserve"><value>请选择要重传的配方版本!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_SaveAction_msgSuccess" xml:space="preserve"><value>配方保存成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_MoveUpAction_msg1" xml:space="preserve"><value>计划号：{0} 目前已是第一个计划!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMixPowder_FrmInsert_label2_Text" xml:space="preserve"><value>盛放物料</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colMixStep" xml:space="preserve"><value>序号</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colMixTemp" xml:space="preserve"><value>温度</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colMixTime" xml:space="preserve"><value>时间</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PmtAlarmInfo_FrmInsert_groupBox1_Text" xml:space="preserve"><value>报警参数信息</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg10_4_2" xml:space="preserve"><value>读取许可字Authorize超时，终止本次计划下传!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg10_4_1" xml:space="preserve"><value>正在读取Authorize许可字...</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg10_2_1" xml:space="preserve"><value>读取PLCok=0超时，下位机处于非空闲状态，终止本次计划，稍后再执行计划!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg10_2_0" xml:space="preserve"><value>正在读取PLCok状态是否空闲且正常...</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_msg10_3_1" xml:space="preserve"><value>正在下传请求信号...</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMillPowder_FrmInsert_label1_Text" xml:space="preserve"><value>日罐号</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colSetLowTolerance" xml:space="preserve"><value>下误差</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SysLog_ExportAction_msg2" xml:space="preserve"><value>导出系统日志至Excel失败:{0}!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SysLog_ExportAction_msg1" xml:space="preserve"><value>导出系统日志至Excel成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmInsert_label13_Text" xml:space="preserve"><value>维修人员</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMixPowder_FrmInsert_label1_Text" xml:space="preserve"><value>日罐号</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_DeleteAction_msg2" xml:space="preserve"><value>确定要删除当前配方吗，删除后数据无法恢复，请谨慎操作!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_DeleteAction_msg1" xml:space="preserve"><value>请先选择一个要删除的配方!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmMaterialBudget_colMillRealNum" xml:space="preserve"><value>开炼完成</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmInsert_label12_Text" xml:space="preserve"><value>是否报修</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtMillAction_FrmInsert_label4_Text" xml:space="preserve"><value>备注</value></data>
+  <data name="Mesnac_Action_Feeding_Report_MaterialCount_Text2" xml:space="preserve"><value>未查询到数据！</value></data>
+  <data name="Mesnac_Action_Feeding_Report_MaterialCount_Text1" xml:space="preserve"><value>查询完成！</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colMaterialCode" xml:space="preserve"><value>物料代码</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colMaterialName" xml:space="preserve"><value>物料名称</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmPlan_Text_Modify" xml:space="preserve"><value>修改计划</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtTerm_FrmInsert_label2_Text" xml:space="preserve"><value>条件地址</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_InitAction_MixRealEnergy" xml:space="preserve"><value>实际能量</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_SetExecuteTypeAction_msg1" xml:space="preserve"><value>确定要修改计划的运行方式吗？</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_SetExecuteTypeAction_msg2" xml:space="preserve"><value>设置成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_SetExecuteTypeAction_msg3" xml:space="preserve"><value>设置失败，原因：未找到对应[PlanExecuteType]的控件!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_RecipeResetAction_logContent_30" xml:space="preserve"><value>计划编号：{0}，配方名称：{1}，配方版本：{2}，配方重传成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_RecipeResetAction_logContent_10" xml:space="preserve"><value>当前计划编号:{0}，开始第{1}次配方重传PLC...</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_RecipeResetAction_logContent_20" xml:space="preserve"><value>当前计划编号:{0}，配方重传PLC超过3次，停止重传，请检测通讯是否正常!</value></data>
+  <data name="Mesnac_Action_Feeding_Caption_MillPLCTimeUpdate" xml:space="preserve"><value>下辅机PLC时间校准</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_FrmRecipeFinder_groupBox1_Text" xml:space="preserve"><value>筛选条件</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillRubber_FrmInsert_msg10" xml:space="preserve"><value>中速设定值必须为合法小数!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillRubber_FrmInsert_msg11" xml:space="preserve"><value>低速设定值必须为合法小数!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillRubber_FrmInsert_msg12" xml:space="preserve"><value>校正值必须为合法小数!</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsType_FrmInsert_groupBox1_Text" xml:space="preserve"><value>零部件类型信息</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtMillAction_FrmInsert_label3_Text" xml:space="preserve"><value>动作名称</value></data>
+  <data name="Mesnac_Action_Feeding_Product_Mix_msg_UnAllowModifyPlanNum" xml:space="preserve"><value>上辅机PLC不允许修改计划数，PLC应答值={0}!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasUnit_FrmInsert_groupBox1_Text" xml:space="preserve"><value>设备单元信息</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_StopAction_msg10" xml:space="preserve"><value>终止称量失败（PLC写入失败）。</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_StopAction_msg11" xml:space="preserve"><value>终止计划命令发送成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyPlanNumAction_msg1_1" xml:space="preserve"><value>请选择一条要修改计划数的计划!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyPlanNumAction_msg2_1" xml:space="preserve"><value>当前计划正在终止，不能执行此操作!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyPlanNumAction_msg2_3" xml:space="preserve"><value>当前计划已完成，不能执行此操作!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ModifyPlanNumAction_msg2_2" xml:space="preserve"><value>当前计划已终止，不能执行此操作!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtTerm_FrmInsert_label1_Text" xml:space="preserve"><value>条件序号</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmInsert_label11_Text" xml:space="preserve"><value>备注</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmUpdate_label9_Text" xml:space="preserve"><value>零部件名称</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMixRubber_FrmInsert_label10_Text" xml:space="preserve"><value>低速设定值</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_InitFormAction_colSysParam" xml:space="preserve"><value>下系统参数</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_InitAction_MixRealPressure" xml:space="preserve"><value>实际压力</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ModifyAction_msg1" xml:space="preserve"><value>请先选择一个要修改的配方!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_RecipeLog_SelectAction_msg2" xml:space="preserve"><value>配方版本不能为空，请选择配方版本！</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_RecipeLog_SelectAction_msg1" xml:space="preserve"><value>配方名称不能为空，请选择配方名称！</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmInsert_label10_Text" xml:space="preserve"><value>处理措施</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtMillAction_FrmInsert_label2_Text" xml:space="preserve"><value>动作地址</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ImportAction_msg0_1" xml:space="preserve"><value>导入质量数配方数据失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ImportAction_msg0_3" xml:space="preserve"><value>导入自动取样配方数据失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ImportAction_msg0_2" xml:space="preserve"><value>导入标准曲线配方数据失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ImportAction_msg0_5" xml:space="preserve"><value>导入挤出压片配方数据失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_ImportAction_msg0_4" xml:space="preserve"><value>导入胶片冷却配方数据失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmMaterialBudget_colRecipeMaterialName" xml:space="preserve"><value>配方名称</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmFaultReason_FrmInsert_Text_Query" xml:space="preserve"><value>查询故障原因与处理措施</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasIkind_FrmInsert_label1_Text" xml:space="preserve"><value>细类名称</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtTerm_FrmInsert_label3_Text" xml:space="preserve"><value>条件名称</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_SaveAction_msgInvalidWeightList" xml:space="preserve"><value>请确保各秤称量配方以[卸料]动作作为结束!{0}以下秤的称量配方不合法：{1}</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasIkind_FrmInsert_label4_Text" xml:space="preserve"><value>备注</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtMillAction_FrmInsert_Text_Query" xml:space="preserve"><value>查询开炼动作</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmInsert_groupBox1_Text" xml:space="preserve"><value>停机记录信息</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_InitAction_MixRamPosition" xml:space="preserve"><value>位置</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_FrmInsert_msg3" xml:space="preserve"><value>已添加过此物料配方，标 * 的为已有配方的物料!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_FrmInsert_msg2" xml:space="preserve"><value>上辅机配方物料不能是原材料和小料!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_FrmInsert_msg1" xml:space="preserve"><value>请选择物料!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtAction_FrmInsert_groupBox1_Text_Query" xml:space="preserve"><value>查询条件</value></data>
+  <data name="Mesnac_Action_Feeding_OperateType_ProductPlan" xml:space="preserve"><value>生产计划</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopRecord_FrmSelect_Text" xml:space="preserve"><value>查询停机记录</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmFaultReason_FrmInsert_groupBox1_Text" xml:space="preserve"><value>故障原因与处理措施信息</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_Mix_FrmInsert_groupBox1_Text_Query" xml:space="preserve"><value>查询条件</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colSetWeight" xml:space="preserve"><value>设定</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_OverTimeMark" xml:space="preserve"><value>超时排胶标志</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtMillAction_FrmInsert_label1_Text" xml:space="preserve"><value>动作序号</value></data>
+  <data name="Mesnac_Action_Feeding_Product_Mill_CMD_ModifyPlanNum_Err" xml:space="preserve"><value>向下辅机PLC下传修改计划数命令PCcmd={0}失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_StopAction_msg6_1" xml:space="preserve"><value>请选择一条要终止的计划!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_StopAction_msg7_1" xml:space="preserve"><value>当前计划未启动，不能执行此操作!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_StopAction_msg7_3" xml:space="preserve"><value>当前计划已完成，不能执行此操作!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_StopAction_msg7_2" xml:space="preserve"><value>当前计划已终止，不能执行此操作!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasIkind_FrmInsert_label2_Text" xml:space="preserve"><value>所属大类</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopType_FrmInsert_groupBox1_Text" xml:space="preserve"><value>停机类型信息</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_DownloadPlanRecipe_Error3" xml:space="preserve"><value>计划配方信息下传PLC完成后:读取PLC应答信号(Ans={0})超时(PLC未及时回复)!</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_DownloadPlanRecipe_Error2" xml:space="preserve"><value>通知PLC下传结束,写入失败.</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_DownloadPlanRecipe_Error1" xml:space="preserve"><value>通知PLC开始下传,写入失败.</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_DownloadPlanRecipe_Error7" xml:space="preserve"><value>清除交互信号失败</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_DownloadPlanRecipe_Error6" xml:space="preserve"><value>计划配方信息下传PLC完成后:读取PLC应答信号(Ans={0}),PLC回复下传成功.</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_DownloadPlanRecipe_Error5" xml:space="preserve"><value>计划配方信息下传PLC完成后:读取PLC应答信号(Ans={0}),PLC回复超时(因上位机下传时间过长导致超时).</value></data>
+  <data name="Mesnac_Action_Feeding_FeedingPlc_DownloadPlanRecipe_Error4" xml:space="preserve"><value>计划配方信息下传PLC完成后:读取PLC应答信号(Ans={0}),PLC拒绝下传.</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_lblRecipeStateName" xml:space="preserve"><value>全部</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasIkind_InsertAction_msg1" xml:space="preserve"><value>细类代号最大为99，不能添加更多细类信息了!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMkind_FrmInsert_groupBox1_Text" xml:space="preserve"><value>物料大类信息</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_NotifyText_2" xml:space="preserve"><value>下传主配方...</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_NotifyText_3" xml:space="preserve"><value>下传上辅机称量配方...</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_NotifyText_1" xml:space="preserve"><value>收集计划配方数据...</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_NotifyText_6" xml:space="preserve"><value>下传开炼机配方...</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_NotifyText_7" xml:space="preserve"><value>下传开始称量信号...</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_NotifyText_4" xml:space="preserve"><value>下传密炼机配方...</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_NotifyText_5" xml:space="preserve"><value>下传下辅机称量配方...</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_NotifyText_8" xml:space="preserve"><value>下传开始密炼信号...</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_ExecuteAction_NotifyText_9" xml:space="preserve"><value>更新关联数据...</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMaterial_FrmInsert_Text_Query" xml:space="preserve"><value>查询物料</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillRubber_FrmInsert_label2_Text" xml:space="preserve"><value>设备单元</value></data>
+  <data name="Mesnac_Action_Feeding_Report_StandardLine_InitStandardLineAction_Msg1" xml:space="preserve"><value>未查询到该配方的标准曲线</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtTerm_FrmInsert_label4_Text" xml:space="preserve"><value>备注</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colMiillCollDeviceSpeed" xml:space="preserve"><value>冷却鼓速度</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmInsert_Text_Query" xml:space="preserve"><value>查询零部件</value></data>
+  <data name="Mesnac_Action_Feeding_SystemHelper_msg40" xml:space="preserve"><value>PLC时间校准成功!</value></data>
+  <data name="Mesnac_Action_Feeding_SystemHelper_msg20" xml:space="preserve"><value>读取PLC时间校准应答信号(Ans=0)超时!</value></data>
+  <data name="Mesnac_Action_Feeding_SystemHelper_msg10" xml:space="preserve"><value>向PLC下传时间校准请求信号失败!</value></data>
+  <data name="Mesnac_Action_Feeding_SystemHelper_msg30" xml:space="preserve"><value>PLC时间校准失败(Ans={0})!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_FrmRecipeSaveAs_msg4" xml:space="preserve"><value>此配方名称已存在，请输入新的配方名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_FrmRecipeSaveAs_msg3" xml:space="preserve"><value>此配方编码已存在，请输入新的配方编码!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_FrmRecipeSaveAs_msg2" xml:space="preserve"><value>请输入配方名称!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_FrmRecipeSaveAs_msg1" xml:space="preserve"><value>请输入配方编码!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_FrmRecipeSaveAs_Text" xml:space="preserve"><value>配方另存为...</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillRubber_FrmInsert_label3_Text" xml:space="preserve"><value>高中转换重量值</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colMillRollerGap" xml:space="preserve"><value>辊距</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasIkind_FrmInsert_label3_Text" xml:space="preserve"><value>统计类别</value></data>
+  <data name="Mesnac_Action_Feeding_Report_PlanLotReport_MixValue" xml:space="preserve"><value>最小值</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasRubType_FrmInsert_groupBox1_Text" xml:space="preserve"><value>胶料类别信息</value></data>
+  <data name="Mesnac_Action_Feeding_Report_PlanLotReport_Variance" xml:space="preserve"><value>方差</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopType_FrmInsert_Text_Query" xml:space="preserve"><value>查询停机类型</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colMixPowerLimit" xml:space="preserve"><value>功率限制</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_RollRealAvgTemp" xml:space="preserve"><value>转子温度(实际平均)</value></data>
+  <data name="Mesnac_Action_Feeding_Report_MaterialCount_ReportAction_msg1" xml:space="preserve"><value>导出物料统计数据至Excel成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Report_MaterialCount_ReportAction_msg3" xml:space="preserve"><value>未查询到数据！</value></data>
+  <data name="Mesnac_Action_Feeding_Report_MaterialCount_ReportAction_msg2" xml:space="preserve"><value>导出物料统计数据至Excel失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasUnit_FrmInsert_label2_Text" xml:space="preserve"><value>设备单元名称</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_Mill_FrmInsert_msg6" xml:space="preserve"><value>秤内罐号必须小于等于99!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_Mill_FrmInsert_msg5" xml:space="preserve"><value>秤内罐号重复，请重新输入!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_Mill_FrmInsert_msg4" xml:space="preserve"><value>请选择总罐号!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_Mill_FrmInsert_msg3" xml:space="preserve"><value>秤内罐号必须为数字!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_Mill_FrmInsert_msg2" xml:space="preserve"><value>请输入秤内罐号!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_Mill_FrmInsert_msg1" xml:space="preserve"><value>请选择秤!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_StopAction_msg9" xml:space="preserve"><value>终止密炼失败（PLC写入失败）。</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_StopAction_msg8" xml:space="preserve"><value>当前计划{0}设定{1}车,{2}您确认暂停?</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_StopAction_msg5" xml:space="preserve"><value>请把计划调整到正确的日期和班组后再进行终止!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_StopAction_msg4" xml:space="preserve"><value>密炼机内有料,不能终止计划!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_StopAction_msg7" xml:space="preserve"><value>当前计划还未下传PLC，不能执行此操作!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_StopAction_msg6" xml:space="preserve"><value>还没有正在执行的计划，无法终止!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_StopAction_msg3" xml:space="preserve"><value>PLC连接异常，不能终止计划{0}请在PLC连接正常后再进行“终止”操作。</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_StopAction_msg2" xml:space="preserve"><value>本地数据库连接异常，不能终止计划{0}请在数据库连接正常后再进行“终止”操作。</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_Mill_FrmInsert_Text" xml:space="preserve"><value>添加秤罐映射信息</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasUnit_FrmInsert_label3_Text" xml:space="preserve"><value>备注</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_SideTemp" xml:space="preserve"><value>侧壁温度(设定)</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_FrmInsert_Text" xml:space="preserve"><value>添加日罐物料参数</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_FrmInsert_msg4" xml:space="preserve"><value>盛放物料不能为空,请选择秤类别和盛放物料!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_FrmInsert_msg1" xml:space="preserve"><value>罐号不能为空，请输入罐号!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_FrmInsert_msg2" xml:space="preserve"><value>罐号必须为数字!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_FrmInsert_msg3" xml:space="preserve"><value>秤类别不能为空,请选择秤类别!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillRubber_FrmInsert_label6_Text" xml:space="preserve"><value>校正值</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmSelect_label1" xml:space="preserve"><value>开始时间</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmPartsDetail_FrmSelect_label2" xml:space="preserve"><value>结束时间</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmMaterialBudget_colPlanNum" xml:space="preserve"><value>设定</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_JarSerial" xml:space="preserve"><value>罐号</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMixPowder_FrmInsert_groupBox1_Text_Query" xml:space="preserve"><value>查询条件</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_WeightEndTime" xml:space="preserve"><value>称量结束时间</value></data>
+  <data name="Mesnac_Action_Feeding_Product_FrmRecipeReset_Text" xml:space="preserve"><value>重传配方</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytBig_FrmInsert_groupBox1_Text" xml:space="preserve"><value>大罐物料参数信息</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillRubber_FrmInsert_label7_Text" xml:space="preserve"><value>点动时间</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_DeleteAction_msg4" xml:space="preserve"><value>请选择一条要删除的计划!</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_DeleteAction_msg1" xml:space="preserve"><value>您确认要删除当前计划（计划号：{0}）吗？</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMixOil_FrmInsert_label2_Text" xml:space="preserve"><value>盛放物料</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMixPowder_FrmInsert_Text_Query" xml:space="preserve"><value>查询粉料日罐信息</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_SaveAction_msgError" xml:space="preserve"><value>配方保存异常: </value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_ContextMenu_MoveUp" xml:space="preserve"><value>上移</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasUnit_FrmInsert_label6_Text" xml:space="preserve"><value>设备分类</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtTerm_FrmInsert_Text_Query" xml:space="preserve"><value>查询密炼条件</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMixOil_FrmInsert_label3_Text" xml:space="preserve"><value>备注</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtMillSysParam_SaveAction_msg1" xml:space="preserve"><value>确定要保存吗?</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtMillSysParam_SaveAction_msg2" xml:space="preserve"><value>数据验证失败，存在重复项[{0}]!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtMillSysParam_SaveAction_msg3" xml:space="preserve"><value>保存成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Msg_MillPlcOffLine" xml:space="preserve"><value>下辅机PLC离线!</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasEquipUnit_msg2_1" xml:space="preserve"><value>机台编号格式不正确(2位工序代号+1位0填充+2位机台代号,示例:01002)！</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_JarMixOil_FrmInsert_groupBox1_Text_Query" xml:space="preserve"><value>查询条件</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillRubber_FrmInsert_label1_Text" xml:space="preserve"><value>参数序号</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasUnit_FrmInsert_label7_Text" xml:space="preserve"><value>工艺分组</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytJar_FrmInsert_label3_Text" xml:space="preserve"><value>盛放物料</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_NewSelectAction_msg1" xml:space="preserve"><value>所设置时间间隔过长，请小于或等于15天！</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PptAlarmData_ExportAction_msg1" xml:space="preserve"><value>导出报警日志至Excel成功!</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PptAlarmData_ExportAction_msg3" xml:space="preserve"><value>查询结果为空，请重新查询!</value></data>
+  <data name="Mesnac_Action_Feeding_Alarm_PptAlarmData_ExportAction_msg2" xml:space="preserve"><value>导出报警日志至Excel失败:{0}!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_SaveAsAction_logContent_10" xml:space="preserve"><value>配方另存成功！源配方信息-&gt;配方物料编码：{0}，配方物料名称：{1}，配方版本：{2}，另存配方信息-&gt;配方物料编码：{3}，配方物料名称：{4}，配方版本：{5}</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_SytBig_FrmInsert_groupBox1_Text_Query" xml:space="preserve"><value>查询条件</value></data>
+  <data name="Mesnac_Action_Feeding_Caption_MixPLCTimeUpdate" xml:space="preserve"><value>上辅机PLC时间校准</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_MixTime" xml:space="preserve"><value>密炼时间</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_MixMode" xml:space="preserve"><value>密炼模式</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasUnit_FrmInsert_label1_Text" xml:space="preserve"><value>设备单元编号</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_colSeqIndex" xml:space="preserve"><value>序号</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_DiscNum" xml:space="preserve"><value>第几次卸料</value></data>
+  <data name="Mesnac_Action_Feeding_Equip_EqmStopFault_FrmInsert_groupBox1_Text_Query" xml:space="preserve"><value>查询条件</value></data>
+  <data name="Mesnac_Action_Feeding_Basic_BasMkind_FrmInsert_groupBox1_Text_Query" xml:space="preserve"><value>查询条件</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtCheckScale_DownloadAction_msg1" xml:space="preserve"><value>下传校秤配方完毕!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtCheckScale_DownloadAction_msg2" xml:space="preserve"><value>下传校秤配方失败!</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_PmtRecipe_InitFormAction_ContextMenu_Insert" xml:space="preserve"><value>插入</value></data>
+  <data name="Mesnac_Action_Feeding_Product_PptPlan_FrmMaterialBudget_colPlanID" xml:space="preserve"><value>计划号</value></data>
+  <data name="Mesnac_Action_Feeding_Technical_ParMillRubber_FrmInsert_label4_Text" xml:space="preserve"><value>中低转换重量值</value></data>
+  <data name="Mesnac_Action_Feeding_Report_LotReport_InPolyMaxTemp" xml:space="preserve"><value>进料最高温度</value></data>
+  </root>

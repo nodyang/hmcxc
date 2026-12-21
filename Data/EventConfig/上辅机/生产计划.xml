@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="生产计划">
+            <Action action="91D3FDD163694C3DB01B9508E9934E52">
+                <Caption>计划执行</Caption>
+                <Remark>执行生产计划</Remark>
+            </Action>
+        </Path>
+        <Path path="生产计划">
+            <Action action="AA53B432E5AB4BF0B58630C91B605874">
+                <Caption>暂停计划</Caption>
+                <Remark>暂停生产计划</Remark>
+            </Action>
+        </Path>
+        <Path path="生产计划">
+            <Action action="DE58022697CD43B7B40698CD0F8D57D6">
+                <Caption>修改生产数量</Caption>
+                <Remark>修改生产数量</Remark>
+            </Action>
+        </Path>
+        <Path path="生产计划">
+            <Action action="57CA5617F77442CC9E09DF250FDAA2F4">
+                <Caption>修改称重次数</Caption>
+                <Remark>修改称重次数</Remark>
+            </Action>
+        </Path>
+        <Path path="生产计划">
+            <Action action="E0C705F4EE8A49A182759C123F9F0BC3">
+                <Caption>输入条码</Caption>
+                <Remark>手动输入条码</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <Design action="91D3FDD163694C3DB01B9508E9934E52">
+            <!--<Runtime action="3C28DB9BA31F45289DA1881B110BE2C5"/>--><!--PLC管理 OnFinishBatch-->
+            <Runtime action="53EF720377F94D2896C0374B48AA6709"/>
+        </Design>
+        <Design action="AA53B432E5AB4BF0B58630C91B605874">
+            <Runtime action="16242B566AFD4419BD1B2BD824B26863"/>
+        </Design>
+        <Design action="DE58022697CD43B7B40698CD0F8D57D6">
+            <Runtime action="F1B59BF9B9CB4F359E0898DCA072AD80"/>
+        </Design>
+        <Design action="57CA5617F77442CC9E09DF250FDAA2F4">
+            <Runtime action="900E1D90C2AC4A61823CE075B6633B6C"/>
+        </Design>
+        <Design action="E0C705F4EE8A49A182759C123F9F0BC3">
+            <Runtime action="3286FAC921C1439782E3B6134B010A80"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="53EF720377F94D2896C0374B48AA6709" class="Mesnac.Action.Feeding.ProducingPlan.ExecutePlan"/>
+            <Action action="16242B566AFD4419BD1B2BD824B26863" class="Mesnac.Action.Feeding.FeedingPlc.PausePlan"/>
+            <Action action="F1B59BF9B9CB4F359E0898DCA072AD80" class="Mesnac.Action.Feeding.FeedingPlc.ModifyPlanNum"/>
+            <Action action="900E1D90C2AC4A61823CE075B6633B6C" class="Mesnac.Action.Feeding.FeedingPlc.ModifyWeightNum"/>
+            <Action action="3286FAC921C1439782E3B6134B010A80" class="Mesnac.Action.Feeding.ProducingPlan.InputBarcode"/>
+        </Import>
+    </Runtime>
+</ActionService>

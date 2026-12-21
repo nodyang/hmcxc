@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="基础数据维护/胶料类别">
+          <Action action="35EB302010D94B288E8372A362133AD4">
+            <Caption>查询</Caption>
+            <Remark>查询胶料类别信息</Remark>
+          </Action>
+            <Action action="E52D2A3CE1A948A6944020580482D89E">
+                <Caption>添加</Caption>
+                <Remark>添加胶料类别</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+      <!--查询-->
+      <Design action="35EB302010D94B288E8372A362133AD4">
+        <Runtime action="A86AE5B182974CEB953E5EFA98CCBB02"/>
+      </Design>
+        <!--添加-->
+        <Design action="E52D2A3CE1A948A6944020580482D89E">
+            <Runtime action="4DD6B037C4C34EE6987006BDA05028B3"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="A86AE5B182974CEB953E5EFA98CCBB02" class="Mesnac.Action.Feeding.Basic.BasRubType.SelectAction"/>
+            <Action action="4DD6B037C4C34EE6987006BDA05028B3" class="Mesnac.Action.Feeding.Basic.BasRubType.InsertAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

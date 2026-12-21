@@ -1,0 +1,1036 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+    <!--配方相关参数交互下传区-->
+    <PlcPlanAndRecipeWrite>
+      <!--计划配方头_DownLoad_Head Length= 100 x 1 = 100 -->
+      <PlanRecipeData count="1" equip="Recipe_Data_Download_BaseInf">
+        <add equip="DownLoad_H_Year" len="1" datatype="Int16" />                                      <!-- 年 -->
+        <add equip="DownLoad_H_Month" len="1" datatype="Int16" />                                     <!-- 月 -->
+        <add equip="DownLoad_H_Date" len="1" datatype="Int16" />                                      <!-- 日 -->
+        <add equip="DownLoad_H_Hour" len="1" datatype="Int16" />                                      <!-- 时 -->
+        <add equip="DownLoad_H_Minute" len="1" datatype="Int16" />                                    <!-- 分 -->
+        <add equip="DownLoad_H_Second" len="1" datatype="Int16" />                                    <!-- 秒 -->
+        <add equip="DownLoad_MachineCode" len="2" datatype="string" />                                <!-- 机台号 -->
+        <add equip="DownLoad_MixerCode" len="1" datatype="Int16" />                                   <!-- 密炼机台号 -->
+        <add equip="" len="1" datatype="Int16" />                                                     <!-- 备用 -->
+        <add equip="DownLoad_PlanSerial" field="Plan_Serial" len="1" datatype="Int16" />              <!-- 计划序号 -->
+        <add equip="DownLoad_ValidDays" len="1" datatype="Int16" />                                   <!-- 有效天数 -->
+        <add equip="DownLoad_PlanID" field="Plan_Id" len="8" datatype="string" />                     <!-- 计划号 -->
+        <add equip="DownLoad_PlanBatch" field="Plan_Id" len="8" datatype="string" />                  <!-- 计划批号 -->
+        <add equip="DownLoad_PlanCode" field="Recipe_Name" len="20" datatype="string" />              <!-- 计划代码（配方名称）-->
+        <add equip="DownLoad_PlanNum" field="Plan_Num" len="1" datatype="Int16" />                    <!-- 设定数量 -->
+        <add equip="DownLoad_RemainingNumber" field="Plan_Num" len="1" datatype="Int16" />            <!-- 剩余数量 -->
+        <add equip="DownLoad_TotalSetWeight" len="2" datatype="Int32" />                              <!-- 设定总重 -->
+        <add equip="DownLoad_TotalErrorWeight" len="1" datatype="Int16" />                            <!-- 设定总误差 -->
+        <add equip="DownLoad_1LOT" len="1" datatype="Int16" />                                        <!-- 一托盘车放多少包小料 -->
+        <add equip="DownLoad_PlanShift" field="Shift_Id" len="1" datatype="Int16" />                  <!-- 班次 -->
+        <add equip="DownLoad_SeparateNum" len="1" datatype="Int16" />                                 <!-- 备用 -->
+        <add equip="DownLoad_WeightMan" len="2" datatype="string" />                                  <!-- 配料工代号 -->
+        <add equip="DownLoad_StockMan" len="2" datatype="string" />                                   <!-- 投料工代号 -->
+        <add equip="" len="2" datatype="Int16" />                                                     <!-- 备用 -->
+        <add equip="DownLoad_NextPlanCode" len="20" datatype="string" />                              <!-- 下一配方名 -->
+        <add equip="DownLoad_NextTotalSetWeight" len="2" datatype="Int32" />                          <!-- 下一配方总重 -->
+        <add equip="DownLoad_NextPlanNum" len="1" datatype="Int16" />                                 <!-- 下一配方车数 -->
+        <add equip="" field="" len="15" datatype="Int16" />                                           <!-- 备用-->
+      </PlanRecipeData>
+
+      <!--计划物料信息_DownLoad_Material Length= 25 x 20 = 500 -->
+      <PlanMaterialData count="25" equip="Hopper_Recipe_Detail_Inf">
+        <add equip="DownLoad_BinNo" len="1" datatype="Int16" />                                         <!-- 料仓号 -->
+        <add equip="DownLoad_WeightSerial" field="Weight_Id" len="1" datatype="Int16" />                <!-- 物料序号 -->
+        <add equip="DownLoad_SetWeight" field="Set_Weight" len="2" datatype="Int32" />                  <!-- 设定重量 -->
+        <add equip="DownLoad_SetError" field="Set_Error" len="1" datatype="Int16" />                    <!-- 设定误差 -->
+        <add equip="DownLoad_MaterialCode" len="7" datatype="string" />                                 <!-- 物料代码 -->
+        <add equip="DownLoad_MaterialName" len="7" datatype="string" />                                 <!-- 物料名称 -->
+        <add equip="" field="" len="1" datatype="Int16" />                                              <!-- 备用-->
+      </PlanMaterialData>
+      
+      <!--所有正常物料代码名称信息_DownLoad_NormalMaterialInfo Length= 40 x 40 = 1600 -->
+      <NormalMaterialData count="40" equip="NormalMInfo">
+        <add equip="DownLoad_MaterialCode" field="MaterialCode"  len="20" datatype="string" />          <!-- 物料代码 -->
+        <add equip="DownLoad_MaterialName" field="MaterialName"  len="20" datatype="string" />          <!-- 物料名称 -->
+      </NormalMaterialData>
+      
+      <!--所有手工物料代码名称信息_DownLoad_ManualMaterialInfo Length= 40 x 40 = 1600 -->
+      <ManualMaterialData count="40" equip="ManualMInfo">
+        <add equip="DownLoad_MaterialCode" field="MaterialCode"  len="20" datatype="string" />          <!-- 物料代码 -->
+        <add equip="DownLoad_MaterialName" field="MaterialName"  len="20" datatype="string" />          <!-- 物料名称 -->
+      </ManualMaterialData>
+
+      <!--PC计划信息更改下传_DownLoad_PlanModifyData Length= 18 x 1 = 18 -->
+      <PlanModifyData count="1" equip="Plan_To_Plc">
+        <add equip="DownLoad_PlanSerial" len="1" datatype="Int16" />                                    <!-- 计划序号 -->
+        <add equip="DownLoad_PlanCommand" len="1" datatype="Int16" />                                   <!-- 计划命令 -->
+        <add equip="DownLoad_PlanNum" len="1" datatype="Int16" />                                       <!-- 设定数量 -->
+        <add equip="DownLoad_RealNum" len="1" datatype="Int16" />                                       <!-- 剩余数量 -->
+        <add equip="" field="" len="13" datatype="Int16" />                                             <!-- 备用-->
+      </PlanModifyData>
+
+    </PlcPlanAndRecipeWrite>
+
+    <!--报表存盘配置-->
+    <CWSSPlcSaveRead>
+      <!--实箱下线信息存盘配置 length = 62 x 1 = 62 -->
+      <InOutInfo targetTable="LR_MCCInOutInfo" count="1" equip="Report_InOutData">
+        <add equip="RFID" field="RFID" len="6" datatype="string" />                         <!-- RFID -->
+        <add equip="LineReady" field="LineReady" len="1" datatype="Int16" />                <!-- 准备信号 -->
+        <add equip="MachineNum" field="Equip_code" len="1" datatype="Int16" />              <!-- 机台号 -->
+        <add equip="Plan_Serial" field="Plan_Serial" len="1" datatype="Int16" />            <!-- 计划序号 -->
+        <add equip="StockNum" field="StockNum" len="1" datatype="Int16" />                  <!-- 分包数 -->
+        <add equip="Plan_ID" field="Plan_ID" len="8" datatype="string" />                   <!-- 计划号 -->
+        <add equip="Plan_Btch" field="Plan_Btch" len="8" datatype="string" />               <!-- 批号 -->
+        <add equip="Plan_Code" field="Plan_Code" len="20" datatype="string" />              <!-- 配方名称 -->
+        <add equip="Plan_Num" field="Plan_Num" len="1" datatype="Int16" />                  <!-- 设定数量 -->
+        <add equip="Remain_Num" field="Remain_Num" len="1" datatype="Int16" />              <!-- 剩余数量 -->
+        <add equip="Total_Weight" field="Total_Weight" len="2" datatype="Int32" />          <!-- 设定总重 -->
+        <add equip="Total_Tolerance" field="Total_Tolerance" len="1" datatype="Int16" />    <!-- 设定总误差 -->
+        <add equip="Lot_Number" field="Lot_Number" len="1" datatype="Int16" />              <!-- 一托盘车放多少包小料 -->
+        <add equip="PlanShift" field="PlanShift" len="1" datatype="Int16" />                <!-- 班次 -->
+        <add equip="SecNum" field="SecNum" len="1" datatype="Int16" />                      <!-- 分包后车次 -->
+        <add equip="Weigh_Operetor" field="Weigh_Operetor" len="2" datatype="string" />     <!-- 配料工代号 -->
+        <add equip="Stock_Man" field="Stock_Man" len="2" datatype="string" />               <!-- 投料工代号 -->
+        <add equip="SecWeight" field="SecWeight" len="2" datatype="Int32" />                <!-- 分包重量 -->
+        <add equip="CheckWeight" field="CheckWeight" len="2" datatype="Int32" />            <!-- 检量重量（实际重量） -->
+      </InOutInfo>
+      
+      <!--称量报表基本信息存盘配置 length = 98 x 1 = 98 -->
+      <WeighDataInfo targetTable="LR_lot" count="1" equip="Report_Update_Block_BaseInf">
+        <add equip="Read_PlanSerial" len="1" datatype="Int16" />                                          <!-- 计划序号 -->
+        <add equip="" len="1" datatype="Int16" />                                                         <!-- 备用 -->
+        <add equip="Read_PlanID" field="Plan_id" len="8" datatype="string" />                             <!-- 计划号 -->
+        <add equip="Read_PlanBatch" field="Plan_id" len="8" datatype="string" />                          <!-- 计划批号 -->
+        <add equip="Read_PlanCode" len="20" datatype="string" />                                          <!-- 计划代码（配方名称） -->
+        <add equip="Read_PlanNum" len="1" datatype="Int16" />                                             <!-- 设定数量 -->
+        <add equip="Read_RemainingNumber" len="1" datatype="Int16" />                                     <!-- 剩余数量 -->
+        <add equip="Read_TotalSetWeight" len="2" datatype="Int32" />                                      <!-- 设定总重 -->
+        <add equip="Read_TotalErrorWeight" len="1" datatype="Int16" />                                    <!-- 设定总误差 -->
+        <add equip="Read_1LOT" len="1" datatype="Int16" />                                                <!-- 一托盘车放多少包小料 -->
+        <add equip="Read_PlanShift" len="1" datatype="Int16" />                                           <!-- 班次 -->
+        <add equip="" len="1" datatype="Int16" />                                                         <!-- 备用 -->
+        <add equip="Read_WeightMan" len="2" datatype="string" />                                          <!-- 配料工代号 -->
+        <add equip="Read_StockMan" len="2" datatype="string" />                                           <!-- 投料工代号 -->
+        <add equip="Read_RealNum" field="Serial_Num"  len="1" datatype="Int16" />                         <!-- 完成数量 -->
+        <add equip="" len="1" datatype="Int16" />                                                         <!-- 备用 -->
+        <add equip="Read_CheckWeight" field="Real_weight" len="2" datatype="Int32" />                     <!-- 检量重量（实际重量） -->
+        <add equip="Read_CheckError" field="Real_Error" len="1" datatype="Int16" />                       <!-- 检量误差 -->
+        <add equip="Read_WasteTime" field="Waste_Time" len="1" datatype="Int16" />                        <!-- 称量时间 -->
+        <add equip="Read_OverFlag" field="Warning_sgn" len="1" datatype="Int16" />                        <!-- 超差标志 -->
+        <add equip="" len="1" datatype="Int16" />                                                         <!-- 备用 -->
+        <add equip="Read_MachineCode" len="2" datatype="string" />                                        <!-- 机台号 -->
+        <add equip="Read_ReportType" len="1" datatype="Int16" />                                          <!-- 报表类型 -->
+        <add equip="Read_OverWeightTime" len="1" datatype="Int16" />                                      <!-- 超差耗时 -->
+        <add equip="Read_OverTimeTime" len="1" datatype="Int16" />                                        <!-- 超时耗时 -->
+        <add equip="" len="1" datatype="Int16" />                                                         <!-- 备用 -->
+        <add equip="Read_BasketTare" field="Net_Weight" len="2" datatype="Int32" />                       <!-- 空筐皮重 -->
+        <add equip="Read_NGFlag" field="Ng_sgn" len="1" datatype="Int16" />                               <!-- NG标志 -->
+        <add equip="" len="1" datatype="Int16" />                                                         <!-- 备用 -->
+        <add equip="Read_CheckDate" len="2" datatype="Int32" />                                           <!-- 检量日期 -->
+        <add equip="Read_CheckTime" len="2" datatype="Int32" />                                           <!-- 检量时间 -->
+        <add equip="" field="" len="26" datatype="Int16" />                                               <!-- 备用-->
+      </WeighDataInfo>
+
+      <!--称量信息存盘配置 length = 40 x 25 = 1000 -->
+      <MaterialDataInfo targetTable="LR_weigh" count="25" equip="Report_Update_Block_Material_Report">
+        <add equip="Read_BinNo" len="1" datatype="Int16" />                                               <!-- 料仓号 -->
+        <add equip="Read_WeightSerial" field="Weight_ID" len="1" datatype="Int16" />                      <!-- 物料序号 -->
+        <add equip="Read_MaterialCode" field="Material_Code" len="20" datatype="string" />                <!-- 物料代码 -->
+        <add equip="Read_OverWeight" field="Over_Weight" len="2" datatype="Int32" />                      <!-- 超差重量 -->
+        <add equip="Read_OverError" field="Over_Error" len="1" datatype="Int16" />                        <!-- 超差误差 -->
+        <add equip="Read_HandTime" len="1" datatype="Int16" />                                            <!-- 超差耗时 -->
+        <add equip="Read_RealWeight" field="Real_Weight" len="2" datatype="Int32" />                      <!-- 实际重量 -->
+        <add equip="Read_RealError" field="Real_Error" len="1" datatype="Int16" />                        <!-- 实际误差 -->
+        <add equip="" len="1" datatype="Int16" />                                                         <!-- 备用 -->
+        <add equip="Read_WeightDate" len="2" datatype="Int32" />                                          <!-- 称量日期 -->
+        <add equip="Read_WeightTime" len="2" datatype="Int32" />                                          <!-- 称量时间 -->
+        <add equip="Read_WasteTime" field="Waste_Time" len="1" datatype="Int16" />                        <!-- 称量耗时 -->
+        <add equip="Read_OverTimeWasteTime" len="1" datatype="Int16" />                                   <!-- 超时耗时 -->
+        <add equip="Read_SetWeight" len="2" datatype="Int32" />                                           <!-- 设定总重 -->
+        <add equip="Read_SetError" len="1" datatype="Int16" />                                            <!-- 设定误差 -->
+        <add equip="" len="1" datatype="Int16" />                                                         <!-- 备用 -->
+      </MaterialDataInfo>
+
+      <!--料仓参数设置读取_FeederParameterData Length= 20 x 1 = 20 -->
+      <FeederParameter1Data count="1" equip="FeederParameter1Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter1Data>
+      <FeederParameter2Data count="1" equip="FeederParameter2Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter2Data>
+      <FeederParameter3Data count="1" equip="FeederParameter3Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter3Data>
+      <FeederParameter4Data count="1" equip="FeederParameter4Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter4Data>
+      <FeederParameter5Data count="1" equip="FeederParameter5Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter5Data>
+      <FeederParameter6Data count="1" equip="FeederParameter6Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter6Data>
+      <FeederParameter7Data count="1" equip="FeederParameter7Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter7Data>
+      <FeederParameter8Data count="1" equip="FeederParameter8Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter8Data>
+      <FeederParameter9Data count="1" equip="FeederParameter9Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter9Data>
+      <FeederParameter10Data count="1" equip="FeederParameter10Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter10Data>
+      <FeederParameter11Data count="1" equip="FeederParameter11Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter11Data>
+      <FeederParameter12Data count="1" equip="FeederParameter12Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter12Data>
+      <FeederParameter13Data count="1" equip="FeederParameter13Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter13Data>
+      <FeederParameter14Data count="1" equip="FeederParameter14Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter14Data>
+      <FeederParameter15Data count="1" equip="FeederParameter15Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter15Data>
+      <FeederParameter16Data count="1" equip="FeederParameter16Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter16Data>
+      <FeederParameter17Data count="1" equip="FeederParameter17Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter17Data>
+      <FeederParameter18Data count="1" equip="FeederParameter18Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter18Data>
+      <FeederParameter19Data count="1" equip="FeederParameter19Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter19Data>
+      <FeederParameter20Data count="1" equip="FeederParameter20Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter20Data>
+      <FeederParameter21Data count="1" equip="FeederParameter21Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter21Data>
+      <FeederParameter22Data count="1" equip="FeederParameter22Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter22Data>
+      <FeederParameter23Data count="1" equip="FeederParameter23Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter23Data>
+      <FeederParameter24Data count="1" equip="FeederParameter24Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter24Data>
+      <FeederParameter25Data count="1" equip="FeederParameter25Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter25Data>
+      <FeederParameter26Data count="1" equip="FeederParameter26Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter26Data>
+      <FeederParameter27Data count="1" equip="FeederParameter27Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter27Data>
+      <FeederParameter28Data count="1" equip="FeederParameter28Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter28Data>
+      <FeederParameter29Data count="1" equip="FeederParameter29Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter29Data>
+      <FeederParameter30Data count="1" equip="FeederParameter30Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter30Data>
+      <FeederParameter31Data count="1" equip="FeederParameter31Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter31Data>
+      <FeederParameter32Data count="1" equip="FeederParameter32Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter32Data>
+      <FeederParameter33Data count="1" equip="FeederParameter33Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter33Data>
+      <FeederParameter34Data count="1" equip="FeederParameter34Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter34Data>
+      <FeederParameter35Data count="1" equip="FeederParameter35Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter35Data>
+      <FeederParameter36Data count="1" equip="FeederParameter36Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter36Data>
+      <FeederParameter37Data count="1" equip="FeederParameter37Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter37Data>
+      <FeederParameter38Data count="1" equip="FeederParameter38Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter38Data>
+      <FeederParameter39Data count="1" equip="FeederParameter39Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter39Data>
+      <FeederParameter40Data count="1" equip="FeederParameter40Info">
+        <add field="Bin_Serial" len="1" datatype="Int16" />                                             <!--料仓号-->
+        <add field="High_Speed" len="1" datatype="Int16" />                                             <!--称量高速度-->
+        <add field="Middle_Speed" len="1" datatype="Int16" />                                           <!--称量中速度-->
+        <add field="Low_Speed" len="1" datatype="Int16" />                                              <!--称量低速度-->
+        <add field="High2Mid_Value" len="1" datatype="Int16" />                                         <!--称量高速->中速值-->
+        <add field="Mid2Low_Value" len="1" datatype="Int16" />                                          <!--称量中速->低速值-->
+        <add field="PreCLoseDoor_Value" len="1" datatype="Int16" />                                     <!--预关门值-->
+        <add field="Big_MaxSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最大速度-->
+        <add field="Big_MinSpeed" len="1" datatype="Int16" />                                           <!--大螺旋最小速度-->
+        <add field="Big_Delay" len="1" datatype="Int16" />                                              <!--大螺旋延迟值-->
+        <add field="Big_Gain" len="1" datatype="Int16" />                                               <!--大螺旋系数-->
+        <add field="Big_F" len="1" datatype="Int16" />                                                  <!--大螺旋限制值-->
+        <add field="Small_MaxSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最大速度-->
+        <add field="Small_MinSpeed" len="1" datatype="Int16" />                                         <!--小螺旋最小速度-->
+        <add field="Small_Delay" len="1" datatype="Int16" />                                            <!--小螺旋延迟值-->
+        <add field="Small_Gain" len="1" datatype="Int16" />                                             <!--小螺旋系数-->
+        <add field="Small_F" len="1" datatype="Int16" />                                                <!--小螺旋限制值-->
+        <add field="LowSpeedLowerlimit" len="1" datatype="Int16" />                                     <!--低速下限-->
+        <add field="Arch_Breaking" len="1" datatype="Int16" />                                          <!--破拱-->
+        <add field="" len="1" datatype="Int16" />                                                       <!--备用-->
+      </FeederParameter40Data>
+      
+    </CWSSPlcSaveRead>
+  
+</configuration>

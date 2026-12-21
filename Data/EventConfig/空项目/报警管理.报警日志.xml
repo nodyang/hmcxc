@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="报警管理/报警日志">
+            <Action action="024872B52A894C47B5BCD7DEA19FBDB0">
+                <Caption>窗体初始化</Caption>
+                <Remark>窗体初始化</Remark>
+            </Action>
+          <Action action="810FB84D327847679ADC7C130BC1763E">
+            <Caption>查询</Caption>
+            <Remark>查询报警记录</Remark>
+          </Action>
+            <Action action="84D327847679ADC7C130BC1763E810FB">
+                <Caption>导出</Caption>
+                <Remark>导出报警记录</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="024872B52A894C47B5BCD7DEA19FBDB0">
+            <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+            <Runtime action="36107F8761444F95A86215415FEEFCAC"/>
+        </Design>
+      <!--查询-->
+      <Design action="810FB84D327847679ADC7C130BC1763E">
+        <Runtime action="03BAD5627E614BDE82A162666AED254F"/>
+      </Design>
+        <!--导出-->
+        <Design action="84D327847679ADC7C130BC1763E810FB">
+            <Runtime action="14BDE82A162666AED254F03BAD5627E6"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>                                            
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="36107F8761444F95A86215415FEEFCAC" class="Mesnac.Action.Feeding.Alarm.PptAlarmData.InitFormAction"/>
+            <Action action="03BAD5627E614BDE82A162666AED254F" class="Mesnac.Action.Feeding.Alarm.PptAlarmData.SelectAction"/>
+            <Action action="14BDE82A162666AED254F03BAD5627E6" class="Mesnac.Action.Feeding.Alarm.PptAlarmData.ExportAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

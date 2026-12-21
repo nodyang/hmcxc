@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="基础数据维护/物料细类">
+            <Action action="74D334592B254FDFB34E78889CB4FCA0">
+                <Caption>窗体初始化</Caption>
+                <Remark>窗体初始化</Remark>
+            </Action>
+            <Action action="5FE38C6E290A427E88564839BE2ACD79">
+                <Caption>查询</Caption>
+                <Remark>查询物料细类信息</Remark>
+            </Action>
+            <Action action="B3F98D9AB13A4E77B8898A37CC0D598C">
+                <Caption>添加</Caption>
+                <Remark>添加细类</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="74D334592B254FDFB34E78889CB4FCA0">
+            <Runtime action="864FD4908ECE47308D6605B9D76AEBD8"/>
+            <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+        </Design>
+        <!--查询-->
+        <Design action="5FE38C6E290A427E88564839BE2ACD79">
+            <Runtime action="0B92F1A8FF6F40458DD6C4AAF31290DE"/>
+        </Design>
+        <!--添加-->
+        <Design action="B3F98D9AB13A4E77B8898A37CC0D598C">
+            <Runtime action="BB9FD86C3A5A46FBA1CE9DB71585ADAA"/>
+            <!--<Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>-->
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="864FD4908ECE47308D6605B9D76AEBD8" class="Mesnac.Action.Feeding.Basic.BasIkind.InitFormAction"/>
+            <Action action="0B92F1A8FF6F40458DD6C4AAF31290DE" class="Mesnac.Action.Feeding.Basic.BasIkind.SelectAction"/>
+            <Action action="BB9FD86C3A5A46FBA1CE9DB71585ADAA" class="Mesnac.Action.Feeding.Basic.BasIkind.InsertAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="报警管理/报警参数">
+            <Action action="3E586B1735F3455589BF5C89D51733C4">
+                <Caption>窗体初始化</Caption>
+                <Remark>窗体初始化</Remark>
+            </Action>
+            <Action action="ADD63C56734745DF9D6C2885267966D7">
+                <Caption>查询</Caption>
+                <Remark>查询报警参数</Remark>
+            </Action>
+            <Action action="9C59D5AEA7CC485A9FEC22FF9B9A5508">
+                <Caption>添加</Caption>
+                <Remark>添加报警参数</Remark>
+            </Action>
+            <Action action="1DFE53170E2C46D5AD4A83AC10239374">
+                <Caption>修改</Caption>
+                <Remark>修改报警参数</Remark>
+            </Action>
+          <Action action="642F0B41E1F44EFCA30EE8239AF3783B">
+            <Caption>删除</Caption>
+            <Remark>删除选中的报警参数</Remark>
+          </Action>
+          <Action action="ACD11A5BAC9F42D8BA8548A5004D5E57">
+            <Caption>导出</Caption>
+            <Remark>导出报警参数数据至Excel</Remark>
+          </Action>
+          <Action action="864D5558508C426592EF48AD78CD3398">
+            <Caption>导入</Caption>
+            <Remark>从Excel导入报警参数数据</Remark>
+          </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="3E586B1735F3455589BF5C89D51733C4">
+            <Runtime action="FBB34696E6754B0984C3B486102A09DB"/>
+            <!--基础-->
+            <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+        </Design>
+        <!--查询-->
+        <Design action="ADD63C56734745DF9D6C2885267966D7">
+            <Runtime action="535D50235C63422ABDC163355F71ACDB"/>
+        </Design>
+        <!--添加-->
+        <Design action="9C59D5AEA7CC485A9FEC22FF9B9A5508">
+            <Runtime action="6C312ECF9B9C472FAD9B16861DB599F4"/>
+        </Design>
+        <!--修改-->
+        <Design action="1DFE53170E2C46D5AD4A83AC10239374">
+            <Runtime action="160AB40DD0FD4107A1E0F27113238400"/>
+            <Runtime action="5C4594487EC14F349903B3996E767846"/>
+            <Runtime action="842B6C9F69CF41BFB0CCFC4D45FAC80A"/>
+            <Runtime action="36C9248482B4430D9C1F5B8043A3A83F"/>
+            <Runtime action="D6F612613EFC4C4C98F87B089536EFED"/>
+        </Design>
+      <!--删除选中的报警参数-->
+      <Design action="642F0B41E1F44EFCA30EE8239AF3783B">
+        <Runtime action="2801C3FF2C384387B59BFE1708D9EBD7"/>
+        <Runtime action="5C4594487EC14F349903B3996E767846"/>
+        <Runtime action="842B6C9F69CF41BFB0CCFC4D45FAC80A"/>
+        <Runtime action="36C9248482B4430D9C1F5B8043A3A83F"/>
+      </Design>
+      <!--导出-->
+      <Design action="ACD11A5BAC9F42D8BA8548A5004D5E57">
+        <Runtime action="88BE8796B66440D9B9585378A61FBD85"/>
+      </Design>
+      <!--导入-->
+      <Design action="864D5558508C426592EF48AD78CD3398">
+        <Runtime action="D03E867417334081B25BDB621C4CF17F"/>
+      </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/ChemicalWeighing/Mesnac.Action.ChemicalWeighing.dll">
+            <Action action="FBB34696E6754B0984C3B486102A09DB" class="Mesnac.Action.ChemicalWeighing.Alarm.PmtAlarm.InitFormAction"/>
+            <Action action="535D50235C63422ABDC163355F71ACDB" class="Mesnac.Action.ChemicalWeighing.Alarm.PmtAlarm.SelectAction"/>
+            <Action action="6C312ECF9B9C472FAD9B16861DB599F4" class="Mesnac.Action.ChemicalWeighing.Alarm.PmtAlarm.InsertAction"/>
+            <Action action="160AB40DD0FD4107A1E0F27113238400" class="Mesnac.Action.ChemicalWeighing.Alarm.PmtAlarm.ModifyAction"/>
+            <Action action="2801C3FF2C384387B59BFE1708D9EBD7" class="Mesnac.Action.ChemicalWeighing.Alarm.PmtAlarm.DeleteAction"/>
+            <Action action="D6F612613EFC4C4C98F87B089536EFED" class="Mesnac.Action.ChemicalWeighing.Alarm.PmtAlarm.ClearCacheAction"/>
+            <Action action="88BE8796B66440D9B9585378A61FBD85" class="Mesnac.Action.ChemicalWeighing.Alarm.PmtAlarm.ExportAction"/>
+            <Action action="D03E867417334081B25BDB621C4CF17F" class="Mesnac.Action.ChemicalWeighing.Alarm.PmtAlarm.ImportAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

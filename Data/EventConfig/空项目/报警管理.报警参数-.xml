@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="报警管理/报警参数">
+            <Action action="A7FDB869351F415BA6722ADF0C600676">
+                <Caption>窗体初始化</Caption>
+                <Remark>窗体初始化</Remark>
+            </Action>
+            <Action action="F6AAA4209410418FB49619F30763FB1F">
+                <Caption>查询</Caption>
+                <Remark>查询报警参数</Remark>
+            </Action>
+            <Action action="FE2A79E0EE7946AEA565E9FFEF51F7E3">
+                <Caption>添加</Caption>
+                <Remark>添加报警参数</Remark>
+            </Action>
+            <Action action="6965743328234021B676E46D03283BFC">
+                <Caption>修改</Caption>
+                <Remark>修改报警参数</Remark>
+            </Action>
+          <Action action="5A13623560504704B1A0D355E76FBD4B">
+            <Caption>导出</Caption>
+            <Remark>导出报警参数数据至Excel</Remark>
+          </Action>
+          <Action action="63D1D6E5E902496CA93FBB699ABB5E52">
+            <Caption>导入</Caption>
+            <Remark>从Excel导入报警参数数据</Remark>
+          </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="A7FDB869351F415BA6722ADF0C600676">
+            <Runtime action="CB855A71DCDB467AACAF9049A175223C"/>
+            <!--基础-->
+            <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+        </Design>
+        <!--查询-->
+        <Design action="F6AAA4209410418FB49619F30763FB1F">
+            <Runtime action="B38C6FB535A947CD89DDB9FABC7FA918"/>
+        </Design>
+        <!--添加-->
+        <Design action="FE2A79E0EE7946AEA565E9FFEF51F7E3">
+            <Runtime action="55E1CE6356F84739A009C77BEE38CEEB"/>
+        </Design>
+        <!--修改-->
+        <Design action="6965743328234021B676E46D03283BFC">
+            <Runtime action="F76269B481B24C7AAC24283C1BDC1476"/>
+            <Runtime action="5C4594487EC14F349903B3996E767846"/>
+            <Runtime action="842B6C9F69CF41BFB0CCFC4D45FAC80A"/>
+            <Runtime action="36C9248482B4430D9C1F5B8043A3A83F"/>
+            <Runtime action="ABBD01AA48DB430386A0D5324D0D3EE1"/>
+        </Design>
+      <!--导出-->
+      <Design action="5A13623560504704B1A0D355E76FBD4B">
+        <Runtime action="19B0EC4712944306BCD59A087EBBBAB7"/>
+      </Design>
+      <!--导入-->
+      <Design action="63D1D6E5E902496CA93FBB699ABB5E52">
+        <Runtime action="5E8EB3036C484DDCB5705BBA9D618059"/>
+      </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="CB855A71DCDB467AACAF9049A175223C" class="Mesnac.Action.Feeding.Alarm.PmtAlarmInfo.InitFormAction"/>
+            <Action action="B38C6FB535A947CD89DDB9FABC7FA918" class="Mesnac.Action.Feeding.Alarm.PmtAlarmInfo.SelectAction"/>
+            <Action action="55E1CE6356F84739A009C77BEE38CEEB" class="Mesnac.Action.Feeding.Alarm.PmtAlarmInfo.InsertAction"/>
+            <Action action="ABBD01AA48DB430386A0D5324D0D3EE1" class="Mesnac.Action.Feeding.Alarm.PmtAlarmInfo.ClearCacheAction"/>
+            <Action action="19B0EC4712944306BCD59A087EBBBAB7" class="Mesnac.Action.Feeding.Alarm.PmtAlarmInfo.ExportAction"/>
+            <Action action="5E8EB3036C484DDCB5705BBA9D618059" class="Mesnac.Action.Feeding.Alarm.PmtAlarmInfo.ImportAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

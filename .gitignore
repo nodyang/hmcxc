@@ -1,0 +1,47 @@
+# 二进制编译产物（系统依赖，不入库）
+*.dll
+*.DLL
+*.exe
+*.EXE
+*.pdb
+
+# 运行期数据文件（每次运行都会变化，不入库）
+*.db
+*.dat
+*.mdb
+*.ldb
+Data/PlcData/
+
+# 编译中间产物
+**/obj/
+**/bin/
+**/.vs/
+
+# 备份与临时文件
+*.bak
+*.orig
+*.tmp
+*.log
+
+# 说明：*.bak-loginbg / *.bak-about* 这类带后缀的备份不忽略 —— 它们是替换
+# 登录背景图、修改"关于"对话框之前的原始二进制，是唯一的回滚点，必须入库。
+
+# 运行期动态目录
+log/
+CWSS_Curve/PLCDLL_Logs/
+CWSS_Curve2/PLCDLL_Logs/
+CWSS_Curve/SysLog/
+CWSS_Curve2/SysLog/
+CWSS_Curve/BackPlayData/
+CWSS_Curve2/BackPlayData/
+
+# 本地会话工具目录
+.reasonix/
+
+# 操作过程中产生的提取图片
+loginbg_extracted.png
+一键启动_Panel1背景图.png
+
+# 系统文件
+Thumbs.db
+desktop.ini

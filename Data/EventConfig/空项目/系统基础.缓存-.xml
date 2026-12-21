@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="系统/缓存/测试">
+            <Action action="A4405CB9DB874EB1B01F7FF004707FE1">
+                <Caption>称量数据测试</Caption>
+                <Remark>称量数据测试</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <Design action="A4405CB9DB874EB1B01F7FF004707FE1">
+            <Runtime action="CB625CE0F7F34DBC864D35E40614A837"/>
+        </Design>
+    </DesignToRuntime>
+    
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="CB625CE0F7F34DBC864D35E40614A837" class="Mesnac.Action.Feeding.Cache.CacheTestAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

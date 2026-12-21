@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="基础数据维护/上辅机油料日罐信息">
+            <Action action="925920289C3745D086608C6A07FA0566">
+                <Caption>添加</Caption>
+                <Remark>添加油料日罐信息</Remark>
+            </Action>
+          <Action action="BEF8D48851D34D01A5EE88DD3E506137">
+            <Caption>查询</Caption>
+            <Remark>查询油料日罐信息</Remark>
+          </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+      <!--添加-->
+        <Design action="925920289C3745D086608C6A07FA0566">
+            <Runtime action="A47A8F63829747C69CD780CD0BE852A5"/>
+        </Design>
+      <!--查询-->
+      <Design action="BEF8D48851D34D01A5EE88DD3E506137">
+        <Runtime action="69080B78305F4C148EC0DCB2DA8706AF"/>
+      </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="A47A8F63829747C69CD780CD0BE852A5" class="Mesnac.Action.Feeding.Technical.JarMixOil.InsertAction"/>
+            <Action action="69080B78305F4C148EC0DCB2DA8706AF" class="Mesnac.Action.Feeding.Technical.JarMixOil.SelectAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

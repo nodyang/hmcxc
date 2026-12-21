@@ -1,0 +1,55 @@
+<?xml version="1.0"?>
+<ActionService>
+    <Design>
+        <Path path="物料管理">
+            <Action action="DF53CA4EB9194493AD6990FB109E08A9">
+              <Caption>新增物料</Caption>
+              <Remark>新增物料</Remark>
+            </Action>
+            <Action action="B67A9575BF61426BAA3D370BC4BDD477">
+              <Caption>初始化物料</Caption>
+              <Remark>初始化物料</Remark>
+            </Action>
+            <Action action="C5E11538E9CB478BB486D54F041D4403">
+              <Caption>修改物料</Caption>
+              <Remark>修改物料</Remark>
+            </Action>
+            <Action action="5C432C4D66C84E5DAFFA33A4C28BC3B1">
+              <Caption>删除物料</Caption>
+              <Remark>删除物料</Remark>
+            </Action>
+            <Action action="1EF0D5FF41014C898CC09FEF41838C5B">
+              <Caption>条码预览</Caption>
+              <Remark>条码预览</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <Design action="DF53CA4EB9194493AD6990FB109E08A9">
+          <Runtime action="CF02BD4082D64340A51126E21C3CFAC5"/>
+        </Design>
+        <Design action="B67A9575BF61426BAA3D370BC4BDD477">
+          <Runtime action="68DBECF27D1546A8B96DC2CCDEC95E79"/>
+        </Design>
+        <Design action="C5E11538E9CB478BB486D54F041D4403">
+          <Runtime action="E0071F76271E4514876B198151C34514"/>
+        </Design>
+        <Design action="5C432C4D66C84E5DAFFA33A4C28BC3B1">
+          <Runtime action="22E1C8E5DB1848B7ACE7009B967EC3CA"/>
+        </Design>
+        <Design action="1EF0D5FF41014C898CC09FEF41838C5B">
+          <Runtime action="48E73E073B4E4836ABBDFF826E9E8534"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/ChemicalWeighing/Mesnac.Action.ChemicalWeighing.dll">
+          <Action action="CF02BD4082D64340A51126E21C3CFAC5" class="Mesnac.Action.ChemicalWeighing.MaterialManage.InsertMaterialAction"/>
+          <Action action="68DBECF27D1546A8B96DC2CCDEC95E79" class="Mesnac.Action.ChemicalWeighing.MaterialManage.InitMaterialFormAction"/>
+          <Action action="E0071F76271E4514876B198151C34514" class="Mesnac.Action.ChemicalWeighing.MaterialManage.ModifyMaterialAction"/>
+          <Action action="22E1C8E5DB1848B7ACE7009B967EC3CA" class="Mesnac.Action.ChemicalWeighing.MaterialManage.DeleteMaterialAction"/>
+          <Action action="48E73E073B4E4836ABBDFF826E9E8534" class="Mesnac.Action.ChemicalWeighing.MaterialManage.MaterialBarcodeAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

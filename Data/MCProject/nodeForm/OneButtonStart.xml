@@ -1,0 +1,394 @@
+
+  <Object type="Mesnac.Gui.Common.FrmRunTemplate, Mesnac.Gui.Common, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="OneButtonStart" children="Controls">
+    <Object type="System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="Panel1" children="Controls">
+      <Object type="System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="Panel3" children="Controls">
+        <Object type="Mesnac.Controls.Default.ReplaceLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="ReplaceLabel1" children="Controls">
+          <Property name="ReplaceExpress">1:步骤 1 安全状态|2:步骤 2 模式|3:步骤 3 报警|4:步骤 4 等待配方下传|5:步骤 5 开始|6:步骤 6 运行</Property>
+          <Property name="TextName">CWSS_PLC.D118_AutoStart.Start_Step</Property>
+          <Property name="NewFillColor">Red</Property>
+          <Property name="OldFillColor">DarkGray</Property>
+          <Property name="TextAlign">MiddleCenter</Property>
+          <Property name="Text">ReplaceLabel1</Property>
+          <Property name="Font">微软雅黑, 18pt, style=Bold</Property>
+          <Property name="ForeColor">White</Property>
+          <Property name="Location">80, 250</Property>
+          <Property name="Name">ReplaceLabel1</Property>
+          <Property name="Size">1720, 32</Property>
+        </Object>
+        <Object type="System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="Panel13" children="Controls">
+          <Property name="BackColor">Aqua</Property>
+          <Property name="Location">1157, 82</Property>
+          <Property name="Name">Panel13</Property>
+          <Property name="Size">140, 4</Property>
+        </Object>
+        <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="FormOBS_Step4" children="Controls">
+          <Property name="ToolTipText" />
+          <Property name="Format" />
+          <Property name="TextName" />
+          <Property name="NewFillColor">Red</Property>
+          <Property name="OldFillColor">DarkGray</Property>
+          <Property name="MCKey">FormOBS_Step4</Property>
+          <Property name="MCDataSourceID" />
+          <Property name="IsDbControl">False</Property>
+          <Property name="InitDataSource" />
+          <Property name="ActionDataSource" />
+          <Property name="BindDataSource" />
+          <Property name="DbOptionType">None</Property>
+          <Property name="MCVisible">True</Property>
+          <Property name="MCEnabled">True</Property>
+          <Property name="TextAlign">MiddleCenter</Property>
+          <Property name="Text">步骤 4</Property>
+          <Property name="Font">微软雅黑, 15.75pt, style=Bold</Property>
+          <Property name="ForeColor">White</Property>
+          <Property name="Location">1240, 148</Property>
+          <Property name="Name">FormOBS_Step4</Property>
+          <Property name="Size">240, 32</Property>
+        </Object>
+        <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="FormOBS_Step4Cont" children="Controls">
+          <Property name="ToolTipText" />
+          <Property name="Format" />
+          <Property name="TextName" />
+          <Property name="NewFillColor">Red</Property>
+          <Property name="OldFillColor">DarkGray</Property>
+          <Property name="MCKey">FormOBS_Step4Cont</Property>
+          <Property name="MCDataSourceID" />
+          <Property name="IsDbControl">False</Property>
+          <Property name="InitDataSource" />
+          <Property name="ActionDataSource" />
+          <Property name="BindDataSource" />
+          <Property name="DbOptionType">None</Property>
+          <Property name="MCVisible">True</Property>
+          <Property name="MCEnabled">True</Property>
+          <Property name="TextAlign">MiddleCenter</Property>
+          <Property name="Text">等待下传配方</Property>
+          <Property name="Font">微软雅黑, 15.75pt, style=Bold</Property>
+          <Property name="ForeColor">White</Property>
+          <Property name="Location">1240, 179</Property>
+          <Property name="Name">FormOBS_Step4Cont</Property>
+          <Property name="Size">240, 32</Property>
+        </Object>
+        <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="FormOBS_Step3" children="Controls">
+          <Property name="ToolTipText" />
+          <Property name="Format" />
+          <Property name="TextName" />
+          <Property name="NewFillColor">Red</Property>
+          <Property name="OldFillColor">DarkGray</Property>
+          <Property name="MCKey">FormOBS_Step3</Property>
+          <Property name="MCDataSourceID" />
+          <Property name="IsDbControl">False</Property>
+          <Property name="InitDataSource" />
+          <Property name="ActionDataSource" />
+          <Property name="BindDataSource" />
+          <Property name="DbOptionType">None</Property>
+          <Property name="MCVisible">True</Property>
+          <Property name="MCEnabled">True</Property>
+          <Property name="TextAlign">MiddleCenter</Property>
+          <Property name="Text">步骤 3</Property>
+          <Property name="Font">微软雅黑, 15.75pt, style=Bold</Property>
+          <Property name="ForeColor">White</Property>
+          <Property name="Location">973, 148</Property>
+          <Property name="Name">FormOBS_Step3</Property>
+          <Property name="Size">240, 32</Property>
+        </Object>
+        <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="FormOBS_Step3Cont" children="Controls">
+          <Property name="ToolTipText" />
+          <Property name="Format" />
+          <Property name="TextName" />
+          <Property name="NewFillColor">Red</Property>
+          <Property name="OldFillColor">DarkGray</Property>
+          <Property name="MCKey">FormOBS_Step3Cont</Property>
+          <Property name="MCDataSourceID" />
+          <Property name="IsDbControl">False</Property>
+          <Property name="InitDataSource" />
+          <Property name="ActionDataSource" />
+          <Property name="BindDataSource" />
+          <Property name="DbOptionType">None</Property>
+          <Property name="MCVisible">True</Property>
+          <Property name="MCEnabled">True</Property>
+          <Property name="TextAlign">MiddleCenter</Property>
+          <Property name="Text">报警</Property>
+          <Property name="Font">微软雅黑, 15.75pt, style=Bold</Property>
+          <Property name="ForeColor">White</Property>
+          <Property name="Location">973, 179</Property>
+          <Property name="Name">FormOBS_Step3Cont</Property>
+          <Property name="Size">240, 32</Property>
+        </Object>
+        <Object type="System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="Panel12" children="Controls">
+          <Property name="BackColor">Aqua</Property>
+          <Property name="Location">888, 82</Property>
+          <Property name="Name">Panel12</Property>
+          <Property name="Size">140, 4</Property>
+        </Object>
+        <Object type="System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="Panel11" children="Controls">
+          <Property name="BackColor">Aqua</Property>
+          <Property name="Location">618, 82</Property>
+          <Property name="Name">Panel11</Property>
+          <Property name="Size">140, 4</Property>
+        </Object>
+        <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="FormOBS_Step2" children="Controls">
+          <Property name="ToolTipText" />
+          <Property name="Format" />
+          <Property name="TextName" />
+          <Property name="NewFillColor">Red</Property>
+          <Property name="OldFillColor">DarkGray</Property>
+          <Property name="MCKey">FormOBS_Step2</Property>
+          <Property name="MCDataSourceID" />
+          <Property name="IsDbControl">False</Property>
+          <Property name="InitDataSource" />
+          <Property name="ActionDataSource" />
+          <Property name="BindDataSource" />
+          <Property name="DbOptionType">None</Property>
+          <Property name="MCVisible">True</Property>
+          <Property name="MCEnabled">True</Property>
+          <Property name="TextAlign">MiddleCenter</Property>
+          <Property name="Text">步骤 2</Property>
+          <Property name="Font">微软雅黑, 15.75pt, style=Bold</Property>
+          <Property name="ForeColor">White</Property>
+          <Property name="Location">702, 148</Property>
+          <Property name="Name">FormOBS_Step2</Property>
+          <Property name="Size">240, 32</Property>
+        </Object>
+        <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="FormOBS_Step2Cont" children="Controls">
+          <Property name="ToolTipText" />
+          <Property name="Format" />
+          <Property name="TextName" />
+          <Property name="NewFillColor">Red</Property>
+          <Property name="OldFillColor">DarkGray</Property>
+          <Property name="MCKey">FormOBS_Step2Cont</Property>
+          <Property name="MCDataSourceID" />
+          <Property name="IsDbControl">False</Property>
+          <Property name="InitDataSource" />
+          <Property name="ActionDataSource" />
+          <Property name="BindDataSource" />
+          <Property name="DbOptionType">None</Property>
+          <Property name="MCVisible">True</Property>
+          <Property name="MCEnabled">True</Property>
+          <Property name="TextAlign">MiddleCenter</Property>
+          <Property name="Text">模式</Property>
+          <Property name="Font">微软雅黑, 15.75pt, style=Bold</Property>
+          <Property name="ForeColor">White</Property>
+          <Property name="Location">702, 179</Property>
+          <Property name="Name">FormOBS_Step2Cont</Property>
+          <Property name="Size">240, 32</Property>
+        </Object>
+        <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="FormOBS_Step1" children="Controls">
+          <Property name="ToolTipText" />
+          <Property name="Format" />
+          <Property name="TextName" />
+          <Property name="NewFillColor">Red</Property>
+          <Property name="OldFillColor">DarkGray</Property>
+          <Property name="MCKey">FormOBS_Step1</Property>
+          <Property name="MCDataSourceID" />
+          <Property name="IsDbControl">False</Property>
+          <Property name="InitDataSource" />
+          <Property name="ActionDataSource" />
+          <Property name="BindDataSource" />
+          <Property name="DbOptionType">None</Property>
+          <Property name="MCVisible">True</Property>
+          <Property name="MCEnabled">True</Property>
+          <Property name="TextAlign">MiddleCenter</Property>
+          <Property name="Text">步骤 1</Property>
+          <Property name="Font">微软雅黑, 15.75pt, style=Bold</Property>
+          <Property name="ForeColor">White</Property>
+          <Property name="Location">435, 148</Property>
+          <Property name="Name">FormOBS_Step1</Property>
+          <Property name="Size">240, 32</Property>
+        </Object>
+        <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="FormOBS_Step1Cont" children="Controls">
+          <Property name="ToolTipText" />
+          <Property name="Format" />
+          <Property name="TextName" />
+          <Property name="NewFillColor">Red</Property>
+          <Property name="OldFillColor">DarkGray</Property>
+          <Property name="MCKey">FormOBS_Step1Cont</Property>
+          <Property name="MCDataSourceID" />
+          <Property name="IsDbControl">False</Property>
+          <Property name="InitDataSource" />
+          <Property name="ActionDataSource" />
+          <Property name="BindDataSource" />
+          <Property name="DbOptionType">None</Property>
+          <Property name="MCVisible">True</Property>
+          <Property name="MCEnabled">True</Property>
+          <Property name="TextAlign">MiddleCenter</Property>
+          <Property name="Text">安全状态</Property>
+          <Property name="Font">微软雅黑, 15.75pt, style=Bold</Property>
+          <Property name="ForeColor">White</Property>
+          <Property name="Location">435, 179</Property>
+          <Property name="Name">FormOBS_Step1Cont</Property>
+          <Property name="Size">240, 32</Property>
+        </Object>
+        <Object type="Mesnac.Controls.Default.MCStepShow, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCStepShow4" children="Controls">
+          <Property name="ClickActionList">
+            <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAEAAAAFAAAABwMAAAAAAQAAAAQAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAJBAAAAA0DBQQAAAAhTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uAwAAABU8R1VJRD5rX19CYWNraW5nRmllbGQVPE5hbWU+a19fQmFja2luZ0ZpZWxkFzxSZW1hcms+a19fQmFja2luZ0ZpZWxkAQEBAgAAAAYFAAAAIEIyNkQ5N0VFQTRGMDRFNTg5RkIwNjczQjQzQkQ0NzIzBgYAAAAR55S76Z2i6Lez6L2sSW5UYWcGBwAAABHnlLvpnaLot7PovaxJblRhZws=</Binary>
+          </Property>
+          <Property name="StepNumber">4</Property>
+          <Property name="CurAutoStepNumName">CWSS_PLC.D118_AutoStart.Start_Step</Property>
+          <Property name="BindingParam">FrmCurrentPlan</Property>
+          <Property name="Location">1281, 5</Property>
+          <Property name="Name">MCStepShow4</Property>
+          <Property name="Size">160, 160</Property>
+        </Object>
+        <Object type="Mesnac.Controls.Default.MCStepShow, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCStepShow3" children="Controls">
+          <Property name="ClickActionList">
+            <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAEAAAACAAAABwMAAAAAAQAAAAQAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAJBAAAAA0DBQQAAAAhTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uAwAAABU8R1VJRD5rX19CYWNraW5nRmllbGQVPE5hbWU+a19fQmFja2luZ0ZpZWxkFzxSZW1hcms+a19fQmFja2luZ0ZpZWxkAQEBAgAAAAYFAAAAIENBOTUzMDVCMkIwRjQ3NjU4NzY2NEFCMTMzQ0JBNDBEBgYAAAAY5LiA6ZSu5ZCv5Yqo55S76Z2i5YiH5o2iBgcAAAAY5LiA6ZSu5ZCv5Yqo55S76Z2i5YiH5o2iCw==</Binary>
+          </Property>
+          <Property name="StepNumber">3</Property>
+          <Property name="CurAutoStepNumName">CWSS_PLC.D118_AutoStart.Start_Step</Property>
+          <Property name="BindingParam">Step3Form</Property>
+          <Property name="Location">1012, 5</Property>
+          <Property name="Name">MCStepShow3</Property>
+          <Property name="Size">160, 160</Property>
+        </Object>
+        <Object type="Mesnac.Controls.Default.MCStepShow, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCStepShow2" children="Controls">
+          <Property name="ClickActionList">
+            <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAEAAAACAAAABwMAAAAAAQAAAAQAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAJBAAAAA0DBQQAAAAhTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uAwAAABU8R1VJRD5rX19CYWNraW5nRmllbGQVPE5hbWU+a19fQmFja2luZ0ZpZWxkFzxSZW1hcms+a19fQmFja2luZ0ZpZWxkAQEBAgAAAAYFAAAAIENBOTUzMDVCMkIwRjQ3NjU4NzY2NEFCMTMzQ0JBNDBEBgYAAAAY5LiA6ZSu5ZCv5Yqo55S76Z2i5YiH5o2iBgcAAAAY5LiA6ZSu5ZCv5Yqo55S76Z2i5YiH5o2iCw==</Binary>
+          </Property>
+          <Property name="StepNumber">2</Property>
+          <Property name="CurAutoStepNumName">CWSS_PLC.D118_AutoStart.Start_Step</Property>
+          <Property name="BindingParam">Step2Form</Property>
+          <Property name="Location">743, 5</Property>
+          <Property name="Name">MCStepShow2</Property>
+          <Property name="Size">160, 160</Property>
+        </Object>
+        <Object type="Mesnac.Controls.Default.MCStepShow, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCStepShow1" children="Controls">
+          <Property name="ClickActionList">
+            <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAEAAAAEAAAABwMAAAAAAQAAAAQAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAJBAAAAA0DBQQAAAAhTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uAwAAABU8R1VJRD5rX19CYWNraW5nRmllbGQVPE5hbWU+a19fQmFja2luZ0ZpZWxkFzxSZW1hcms+a19fQmFja2luZ0ZpZWxkAQEBAgAAAAYFAAAAIENBOTUzMDVCMkIwRjQ3NjU4NzY2NEFCMTMzQ0JBNDBEBgYAAAAY5LiA6ZSu5ZCv5Yqo55S76Z2i5YiH5o2iBgcAAAAY5LiA6ZSu5ZCv5Yqo55S76Z2i5YiH5o2iCw==</Binary>
+          </Property>
+          <Property name="StepNumber">1</Property>
+          <Property name="CurAutoStepNumName">CWSS_PLC.D118_AutoStart.Start_Step</Property>
+          <Property name="BindingParam">Step1Form</Property>
+          <Property name="Location">474, 5</Property>
+          <Property name="Name">MCStepShow1</Property>
+          <Property name="Size">160, 160</Property>
+        </Object>
+        <Object type="System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="showFormPanel" children="Controls">
+          <Object type="System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="Panel21" children="Controls">
+            <Property name="BackColor">SkyBlue</Property>
+            <Property name="Dock">Left</Property>
+            <Property name="Location">0, 4</Property>
+            <Property name="Name">Panel21</Property>
+            <Property name="Size">4, 532</Property>
+          </Object>
+          <Object type="System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="Panel20" children="Controls">
+            <Property name="BackColor">SkyBlue</Property>
+            <Property name="Dock">Top</Property>
+            <Property name="Location">0, 0</Property>
+            <Property name="Name">Panel20</Property>
+            <Property name="Size">1196, 4</Property>
+          </Object>
+          <Object type="System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="Panel19" children="Controls">
+            <Property name="BackColor">SkyBlue</Property>
+            <Property name="Dock">Bottom</Property>
+            <Property name="Location">0, 536</Property>
+            <Property name="Name">Panel19</Property>
+            <Property name="Size">1196, 4</Property>
+          </Object>
+          <Object type="System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="Panel18" children="Controls">
+            <Property name="BackColor">SkyBlue</Property>
+            <Property name="Dock">Right</Property>
+            <Property name="Location">1196, 0</Property>
+            <Property name="Name">Panel18</Property>
+            <Property name="Size">4, 540</Property>
+          </Object>
+          <Property name="BackgroundImageLayout">Zoom</Property>
+          <Property name="Location">340, 298</Property>
+          <Property name="Name">showFormPanel</Property>
+          <Property name="Size">1200, 540</Property>
+        </Object>
+        <Object type="System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="Panel16" children="Controls">
+          <Property name="BackColor">Red</Property>
+          <Property name="Location">80, 233</Property>
+          <Property name="Name">Panel16</Property>
+          <Property name="Size">1720, 6</Property>
+        </Object>
+        <Property name="Dock">Fill</Property>
+        <Property name="Location">0, 90</Property>
+        <Property name="Name">Panel3</Property>
+        <Property name="Size">1904, 951</Property>
+      </Object>
+      <Object type="System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="Panel2" children="Controls">
+        <Object type="Mesnac.Controls.Default.DateTimeLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="DateTimeLabel1" children="Controls">
+          <Property name="Interval">500</Property>
+          <Property name="Format">yyyy-MM-dd</Property>
+          <Property name="TextAlign">MiddleLeft</Property>
+          <Property name="Text">DateTimeLabel1</Property>
+          <Property name="BackColor">Transparent</Property>
+          <Property name="Font">微软雅黑, 14.25pt, style=Bold</Property>
+          <Property name="ForeColor">White</Property>
+          <Property name="Location">5, 27</Property>
+          <Property name="Name">DateTimeLabel1</Property>
+          <Property name="Size">190, 25</Property>
+        </Object>
+        <Object type="System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="Panel4" children="Controls">
+          <Property name="BackColor">PaleTurquoise</Property>
+          <Property name="Dock">Bottom</Property>
+          <Property name="Location">0, 88</Property>
+          <Property name="Name">Panel4</Property>
+          <Property name="Size">1904, 2</Property>
+        </Object>
+        <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="FormOBS_Title" children="Controls">
+          <Property name="ToolTipText" />
+          <Property name="Format" />
+          <Property name="TextName" />
+          <Property name="NewFillColor">Red</Property>
+          <Property name="OldFillColor">DarkGray</Property>
+          <Property name="MCKey">FormOBS_Title</Property>
+          <Property name="MCDataSourceID" />
+          <Property name="IsDbControl">False</Property>
+          <Property name="InitDataSource" />
+          <Property name="ActionDataSource" />
+          <Property name="BindDataSource" />
+          <Property name="DbOptionType">None</Property>
+          <Property name="MCVisible">True</Property>
+          <Property name="MCEnabled">True</Property>
+          <Property name="FlatStyle">Flat</Property>
+          <Property name="TextAlign">MiddleCenter</Property>
+          <Property name="Text">小 料 称 量 系 统</Property>
+          <Property name="BackColor">Transparent</Property>
+          <Property name="Dock">Top</Property>
+          <Property name="Font">微软雅黑, 36pt, style=Bold</Property>
+          <Property name="ForeColor">White</Property>
+          <Property name="Location">0, 0</Property>
+          <Property name="Name">FormOBS_Title</Property>
+          <Property name="Size">1904, 60</Property>
+        </Object>
+        <Property name="Dock">Top</Property>
+        <Property name="Location">0, 0</Property>
+        <Property name="Name">Panel2</Property>
+        <Property name="Size">1904, 90</Property>
+      </Object>
+      <Property name="BackColor">Transparent</Property>
+      <Property name="BackgroundImage">
+        <Binary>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AADYikTA8W9rewcAAEhOAAYAADhaW4EJ+MLY2kYBAAAQgAEAAAAAAACyEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAEAAAAAAACSEIABAAAAAAAAkhCAAQAAAAAAAJIQgAGA/9ueHRMBAMAwEBJV/9pSH38MqAAAAAAAgAgBDAAAAAAAABAhgAEAAAAAAAAiBDAAAAAAAABAhAAGAAAAAAAAiBDAAAAAAAAAABECGAAAAAAAACBCAAMAAAAAAABECGAAAAAAAACACAEMAAAAAAAAECGAAQAAAAAAACIEMAAAAAAAAECEAAYAAAAAAACIEMAAAAAAAAAAEQIYAAAAAAAAIEIAAwAAAAAAAEQIYAAAAAAAAIAIAQwAAAAAAAAQIYABAAAAAAAAIgQwAAAAAAAAQIQABgAAAAAAAIgQwAAAAAAAAAARAhgAAAAAAAAgQgADAAAAAAAARAhgAAAAAAAAgAgBDAAAAAAAABAhgAEAAAAAAAAiBDAAAAAAAABAhAAGAAAAAAAAiBDAAAAAAAAAABECGAAAAAAAACBCAAMAAAAAAABECGAAAAAAAACACAEMAAAAAAAAECGAAQAAAAAAACIEMAAAAAAAAECEAAYAAAAAAACIEMAAAAAAAAAAEQIYAAAAAAAAIEIAAwAAAAAAAEQIYAAAAAAAAIAIAQwAAAAAAAAQIYABAAAAAAAAIgQwAAAAAAAAQIQABgAAAAAAAIgQwAAAAAAAAAARAhgAAAAAAAAgQgADAAAAAAAARAhgAAAAAAAAgAgBDAAAAAAAABAhgAEAAAAAAAAiBDAAAAAAAABAhAAGAAAAAAAAiBDAAAAAAAAAABECGAAAAAAAACBCAAMAAAAAAABECGAAAAAAAACACAEMAAAAAAAAECGAAQAAAAAAACIEMAAAAAAAAECEAAYAAAAAAACIEMAAAAAAAAAAEQIYAAAAAAAAIEIAAwAAAAAAAEQIYAAAAAAAAIAIAQwAAAAAAAAQIYABAAAAAAAAIgQwAAAAAAAAQIQABgAAAAAAAIgQwAAAAAAAAAARAhgAAAAAAAAgQgADAAAAAAAARAhgAAAAAAAAgAgBDAAAAAAAABAhgAEAAAAAAAAiBDAAAAAAAABAhAAGAAAAAAAAiBDAAAAAAAAAABECGAAAAAAAACBCAAMAAAAAAABECGAAAAAAAACACAEMAAAAAAAAECGAAQAAAAAAACIEMAAAAAAAAECEAAYAAAAAAACIEMAAAAAAAAAAEQIYAAAAAAAAIEIAAwAAAAAAAEQIYAAAAAAAAIAIAQwAAAAAAAAQIYABAAAAAAAAIgQwAAAAAAAAQIQABgAAAAAAAIgQwAAAAAAAAAARAhgAAAAAAAAgQgADAAAAAAAARAhgAAAAAAAAgAgBDAAAAAAAABAhgAEAAAAAAAAiBDAAAAAAAABAhAAGAAAAAAAAiBDAAAAAAAAAABECGAAAAAAAACBCAAMAAAAAAABECGAAAAAAAACACAEMAAAAAAAAECGAAQAAAAAAACIEMAAAAAAAAECEAAYAAAAAAACIEMAAAAAAAAAAEQIYAAAAAAAAIEIAAwAAAAAAAEQIYAAAAAAAAIAIAQwAAAAAAAAQIYABAAAAAAAAIgQwAAAAAAAAQIQABgAAAAAAAIgQwAAAAAAAAAARAhgAAAAAAAAgQgADAAAAAAAARAhgAAAAAAAAgAgBDAAAAAAAABAhgAEAAAAAAAAiBDAAAAAAAABAhAAGAAAAAAAAiBDAAAAAAAAAABECGAAAAAAAACBCAAMAAAAAAABECGAAAAAAAACACAEMAAAAAAAAECGAAQAAAAAAACIEMAAAAAAAAECEAAYAAAAAAACIEMAAAAAAAAAAEQIYAAAAAAAAIEIAAwAAAAAAAEQIYAAAAAAAAIAIAQwAAAAAAAAQIYABAAAAAAAAIgQwAAAAAAAAQIQABgAAAAAAAIgQwAAAAAAAAAARAhgAAAAAAAAgQgADAAAAAAAARAhgAAAAAAAAgAgBDAAAAAAAABAhgAEAAAAAAAAiBDAAAAAAAABAhAAGAAAAAAAAiBDAAAAAAAAAABECGAAAAAAAACBCAAMAAAAAAABECGAAAAAAAACACAEMAAAAAAAAECGAAQAAAAAAACIEMAAAAAAAAECEAAYAAAAAAACIEMAAAAAAAAAAEQIYAAAAAAAAIEIAAwAAAAAAAEQIYAAAAAAAAIAIAQwAAAAAAAAQIYABAAAAAAAAIgQwAAAAAAAAQIQABgAAAAAAAIgQwAAAAAAAAAARAhgAAAAAAAAgQgADAAAAAAAARAhgAAAAAAAAgAgBDAAAAAAAABAhgAEAAAAAAAAiBDAAAAAAAABAhAAGAAAAAAAAiBDAAAAAAAAAABECGAAAAAAAACBCAAMAAAAAAABECGAAAAAAAACACAEMAAAAAAAAECGAAQAAAAAAACIEMAAAAAAAAECEAAYAAAAAAACIEMAAAAAAAAAAEQIYAAAAAAAAIEIAAwAAAAAAAEQIYAAAAAAAAIAIAQwAAAAAAAAQIYABAAAAAAAAIgQwAAAAAAAAQIQABgAAAAAAAIgQwAAAAAAAAAARAhgAAAAAAAAgQgADAAAAAAAARAhgAAAAAAAAgAgBDAAAAAAAABAhgAEAAAAAAAAiBDAAAAAAAABAhAAGAAAAAAAAiBDAAAAAAAAAABECGAAAAAAAACBCAAMAAAAAAABECGAAAAAAAACACAEMAAAAAAAAECGAAQAAAAAAACIEMAAAAAAAAECEAAYAAAAAAACIEMAAAAAAAAAAEQIYAAAAAAAAIEIAAwAAAAAAAEQIYAAAAAAAAIAIAQwAAAAAAAAQIYABAAAAAAAAIgQwAAAAAAAAQIQABgAAAAAAAIgQwAAAAAAAAAARAhgAAAAAAAAgQgADAAAAAAAARAhgAAAAAAAAgAgBDAAAAAAAABAhgAEAAAAAAAAiBDAAAAAAAABAhAAGAAAAAAAAiBDAAAAAAAAAABECGAAAAAAAACBCAAMAAAAAAABECGAAAAAAAACACAEMAAAAAAAAECGAAQAAAAAAACIEMAAAAAAAAECEAAYAAAAAAACIEMAAAAAAAAAAEQIYAAAAAAAAIEIAAwAAAAAAAEQIYAAAAAAAAIAIAQwAAAAAAAAQIYABAAAAAAAAIgQwAAAAAAAAQIQABgAAAAAAAIgQwAAAAAAAAAARAhgAAAAAAAAgQgADAAAAAAAARAhgAAAAAAAAgAgBDAAAAAAAABAhgAEAAAAAAAAiBDAAAAAAAABAhAAGAAAAAAAAiBDAAAAAAAAAAAm3B94VYsvuAoLlAAAAAElFTkSuQmCC</Binary>
+      </Property>
+      <Property name="Dock">Fill</Property>
+      <Property name="Location">0, 0</Property>
+      <Property name="Name">Panel1</Property>
+      <Property name="Size">1904, 1041</Property>
+    </Object>
+    <Property name="LoadActionList">
+      <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAEAAAACAAAABwMAAAAAAQAAAAQAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAJBAAAAA0DBQQAAAAhTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uAwAAABU8R1VJRD5rX19CYWNraW5nRmllbGQVPE5hbWU+a19fQmFja2luZ0ZpZWxkFzxSZW1hcms+a19fQmFja2luZ0ZpZWxkAQEBAgAAAAYFAAAAIEZBMzdCMkI2QkI2QjQzREY4QkI1NEE1QTYzMkJBODE1BgYAAAAV5LiA6ZSu5ZCv5Yqo5Yid5aeL5YyWBgcAAAAV5LiA6ZSu5ZCv5Yqo5Yid5aeL5YyWCw==</Binary>
+    </Property>
+    <Property name="ActivatedActionList">
+      <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAAAAAAAAAAABwMAAAAAAQAAAAAAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAL</Binary>
+    </Property>
+    <Property name="ReloadActionList">
+      <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAAAAAAAAAAABwMAAAAAAQAAAAAAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAL</Binary>
+    </Property>
+    <Property name="RefreshDataActionList">
+      <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAAAAAAAAAAABwMAAAAAAQAAAAAAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAL</Binary>
+    </Property>
+    <Property name="BHaveAction">True</Property>
+    <Property name="MCPurview">False</Property>
+    <Property name="AllowOriginalSizeShow">False</Property>
+    <Property name="BackColor">Control</Property>
+    <Property name="Size">1920, 1080</Property>
+    <Property name="StartPosition">WindowsDefaultLocation</Property>
+    <Property name="Text">一键启动</Property>
+    <Property name="WindowState">Normal</Property>
+    <Property name="BackgroundImage" />
+    <Property name="BackgroundImageLayout">Tile</Property>
+    <Property name="Font">宋体, 9pt</Property>
+    <Property name="ForeColor">ControlText</Property>
+    <Property name="Name">OneButtonStart</Property>
+  </Object>

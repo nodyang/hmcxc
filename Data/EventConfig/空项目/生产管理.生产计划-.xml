@@ -1,0 +1,208 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="生产管理/生产计划">
+            <Action action="F629E587A4434F37B4CD44547C71F158">
+                <Caption>窗体初始化</Caption>
+                <Remark>当班计划窗体初始化</Remark>
+            </Action>
+            <Action action="75A8EB24C7F64AEB822BCA2F660456F0">
+                <Caption>刷新计划</Caption>
+                <Remark>刷新计划</Remark>
+            </Action>
+            <Action action="AEFA1B0154EC4BF9A85842E61F573666">
+                <Caption>添加</Caption>
+                <Remark>添加计划</Remark>
+            </Action>
+            <Action action="1194104950774178A99188B2BD363F83">
+                <Caption>修改</Caption>
+                <Remark>修改计划</Remark>
+            </Action>
+            <Action action="B4B5F8775C6F4DBFB628A7F67992B043">
+                <Caption>删除</Caption>
+                <Remark>删除计划</Remark>
+            </Action>
+            <Action action="D243CD3276F0417CAC65197D1799B9B2">
+                <Caption>上移</Caption>
+                <Remark>上移计划</Remark>
+            </Action>
+            <Action action="58731CC24667438B9FDD7E5BFC0CDEF3">
+                <Caption>下移</Caption>
+                <Remark>下移计划</Remark>
+            </Action>
+            <Action action="68CAE483F673490098C24BA8285D5EA4">
+                <Caption>执行</Caption>
+                <Remark>执行计划</Remark>
+            </Action>
+            <Action action="F35F36B3CC9C4045BE93847D795D4CA5">
+                <Caption>终止计划</Caption>
+                <Remark>终止计划</Remark>
+            </Action>
+            <Action action="1BC67E5D04EC49FE861A2B092D3C08F7">
+                <Caption>修改计划数</Caption>
+                <Remark>修改生产计划数</Remark>
+            </Action>
+            <Action action="66B0E156908E46DEBD5721D4663D45FC">
+                <Caption>配方重传</Caption>
+                <Remark>配方重传</Remark>
+            </Action>
+            <Action action="F3E5563CD479478397162C5C6A78C3DC">
+                <Caption>物料预算</Caption>
+                <Remark>当班计划物料预算</Remark>
+            </Action>
+            <Action action="82F7BFFC3D27487980F4A4905DD3ED29">
+                <Caption>查看配方</Caption>
+                <Remark>查看选中计划的配方</Remark>
+            </Action>
+            <Action action="EBD4701E64BB4E7D941484B1896C415C">
+                <Caption>换班</Caption>
+                <Remark>手动换班</Remark>
+            </Action>
+            <Action action="D24089D7101249AAA09DC45E41E90451">
+                <Caption>设置计划执行方式</Caption>
+                <Remark>设置计划执行方式（单条执行、连续执行）</Remark>
+            </Action>
+            <Action action="2BB9C562E3D34531AEF950142B7B1117">
+                <Caption>显示PLC计划</Caption>
+                <Remark>显示PLC计划</Remark>
+            </Action>
+            <Action action="7F78150320D24ED7BEF1422CD9809423">
+                <Caption>隐藏PLC计划</Caption>
+                <Remark>隐藏PLC计划</Remark>
+            </Action>
+            <Action action="3B05089EFFD9416EA93438790243E986">
+                <Caption>手动下传计划列表</Caption>
+                <Remark>手动下传计划列表至PLC</Remark>
+            </Action>
+            <Action action="4ABA9E09F8AD440E8C268CC3105276BB">
+                <Caption>胶料秤画面2-2窗体初始化</Caption>
+                <Remark>胶料秤画面2-2窗体初始化</Remark>
+            </Action>
+            <Action action="C3E55A54-06CE-4CEB-A8A6-A06A031793C8">
+              <Caption>选择接收</Caption>
+              <Remark>选择接收 网络计划</Remark>
+            </Action>
+            <Action action="D49F892D-4E47-49D7-9527-0A66FF8130B1">
+              <Caption>全部接收</Caption>
+              <Remark>全部接收 网络计划</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="F629E587A4434F37B4CD44547C71F158">
+            <Action action="4ABA9E09F8AD440E8C268CC3105276BB">
+                <Caption>胶料秤画面2-2窗体初始化</Caption>
+                <Remark>胶料秤画面2-2窗体初始化</Remark>
+            </Action>
+            <Runtime action="0CCC6E533A4F4996ABA68033DC7C65C0"/>
+            <Runtime action="67647FE39D884C0F93A5D38D602DA313"/>
+        </Design>
+        <!--刷新计划-->
+        <Design action="75A8EB24C7F64AEB822BCA2F660456F0">
+            <Runtime action="67647FE39D884C0F93A5D38D602DA313"/>
+        </Design>
+        <!--添加-->
+        <Design action="AEFA1B0154EC4BF9A85842E61F573666">
+            <Runtime action="CD7F568118464E2CAACF7412D62F2BCA"/>
+        </Design>
+        <!--修改-->
+        <Design action="1194104950774178A99188B2BD363F83">
+            <Runtime action="E2AFD9147BEF4365B9424236C45B0621"/>
+        </Design>
+        <!--删除-->
+        <Design action="B4B5F8775C6F4DBFB628A7F67992B043">
+            <Runtime action="C5D0838B296F4A12A7142F556B06D536"/>
+        </Design>
+        <!--上移-->
+        <Design action="D243CD3276F0417CAC65197D1799B9B2">
+            <Runtime action="DD569A1D600A4041B4A59FD884A274E2"/>
+        </Design>
+        <!--下移-->
+        <Design action="58731CC24667438B9FDD7E5BFC0CDEF3">
+            <Runtime action="C00730304B3448909E3F38EE284614EA"/>
+        </Design>
+        <!--执行-->
+        <Design action="68CAE483F673490098C24BA8285D5EA4">
+            <Runtime action="C5A523D3C7C146E78285DEAE18DF3ACD"/>
+        </Design>
+        <!--终止计划-->
+        <Design action="F35F36B3CC9C4045BE93847D795D4CA5">
+            <Runtime action="A0BB7212543D433C87FC0A1CC7FCF2B5"/>
+        </Design>
+        <!--修改计划数-->
+        <Design action="1BC67E5D04EC49FE861A2B092D3C08F7">
+            <Runtime action="1AB64CB43CE544929CC792B2EAADB25A"/>
+        </Design>
+        <!--配方重传-->
+        <Design action="66B0E156908E46DEBD5721D4663D45FC">
+            <Runtime action="D9E07BF64BCD49EF872800544481DD6B"/>
+        </Design>
+        <!--当班计划物料预算-->
+        <Design action="F3E5563CD479478397162C5C6A78C3DC">
+            <Runtime action="DFDC6305AE144028B9EAC5B94EC2A639"/>
+        </Design>
+        <!--查看配方-->
+        <Design action="82F7BFFC3D27487980F4A4905DD3ED29">
+            <Runtime action="D10FE3AD6C264E63984F107080A08147"/>
+        </Design>
+        <!--换班-->
+        <Design action="EBD4701E64BB4E7D941484B1896C415C">
+            <Runtime action="0D0D98327284476EBF26EB5267501219"/>
+        </Design>
+        <!--设置计划执行方式-->
+        <Design action="D24089D7101249AAA09DC45E41E90451">
+            <Runtime action="F234C09055D24B90BA7D9DD95A43D14B"/>
+        </Design>
+        <!--显示PLC计划-->
+        <Design action="2BB9C562E3D34531AEF950142B7B1117">
+            <Runtime action="8537766A371747DBA6B8E0D5A7F0BA0A" parameters="true"/>
+        </Design>
+        <!--隐藏PLC计划-->
+        <Design action="7F78150320D24ED7BEF1422CD9809423">
+            <Runtime action="8537766A371747DBA6B8E0D5A7F0BA0A" parameters="false"/>
+        </Design>
+        <!--手动下传计划列表-->
+        <Design action="3B05089EFFD9416EA93438790243E986">
+            <Runtime action="8E7D1F28C4AA4CB094661B0A7679B1BF"/>
+        </Design>
+        <!--胶料秤画面2-2窗体初始化-->
+        <Design action="4ABA9E09F8AD440E8C268CC3105276BB">
+            <Runtime action="CD36980A636A4D42ABD1641EE7371ABB"/>
+        </Design>
+        <!--网络计划-选择接收-->
+        <Design action="C3E55A54-06CE-4CEB-A8A6-A06A031793C8">
+          <Runtime action="7394CC93-54D5-4433-83DB-BF1EF61F6A13"/>
+        </Design>
+        <!--网络计划-全部接收-->
+        <Design action="D49F892D-4E47-49D7-9527-0A66FF8130B1">
+          <Runtime action="E2D163F1-2735-4BDB-BC45-69EF738DF307"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="0CCC6E533A4F4996ABA68033DC7C65C0" class="Mesnac.Action.Feeding.Product.PptPlan.InitFormAction"/>
+            <Action action="67647FE39D884C0F93A5D38D602DA313" class="Mesnac.Action.Feeding.Product.PptPlan.RefreshAction"/>
+            <Action action="CD7F568118464E2CAACF7412D62F2BCA" class="Mesnac.Action.Feeding.Product.PptPlan.InsertAction"/>
+            <Action action="E2AFD9147BEF4365B9424236C45B0621" class="Mesnac.Action.Feeding.Product.PptPlan.ModifyAction"/>
+            <Action action="C5D0838B296F4A12A7142F556B06D536" class="Mesnac.Action.Feeding.Product.PptPlan.DeleteAction"/>
+            <Action action="DD569A1D600A4041B4A59FD884A274E2" class="Mesnac.Action.Feeding.Product.PptPlan.MoveUpAction"/>
+            <Action action="C00730304B3448909E3F38EE284614EA" class="Mesnac.Action.Feeding.Product.PptPlan.MoveDownAction"/>
+            <Action action="C5A523D3C7C146E78285DEAE18DF3ACD" class="Mesnac.Action.Feeding.Product.PptPlan.ExecuteAction"/>
+            <Action action="A0BB7212543D433C87FC0A1CC7FCF2B5" class="Mesnac.Action.Feeding.Product.PptPlan.StopAction"/>
+            <Action action="1AB64CB43CE544929CC792B2EAADB25A" class="Mesnac.Action.Feeding.Product.PptPlan.ModifyPlanNumAction"/>
+            <Action action="D9E07BF64BCD49EF872800544481DD6B" class="Mesnac.Action.Feeding.Product.PptPlan.RecipeResetAction"/>
+            <Action action="DFDC6305AE144028B9EAC5B94EC2A639" class="Mesnac.Action.Feeding.Product.PptPlan.MaterialBudgetAction"/>
+            <Action action="D10FE3AD6C264E63984F107080A08147" class="Mesnac.Action.Feeding.Product.PptPlan.ShowSelectRecipeAction"/>
+            <Action action="0D0D98327284476EBF26EB5267501219" class="Mesnac.Action.Feeding.Product.PptPlan.ChangeShiftAction"/>
+            <Action action="F234C09055D24B90BA7D9DD95A43D14B" class="Mesnac.Action.Feeding.Product.PptPlan.SetExecuteTypeAction"/>
+            <Action action="8537766A371747DBA6B8E0D5A7F0BA0A" class="Mesnac.Action.Feeding.Product.PptPlan.SetPlcPlanVisibleAction"/>
+            <Action action="8E7D1F28C4AA4CB094661B0A7679B1BF" class="Mesnac.Action.Feeding.Product.PptPlan.DownloadAction"/>
+            <Action action="CD36980A636A4D42ABD1641EE7371ABB" class="Mesnac.Action.Feeding.Product.PptPlan.InitPlyScreenPlan2"/>
+            <Action action="7394CC93-54D5-4433-83DB-BF1EF61F6A13" class="Mesnac.Action.Feeding.Product.PptPlan.GetOnePlanFromMesAction"/>
+            <Action action="E2D163F1-2735-4BDB-BC45-69EF738DF307" class="Mesnac.Action.Feeding.Product.PptPlan.GetPlanFromMesAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

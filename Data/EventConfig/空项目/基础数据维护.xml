@@ -1,0 +1,229 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="基础数据维护/报警参数维护">
+            <Action action="72DDE30691614B3E9DE30D10C366FEA8">
+                <Caption>导入报警参数</Caption>
+                <Remark>从老版本上辅机SCHEME.INI文件导入AlarmName信息至Pmt_AlarmInfo表</Remark>
+            </Action>
+        </Path>
+        <Path path="基础数据维护/密炼条件维护">
+            <Action action="405A81A83BBE481EB5BFA55BC400DDF0">
+                <Caption>密炼条件同步</Caption>
+                <Remark>同步网络数据库的密炼条件数据</Remark>
+            </Action>
+        </Path>
+        <Path path="基础数据维护/班次班组维护">
+            <Action action="F903052E06464D898AF5606B18C04ABD">
+                <Caption>同步班次</Caption>
+                <Remark>从网络同步班次数据</Remark>
+            </Action>
+            <Action action="09133DDA0DE546A3B35B9513747FCBFC">
+                <Caption>同步班组</Caption>
+                <Remark>从网络同步班组数据</Remark>
+            </Action>
+        </Path>
+        <Path path="基础数据维护/原材料维护">
+            <Action action="298FA02AAF4C439B903F89B05DBBE56F">
+                <Caption>添加</Caption>
+                <Remark>添加原材料数据</Remark>
+            </Action>
+            <Action action="56FEFE29679B43A389FFCFD777728B0F">
+                <Caption>原材料同步</Caption>
+                <Remark>同步网络数据库的原材料数据</Remark>
+            </Action>
+            <Action action="E4D341E6AE554759AB13373CC8FA64D8">
+              <Caption>选择罐类别</Caption>
+              <Remark>选择罐类别</Remark>
+            </Action>
+            <Action action="E4D341E6AE554759AB13373CC8FA6466">
+              <Caption>日罐选择罐类别</Caption>
+              <Remark>日罐选择罐类别</Remark>
+            </Action>
+            <Action action="E4D341E6AE554759AB13373CC8FA64D2">
+              <Caption>罐参数选择罐号</Caption>
+              <Remark>罐参数选择罐号</Remark>
+            </Action>
+        </Path>
+        <Path path="基础数据维护/日罐物料参数维护">
+            <Action action="7397A2FB332A4F78A1656F503F289E5D">
+                <Caption>同步日罐设置</Caption>
+                <Remark>从网络同步日罐物料参数设置</Remark>
+            </Action>
+            <Action action="80AF31E91930472ABBB1447ADA085A3A">
+                <Caption>添加</Caption>
+                <Remark>添加日罐信息</Remark>
+            </Action>
+            <Action action="7051301346EF42468C03A050AA0870D4">
+                <Caption>修改</Caption>
+                <Remark>修改日罐信息</Remark>
+            </Action>
+            <!--
+            <Action action="0C2B6077928345B98697B739D752C17E">
+                <Caption>更新日罐物料参数</Caption>
+                <Remark>从网络更新日罐物料参数</Remark>
+            </Action>-->
+        </Path>
+        <Path path="基础数据维护/称量物料参数维护">
+            <Action action="27C3B680BC914DD6B887D8954A1FDA4F">
+                <Caption>添加</Caption>
+                <Remark>添加称量物料参数数据</Remark>
+            </Action>
+            <Action action="4D0D3F1D65F4410CB19659E203D9BC0E">
+                <Caption>修改</Caption>
+                <Remark>修改称量物料参数数据</Remark>
+            </Action>
+            <Action action="DF20C1A40BE64B7A9FD09D575E3D24BE">
+                <Caption>从PLC获取称量物料参数</Caption>
+                <Remark>从PLC获取称量物料参数</Remark>
+            </Action>
+        </Path>
+        <Path path="基础数据维护/配方维护">
+            <Action action="F3BCB706DD81491C925F4FE398B8D6F0">
+                <Caption>同步配方类型</Caption>
+                <Remark>从网络库同步配方类型数据</Remark>
+            </Action>
+            <Action action="F9DFF0E478D24A5EACF0E782A0C2317D">
+                <Caption>下载所有配方</Caption>
+                <Remark>从网络库下载本机台所有配方数据</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--报警参数同步-->
+        <Design action="72DDE30691614B3E9DE30D10C366FEA8">
+            <Runtime action="056BC7D564B2489991E6BCBE6BC59560"/>
+        </Design>
+        <!--密炼条件同步-->
+        <Design action="405A81A83BBE481EB5BFA55BC400DDF0">
+            <Runtime action="F4008A2725A54DE5A4C3DADB11654EF8"/>
+        </Design>
+        <!--同步班次-->
+        <Design action="F903052E06464D898AF5606B18C04ABD">
+            <Runtime action="5738F23EE56542E6937DAA44E5121CC0"/>
+            <Runtime action="5C4594487EC14F349903B3996E767846"/>
+        </Design>
+        <!--同步班组-->
+        <Design action="09133DDA0DE546A3B35B9513747FCBFC">
+            <Runtime action="CC45A4CD50D54FDCAEE16F02A4C3DE2E"/>
+            <Runtime action="5C4594487EC14F349903B3996E767846"/>
+        </Design>
+        <!--原材料-添加-->
+        <Design action="298FA02AAF4C439B903F89B05DBBE56F">
+            <Runtime action="6C2454557A164F87A1051A7BD2DDEAD4"/>
+            <!--以下是单表添加-->
+            <Runtime action="1942F1734E274046BBA560E773432C57"/>
+            <Runtime action="5C4594487EC14F349903B3996E767846"/>
+            <Runtime action="842B6C9F69CF41BFB0CCFC4D45FAC80A"/>
+            <Runtime action="7A1A74C2B7A24E4CBCB6FEC66381CDF7"/>
+        </Design>
+        <!--原材料同步-->
+        <Design action="56FEFE29679B43A389FFCFD777728B0F">
+            <Runtime action="5CED3AE2C38147E69AB91F720ED1C989"/>
+            <Runtime action="5C4594487EC14F349903B3996E767846"/>
+        </Design>
+        <!--日罐物料参数-添加-->
+        <Design action="80AF31E91930472ABBB1447ADA085A3A">
+            <Runtime action="4561046D1B234B9FB529E6B4CEFF822E"/>
+            <!--以下是单表添加-->
+            <Runtime action="1942F1734E274046BBA560E773432C57"/>
+            <Runtime action="5C4594487EC14F349903B3996E767846"/>
+            <Runtime action="842B6C9F69CF41BFB0CCFC4D45FAC80A"/>
+            <Runtime action="7A1A74C2B7A24E4CBCB6FEC66381CDF7"/>
+        </Design>
+        <!--日罐物料参数-修改-->
+        <Design action="7051301346EF42468C03A050AA0870D4">
+            <Runtime action="BDAFE82B35A9498E9F74CF728F28F15F"/>
+            <!--以下是单表修改-->
+            <Runtime action="F76269B481B24C7AAC24283C1BDC1476"/>
+            <Runtime action="5C4594487EC14F349903B3996E767846"/>
+            <Runtime action="842B6C9F69CF41BFB0CCFC4D45FAC80A"/>
+            <Runtime action="36C9248482B4430D9C1F5B8043A3A83F"/>
+        </Design>
+        <!--同步日罐设置-->
+        <Design action="7397A2FB332A4F78A1656F503F289E5D">
+            <Runtime action="7759ECD5D467432D8625560029A2F2BC"/><!--同步日罐数据-->
+            <Runtime action="224C0BB2EBB84EEDB66DCB638D166CBB"/><!--从PLC读取称量物料参数-->
+            <Runtime action="5C4594487EC14F349903B3996E767846"/><!--查询-->
+        </Design>
+        <!--更新日罐物料参数-->
+        <!--
+        <Design action="0C2B6077928345B98697B739D752C17E">
+            <Runtime action="EF65D25B745F4D7D922A31846BFB4D9F"/>
+            <Runtime action="5C4594487EC14F349903B3996E767846"/>
+        </Design>
+        -->
+        <!--选择罐类别-->
+        <Design action="E4D341E6AE554759AB13373CC8FA64D8">
+          <Runtime action="6FCCF362E398492D907C232459D8A8D5"/>
+        </Design>
+        <!--日罐选择罐类别-->
+        <Design action="E4D341E6AE554759AB13373CC8FA6466">
+          <Runtime action="6FCCF362E398492D907C232459D8A866"/>
+        </Design>
+        <!--罐参数选择罐号-->
+        <Design action="E4D341E6AE554759AB13373CC8FA64D2">
+          <Runtime action="6FCCF362E398492D907C232459D8A8D2"/>
+        </Design>
+        <!--称量物料参数-添加-->
+        <Design action="27C3B680BC914DD6B887D8954A1FDA4F">
+            <Runtime action="7C285375D51C4003B48993EC46677BBB"/>
+            <!--以下是单表添加-->
+            <Runtime action="1942F1734E274046BBA560E773432C57"/>
+            <Runtime action="5C4594487EC14F349903B3996E767846"/>
+            <Runtime action="842B6C9F69CF41BFB0CCFC4D45FAC80A"/>
+            <Runtime action="7A1A74C2B7A24E4CBCB6FEC66381CDF7"/>
+        </Design>
+        <!--称量物料参数-修改-->
+        <Design action="4D0D3F1D65F4410CB19659E203D9BC0E">
+            <Runtime action="BDAFE82B35A9498E9F74CF728F28F15F"/>
+            <!--以下是单表修改-->
+            <Runtime action="F76269B481B24C7AAC24283C1BDC1476"/>
+            <Runtime action="5C4594487EC14F349903B3996E767846"/>
+            <Runtime action="842B6C9F69CF41BFB0CCFC4D45FAC80A"/>
+            <Runtime action="36C9248482B4430D9C1F5B8043A3A83F"/>
+        </Design>
+        <!--称量物料参数-从PLC获取-->
+        <Design action="DF20C1A40BE64B7A9FD09D575E3D24BE">
+            <Runtime action="224C0BB2EBB84EEDB66DCB638D166CBB"/>
+            <!--以下是单表查询-->
+            <Runtime action="5C4594487EC14F349903B3996E767846"/>
+        </Design>
+        <!--同步配方类型-->
+        <Design action="F3BCB706DD81491C925F4FE398B8D6F0">
+            <Runtime action="A0861743D1A4488DBA89A1377AE3B5FE"/>
+        </Design>
+        <!--下载所有配方-->
+        <Design action="F9DFF0E478D24A5EACF0E782A0C2317D">
+            <Runtime action="E63C4ED094E04707897202EC955AC198"/><!--缓存当前配方号-->
+            <Runtime action="788312C144A442C68EC09F85B3124DF7"/>
+            <Runtime action="3F2F40BB38C440FE998740CB31ED6369" parameters="SELECT '' AS ObjID,'---请选择---' AS ShowName UNION ALL SELECT CONVERT(VARCHAR(100),ObjID) AS ObjID,rtrim(mater_name)+'('+substring(rtrim(isnull(recipe_code,'')),7,2)+')'+'['+rtrim(mater_code)+']' AS ShowName FROM pmt_recipe WHERE 1=1"/>
+            <Runtime action="A264BCCCCE1A46A4B80B5B19A5FA1C90"/><!--把缓存的配方号设置为当前配方-->
+            <Runtime action="6F9D2E14BD624BFCA03B37A56B5C1413"/><!--选择当前配方-->
+            <!--<Runtime action="5C4594487EC14F349903B3996E767846" parameters="1"/>--><!--单表Select-->
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="056BC7D564B2489991E6BCBE6BC59560" class="Mesnac.Action.Feeding.SynchroData.AlarmInfoSynchronous"/>
+            <Action action="F4008A2725A54DE5A4C3DADB11654EF8" class="Mesnac.Action.Feeding.SynchroData.TermSynchronous"/>
+            <Action action="5738F23EE56542E6937DAA44E5121CC0" class="Mesnac.Action.Feeding.SynchroData.ShiftSynchronous"/>
+            <Action action="CC45A4CD50D54FDCAEE16F02A4C3DE2E" class="Mesnac.Action.Feeding.SynchroData.ClassSynchronous"/>
+            <Action action="5CED3AE2C38147E69AB91F720ED1C989" class="Mesnac.Action.Feeding.SynchroData.MaterialSynchronous"/>
+            <Action action="7759ECD5D467432D8625560029A2F2BC" class="Mesnac.Action.Feeding.SynchroData.SytJarSynchronous"/>
+            <Action action="EF65D25B745F4D7D922A31846BFB4D9F" class="Mesnac.Action.Feeding.SynchroData.UpdateJarMaterNameFromNet"/>
+            <Action action="6FCCF362E398492D907C232459D8A8D5" class="Mesnac.Action.Feeding.FeedingPlc.SelectedType"/>
+            <Action action="6FCCF362E398492D907C232459D8A866" class="Mesnac.Action.Feeding.FeedingPlc.SelectedType1"/>
+            <Action action="6FCCF362E398492D907C232459D8A8D2" class="Mesnac.Action.Feeding.FeedingPlc.SelectedJarNo"/>
+            <Action action="6C2454557A164F87A1051A7BD2DDEAD4" class="Mesnac.Action.Feeding.Verification.MaterialValidateAction"/>
+            <Action action="4561046D1B234B9FB529E6B4CEFF822E" class="Mesnac.Action.Feeding.Verification.SytJarValidateAction"/>
+            <Action action="7C285375D51C4003B48993EC46677BBB" class="Mesnac.Action.Feeding.Verification.WeightParamValidateAction"/>
+            <Action action="BDAFE82B35A9498E9F74CF728F28F15F" class="Mesnac.Action.Feeding.Verification.SytJarUpdateValidateAction"/>
+            <Action action="A0861743D1A4488DBA89A1377AE3B5FE" class="Mesnac.Action.Feeding.SynchroData.PmtTypeSynchronous"/>
+            <Action action="788312C144A442C68EC09F85B3124DF7" class="Mesnac.Action.Feeding.SynchroData.RecipeDataSynchronous"/>
+            <Action action="224C0BB2EBB84EEDB66DCB638D166CBB" class="Mesnac.Action.Feeding.FeedingPlc.GetWeightParaAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

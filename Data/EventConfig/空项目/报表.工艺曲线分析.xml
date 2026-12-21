@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<ActionService>
+    <Design>
+        <Path path="报表/工艺曲线分析">
+          <Action action="6128F832-E839-4F8A-9950-AA1F2455208B">
+            <Caption>窗体初始化</Caption>
+            <Remark>工艺曲线分析初始化</Remark>
+          </Action>
+          <Action action="F764EDFB-E57E-4D3D-B7F4-82B24122A08D">
+            <Caption>查询</Caption>
+            <Remark>查询</Remark>
+          </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+      <Design action="6128F832-E839-4F8A-9950-AA1F2455208B">
+        <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+        <Runtime action="D2D893B7-2A63-4CE7-9A6C-E4F2515FDCF8"/>
+      </Design>
+      <!--查询-->
+      <Design action="F764EDFB-E57E-4D3D-B7F4-82B24122A08D">
+        <Runtime action="92D89D5B-BFA5-4E4A-AD8D-D292B90F0F84"/>
+      </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+          <Action action="D2D893B7-2A63-4CE7-9A6C-E4F2515FDCF8" class="Mesnac.Action.Feeding.Report.TecLine.InitTecLineAction"/>
+          <Action action="92D89D5B-BFA5-4E4A-AD8D-D292B90F0F84" class="Mesnac.Action.Feeding.Report.TecLine.TecLineSelectAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

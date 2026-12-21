@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="生产管理/班组">
+            <Action action="FBDC931C6E5F40FDBD0218AE1D5A670B">
+                <Caption>窗体初始化</Caption>
+                <Remark>窗体初始化</Remark>
+            </Action>
+            <Action action="06E39E9696954FADB162D37196F179FC">
+                <Caption>查询</Caption>
+                <Remark>查询班组信息</Remark>
+            </Action>
+            <Action action="4E65B0ADE27845208C5B33712B6FE231">
+                <Caption>添加</Caption>
+                <Remark>添加班组</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="FBDC931C6E5F40FDBD0218AE1D5A670B">
+            <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+            <Runtime action="C2FB8679F656413CA5F212F7FECE4AC5"/>
+        </Design>
+        <!--查询-->
+        <Design action="06E39E9696954FADB162D37196F179FC">
+            <Runtime action="C7AEBDB9339F4F48A2B6EEEA6141D026"/>
+        </Design>
+        <!--添加-->
+        <Design action="4E65B0ADE27845208C5B33712B6FE231">
+            <Runtime action="EA265420FA3C440C9EE88E732048645F"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="C2FB8679F656413CA5F212F7FECE4AC5" class="Mesnac.Action.Feeding.Product.PptClass.InitFormAction"/>
+            <Action action="C7AEBDB9339F4F48A2B6EEEA6141D026" class="Mesnac.Action.Feeding.Product.PptClass.SelectAction"/>
+            <Action action="EA265420FA3C440C9EE88E732048645F" class="Mesnac.Action.Feeding.Product.PptClass.InsertAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<ActionService>
+    <Design>
+        <Path path="报表/下校称报表">
+          <Action action="0FDEEEC0-003A-4B5F-AF1C-22D2E8531870">
+            <Caption>窗体初始化</Caption>
+            <Remark>下校称报表初始化</Remark>
+          </Action>
+          <Action action="C0DD7CF2-C10D-47E8-9F49-D3270EE2CFD6">
+            <Caption>查询</Caption>
+            <Remark>查询</Remark>
+          </Action>
+          <Action action="94EB5493-791F-4F20-945C-EE79EE3639E3">
+            <Caption>打印</Caption>
+            <Remark>打印</Remark>
+          </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+      <Design action="0FDEEEC0-003A-4B5F-AF1C-22D2E8531870">
+        <Runtime action="D11E8AF8-8EC9-4015-A4DB-8A54ECA025F4"/>
+      </Design>
+      <!--查询-->
+      <Design action="C0DD7CF2-C10D-47E8-9F49-D3270EE2CFD6">
+        <Runtime action="E7DCA6F7-2301-4AA7-B6E6-8B7D62656D8C"/>
+      </Design>
+     <!--打印-->
+      <Design action="94EB5493-791F-4F20-945C-EE79EE3639E3">
+        <Runtime action="D5C5930A-03DA-4BFC-915B-82D5CB163ECA"/>
+      </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+          <Action action="D11E8AF8-8EC9-4015-A4DB-8A54ECA025F4" class="Mesnac.Action.Feeding.Report.PptMillCheckScale.InitFormAction"/>
+          <Action action="E7DCA6F7-2301-4AA7-B6E6-8B7D62656D8C" class="Mesnac.Action.Feeding.Report.PptMillCheckScale.SelectAction"/>
+          <Action action="D5C5930A-03DA-4BFC-915B-82D5CB163ECA" class="Mesnac.Action.Feeding.Report.PptMillCheckScale.ExportAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

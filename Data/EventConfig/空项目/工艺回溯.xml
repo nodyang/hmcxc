@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="系统工具">
+            <Action action="57095C9A34B2452CB5C7FD0A8C2F3D6C">
+                <Caption>工艺回溯</Caption>
+                <Remark>工艺回溯</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--工艺回溯-->
+        <Design action="57095C9A34B2452CB5C7FD0A8C2F3D6C">
+            <Runtime action="EC520703EBFD407FBBC7CB22562EE5E4"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="EC520703EBFD407FBBC7CB22562EE5E4" class="Mesnac.Action.Feeding.Sys.BackViewAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

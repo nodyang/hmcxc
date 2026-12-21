@@ -1,0 +1,3003 @@
+<?xml version="1.0" encoding="gb2312" ?>
+<Components>
+  <!--默认窗体-->
+  <Component Name="Form" Namespace="System.Windows.Forms" Asm="System.dll">
+      <Propertys>
+          <Property Name="Name" Caption="名称" Group=""/>
+          <Property Name="Text" Caption="标题" Group=""/>
+          <Property Name="BackColor" Caption="背景色" Group=""/>
+          <Property Name="BackgroundImage" Caption="背景图片" Group=""/>
+          <Property Name="BackgroundImageLayout" Caption="背景图片布局" Group=""/>
+          <Property Name="BorderStyle" Caption="边框样式" Group=""/>
+          <Property Name="Font" Caption="字体" Group=""/>
+          <Property Name="ForeColor" Caption="字色" Group=""/>
+          <Property Name="Size" Caption="大小" Group=""/>
+          <Property Name="StartPosition" Caption="起始位置" Group=""/>
+          <Property Name="WindowState" Caption="窗口状态" Group=""/>
+      </Propertys>
+      <DataBinding>
+
+      </DataBinding>
+  </Component>
+  <Component Name="FrmRunTemplate" Namespace="Mesnac.Gui.Common.FrmRunTemplate" Asm="Mesnac.Gui.Common.dll">
+      <Propertys>
+          <Property Name="Name" Caption="名称" Group=""/>
+          <Property Name="Text" Caption="标题" Group=""/>
+          <Property Name="BackColor" Caption="背景色" Group=""/>
+          <Property Name="BackgroundImage" Caption="背景图片" Group=""/>
+          <Property Name="BackgroundImageLayout" Caption="背景图片布局" Group=""/>
+          <Property Name="BorderStyle" Caption="边框样式" Group=""/>
+          <Property Name="Font" Caption="字体" Group=""/>
+          <Property Name="ForeColor" Caption="字色" Group=""/>
+          <Property Name="Size" Caption="大小" Group=""/>
+          <Property Name="AllowOriginalSizeShow" Caption="按原始尺寸显示" Group="" />
+          <Property Name="StartPosition" Caption="起始位置" Group=""/>
+          <Property Name="WindowState" Caption="窗口状态" Group=""/>
+          <Property Name="MCPurview" Caption="是否控制权限" Group=""/>
+          <Property Name="BHaveAction" Caption="是否有动画" Group=""/>
+      </Propertys>
+      <DataBinding>
+
+      </DataBinding>
+  </Component>
+  <!--默认组件 begin-->
+  <Component Name="MCLabel" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+          <Property Name="Format" Caption="格式化" Group=""/>
+          <Property Name="ToolTipText" Caption="ToolTip文本" Group=""/>
+          <Property Name="BackColor" Caption="背景色" Group=""/>
+          <Property Name="OldFillColor" Caption="背景色(1)" Group=""/>
+          <Property Name="NewFillColor" Caption="背景色(2)" Group=""/>
+          <Property Name="Image" Caption="图片" Group=""/>
+          <Property Name="ImageAlign" Caption="图片对齐" Group=""/>
+          <Property Name="Font" Caption="字体" Group=""/>
+          <Property Name="ForeColor" Caption="字色" Group=""/>
+          <Property Name="FlatStyle" Caption="样式" Group=""/>
+          <Property Name="BorderStyle" Caption="边框样式" Group=""/>
+          <Property Name="Text" Caption="文本" Group=""/>
+          <Property Name="TextAlign" Caption="文本对齐" Group=""/>
+          <Property Name="Size" Caption="大小" Group=""/>
+          <Property Name="Location" Caption="位置" Group=""/>
+          <Property Name="Locked" Caption="锁定" Group=""/>
+          <Property Name="Name" Caption="名称" Group=""/>
+          <Property Name="MCVisible" Caption="是否可见" Group=""/>
+          <Property Name="MCEnabled" Caption="是否可用" Group=""/>
+          <Property Name="MCDataSourceID" Caption="数据连接" Group=""/>
+          <Property Name="Dock" Caption="停靠" Group=""/>
+          <Property Name="IsDbControl" Caption="是否为数据库控件" Group=""/>
+          <Property Name="InitDataSource" Caption="初始化SQL" Group=""/>
+          <Property Name="ActionDataSource" Caption="执行SQL" Group=""/>
+          <Property Name="BindDataSource" Caption="绑定数据源" Group=""/>
+          <Property Name="DbOptionType" Caption="操作类型" Group=""/>
+      </Propertys>
+      <DataBinding></DataBinding>
+  </Component>
+  <!--多语言标签-->
+  <Component Name="LanguageLabel" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="LanguageKey" Caption="多语言绑定Key" Group=""/>
+      <Property Name="BackColor" Caption="背景色" Group=""/>
+      <Property Name="OldFillColor" Caption="背景色(1)" Group=""/>
+      <Property Name="NewFillColor" Caption="背景色(2)" Group=""/>
+      <Property Name="Image" Caption="图片" Group=""/>
+      <Property Name="ImageAlign" Caption="图片对齐" Group=""/>
+      <Property Name="Font" Caption="字体" Group=""/>
+      <Property Name="ForeColor" Caption="字色" Group=""/>
+      <Property Name="FlatStyle" Caption="样式" Group=""/>
+      <Property Name="BorderStyle" Caption="边框样式" Group=""/>
+      <Property Name="Text" Caption="文本" Group=""/>
+      <Property Name="TextAlign" Caption="文本对齐" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Locked" Caption="锁定" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--文本框-->
+  <Component Name="MCTextBox" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+          <Property Name="BackColor" Caption="背景色" Group=""/>
+          <Property Name="WaterMarkText" Caption="验证提示信息" Group=""/>
+          <!--<Property Name="WaterMarkTextColor" Caption="水印文字颜色" Group=""/>-->
+          <Property Name="BorderColor" Caption="边框颜色" Group=""/>
+          <Property Name="BorderWeight" Caption="边框粗细" Group=""/>
+          <Property Name="ControlType" Caption="文本框类型" Group=""/>
+          <Property Name="ControlTypeText" Caption="控件验证描述" Group=""/>
+          <Property Name="MaxValue" Caption="最大值" Group=""/>
+          <Property Name="MinValue" Caption="最小值" Group=""/>
+          <Property Name="Text" Caption="文本内容" Group=""/>
+          <Property Name="TextAlign" Caption="文本对齐" Group=""/>
+          <Property Name="Size" Caption="大小" Group=""/>
+          <Property Name="Location" Caption="位置" Group=""/>
+          <Property Name="Locked" Caption="锁定" Group=""/>
+          <Property Name="Name" Caption="名称" Group=""/>
+          <Property Name="MCVisible" Caption="是否可见" Group=""/>
+          <Property Name="MCEnabled" Caption="是否可用" Group=""/>
+          <Property Name="MCDataSourceID" Caption="数据连接" Group=""/>
+          <Property Name="IsEmpty" Caption="是否允许为空" Group=""/>
+          <Property Name="MCSyschronousData" Caption="是否同步数据库" Group=""/>
+          <Property Name="IsDbControl" Caption="是否为数据库控件" Group=""/>
+          <Property Name="InitDataSource" Caption="初始化SQL" Group=""/>
+          <Property Name="ActionDataSource" Caption="执行SQL" Group=""/>
+          <Property Name="BindDataSource" Caption="绑定数据源" Group=""/>
+          <Property Name="DbOptionType" Caption="操作类型" Group=""/>
+          <Property Name="ReadOnly" Caption="只读" Group=""/>
+          <Property Name="MaxLength" Caption="最大长度" Group=""/>
+          <Property Name="Multiline" Caption="多行文本" Group=""/>
+          <Property Name="PasswordChar" Caption="密码字符" Group=""/>
+          <Property Name="TabIndex" Caption="Tab索引" Group=""/>
+          <Property Name="TabStop" Caption="Tab启用" Group=""/>
+      </Propertys>
+  </Component>
+  <!--文本框-->
+  <Component Name="MCTextBoxTCAct" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="BackColor" Caption="背景色" Group=""/>
+      <Property Name="WaterMarkText" Caption="验证提示信息" Group=""/>
+      <!--<Property Name="WaterMarkTextColor" Caption="水印文字颜色" Group=""/>-->
+      <Property Name="BorderColor" Caption="边框颜色" Group=""/>
+      <Property Name="BorderWeight" Caption="边框粗细" Group=""/>
+      <Property Name="ControlType" Caption="文本框类型" Group=""/>
+      <Property Name="ControlTypeText" Caption="控件验证描述" Group=""/>
+      <Property Name="MaxValue" Caption="最大值" Group=""/>
+      <Property Name="MinValue" Caption="最小值" Group=""/>
+      <Property Name="Text" Caption="文本内容" Group=""/>
+      <Property Name="TextAlign" Caption="文本对齐" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Locked" Caption="锁定" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="MCVisible" Caption="是否可见" Group=""/>
+      <Property Name="MCEnabled" Caption="是否可用" Group=""/>
+      <Property Name="MCDataSourceID" Caption="数据连接" Group=""/>
+      <Property Name="IsEmpty" Caption="是否允许为空" Group=""/>
+      <Property Name="MCSyschronousData" Caption="是否同步数据库" Group=""/>
+      <Property Name="IsDbControl" Caption="是否为数据库控件" Group=""/>
+      <Property Name="InitDataSource" Caption="初始化SQL" Group=""/>
+      <Property Name="ActionDataSource" Caption="执行SQL" Group=""/>
+      <Property Name="BindDataSource" Caption="绑定数据源" Group=""/>
+      <Property Name="DbOptionType" Caption="操作类型" Group=""/>
+      <Property Name="ReadOnly" Caption="只读" Group=""/>
+      <Property Name="MaxLength" Caption="最大长度" Group=""/>
+      <Property Name="Multiline" Caption="多行文本" Group=""/>
+      <Property Name="PasswordChar" Caption="密码字符" Group=""/>
+      <Property Name="TabIndex" Caption="Tab索引" Group=""/>
+      <Property Name="TabStop" Caption="Tab启用" Group=""/>
+    </Propertys>
+  </Component>
+  <!--配置文本框-->
+  <Component Name="MCSimpleTB" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="BackColor" Caption="背景色" Group=""/>
+      <Property Name="WaterMarkText" Caption="验证提示信息" Group=""/>
+      <!--<Property Name="WaterMarkTextColor" Caption="水印文字颜色" Group=""/>-->
+      <Property Name="BorderColor" Caption="边框颜色" Group=""/>
+      <Property Name="BorderWeight" Caption="边框粗细" Group=""/>
+      <Property Name="ControlType" Caption="文本框类型" Group=""/>
+      <Property Name="ControlTypeText" Caption="控件验证描述" Group=""/>
+      <Property Name="MaxValue" Caption="最大值" Group=""/>
+      <Property Name="MinValue" Caption="最小值" Group=""/>
+      <Property Name="Text" Caption="文本内容" Group=""/>
+      <Property Name="TextAlign" Caption="文本对齐" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Locked" Caption="锁定" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="MCVisible" Caption="是否可见" Group=""/>
+      <Property Name="MCEnabled" Caption="是否可用" Group=""/>
+      <Property Name="MCDataSourceID" Caption="数据连接" Group=""/>
+      <Property Name="IsEmpty" Caption="是否允许为空" Group=""/>
+      <Property Name="MCSyschronousData" Caption="是否同步数据库" Group=""/>
+      <Property Name="IsDbControl" Caption="是否为数据库控件" Group=""/>
+      <Property Name="InitDataSource" Caption="初始化SQL" Group=""/>
+      <Property Name="ActionDataSource" Caption="执行SQL" Group=""/>
+      <Property Name="BindDataSource" Caption="绑定数据源" Group=""/>
+      <Property Name="DbOptionType" Caption="操作类型" Group=""/>
+      <Property Name="ReadOnly" Caption="只读" Group=""/>
+      <Property Name="MaxLength" Caption="最大长度" Group=""/>
+      <Property Name="Multiline" Caption="多行文本" Group=""/>
+      <Property Name="PasswordChar" Caption="密码字符" Group=""/>
+      <Property Name="TabIndex" Caption="Tab索引" Group=""/>
+      <Property Name="TabStop" Caption="Tab启用" Group=""/>
+    </Propertys>
+  </Component>
+  <!--按钮-->
+  <Component Name="MCButton" Namespace="Mesnac.Controls.Base" Asm="Mesnac.Controls.Base.dll">
+      <Propertys>
+          <Property Name="Format" Caption="格式化" Group=""/>
+          <Property Name="BackColor" Caption="背景色" Group=""/>
+          <Property Name="OldFillColor" Caption="背景色(1)" Group=""/>
+          <Property Name="NewFillColor" Caption="背景色(2)" Group=""/>
+          <Property Name="Image" Caption="图片" Group=""/>
+          <Property Name="ImageAlign" Caption="图片对齐" Group=""/>
+          <Property Name="Font" Caption="字体" Group=""/>
+          <Property Name="ForeColor" Caption="字色" Group=""/>
+          <Property Name="FlatStyle" Caption="样式" Group=""/>
+          <Property Name="Text" Caption="文本" Group=""/>
+          <Property Name="TextAlign" Caption="文本对齐" Group=""/>
+          <Property Name="Size" Caption="大小" Group=""/>
+          <Property Name="Location" Caption="位置" Group=""/>
+          <Property Name="Locked" Caption="锁定" Group=""/>
+          <Property Name="Name" Caption="名称" Group=""/>
+          <Property Name="MCVisible" Caption="是否可见" Group=""/>
+          <Property Name="MCEnabled" Caption="是否可用" Group=""/>
+          <Property Name="MCDataSourceID" Caption="数据连接" Group=""/>
+          <Property Name="MCSyschronousData" Caption="是否同步数据库" Group=""/>
+          <Property Name="MCPurview" Caption="是否控制权限" Group=""/>
+          <Property Name="Dock" Caption="停靠" Group=""/>
+          <Property Name="IsDbControl" Caption="是否为数据库控件" Group=""/>
+          <Property Name="InitDataSource" Caption="初始化SQL" Group=""/>
+          <Property Name="ActionDataSource" Caption="执行SQL" Group=""/>
+          <Property Name="BindDataSource" Caption="绑定数据源" Group=""/>
+          <Property Name="DbOptionType" Caption="操作类型" Group=""/>
+          <Property Name="TabIndex" Caption="Tab索引" Group=""/>
+          <Property Name="TabStop" Caption="Tab启用" Group=""/>
+      </Propertys>
+      <DataBinding></DataBinding>
+  </Component>
+  <!--多语言按钮-->
+  <Component Name="LanguageButton" Namespace="Mesnac.Controls.Base" Asm="Mesnac.Controls.Base.dll">
+    <Propertys>
+      <Property Name="LanguageKey" Caption="多语言绑定Key" Group=""/>
+      <Property Name="Format" Caption="格式化" Group=""/>
+      <Property Name="BackColor" Caption="背景色" Group=""/>
+      <Property Name="OldFillColor" Caption="背景色(1)" Group=""/>
+      <Property Name="NewFillColor" Caption="背景色(2)" Group=""/>
+      <Property Name="Image" Caption="图片" Group=""/>
+      <Property Name="ImageAlign" Caption="图片对齐" Group=""/>
+      <Property Name="Font" Caption="字体" Group=""/>
+      <Property Name="ForeColor" Caption="字色" Group=""/>
+      <Property Name="FlatStyle" Caption="样式" Group=""/>
+      <Property Name="Text" Caption="文本" Group=""/>
+      <Property Name="TextAlign" Caption="文本对齐" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Locked" Caption="锁定" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="MCVisible" Caption="是否可见" Group=""/>
+      <Property Name="MCEnabled" Caption="是否可用" Group=""/>
+      <Property Name="MCDataSourceID" Caption="数据连接" Group=""/>
+      <Property Name="MCSyschronousData" Caption="是否同步数据库" Group=""/>
+      <Property Name="MCPurview" Caption="是否控制权限" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="IsDbControl" Caption="是否为数据库控件" Group=""/>
+      <Property Name="InitDataSource" Caption="初始化SQL" Group=""/>
+      <Property Name="ActionDataSource" Caption="执行SQL" Group=""/>
+      <Property Name="BindDataSource" Caption="绑定数据源" Group=""/>
+      <Property Name="DbOptionType" Caption="操作类型" Group=""/>
+      <Property Name="TabIndex" Caption="Tab索引" Group=""/>
+      <Property Name="TabStop" Caption="Tab启用" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--复选框-->
+  <Component Name="MCCheckBox" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+          <Property Name="BackColor" Caption="背景色" Group=""/>
+          <Property Name="Text" Caption="文本内容" Group=""/>
+          <Property Name="TextAlign" Caption="文本对齐" Group=""/>
+          <Property Name="ToolTipText" Caption="ToolTip文本" Group=""/>
+          <Property Name="Size" Caption="大小" Group=""/>
+          <Property Name="Location" Caption="位置" Group=""/>
+          <Property Name="Locked" Caption="锁定" Group=""/>
+          <Property Name="Name" Caption="名称" Group=""/>
+          <Property Name="MCVisible" Caption="是否可见" Group=""/>
+          <Property Name="MCEnabled" Caption="是否可用" Group=""/>
+          <Property Name="MCDataSourceID" Caption="数据连接" Group=""/>
+          <Property Name="MCSyschronousData" Caption="是否同步数据库" Group=""/>
+          <Property Name="IsDbControl" Caption="是否为数据库控件" Group=""/>
+          <Property Name="InitDataSource" Caption="初始化SQL" Group=""/>
+          <Property Name="ActionDataSource" Caption="执行SQL" Group=""/>
+          <Property Name="BindDataSource" Caption="绑定数据源" Group=""/>
+          <Property Name="DbOptionType" Caption="操作类型" Group=""/>
+          <Property Name="IsChecked" Caption="是否选中" Group=""/>
+          <Property Name="TabIndex" Caption="Tab索引" Group=""/>
+          <Property Name="TabStop" Caption="Tab启用" Group=""/>
+      </Propertys>
+  </Component>
+  <!--单选框-->
+  <Component Name="MCRadioButton" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+          <Property Name="BackColor" Caption="背景色" Group=""/>
+          <Property Name="Text" Caption="文本内容" Group=""/>
+          <Property Name="TextAlign" Caption="文本对齐" Group=""/>
+          <Property Name="Size" Caption="大小" Group=""/>
+          <Property Name="Location" Caption="位置" Group=""/>
+          <Property Name="Locked" Caption="锁定" Group=""/>
+          <Property Name="Name" Caption="名称" Group=""/>
+          <Property Name="MCVisible" Caption="是否可见" Group=""/>
+          <Property Name="MCEnabled" Caption="是否可用" Group=""/>
+          <Property Name="MCDataSourceID" Caption="数据连接" Group=""/>
+          <Property Name="MCSyschronousData" Caption="是否同步数据库" Group=""/>
+          <Property Name="IsDbControl" Caption="是否为数据库控件" Group=""/>
+          <Property Name="InitDataSource" Caption="初始化SQL" Group=""/>
+          <Property Name="ActionDataSource" Caption="执行SQL" Group=""/>
+          <Property Name="BindDataSource" Caption="绑定数据源" Group=""/>
+          <Property Name="DbOptionType" Caption="操作类型" Group=""/>
+          <Property Name="IsChecked" Caption="是否选中" Group=""/>
+          <Property Name="TabIndex" Caption="Tab索引" Group=""/>
+          <Property Name="TabStop" Caption="Tab启用" Group=""/>
+      </Propertys>
+  </Component>
+  <!--下拉框-->
+  <Component Name="MCCombobox" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+          <Property Name="BackColor" Caption="背景色" Group=""/>
+          <Property Name="Text" Caption="文本内容" Group=""/>
+          <Property Name="TextAlign" Caption="文本对齐" Group=""/>
+          <Property Name="Size" Caption="大小" Group=""/>
+          <Property Name="Location" Caption="位置" Group=""/>
+          <Property Name="Locked" Caption="锁定" Group=""/>
+          <Property Name="Name" Caption="名称" Group=""/>
+          <Property Name="DropDownStyle" Caption="控制框外观和功能" Group=""/>
+          <Property Name="AllowTypeAllSymbols" Caption="是否可输入额外字符" Group=""/>
+          <Property Name="MCVisible" Caption="是否可见" Group=""/>
+          <Property Name="MCEnabled" Caption="是否可用" Group=""/>
+          <Property Name="IsEmpty" Caption="是否为空" Group="" />
+          <Property Name="MCDataSourceID" Caption="数据连接" Group=""/>
+          <Property Name="MCSyschronousData" Caption="是否同步数据库" Group=""/>
+          <Property Name="DisplayFiled" Caption="文本字段" Group=""/>
+          <Property Name="ValueFiled" Caption="值字段" Group=""/>
+          <Property Name="IsDbControl" Caption="是否为数据库控件" Group=""/>
+          <Property Name="InitDataSource" Caption="初始化SQL" Group=""/>
+          <Property Name="ActionDataSource" Caption="执行SQL" Group=""/>
+          <Property Name="BindDataSource" Caption="绑定数据源" Group=""/>
+          <Property Name="DbOptionType" Caption="操作类型" Group=""/>
+          <Property Name="ComboboxList" Caption="组合框选项" Group=""/>
+          <Property Name="TabIndex" Caption="Tab索引" Group=""/>
+          <Property Name="TabStop" Caption="Tab启用" Group=""/>
+      </Propertys>
+  </Component>
+  <!--时间标签-->
+  <Component Name="DateTimeLabel" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+          <Property Name="Format" Caption="格式化" Group=""/>
+          <Property Name="Interval" Caption="变化时间间隔" Group=""/>
+          <Property Name="BackColor" Caption="背景色" Group=""/>
+          <Property Name="Font" Caption="字体" Group=""/>
+          <Property Name="ForeColor" Caption="字色" Group=""/>
+          <Property Name="FlatStyle" Caption="样式" Group=""/>
+          <Property Name="Text" Caption="文本" Group=""/>
+          <Property Name="TextAlign" Caption="文本对齐" Group=""/>
+          <Property Name="Size" Caption="大小" Group=""/>
+          <Property Name="Location" Caption="位置" Group=""/>
+          <Property Name="Locked" Caption="锁定" Group=""/>
+          <Property Name="Name" Caption="名称" Group=""/>
+          <Property Name="Dock" Caption="停靠" Group=""/>
+      </Propertys>
+      <DataBinding></DataBinding>
+  </Component>
+  <!--日期-->
+  <Component Name="MCDateTimePicker" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+          <Property Name="Size" Caption="大小" Group=""/>
+          <Property Name="CalendarFont" Caption="日历文本" Group=""/>
+          <Property Name="CalendarFontColor" Caption="日历文本颜色" Group=""/>
+          <Property Name="MCVisible" Caption="是否可见" Group=""/>
+          <Property Name="MCEnabled" Caption="是否可用" Group=""/>
+          <Property Name="Location" Caption="位置" Group=""/>
+          <Property Name="Locked" Caption="锁定" Group=""/>
+          <Property Name="Name" Caption="名称" Group=""/>
+          <Property Name="Format" Caption="格式" Group=""/>
+          <Property Name="CustomFormat" Caption="自定义格式" Group=""/>
+          <Property Name="ShowUpDown" Caption="数字调整" Group=""/>
+          <Property Name="MCDataSourceID" Caption="数据连接" Group=""/>
+          <Property Name="MCSyschronousData" Caption="是否同步数据库" Group=""/>
+          <Property Name="IsDbControl" Caption="是否为数据库控件" Group=""/>
+          <Property Name="InitDataSource" Caption="初始化SQL" Group=""/>
+          <Property Name="ActionDataSource" Caption="执行SQL" Group=""/>
+          <Property Name="BindDataSource" Caption="绑定数据源" Group=""/>
+          <Property Name="DbOptionType" Caption="操作类型" Group=""/>
+          <Property Name="TabIndex" Caption="Tab索引" Group=""/>
+          <Property Name="TabStop" Caption="Tab启用" Group=""/>
+      </Propertys>
+  </Component>
+  <!--数据表格-->
+  <Component Name="MCDataGridView" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+          <Property Name="Dock" Caption="停靠" Group=""/>
+          <Property Name="AutoGenerateColumns" Caption="自动生成列" Group=""/>
+          <Property Name="BackgroundColor" Caption="背景色" Group=""/>
+          <Property Name="BorderStyle" Caption="边框样式" Group=""/>
+          <Property Name="CellBorderStyle" Caption="单元格边框样式" Group=""/>
+          <Property Name="ColumnHeadersHeight" Caption="表头高度" Group=""/>
+          <Property Name="RowTemplate" Caption="行样式" Group=""/>
+          <Property Name="GridColor" Caption="网格线颜色" Group=""/>
+          <Property Name="Size" Caption="大小" Group=""/>
+          <Property Name="Location" Caption="位置" Group=""/>
+          <Property Name="Locked" Caption="锁定" Group=""/>
+          <Property Name="Name" Caption="名称" Group=""/>
+          <Property Name="MCVisible" Caption="是否可见" Group=""/>
+          <Property Name="MCEnabled" Caption="是否可用" Group=""/>
+          <Property Name="DisplayAllColumn" Caption="是否显示所有列" Group=""/>
+          <Property Name="DgvColumn" Caption="显示列" Group=""/>
+          <Property Name="MCDataSourceID" Caption="数据连接" Group=""/>
+          <Property Name="MCSyschronousData" Caption="是否同步数据库" Group=""/>
+          <Property Name="IsDbControl" Caption="是否为数据库控件" Group=""/>
+          <Property Name="InitDataSource" Caption="初始化SQL" Group=""/>
+          <Property Name="ActionDataSource" Caption="执行SQL" Group=""/>
+          <Property Name="BindDataSource" Caption="绑定数据源" Group=""/>
+          <Property Name="DbOptionType" Caption="操作类型" Group=""/>
+          <Property Name="MCMultiSelect" Caption="允许选择多行" Group=""/>
+          <Property Name="TabIndex" Caption="Tab索引" Group=""/>
+          <Property Name="TabStop" Caption="Tab启用" Group=""/>
+      </Propertys>
+  </Component>
+  <!--多维数据表格-->
+  <Component Name="MultiColHeaderDgv" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Locked" Caption="锁定" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+    </Propertys>
+  </Component>
+  <!--树结构-->
+  <Component Name="MCTreeView" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+          <Property Name="Dock" Caption="停靠" Group=""/>
+          <Property Name="LineColor" Caption="线条颜色" Group=""/>
+          <Property Name="CheckBoxes" Caption="是否显示复选框" Group=""/>
+          <Property Name="BorderStyle" Caption="单元格边框样式" Group=""/>
+          <Property Name="ForeColor" Caption="前景颜色" Group=""/>
+          <Property Name="ItemHeight" Caption="列高" Group=""/>
+          <Property Name="Nodes" Caption="节点集合" Group=""/>
+          <Property Name="Size" Caption="大小" Group=""/>
+          <Property Name="Location" Caption="位置" Group=""/>
+          <Property Name="Locked" Caption="锁定" Group=""/>
+          <Property Name="MCVisible" Caption="是否可见" Group=""/>
+          <Property Name="MCEnabled" Caption="是否可用" Group=""/>
+          <Property Name="MCDataSourceID" Caption="数据连接" Group=""/>
+          <Property Name="MCSyschronousData" Caption="是否同步数据库" Group=""/>
+          <Property Name="IsDbControl" Caption="是否为数据库控件" Group=""/>
+          <Property Name="InitDataSource" Caption="初始化SQL" Group=""/>
+          <Property Name="ActionDataSource" Caption="执行SQL" Group=""/>
+          <Property Name="BindDataSource" Caption="绑定数据源" Group=""/>
+          <Property Name="DbOptionType" Caption="操作类型" Group=""/>
+          <Property Name="TabIndex" Caption="Tab索引" Group=""/>
+          <Property Name="TabStop" Caption="Tab启用" Group=""/>
+      </Propertys>
+  </Component>
+  <!--替换标签-->
+  <Component Name="ReplaceLabel" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+          <Property Name="Dock" Caption="停靠" Group=""/>
+          <Property Name="ReplaceExpress" Caption="替换表达式" Group=""/>
+          <Property Name="BackColor" Caption="背景色" Group=""/>
+          <Property Name="OldFillColor" Caption="背景色(1)" Group=""/>
+          <Property Name="NewFillColor" Caption="背景色(2)" Group=""/>
+          <Property Name="Image" Caption="图片" Group=""/>
+          <Property Name="ImageAlign" Caption="图片对齐" Group=""/>
+          <Property Name="Font" Caption="字体" Group=""/>
+          <Property Name="ForeColor" Caption="字色" Group=""/>
+          <Property Name="FlatStyle" Caption="样式" Group=""/>
+          <Property Name="BorderStyle" Caption="边框样式" Group=""/>
+          <Property Name="Text" Caption="文本" Group=""/>
+          <Property Name="TextAlign" Caption="文本对齐" Group=""/>
+          <Property Name="Size" Caption="大小" Group=""/>
+          <Property Name="Location" Caption="位置" Group=""/>
+          <Property Name="Locked" Caption="锁定" Group=""/>
+          <Property Name="Name" Caption="名称" Group=""/>
+      </Propertys>
+      <DataBinding></DataBinding>
+  </Component>
+  <!--组合标签-->
+  <Component Name="CombinedLabel" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+          <Property Name="Name" Caption="名称" Group=""/>
+          <Property Name="BackColor" Caption="背景色" Group=""/>
+          <Property Name="Font" Caption="字体" Group=""/>
+          <Property Name="ForeColor" Caption="字色" Group=""/>
+          <Property Name="Location" Caption="位置" Group=""/>
+          <Property Name="StatusReplaceExpress" Caption="状态表达式" Group=""/>
+          <Property Name="CompleteNumFormat" Caption="完成数格式" Group=""/>
+          <Property Name="WeightFormat" Caption="重量格式" Group=""/>
+      </Propertys>
+      <DataBinding></DataBinding>
+  </Component>
+  <!--实时曲线-->
+  <Component Name="Curve" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+          <Property Name="Title" Caption="图表标题" Group=""/>
+          <Property Name="mFont" Caption="文本字体" Group=""/>
+          <Property Name="xPointCount" Caption="X轴最大值" Group=""/>
+          <Property Name="MaxValue" Caption="Y轴最大值" Group=""/>
+          <Property Name="sName" Caption="曲线名称" Group=""/>
+          <Property Name="TextColor" Caption="数字和文本的颜色" Group=""/>
+          <Property Name="AxisColor" Caption="坐标系的颜色" Group=""/>
+          <Property Name="CurveColor" Caption="曲线颜色" Group=""/>
+          <Property Name="DashStyle" Caption="边框风格" Group=""/>
+          <Property Name="LineStyle" Caption="曲线风格" Group=""/>
+          <Property Name="FontSize" Caption="数字和文本的字号" Group=""/>
+          <Property Name="CurveSize" Caption="曲线线宽" Group=""/>
+          <Property Name="LineColor" Caption="边框颜色" Group=""/>
+          <Property Name="LineWidth" Caption="边框线宽" Group=""/>
+          <Property Name="LineAlpha" Caption="边框线色透明值" Group=""/>
+          <Property Name="Size" Caption="大小" Group=""/>
+          <Property Name="Location" Caption="位置" Group=""/>
+          <Property Name="Locked" Caption="锁定" Group=""/>
+          <Property Name="Name" Caption="名称" Group=""/>
+      </Propertys>
+      <DataBinding></DataBinding>
+  </Component>
+  <!--多曲线-->
+  <Component Name="MultiCurve" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+          <Property Name="Name" Caption="名称" Group=""/>
+          <Property Name="BorderStyle" Caption="边框样式" Group=""/>
+          <Property Name="Font" Caption="字体" Group=""/>
+          <Property Name="Size" Caption="大小" Group=""/>
+          <Property Name="Location" Caption="位置" Group=""/>
+          <Property Name="Dock" Caption="停靠" Group=""/>
+          <Property Name="Title" Caption="曲线标题" Group=""/>
+          <Property Name="DefaultNum" Caption="初始点数" Group=""/>
+          <Property Name="Num" Caption="保持的点数" Group=""/>
+          <Property Name="LineWidth" Caption="线条宽度" Group=""/>
+          <Property Name="CurveType" Caption="曲线类型" Group=""/>
+          <Property Name="IsShowTime" Caption="是否显示时间" Group=""/>
+          <Property Name="IsShowLegend" Caption="显示图例" Group=""/>
+          <Property Name="LegendPosition" Caption="图例位置" Group=""/>
+          <Property Name="IsShowChartList" Caption="显示图例列表控件" Group=""/>
+          <Property Name="IsShowCommander" Caption="是否显示工具栏" Group=""/>
+          <Property Name="IsUseMixTime" Caption="关联密炼时间" Group=""/>
+          <Property Name="MixTime" Caption="密炼时间" Group=""/>
+          <Property Name="CharListWidth" Caption="图例宽度" Group=""/>
+          <Property Name="CurveName1" Caption="曲线名称01" Group=""/>
+          <Property Name="CurveName2" Caption="曲线名称02" Group=""/>
+          <Property Name="CurveName3" Caption="曲线名称03" Group=""/>
+          <Property Name="CurveName4" Caption="曲线名称04" Group=""/>
+          <Property Name="CurveName5" Caption="曲线名称05" Group=""/>
+          <Property Name="CurveName6" Caption="曲线名称06" Group=""/>
+          <Property Name="CurveName7" Caption="曲线名称07" Group=""/>
+          <Property Name="CurveName8" Caption="曲线名称08" Group=""/>
+          <Property Name="CurveName9" Caption="曲线名称09" Group=""/>
+          <Property Name="CurveName10" Caption="曲线名称10" Group=""/>
+          <Property Name="CurveName11" Caption="曲线名称11" Group=""/>
+          <Property Name="CurveName12" Caption="曲线名称12" Group=""/>
+          <Property Name="ColorValue1" Caption="曲线颜色01" Group=""/>
+          <Property Name="ColorValue2" Caption="曲线颜色02" Group=""/>
+          <Property Name="ColorValue3" Caption="曲线颜色03" Group=""/>
+          <Property Name="ColorValue4" Caption="曲线颜色04" Group=""/>
+          <Property Name="ColorValue5" Caption="曲线颜色05" Group=""/>
+          <Property Name="ColorValue6" Caption="曲线颜色06" Group=""/>
+          <Property Name="ColorValue7" Caption="曲线颜色07" Group=""/>
+          <Property Name="ColorValue8" Caption="曲线颜色08" Group=""/>
+          <Property Name="ColorValue9" Caption="曲线颜色09" Group=""/>
+          <Property Name="ColorValue10" Caption="曲线颜色10" Group=""/>
+          <Property Name="ColorValue11" Caption="曲线颜色11" Group=""/>
+          <Property Name="ColorValue12" Caption="曲线颜色12" Group=""/>
+          <Property Name="VertAxis1" Caption="垂直坐标01" Group=""/>
+          <Property Name="VertAxis2" Caption="垂直坐标02" Group=""/>
+          <Property Name="VertAxis3" Caption="垂直坐标03" Group=""/>
+          <Property Name="VertAxis4" Caption="垂直坐标04" Group=""/>
+          <Property Name="VertAxis5" Caption="垂直坐标05" Group=""/>
+          <Property Name="VertAxis6" Caption="垂直坐标06" Group=""/>
+          <Property Name="VertAxis7" Caption="垂直坐标07" Group=""/>
+          <Property Name="VertAxis8" Caption="垂直坐标08" Group=""/>
+          <Property Name="VertAxis9" Caption="垂直坐标09" Group=""/>
+          <Property Name="VertAxis10" Caption="垂直坐标10" Group=""/>
+          <Property Name="VertAxis11" Caption="垂直坐标11" Group=""/>
+          <Property Name="VertAxis12" Caption="垂直坐标12" Group=""/>
+          <Property Name="ButtomAxes" Caption="底坐标值" Group=""/>
+          <Property Name="LeftAxes" Caption="左坐标值" Group=""/>
+          <Property Name="RightAxes" Caption="右坐标值" Group=""/>
+      </Propertys>
+      <DataBinding></DataBinding>
+  </Component>
+  <!--可拖动多曲线-->
+  <Component Name="MultiCurveMove" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="BorderStyle" Caption="边框样式" Group=""/>
+      <Property Name="Font" Caption="字体" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="Title" Caption="曲线标题" Group=""/>
+      <Property Name="ChartName" Caption="名称（开炼机）" Group=""/>
+      <Property Name="DefaultNum" Caption="初始点数" Group=""/>
+      <Property Name="Num" Caption="保持的点数" Group=""/>
+      <Property Name="LineWidth" Caption="线条宽度" Group=""/>
+      <Property Name="CurveType" Caption="曲线类型" Group=""/>
+      <Property Name="IsShowTime" Caption="是否显示时间" Group=""/>
+      <Property Name="IsShowLegend" Caption="显示图例" Group=""/>
+      <Property Name="LegendPosition" Caption="图例位置" Group=""/>
+      <Property Name="IsShowChartList" Caption="显示图例列表控件" Group=""/>
+      <Property Name="IsShowCommander" Caption="是否显示工具栏" Group=""/>
+      <Property Name="IsUseMixTime" Caption="关联密炼时间" Group=""/>
+      <Property Name="MixTime" Caption="密炼时间" Group=""/>
+      <Property Name="CharListWidth" Caption="图例宽度" Group=""/>
+      <Property Name="CurveName1" Caption="曲线名称01" Group=""/>
+      <Property Name="CurveName2" Caption="曲线名称02" Group=""/>
+      <Property Name="CurveName3" Caption="曲线名称03" Group=""/>
+      <Property Name="CurveName4" Caption="曲线名称04" Group=""/>
+      <Property Name="CurveName5" Caption="曲线名称05" Group=""/>
+      <Property Name="CurveName6" Caption="曲线名称06" Group=""/>
+      <Property Name="CurveName7" Caption="曲线名称07" Group=""/>
+      <Property Name="CurveName8" Caption="曲线名称08" Group=""/>
+      <Property Name="CurveName9" Caption="曲线名称09" Group=""/>
+      <Property Name="CurveName10" Caption="曲线名称10" Group=""/>
+      <Property Name="CurveName11" Caption="曲线名称11" Group=""/>
+      <Property Name="CurveName12" Caption="曲线名称12" Group=""/>
+      <Property Name="ColorValue1" Caption="曲线颜色01" Group=""/>
+      <Property Name="ColorValue2" Caption="曲线颜色02" Group=""/>
+      <Property Name="ColorValue3" Caption="曲线颜色03" Group=""/>
+      <Property Name="ColorValue4" Caption="曲线颜色04" Group=""/>
+      <Property Name="ColorValue5" Caption="曲线颜色05" Group=""/>
+      <Property Name="ColorValue6" Caption="曲线颜色06" Group=""/>
+      <Property Name="ColorValue7" Caption="曲线颜色07" Group=""/>
+      <Property Name="ColorValue8" Caption="曲线颜色08" Group=""/>
+      <Property Name="ColorValue9" Caption="曲线颜色09" Group=""/>
+      <Property Name="ColorValue10" Caption="曲线颜色10" Group=""/>
+      <Property Name="ColorValue11" Caption="曲线颜色11" Group=""/>
+      <Property Name="ColorValue12" Caption="曲线颜色12" Group=""/>
+      <Property Name="VertAxis1" Caption="垂直坐标01" Group=""/>
+      <Property Name="VertAxis2" Caption="垂直坐标02" Group=""/>
+      <Property Name="VertAxis3" Caption="垂直坐标03" Group=""/>
+      <Property Name="VertAxis4" Caption="垂直坐标04" Group=""/>
+      <Property Name="VertAxis5" Caption="垂直坐标05" Group=""/>
+      <Property Name="VertAxis6" Caption="垂直坐标06" Group=""/>
+      <Property Name="VertAxis7" Caption="垂直坐标07" Group=""/>
+      <Property Name="VertAxis8" Caption="垂直坐标08" Group=""/>
+      <Property Name="VertAxis9" Caption="垂直坐标09" Group=""/>
+      <Property Name="VertAxis10" Caption="垂直坐标10" Group=""/>
+      <Property Name="VertAxis11" Caption="垂直坐标11" Group=""/>
+      <Property Name="VertAxis12" Caption="垂直坐标12" Group=""/>
+      <Property Name="ButtomAxes" Caption="底坐标值" Group=""/>
+      <Property Name="LeftAxes" Caption="左坐标值" Group=""/>
+      <Property Name="RightAxes" Caption="右坐标值" Group=""/>
+      <Property Name="ReplaceStr1" Caption="设备变量01" Group=""/>
+      <Property Name="ReplaceStr2" Caption="设备变量02" Group=""/>
+      <Property Name="ReplaceStr3" Caption="设备变量03" Group=""/>
+      <Property Name="ReplaceStr4" Caption="设备变量04" Group=""/>
+      <Property Name="ReplaceStr5" Caption="设备变量05" Group=""/>
+      <Property Name="ReplaceStr6" Caption="设备变量06" Group=""/>
+      <Property Name="ReplaceStr7" Caption="设备变量07" Group=""/>
+      <Property Name="ReplaceStr8" Caption="设备变量08" Group=""/>
+      <Property Name="ReplaceStr9" Caption="设备变量09" Group=""/>
+      <Property Name="ReplaceStr10" Caption="设备变量10" Group=""/>
+      <Property Name="ReplaceStr11" Caption="设备变量11" Group=""/>
+      <Property Name="ReplaceStr12" Caption="设备变量12" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--曲线图-->
+  <Component Name="MCTeeChart" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+          <Property Name="Name" Caption="名称" Group=""/>
+          <Property Name="Walls" Caption="背景墙" Group=""/>
+          <Property Name="BorderStyle" Caption="边框样式" Group=""/>
+          <Property Name="Font" Caption="字体" Group=""/>
+          <Property Name="Size" Caption="大小" Group=""/>
+          <Property Name="Location" Caption="位置" Group=""/>
+          <Property Name="Dock" Caption="停靠" Group=""/>
+          <Property Name="Title" Caption="曲线标题" Group=""/>
+          <Property Name="Num" Caption="保持的点数" Group=""/>
+          <Property Name="CurveType" Caption="曲线类型" Group=""/>
+          <Property Name="IsShowTime" Caption="是否显示时间" Group=""/>
+          <Property Name="IsShowLegend" Caption="显示图例" Group=""/>
+          <Property Name="IsUseMixTime" Caption="关联密炼时间" Group=""/>
+          <Property Name="MixTime" Caption="密炼时间" Group=""/>
+          <Property Name="CurveName1" Caption="曲线名称01" Group=""/>
+          <Property Name="CurveName2" Caption="曲线名称02" Group=""/>
+          <Property Name="CurveName3" Caption="曲线名称03" Group=""/>
+          <Property Name="CurveName4" Caption="曲线名称04" Group=""/>
+          <Property Name="CurveName5" Caption="曲线名称05" Group=""/>
+          <Property Name="CurveName6" Caption="曲线名称06" Group=""/>
+          <Property Name="CurveName7" Caption="曲线名称07" Group=""/>
+          <Property Name="CurveName8" Caption="曲线名称08" Group=""/>
+          <Property Name="CurveName9" Caption="曲线名称09" Group=""/>
+          <Property Name="CurveName10" Caption="曲线名称10" Group=""/>
+          <Property Name="CurveName11" Caption="曲线名称11" Group=""/>
+          <Property Name="CurveName12" Caption="曲线名称12" Group=""/>
+          <Property Name="ColorValue1" Caption="曲线颜色01" Group=""/>
+          <Property Name="ColorValue2" Caption="曲线颜色02" Group=""/>
+          <Property Name="ColorValue3" Caption="曲线颜色03" Group=""/>
+          <Property Name="ColorValue4" Caption="曲线颜色04" Group=""/>
+          <Property Name="ColorValue5" Caption="曲线颜色05" Group=""/>
+          <Property Name="ColorValue6" Caption="曲线颜色06" Group=""/>
+          <Property Name="ColorValue7" Caption="曲线颜色07" Group=""/>
+          <Property Name="ColorValue8" Caption="曲线颜色08" Group=""/>
+          <Property Name="ColorValue9" Caption="曲线颜色09" Group=""/>
+          <Property Name="ColorValue10" Caption="曲线颜色10" Group=""/>
+          <Property Name="ColorValue11" Caption="曲线颜色11" Group=""/>
+          <Property Name="ColorValue12" Caption="曲线颜色12" Group=""/>
+      </Propertys>
+      <DataBinding></DataBinding>
+  </Component>
+  <!--柱状图-->
+  <Component Name="MCTeeChartBar" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Walls" Caption="背景墙" Group=""/>
+      <Property Name="BorderStyle" Caption="边框样式" Group=""/>
+      <Property Name="Font" Caption="字体" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="IsShowTime" Caption="是否显示时间" Group=""/>
+      <Property Name="IsShowLegend" Caption="显示图例" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--饼状图-->
+  <Component Name="MCTeeChartPie" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Walls" Caption="背景墙" Group=""/>
+      <Property Name="BorderStyle" Caption="边框样式" Group=""/>
+      <Property Name="Font" Caption="字体" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="IsShowTime" Caption="是否显示时间" Group=""/>
+      <Property Name="IsShowLegend" Caption="显示图例" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--仪表盘-->
+  <Component Name="Meter" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+          <Property Name="Name" Caption="名称" Group=""/>
+          <Property Name="BodyColor" Caption="背景色" Group=""/>
+          <Property Name="NeedleColor" Caption="指针色" Group=""/>
+          <Property Name="ViewGlass" Caption="反光" Group=""/>
+          <Property Name="ScaleColor" Caption="刻度颜色" Group=""/>
+          <Property Name="MinValue" Caption="最小值" Group=""/>
+          <Property Name="MaxValue" Caption="最大值" Group=""/>
+          <Property Name="ScaleDivisions" Caption="大刻度数" Group=""/>
+          <Property Name="ScaleSubDivisions" Caption="小刻度数" Group=""/>
+          <Property Name="Size" Caption="大小" Group=""/>
+          <Property Name="Location" Caption="位置" Group=""/>
+          <Property Name="Locked" Caption="锁定" Group=""/>
+      </Propertys>
+      <DataBinding></DataBinding>
+  </Component>
+  <!--数据连接-->
+  <Component Name="MCDataSource" Namespace="Mesnac.Controls.Base" Asm="Mesnac.Controls.Base.dll">
+      <Propertys>
+          <Property Name="Name" Caption="名称" Group=""/>
+      </Propertys>
+  </Component>
+  <!--工具栏-->
+  <!--ToolbarStart-->
+  <Component Name="MCtoolStrip" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+          <Property Name="Name" Caption="名称" Group=""/>
+          <Property Name="BackgroundImage" Caption="图片" Group=""/>
+          <Property Name="BackColor" Caption="颜色" Group=""/>
+          <Property Name="Items" Caption="按钮集合" Group=""/>
+          <Property Name="Font" Caption="字体" Group=""/>
+          <Property Name="ImageScalingSize" Caption="图像大小" Group=""/>
+      </Propertys>
+  </Component>
+    <Component Name="MCToolTip" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+          <Property Name="Name" Caption="名称" Group=""/>
+      </Propertys>
+  </Component>
+  <Component Name="MCToolStripButton" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+          <Property Name="Name" Caption="名称" Group=""/>
+          <Property Name="Text" Caption="文本" Group=""/>
+          <Property Name="Image" Caption="图片" Group=""/>
+          <Property Name="DisplayStyle" Caption="样式" Group=""/>
+          <Property Name="MCVisible" Caption="是否可见" Group=""/>
+          <Property Name="MCEnabled" Caption="是否可用" Group=""/>
+          <Property Name="MCDataSourceID" Caption="数据连接" Group=""/>
+          <Property Name="MCSyschronousData" Caption="是否同步数据库" Group=""/>
+          <Property Name="MCPurview" Caption="是否控制权限" Group=""/>
+          <Property Name="Dock" Caption="停靠" Group=""/>
+          <Property Name="IsDbControl" Caption="是否为数据库控件" Group=""/>
+          <Property Name="InitDataSource" Caption="初始化SQL" Group=""/>
+          <Property Name="ActionDataSource" Caption="执行SQL" Group=""/>
+          <Property Name="BindDataSource" Caption="绑定数据源" Group=""/>
+          <Property Name="DbOptionType" Caption="操作类型" Group=""/>
+      </Propertys>
+  </Component>
+  <!--ToolbarEnd-->
+  <Component Name="MCProgressBar" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+          <Property Name="Name" Caption="名称" Group=""/>
+          <Property Name="Dock" Caption="停靠" Group=""/>
+          <Property Name="Step" Caption="递增数量" Group=""/>
+          <Property Name="BackColor" Caption="背景颜色" Group=""/>
+          <Property Name="ForeColor" Caption="前景颜色" Group=""/>
+          <Property Name="Size" Caption="大小" Group=""/>
+          <Property Name="Location" Caption="位置" Group=""/>
+          <Property Name="Locked" Caption="锁定" Group=""/>
+          <Property Name="MCVisible" Caption="是否可见" Group=""/>
+          <Property Name="MCEnabled" Caption="是否可用" Group=""/>
+          <Property Name="MCDataSourceID" Caption="数据连接" Group=""/>
+          <Property Name="MCSyschronousData" Caption="是否同步数据库" Group=""/>
+          <Property Name="IsDbControl" Caption="是否为数据库控件" Group=""/>
+          <Property Name="InitDataSource" Caption="初始化SQL" Group=""/>
+          <Property Name="ActionDataSource" Caption="执行SQL" Group=""/>
+          <Property Name="BindDataSource" Caption="绑定数据源" Group=""/>
+          <Property Name="DbOptionType" Caption="操作类型" Group=""/>
+          <Property Name="Maximum" Caption="最大值" Group=""/>
+          <Property Name="Minimum" Caption="最小值" Group=""/>
+      </Propertys>
+  </Component>
+  <Component Name="MCProgressBarBetter" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="Step" Caption="递增数量" Group=""/>
+      <Property Name="BackColor" Caption="背景颜色" Group=""/>
+      <Property Name="ForeColor" Caption="前景颜色" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Locked" Caption="锁定" Group=""/>
+      <Property Name="MCVisible" Caption="是否可见" Group=""/>
+      <Property Name="MCEnabled" Caption="是否可用" Group=""/>
+      <Property Name="MCDataSourceID" Caption="数据连接" Group=""/>
+      <Property Name="MCSyschronousData" Caption="是否同步数据库" Group=""/>
+      <Property Name="IsDbControl" Caption="是否为数据库控件" Group=""/>
+      <Property Name="InitDataSource" Caption="初始化SQL" Group=""/>
+      <Property Name="ActionDataSource" Caption="执行SQL" Group=""/>
+      <Property Name="BindDataSource" Caption="绑定数据源" Group=""/>
+      <Property Name="DbOptionType" Caption="操作类型" Group=""/>
+      <Property Name="Maximum" Caption="最大值" Group=""/>
+      <Property Name="Minimum" Caption="最小值" Group=""/>
+    </Propertys>
+  </Component>
+  <!--报表-->
+  <Component Name="MCReport" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+          <Property Name="Name" Caption="名称" Group=""/>
+          <Property Name="Locked" Caption="锁定" Group=""/>
+          <Property Name="FilePath" Caption="报表路径" Group=""/>
+          <Property Name="SourceName" Caption="数据源名称" Group=""/>
+          <Property Name="MCDataSourceID" Caption="数据连接" Group=""/>
+          <Property Name="MCSyschronousData" Caption="是否同步数据库" Group=""/>
+          <Property Name="IsDbControl" Caption="是否为数据库控件" Group=""/>
+          <Property Name="ActionDataSource" Caption="执行SQL" Group=""/>
+          <Property Name="BindDataSource" Caption="绑定数据源" Group=""/>
+          <Property Name="DbOptionType" Caption="操作类型" Group=""/>
+      </Propertys>
+  </Component>
+  <!--报表设计器-->
+  <Component Name="MCReportDesigner" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+          <Property Name="Dock" Caption="停靠" Group=""/>
+          <Property Name="Name" Caption="名称" Group=""/>
+      </Propertys>
+  </Component>
+  <!--计时器-->
+  <Component Name="MCTimer" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+          <Property Name="Name" Caption="名称" Group=""/>
+          <Property Name="MCInterval" Caption="频率（毫秒）" Group=""/>
+          <Property Name="MCEnabled" Caption="是否有效" Group=""/>
+      </Propertys>
+  </Component>
+  <Component Name="TabPage" Namespace="System.Windows.Forms.TabControl" Asm="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+      <Propertys>
+          <Property Name="Name" Caption="名称" Group=""/>
+          <Property Name="Text" Caption="标签文本" Group=""/>
+          <Property Name="BackColor" Caption="背景颜色" Group=""/>
+          <Property Name="Tag" Caption="关联数据" Group=""/>
+      </Propertys>
+  </Component>
+  <!--标签页-->
+  <Component Name="TabControl" Namespace="System.Windows.Forms.TabControl" Asm="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+      <Propertys>
+          <Property Name="Name" Caption="名称" Group=""/>
+          <Property Name="TabPages" Caption="Tab集合" Group=""/>
+          <Property Name="Dock" Caption="停靠" Group=""/>
+          <Property Name="BackColor" Caption="背景颜色" Group=""/>
+          <Property Name="ForeColor" Caption="前景颜色" Group=""/>
+          <Property Name="Size" Caption="大小" Group=""/>
+          <Property Name="Location" Caption="位置" Group=""/>
+          <Property Name="Locked" Caption="锁定" Group=""/>
+          <Property Name="Visible" Caption="是否可见" Group=""/>
+      </Propertys>
+  </Component>
+  <!--面板-->
+  <Component Name="Panel" Namespace="System.Windows.Forms" Asm="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+      <Propertys>
+          <Property Name="Name" Caption="名称" Group=""/>
+          <Property Name="BackColor" Caption="背景色" Group=""/>
+          <Property Name="Size" Caption="大小" Group=""/>
+          <Property Name="Location" Caption="位置" Group=""/>
+          <Property Name="Dock" Caption="停靠" Group=""/>
+          <Property Name="Visible" Caption="是否可见" Group=""/>
+          <Property Name="Tag" Caption="关联数据" Group=""/>
+          <Property Name="BackgroundImage" Caption="背景图片" Group=""/>
+          <Property Name="BackgroundImageLayout" Caption="背景图片布局" Group=""/>
+      </Propertys>
+  </Component>
+  <!--MC分组框-->
+  <Component Name="MCGroupBox" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+          <Property Name="Name" Caption="名称" Group=""/>
+          <Property Name="Text" Caption="文本" Group=""/>
+          <Property Name="ToolTipText" Caption="ToolTip文本" Group=""/>
+          <Property Name="Dock" Caption="停靠" Group=""/>
+          <Property Name="BackColor" Caption="背景颜色" Group=""/>
+          <Property Name="ForeColor" Caption="前景颜色" Group=""/>
+          <Property Name="Size" Caption="大小" Group=""/>
+          <Property Name="Font" Caption="字体" Group=""/>
+          <Property Name="Location" Caption="位置" Group=""/>
+          <Property Name="Locked" Caption="锁定" Group=""/>
+          <Property Name="Visible" Caption="是否可见" Group=""/>
+          <Property Name="Tag" Caption="关联数据" Group=""/>
+          <Property Name="TabIndex" Caption="Tab索引" Group=""/>
+          <Property Name="TabStop" Caption="Tab启用" Group=""/>
+      </Propertys>
+  </Component>
+  <!--分组框-->
+  <Component Name="GroupBox" Namespace="System.Windows.Forms" Asm="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Text" Caption="文本" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="BackColor" Caption="背景颜色" Group=""/>
+      <Property Name="ForeColor" Caption="前景颜色" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Font" Caption="字体" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Locked" Caption="锁定" Group=""/>
+      <Property Name="Visible" Caption="是否可见" Group=""/>
+      <Property Name="Tag" Caption="关联数据" Group=""/>
+      <Property Name="TabIndex" Caption="Tab索引" Group=""/>
+      <Property Name="TabStop" Caption="Tab启用" Group=""/>
+    </Propertys>
+  </Component>
+  <!--拆分面板-->
+  <Component Name="Splitter" Namespace="System.Windows.Forms" Asm="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+      <Propertys>
+          <Property Name="Name" Caption="名称" Group=""/>
+          <Property Name="BackColor" Caption="背景色" Group=""/>
+          <Property Name="Size" Caption="大小" Group=""/>
+          <Property Name="Location" Caption="位置" Group=""/>
+          <Property Name="Locked" Caption="锁定" Group=""/>
+          <Property Name="Visible" Caption="是否可见" Group=""/>
+          <Property Name="Dock" Caption="停靠" Group=""/>
+      </Propertys>
+  </Component>
+  <!--背景面板绿-->
+  <Component Name="MCPanel" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Visible" Caption="是否可见" Group=""/>
+    </Propertys>
+  </Component>
+  <!--背景面板黑-->
+  <Component Name="MCPanelBlack" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Visible" Caption="是否可见" Group=""/>
+    </Propertys>
+  </Component>
+  <!--信息面板-->
+  <Component Name="InfoPanel" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="MCVisible" Caption="是否可见" Group=""/>
+      <Property Name="MCEnabled" Caption="是否可用" Group=""/>
+    </Propertys>
+  </Component>
+  <!--特效按钮-->
+  <Component Name="SpecialButton" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="Text" Caption="文本" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Locked" Caption="锁定" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="MCVisible" Caption="是否可见" Group=""/>
+      <Property Name="MCEnabled" Caption="是否可用" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--特效按钮A-->
+  <Component Name="SpecialButtonA" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="Text" Caption="文本" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Locked" Caption="锁定" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="MCVisible" Caption="是否可见" Group=""/>
+      <Property Name="MCEnabled" Caption="是否可用" Group=""/>
+    </Propertys>
+  </Component>
+  <!--特效按钮B-->
+  <Component Name="SpecialButtonB" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="Text" Caption="文本" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Locked" Caption="锁定" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="MCVisible" Caption="是否可见" Group=""/>
+      <Property Name="MCEnabled" Caption="是否可用" Group=""/>
+      <Property Name="SbvNumber" Caption="料仓号" Group=""/>
+      <Property Name="MCPurview" Caption="是否控制权限" Group=""/>
+    </Propertys>
+  </Component>
+  <!--特效标签-->
+  <Component Name="SpecialLabelBlue" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="Format" Caption="格式化" Group=""/>
+      <Property Name="Font" Caption="字体" Group=""/>
+      <Property Name="Text" Caption="文本" Group=""/>
+      <Property Name="TextAlign" Caption="文本对齐" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Locked" Caption="锁定" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="MCVisible" Caption="是否可见" Group=""/>
+      <Property Name="MCEnabled" Caption="是否可用" Group=""/>
+      <Property Name="MCDataSourceID" Caption="数据连接" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="IsDbControl" Caption="是否为数据库控件" Group=""/>
+      <Property Name="InitDataSource" Caption="初始化SQL" Group=""/>
+      <Property Name="ActionDataSource" Caption="执行SQL" Group=""/>
+      <Property Name="BindDataSource" Caption="绑定数据源" Group=""/>
+      <Property Name="DbOptionType" Caption="操作类型" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--特效标签1-->
+  <Component Name="SpecialLabelGreen" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="Format" Caption="格式化" Group=""/>
+      <Property Name="Font" Caption="字体" Group=""/>
+      <Property Name="Text" Caption="文本" Group=""/>
+      <Property Name="TextAlign" Caption="文本对齐" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Locked" Caption="锁定" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="MCVisible" Caption="是否可见" Group=""/>
+      <Property Name="MCEnabled" Caption="是否可用" Group=""/>
+      <Property Name="MCDataSourceID" Caption="数据连接" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="IsDbControl" Caption="是否为数据库控件" Group=""/>
+      <Property Name="InitDataSource" Caption="初始化SQL" Group=""/>
+      <Property Name="ActionDataSource" Caption="执行SQL" Group=""/>
+      <Property Name="BindDataSource" Caption="绑定数据源" Group=""/>
+      <Property Name="DbOptionType" Caption="操作类型" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--变色标签-->
+  <Component Name="SpecialLabel" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="Format" Caption="格式化" Group=""/>
+      <Property Name="Font" Caption="字体" Group=""/>
+      <Property Name="Text" Caption="文本" Group=""/>
+      <Property Name="TextAlign" Caption="文本对齐" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Locked" Caption="锁定" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="MCVisible" Caption="是否可见" Group=""/>
+      <Property Name="MCEnabled" Caption="是否可用" Group=""/>
+      <Property Name="MCDataSourceID" Caption="数据连接" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="IsDbControl" Caption="是否为数据库控件" Group=""/>
+      <Property Name="InitDataSource" Caption="初始化SQL" Group=""/>
+      <Property Name="ActionDataSource" Caption="执行SQL" Group=""/>
+      <Property Name="BindDataSource" Caption="绑定数据源" Group=""/>
+      <Property Name="DbOptionType" Caption="操作类型" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--特效标题-->
+  <Component Name="TopPanel" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Visible" Caption="是否可见" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <!--<Property Name="TopText" Caption="标题名称" Group=""/>
+      <Property Name="TitleSize" Caption="标题字号" Group=""/>
+      <Property Name="TitleXValue" Caption="标题X坐标" Group=""/>
+      <Property Name="TitleYValue" Caption="标题Y坐标" Group=""/>-->
+    </Propertys>
+  </Component>
+  <!--特效横线-->
+  <Component Name="Line" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Visible" Caption="是否可见" Group=""/>
+    </Propertys>
+  </Component>
+  <!--特效菱形-->
+  <Component Name="Diamond" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Visible" Caption="是否可见" Group=""/>
+    </Propertys>
+  </Component>
+  <!--一键启动-->
+  <Component Name="MCStepShow" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Visible" Caption="是否可见" Group=""/>
+      <Property Name="StepNumber" Caption="设定步骤号" Group=""/>
+    </Propertys>
+  </Component>
+  <!--手动自动模式显示-->
+  <Component Name="SpinButton" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Visible" Caption="是否可见" Group=""/>
+    </Propertys>
+  </Component>
+  
+  <!--默认组件 end-->
+
+	<!--小料begin-->
+	<!--料仓(大)-->
+	<Component Name="StorageBinViewBig" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+	<Propertys>
+		<Property Name="Location" Caption="位置" Group=""/>
+		<Property Name="Name" Caption="名称" Group=""/>
+		<Property Name="Size" Caption="大小" Group=""/>
+		<Property Name="Status" Caption="状态" Group=""/>
+		<Property Name="SBVNumber" Caption="料仓号" Group=""/>
+	</Propertys>
+	<DataBinding></DataBinding>
+	</Component>
+	<!--料框-->
+	<Component Name="BasketView" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+	<Propertys>
+		<Property Name="Location" Caption="位置" Group=""/>
+		<Property Name="Name" Caption="名称" Group=""/>
+		<Property Name="Size" Caption="大小" Group=""/>
+		<Property Name="Status" Caption="状态" Group=""/>
+	</Propertys>
+	<DataBinding></DataBinding>
+	</Component>
+	<!--报警灯-->
+	<Component Name="AlarmLight" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+	<Propertys>
+		<Property Name="Location" Caption="位置" Group=""/>
+		<Property Name="Name" Caption="名称" Group=""/>
+		<Property Name="Size" Caption="大小" Group=""/>
+		<Property Name="Status" Caption="状态" Group=""/>
+	</Propertys>
+	<DataBinding></DataBinding>
+	</Component>
+	<!--报警灯-->
+	<Component Name="AlarmLightNew" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+	<Propertys>
+		<Property Name="Location" Caption="位置" Group=""/>
+		<Property Name="Name" Caption="名称" Group=""/>
+		<Property Name="Size" Caption="大小" Group=""/>
+		<Property Name="Status" Caption="状态" Group=""/>
+	</Propertys>
+	<DataBinding></DataBinding>
+	</Component>
+	<!--传送带-->
+	<Component Name="UCConveyor" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+	<Propertys>
+		<Property Name="Location" Caption="位置" Group=""/>
+		<Property Name="Name" Caption="名称" Group=""/>
+		<Property Name="Size" Caption="大小" Group=""/>
+		<Property Name="ConveyorColor" Caption="传送带颜色" Group=""/>
+		<Property Name="Inclination" Caption="传送带角度" Group=""/>
+		<Property Name="ConveyorHeight" Caption="传送带高度" Group=""/>
+		<Property Name="ConveyorDirection" Caption="传送带运行方向" Group=""/>
+		<Property Name="ConveyorSpeed" Caption="传送带速度" Group=""/>
+	</Propertys>
+	<DataBinding></DataBinding>
+	</Component>
+	<!--传送带(新)-->
+	<Component Name="UCConveyorNew" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+	<Propertys>
+		<Property Name="Location" Caption="位置" Group=""/>
+		<Property Name="Name" Caption="名称" Group=""/>
+		<Property Name="Size" Caption="大小" Group=""/>
+		<Property Name="Status" Caption="状态" Group=""/>
+		<Property Name="ConveyorDirection" Caption="传送带运行方向" Group=""/>
+	</Propertys>
+	<DataBinding></DataBinding>
+	</Component>
+	<!--系统状态显示-->
+	<Component Name="SystemStateShow" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+	<Propertys>
+		<Property Name="Location" Caption="位置" Group=""/>
+		<Property Name="Name" Caption="名称" Group=""/>
+		<Property Name="Size" Caption="大小" Group=""/>
+		<Property Name="Status" Caption="状态" Group=""/>
+	</Propertys>
+	<DataBinding></DataBinding>
+	</Component>
+	<!--状态显示按钮-->
+	<Component Name="StateButton" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+	<Propertys>
+		<Property Name="Location" Caption="位置" Group=""/>
+		<Property Name="Name" Caption="名称" Group=""/>
+		<Property Name="Size" Caption="大小" Group=""/>
+		<Property Name="Status" Caption="状态" Group=""/>
+	</Propertys>
+	<DataBinding></DataBinding>
+	</Component>
+	<!--螺旋给料器(左)-->
+	<Component Name="LSCREW" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+	<Propertys>
+		<Property Name="Location" Caption="位置" Group=""/>
+		<Property Name="Name" Caption="名称" Group=""/>
+		<Property Name="Size" Caption="大小" Group=""/>
+		<Property Name="Status" Caption="状态" Group=""/>
+	</Propertys>
+	<DataBinding></DataBinding>
+	</Component>
+	<!--螺旋给料器(右)-->
+	<Component Name="RSCREW" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+	<Propertys>
+		<Property Name="Location" Caption="位置" Group=""/>
+		<Property Name="Name" Caption="名称" Group=""/>
+		<Property Name="Size" Caption="大小" Group=""/>
+		<Property Name="Status" Caption="状态" Group=""/>
+	</Propertys>
+	<DataBinding></DataBinding>
+	</Component>
+	<!--震动给料器(左)-->
+	<Component Name="LFEEDING" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+	<Propertys>
+		<Property Name="Location" Caption="位置" Group=""/>
+		<Property Name="Name" Caption="名称" Group=""/>
+		<Property Name="Size" Caption="大小" Group=""/>
+		<Property Name="Status" Caption="状态" Group=""/>
+	</Propertys>
+	<DataBinding></DataBinding>
+	</Component>
+	<!--震动给料器(右)-->
+	<Component Name="RFEEDING" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+	<Propertys>
+		<Property Name="Location" Caption="位置" Group=""/>
+		<Property Name="Name" Caption="名称" Group=""/>
+		<Property Name="Size" Caption="大小" Group=""/>
+		<Property Name="Status" Caption="状态" Group=""/>
+	</Propertys>
+	<DataBinding></DataBinding>
+	</Component>
+	<!--螺旋给料器大(左)-->
+	<Component Name="LSCREWBIG" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+	<Propertys>
+		<Property Name="Location" Caption="位置" Group=""/>
+		<Property Name="Name" Caption="名称" Group=""/>
+		<Property Name="Size" Caption="大小" Group=""/>
+		<Property Name="Status" Caption="状态" Group=""/>
+	</Propertys>
+	<DataBinding></DataBinding>
+	</Component>
+	<!--震动给料器大(左)-->
+	<Component Name="LFEEDINGBIG" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+	<Propertys>
+		<Property Name="Location" Caption="位置" Group=""/>
+		<Property Name="Name" Caption="名称" Group=""/>
+		<Property Name="Size" Caption="大小" Group=""/>
+		<Property Name="Status" Caption="状态" Group=""/>
+	</Propertys>
+	<DataBinding></DataBinding>
+	</Component>
+	<!--螺旋给料器大(右)-->
+	<Component Name="RSCREWBIG" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+	<Propertys>
+		<Property Name="Location" Caption="位置" Group=""/>
+		<Property Name="Name" Caption="名称" Group=""/>
+		<Property Name="Size" Caption="大小" Group=""/>
+		<Property Name="Status" Caption="状态" Group=""/>
+	</Propertys>
+	<DataBinding></DataBinding>
+	</Component>
+	<!--震动给料器大(右)-->
+	<Component Name="RFEEDINGBIG" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+	<Propertys>
+		<Property Name="Location" Caption="位置" Group=""/>
+		<Property Name="Name" Caption="名称" Group=""/>
+		<Property Name="Size" Caption="大小" Group=""/>
+		<Property Name="Status" Caption="状态" Group=""/>
+	</Propertys>
+	<DataBinding></DataBinding>
+	</Component>
+  <!--报警信息列表-->
+  <Component Name="AlarmListDataGridView" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+    <Propertys>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="AutoGenerateColumns" Caption="自动生成列" Group=""/>
+      <Property Name="BackgroundColor" Caption="背景色" Group=""/>
+      <Property Name="BorderStyle" Caption="边框样式" Group=""/>
+      <Property Name="CellBorderStyle" Caption="单元格边框样式" Group=""/>
+      <Property Name="ColumnHeadersHeight" Caption="表头高度" Group=""/>
+      <Property Name="RowTemplate" Caption="行样式" Group=""/>
+      <Property Name="GridColor" Caption="网格线颜色" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Locked" Caption="锁定" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="MCVisible" Caption="是否可见" Group=""/>
+      <Property Name="MCEnabled" Caption="是否可用" Group=""/>
+      <Property Name="DisplayAllColumn" Caption="是否显示所有列" Group=""/>
+      <Property Name="DgvColumn" Caption="显示列" Group=""/>
+      <Property Name="MCDataSourceID" Caption="数据连接" Group=""/>
+      <Property Name="MCSyschronousData" Caption="是否同步数据库" Group=""/>
+      <Property Name="IsDbControl" Caption="是否为数据库控件" Group=""/>
+      <Property Name="InitDataSource" Caption="初始化SQL" Group=""/>
+      <Property Name="ActionDataSource" Caption="执行SQL" Group=""/>
+      <Property Name="BindDataSource" Caption="绑定数据源" Group=""/>
+      <Property Name="DbOptionType" Caption="操作类型" Group=""/>
+      <Property Name="MultiSelect" Caption="允许选择多行" Group=""/>
+      <Property Name="TabIndex" Caption="Tab索引" Group=""/>
+      <Property Name="TabStop" Caption="Tab启用" Group=""/>
+      <Property Name="BindDeviceCode" Caption="绑定设备代码" Group=""/>
+    </Propertys>
+  </Component>
+  <!--料仓门-->
+  <Component Name="Door" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--传送带(a)-->
+  <Component Name="CsdD" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+      <Property Name="ConveyorDirection" Caption="运行方向" Group=""/>
+      <Property Name="CsdType" Caption="类型" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--传送带(b)-->
+  <Component Name="CsdLR" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+      <Property Name="ConveyorDirection" Caption="运行方向" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--秤-->
+  <Component Name="Weight" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--管道-->
+  <Component Name="UCConduit" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="ConduitColor" Caption="管道颜色" Group=""/>
+      <Property Name="ConduitStyle" Caption="管道样式" Group=""/>
+      <Property Name="LiquidColor" Caption="液体颜色" Group=""/>
+      <Property Name="LiquidDirection" Caption="液体流动方向" Group=""/>
+      <Property Name="LiquidSpeed" Caption="液体流动速度" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--双柱阻挡器-->
+  <Component Name="DoubleBlocker" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+    <!--重载阻挡器-->
+  <Component Name="heavyLoadBlocker" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--给料器-->
+  <Component Name="feeder" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+      <Property Name="FeederTypeValue" Caption="类型" Group=""/>
+      <Property Name="FeederDirection" Caption="方向" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+	<!--小料end-->
+  
+  <!--密炼组件 begin-->
+  <!--组合炭黑回收罐-->
+  <Component Name="CombinedCBRecycle" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="PressureSwitchVisible" Caption="压力开关可见性" Group=""/>
+      <Property Name="PressureSwitchStatus" Caption="压力开关状态" Group=""/>
+      <Property Name="FanStatus" Caption="风机状态" Group=""/>
+      <Property Name="TopTubeStatus" Caption="顶竖管状态" Group="" />
+      <Property Name="MiddleUpTubeStatus" Caption="中上竖管状态" Group="" />
+      <Property Name="MiddleDownTubeStatus" Caption="中下竖管状态" Group="" />
+      <Property Name="BottomLeftTubeStatus" Caption="底左竖管状态" Group="" />
+      <Property Name="BottomRightTubeStatus" Caption="底右竖管状态" Group="" />
+      <Property Name="DailyTankStatus" Caption="罐状态" Group="" />
+      <Property Name="UpSpiralFeederStatus" Caption="上螺旋状态" Group="" />
+      <Property Name="DownSpiralFeederStatus" Caption="下螺旋状态" Group="" />
+      <Property Name="UpOnoffStatus" Caption="上通断阀状态" Group="" />
+      <Property Name="DownLeftOnoffStatus" Caption="下左通断阀状态" Group="" />
+      <Property Name="DownRightOnoffStatus" Caption="下右通断阀状态" Group="" />
+      <Property Name="FanAlamValue" Caption="风机报警信息" Group="" />
+      <Property Name="UpSpiralFeederAlarmValue" Caption="上螺旋报警信息" Group="" />
+      <Property Name="DownSpiralFeederAlarmValue" Caption="下螺旋报警信息" Group="" />
+      <Property Name="UpOnoffAlarmValue" Caption="上通断阀报警信息" Group="" />
+      <Property Name="DownLeftOnoffAlarmValue" Caption="下左通断阀报警信息" Group="" />
+      <Property Name="DownRightOnoffAlarmValue" Caption="下右通断阀报警信息" Group="" />
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--组合日罐-->
+  <Component Name="CombinedDailyTank" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="PressureSwitchVisible" Caption="压力开关可见性" Group=""/>
+      <Property Name="SpiralFeederType" Caption="螺旋给料类型" Group=""/>
+      <Property Name="PressureSwitchStatus" Caption="压力开关状态" Group=""/>
+      <Property Name="TopTubeStatus" Caption="顶端管状态" Group=""/>
+      <Property Name="DedustStatus" Caption="除尘状态" Group=""/>
+      <Property Name="DailyTankStatus" Caption="日罐状态" Group=""/>
+      <Property Name="SpiralFeederStatus" Caption="螺旋给料状态" Group=""/>
+      <Property Name="BottomTubeStatus" Caption="底部管状态" Group=""/>
+      <Property Name="OnoffValueStatus" Caption="通断阀状态" Group=""/>
+      <Property Name="SpiralFeederAlarmValue" Caption="螺旋给料报警信息" Group=""/>
+      <Property Name="OnoffValueAlarmValue" Caption="通断阀报警信息" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--组合阀-->
+  <Component Name="OnOffStatus" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Type" Caption="类型" Group=""/>
+      <Property Name="OnBackgroundColor" Caption="状态开背景色" Group=""/>
+      <Property Name="OffBackgroundColor" Caption="状态关背景色" Group=""/>
+      <Property Name="Data" Caption="绑定数据" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--组合密炼机-->
+  <Component Name="CombinedMixer" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="BatchFeederStatus" Caption="导开机状态" Group="状态"/>
+      <Property Name="RubberWeightStatus" Caption="胶料称状态" Group=""/>
+      <Property Name="RubberWeightMotorStatus" Caption="胶料称电机状态" Group="状态" />
+      <Property Name="RWSetValue" Caption="胶料称设定值" Group="值" />
+      <Property Name="RWWeightValue" Caption="胶料称称量值" Group="值" />
+      <Property Name="TransmissionBeltStatus" Caption="传输带状态" Group="状态"/>
+      <Property Name="CsdSensorStatus" Caption="传送带光电开关状态" Group="状态"/>
+      <Property Name="CsdMotorStatus" Caption="传送带电机状态" Group="状态"/>
+      <Property Name="SdsStatus" Caption="上顶栓状态" Group="状态"/>
+      <Property Name="SdsUpStatus" Caption="上顶栓上" Group="状态"/>
+      <Property Name="SdsMiddelStatus" Caption="上顶栓中" Group="状态"/>
+      <Property Name="SdsDownStatus" Caption="上顶栓下" Group="状态"/>
+      <Property Name="JlmStatus" Caption="加料门状态" Group="状态"/>
+      <Property Name="MixerStatus" Caption="密炼机状态" Group="状态"/>
+      <Property Name="XlmStatus" Caption="卸料门状态" Group="状态"/>
+      <Property Name="SdsAlarmValue" Caption="上顶栓报警信息" Group="报警"/>
+      <Property Name="JlmAlarmValue" Caption="加料门报警信息" Group="报警"/>
+      <Property Name="XlmAlarmValue" Caption="卸料门报警信息" Group="报警"/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--组合管道-->
+  <Component Name="CombinedStraightTube" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="TopLeftTubeStatus" Caption="顶左横管状态" Group=""/>
+      <Property Name="TopRightTubeStatus" Caption="顶右横管状态" Group=""/>
+      <Property Name="UpLeftTubeStatus" Caption="上左竖管状态" Group=""/>
+      <Property Name="UpRightTubeStatus" Caption="上右竖管状态" Group="" />
+      <Property Name="LeftOnoffStatus" Caption="左通断阀状态" Group="" />
+      <Property Name="RightOnoffStatus" Caption="右通断阀状态" Group="" />
+      <Property Name="DownLeftTubeStatus" Caption="下左竖管状态" Group="" />
+      <Property Name="DownRightTubeStatus" Caption="下右竖管状态" Group="" />
+      <Property Name="BottomLeftTubeStatus" Caption="底左横管状态" Group="" />
+      <Property Name="BottomRightTubeStatus" Caption="底右横管状态" Group="" />
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--组合炭黑称-->
+  <Component Name="CombinedCbWeight" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="CBWeightActOutStatus" Caption="炭黑称卸料状态" Group=""/>
+      <Property Name="CBWeightSetValue" Caption="炭黑称设定值" Group=""/>
+      <Property Name="CBWeightWeightValue" Caption="炭黑称称量值" Group=""/>
+      <Property Name="UpOnoff1Status" Caption="上1通断阀状态" Group=""/>
+      <Property Name="UpOnoff2Status" Caption="上2通断阀状态" Group=""/>
+      <Property Name="TubeStatus" Caption="管状态" Group="" />
+      <Property Name="CBIMWeightStatus" Caption="炭黑检料称状态" Group="" />
+      <Property Name="DownOnoff1Status" Caption="下1通断阀状态" Group="" />
+      <Property Name="DownOnoff2Status" Caption="下2通断阀状态" Group="" />
+      <Property Name="DownOnoff3Status" Caption="下3通断阀状态" Group="" />
+      <Property Name="DownTubeStatus" Caption="下横管状态" Group="" />
+      <Property Name="UpOnoff1AlarmValue" Caption="上1通断阀报警信息" Group="" />
+      <Property Name="UpOnoff2AlarmValue" Caption="上2通断阀报警信息" Group="" />
+      <Property Name="DownOnoff1AlarmValue" Caption="下1通断阀报警信息" Group="" />
+      <Property Name="DownOnoff2AlarmValue" Caption="下2通断阀报警信息" Group="" />
+      <Property Name="DownOnoff3AlarmValue" Caption="下3通断阀报警信息" Group="" />
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--组合油称-->
+  <Component Name="CombinedOilWeight" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="OilWeightStatus" Caption="油称状态" Group=""/>
+      <Property Name="OilWeightActOutStatus" Caption="油称卸料状态" Group=""/>
+      <Property Name="OilWeightSetValue" Caption="油称设定值" Group=""/>
+      <Property Name="OilWeightWeightValue" Caption="油称称量值" Group=""/>
+      <Property Name="UpOnoffStatus" Caption="上通断阀状态" Group=""/>
+      <Property Name="UpTubeStatus" Caption="上左竖管状态" Group=""/>
+      <Property Name="OilHopperStatus" Caption="油斗状态" Group="" />
+      <Property Name="DownTubeStatus" Caption="下竖管状态" Group="" />
+      <Property Name="DownOnoffStatus" Caption="下通断阀状态" Group="" />
+      <Property Name="DownHTubeStatus" Caption="下横管状态" Group="" />
+      <Property Name="UpOnoffAlarmValue" Caption="上通断阀报警信息" Group="" />
+      <Property Name="DownOnoffAlarmValue" Caption="下通断阀报警信息" Group="" />
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--配方步骤-->
+  <Component Name="RecipeMixing" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="AutoSizeColumnsMode" Caption="列尺寸模式" Group=""/>
+      <Property Name="RowHeadersVisible" Caption="行头可见" Group=""/>
+      <Property Name="RowHeadersWidth" Caption="行头宽度" Group=""/>
+      <Property Name="RowHeadersWidthSizeMode" Caption="行头宽度模式" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--配方步骤-->
+  <Component Name="MixingStep" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="BackColor" Caption="背景色" Group=""/>
+      <Property Name="Font" Caption="字体" Group=""/>
+      <Property Name="ForeColor" Caption="字色" Group=""/>
+      <Property Name="FlatStyle" Caption="样式" Group=""/>
+      <Property Name="Text" Caption="文本" Group=""/>
+      <Property Name="TextAlign" Caption="文本对齐" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Locked" Caption="锁定" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="IsCurrent" Caption="是否当前步骤" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--报警信息标签-->
+  <Component Name="AlarmLabel" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="BackColor" Caption="背景色" Group=""/>
+      <Property Name="Font" Caption="字体" Group=""/>
+      <Property Name="ForeColor" Caption="字色" Group=""/>
+      <Property Name="FlatStyle" Caption="样式" Group=""/>
+      <Property Name="Text" Caption="文本" Group=""/>
+      <Property Name="TextAlign" Caption="文本对齐" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Locked" Caption="锁定" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="AlarmWord1" Caption="报警地址字1" Group=""/>
+      <Property Name="AlarmWord2" Caption="报警地址字2" Group=""/>
+      <Property Name="ControlAlarmValue" Caption="控件报警信息" Group=""/>
+      <Property Name="IsMuilt" Caption="是否多行" Group=""/>
+      <Property Name="IsScroll" Caption="滚动显示" Group=""/>
+      <Property Name="ScrollStep" Caption="滚动步长" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--PLC计划列表网格-->
+  <Component Name="PlcPlanListGridView" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="AutoSizeColumnsMode" Caption="列尺寸模式" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="RowHeadersVisible" Caption="行头可见" Group=""/>
+      <Property Name="GridColor" Caption="网格颜色" Group=""/>
+      <Property Name="BackgroundColor" Caption="背景颜色" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--称量列表网格-->
+  <Component Name="WeightListGridView" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="AutoSizeColumnsMode" Caption="列尺寸模式" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="RowHeadersVisible" Caption="行头可见" Group=""/>
+      <Property Name="GridColor" Caption="网格颜色" Group=""/>
+      <Property Name="BackgroundColor" Caption="背景颜色" Group=""/>
+      <Property Name="UnitNum" Caption="设备单元编号" Group="" />
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--密炼步骤网格-->
+  <Component Name="MixStepListGridView" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="AutoSizeColumnsMode" Caption="列尺寸模式" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="RowHeadersVisible" Caption="行头可见" Group=""/>
+      <Property Name="GridColor" Caption="网格颜色" Group=""/>
+      <Property Name="BackgroundColor" Caption="背景颜色" Group=""/>
+      <Property Name="UnitNum" Caption="设备单元编号" Group="" />
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--胶料秤监控画面小料列表-->
+  <Component Name="SmallMaterialList" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="AutoSizeColumnsMode" Caption="列尺寸模式" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="RowHeadersVisible" Caption="行头可见" Group=""/>
+      <Property Name="GridColor" Caption="网格颜色" Group=""/>
+      <Property Name="BackgroundColor" Caption="背景颜色" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--胶料秤监控画面小料列表-->
+  <Component Name="SmallMaterialList2" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="AutoSizeColumnsMode" Caption="列尺寸模式" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="RowHeadersVisible" Caption="行头可见" Group=""/>
+      <Property Name="GridColor" Caption="网格颜色" Group=""/>
+      <Property Name="BackgroundColor" Caption="背景颜色" Group=""/>
+      <Property Name="UnitNum" Caption="设备单元编号" Group="" />
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--胶料秤监控画面小料列表-->
+  <Component Name="SmallMaterialItem" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="BackColor" Caption="背景颜色" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--胶料秤称量监控条码物料列表-->
+  <Component Name="BarcodeMaterialList" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="ItemHeight" Caption="元素高度" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="Font" Caption="字体" Group=""/>
+      <Property Name="ForeColor" Caption="颜色" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--岔道阀(入)-->
+  <Component Name="SwitchInValve" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Type" Caption="类型" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--岔道阀(出)-->
+  <Component Name="SwitchOutValve" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Type" Caption="类型" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--传送带-->
+  <Component Name="TransmissionBelt" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+      <Property Name="SensorStatus" Caption="光电开关状态" Group=""/>
+      <Property Name="CsdMotorStatus" Caption="传送带电机状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--直管-->
+  <Component Name="StraightTube" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Type" Caption="类型" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--螺旋给料-->
+  <Component Name="SpiralFeeder" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Type" Caption="类型" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+      <Property Name="AlarmValue" Caption="报警信息" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--螺旋给料-->
+  <Component Name="SpiralFeederEZ" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--支管(三通)-->
+  <Component Name="SideTube" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Type" Caption="类型" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--胶料秤-->
+  <Component Name="RubberWeight" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+      <Property Name="MotorStatus" Caption="电机状态" Group="" />
+      <Property Name="SetValue" Caption="设定值" Group="" />
+      <Property Name="WeightValue" Caption="称量值" Group="" />
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--压力开关-->
+  <Component Name="PressureSwitch" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--组合阀线圈-->
+  <Component Name="Coil" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+      <Property Name="BitValue" Caption="标志位" Group=""/>
+      <Property Name="Data" Caption="数据" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--通断阀-->
+  <Component Name="OnoffValve" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Type" Caption="类型" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+      <Property Name="AlarmValue" Caption="报警信息" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--组合阀开关-->
+  <Component Name="OnoffValve2" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Type" Caption="类型" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+      <Property Name="AlarmValue" Caption="报警信息" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--油罐-->
+  <Component Name="OilTank" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--油秤-->
+  <Component Name="OilWeight" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+      <Property Name="ActOutStatus" Caption="卸料状态" Group=""/>
+      <Property Name="SetValue" Caption="设定值" Group=""/>
+      <Property Name="WeightValue" Caption="称量值" Group=""/>
+      <Property Name="ImageColor" Caption="秤颜色" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--油泵-->
+  <Component Name="OilPump" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--油斗-->
+  <Component Name="OilHopper" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+      <Property Name="ImageColor" Caption="颜色" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--密炼机-->
+  <!--<Component Name="Mixer" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+        <Propertys>
+            <Property Name="Location" Caption="位置" Group=""/>
+            <Property Name="Name" Caption="名称" Group=""/>
+            <Property Name="Size" Caption="大小" Group=""/>
+            <Property Name="Status" Caption="状态" Group=""/>
+        </Propertys>
+        <DataBinding></DataBinding>
+    </Component>-->
+  <!--风机-->
+  <Component Name="Fan" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+      <Property Name="AlarmValue" Caption="报警信息" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--卸料门-->
+  <Component Name="DischargeDoor" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--脱水罐-->
+  <Component Name="DehydrationTank" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--除尘-->
+  <Component Name="Dedust" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+   <!--日罐除尘器-->
+    <Component Name="DTDedust" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="Location" Caption="位置" Group=""/>
+        <Property Name="Name" Caption="名称" Group=""/>
+        <Property Name="Size" Caption="大小" Group=""/>
+        <Property Name="Status" Caption="状态" Group=""/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+  <!--新阀-->
+  <Component Name="NewValve" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--新球阀-->
+  <Component Name="NewBallValve" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--新油泵-->
+  <Component Name="NewOilPump" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--新总除尘-->
+  <Component Name="BigDedust" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--左螺旋电机-->
+  <Component Name="LSpiralFeeder" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--右螺旋电机-->
+  <Component Name="RSpiralFeeder" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--新风机-->
+  <Component Name="NewFan" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--新传送带-->
+  <Component Name="NewTransmissionBelt" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="ConveyorDirection" Caption="运行方向" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--新传送带A-->
+  <Component Name="NewTransmissionBeltA" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="ConveyorDirection" Caption="运行方向" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--新炭黑秤-->
+  <Component Name="NewCBWeight" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+       <Property Name="Type" Caption="类型" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--新油秤-->
+  <Component Name="NewOilWeight" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Type" Caption="类型" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--新压送罐-->
+  <Component Name="PressTank" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--新密炼机-->
+  <Component Name="NewMixer" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--新密炼机进料口-->
+  <Component Name="MixerIn" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--新密炼机出料口-->
+  <Component Name="MixerOut" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--新密炼机转子-->
+  <Component Name="MixerRotor" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--新密炼机后进料口-->
+  <Component Name="MixerAfterIn" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--新日罐1-->
+  <Component Name="NewTankA" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+      <Property Name="TankNumber" Caption="日罐号" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--罐2-->
+  <Component Name="NewTankB" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+      <Property Name="TankNumber" Caption="编号" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--罐3-->
+  <Component Name="NewTankC" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+      <Property Name="TankNumber" Caption="编号" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--新组合密炼机-->
+  <Component Name="NewComBinedMixer" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="SdsStatuses" Caption="上顶栓" Group=""/>
+      <Property Name="JlStatuses" Caption="加料门" Group=""/>
+      <Property Name="MixStatuses" Caption="密炼机" Group=""/>
+      <Property Name="ClStatuses" Caption="卸料门" Group=""/>
+     
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--料位灯-->
+  <Component Name="NewLight" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--新组合导切机-->
+  <Component Name="NewDQJ" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="LStatuses" Caption="状态" Group=""/>
+      <Property Name="RStatuses" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--新导切机1-->
+  <Component Name="NewDQJA" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--新导切机2-->
+  <Component Name="NewDQJB" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--岔道阀(上下)-->
+  <Component Name="NewCDFUD" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Type" Caption="类型" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--岔道阀(左右)-->
+  <Component Name="NewCDFLR" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Type" Caption="类型" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--模式切换-->
+  <Component Name="ModeSwitch" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--侧吹阀-->
+  <Component Name="NewSideValve" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--秤信息框-->
+  <Component Name="WeightInformation" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="TitleName" Caption="标题" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--密炼信息框-->
+  <Component Name="MixerInformation" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="TitleName" Caption="标题" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--计划信息-->
+  <Component Name="PlanInforMation" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--MF信息面板-->
+  <Component Name="InfoPanel"  Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="MCVisible" Caption="是否可见" Group=""/>
+      <Property Name="MCEnabled" Caption="是否可用" Group=""/>
+    </Propertys>
+  </Component>
+  <!--称量信息表格-->
+  <Component Name="RecipeWeight" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Text" Caption="文本" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Font" Caption="字体" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Locked" Caption="锁定" Group=""/>
+      <Property Name="Visible" Caption="是否可见" Group=""/>
+      <Property Name="WeightType" Caption="称量类型" Group=""/>
+    </Propertys>
+  </Component>
+  <!--分页面左信息-->
+  <Component Name="DetailInforMation" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="ProAName" Caption="信息1" Group=""/>
+      <Property Name="ProBName" Caption="信息2" Group=""/>
+      <Property Name="Unit" Caption="单位名" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--差值信息-->
+  <Component Name="ChargeInforMation" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="ProAName" Caption="信息1" Group=""/>
+      <Property Name="ProBName" Caption="信息2" Group=""/>
+      <Property Name="Unit" Caption="单位名" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--密炼步骤进度条-->
+   <Component Name="MixerProgressBar" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="Step" Caption="递增数量" Group=""/>
+      <Property Name="BackColor" Caption="背景颜色" Group=""/>
+      <Property Name="ForeColor" Caption="前景颜色" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Locked" Caption="锁定" Group=""/>
+      <Property Name="MCVisible" Caption="是否可见" Group=""/>
+      <Property Name="MCEnabled" Caption="是否可用" Group=""/>
+      <Property Name="MCDataSourceID" Caption="数据连接" Group=""/>
+      <Property Name="MCSyschronousData" Caption="是否同步数据库" Group=""/>
+      <Property Name="IsDbControl" Caption="是否为数据库控件" Group=""/>
+      <Property Name="InitDataSource" Caption="初始化SQL" Group=""/>
+      <Property Name="ActionDataSource" Caption="执行SQL" Group=""/>
+      <Property Name="BindDataSource" Caption="绑定数据源" Group=""/>
+      <Property Name="DbOptionType" Caption="操作类型" Group=""/>
+      <Property Name="Maximum" Caption="最大值" Group=""/>
+      <Property Name="Minimum" Caption="最小值" Group=""/>
+    </Propertys>
+  </Component>
+  <!--报警表格-->
+  <Component Name="AlarmListShow" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="AutoSizeColumnsMode" Caption="列尺寸模式" Group=""/>
+      <Property Name="RowHeadersVisible" Caption="行头可见" Group=""/>
+      <Property Name="RowHeadersWidth" Caption="行头宽度" Group=""/>
+      <Property Name="RowHeadersWidthSizeMode" Caption="行头宽度模式" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  
+  <!--输送管-->
+  <Component Name="ConveyorTube" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--日罐-->
+  <Component Name="DailyTank" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+      <Property Name="ImageColor" Caption="颜色" Group=""/>
+      <Property Name="UseStatus" Caption="使用综合料位状态" Group="" />
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--料仓-->
+  <Component Name="DailyTankEZ" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="ImageColor" Caption="颜色" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--加料门-->
+  <Component Name="ChargingDoor" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--炭黑秤-->
+  <Component Name="CBWeight" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+      <Property Name="ActOutStatus" Caption="卸料状态" Group=""/>
+      <Property Name="SetValue" Caption="设定值" Group=""/>
+      <Property Name="WeightValue" Caption="称量值" Group=""/>
+      <Property Name="ImageColor" Caption="秤颜色" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--通用秤控件-->
+  <Component Name="WeightControl" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+      <Property Name="ImageColor" Caption="秤颜色" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--检量秤控件-->
+  <Component Name="WeightControlEZ" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+      <Property Name="ImageColor" Caption="秤颜色" Group=""/>
+      <Property Name="IsJLC" Caption="是否检量秤" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--上顶栓-->
+  <Component Name="MixerSDS" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--炭黑检料秤-->
+  <Component Name="CBIMWeight" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+      <Property Name="ImageColor" Caption="秤颜色" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--压送罐-->
+  <Component Name="BlowingTank" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--弯管-->
+  <Component Name="BentTube" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Type" Caption="类型" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--导开机-->
+  <Component Name="BatchFeeder" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--解包站-->
+  <Component Name="BagOpenStation" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--密炼机2-->
+  <Component Name="Mixer2" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="sdsStatus" Caption="上顶栓" Group=""/>
+      <Property Name="SdsUpStatus" Caption="上顶栓上" Group=""/>
+      <Property Name="SdsMiddelStatus" Caption="上顶栓中" Group=""/>
+      <Property Name="SdsDownStatus" Caption="上顶栓下" Group=""/>
+      <Property Name="jlmStatus" Caption="加料门" Group=""/>
+      <Property Name="mixerStatus" Caption="密炼机" Group=""/>
+      <Property Name="xlmStatus" Caption="卸料门" Group=""/>
+      <Property Name="SdsAlarmValue" Caption="上顶栓报警信息" Group=""/>
+      <Property Name="JlmAlarmValue" Caption="加料门报警信息" Group=""/>
+      <Property Name="XlmAlarmValue" Caption="卸料门报警信息" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--直管-->
+  <!--
+    <Component Name="StraightTube2" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+        <Propertys>
+            <Property Name="Location" Caption="位置" Group=""/>
+            <Property Name="Name" Caption="名称" Group=""/>
+            <Property Name="Size" Caption="大小" Group=""/>
+            <Property Name="Type" Caption="类型" Group=""/>
+            <Property Name="Status" Caption="状态" Group=""/>
+            <Property Name="Master" Caption="通断阀" Group="" />
+        </Propertys>
+        <DataBinding></DataBinding>
+    </Component>
+    -->
+  <!--横管-->
+  <Component Name="StraightTubeH" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Type" Caption="类型" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+      <Property Name="Master" Caption="通断阀" Group="" />
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--竖管-->
+  <Component Name="StraightTubeV" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Type" Caption="类型" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+      <Property Name="Master" Caption="通断阀" Group="" />
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--物料称量状态标签-->
+  <Component Name="MaterialStatus" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="BackColor" Caption="背景色" Group=""/>
+      <Property Name="Font" Caption="字体" Group=""/>
+      <Property Name="ForeColor" Caption="字色" Group=""/>
+      <Property Name="FlatStyle" Caption="样式" Group=""/>
+      <Property Name="Text" Caption="文本" Group=""/>
+      <Property Name="TextAlign" Caption="文本对齐" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Locked" Caption="锁定" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="FirstPloy" Caption="正在称第01种物料" Group=""/>
+      <Property Name="SecondPloy" Caption="正在称第02种物料" Group=""/>
+      <Property Name="ThirdPloy" Caption="正在称第03种物料" Group=""/>
+      <Property Name="FourthPloy" Caption="正在称第04种物料" Group=""/>
+      <Property Name="FifthPloy" Caption="正在称第05种物料" Group=""/>
+      <Property Name="SixthPloy" Caption="正在称第06种物料" Group=""/>
+      <Property Name="SeventhPloy" Caption="正在称第07种物料" Group=""/>
+      <Property Name="EighthPloy" Caption="正在称第08种物料" Group=""/>
+      <Property Name="NinethPloy" Caption="正在称第09种物料" Group=""/>
+      <Property Name="TenthPloy" Caption="正在称第10种物料" Group=""/>
+      <Property Name="EleventhPloy" Caption="正在称第11种物料" Group=""/>
+      <Property Name="TwelvethPloy" Caption="正在称第12种物料" Group=""/>
+      <Property Name="ThirteenthPloy" Caption="正在称第13种物料" Group=""/>
+      <Property Name="FourteenthPloy" Caption="正在称第14种物料" Group=""/>
+      <Property Name="FifteenthPloy" Caption="正在称第15种物料" Group=""/>
+      <Property Name="SendingPloy" Caption="正在送物料" Group=""/>
+      <Property Name="EndAndWaitPloy" Caption="称量结束等待送物料" Group=""/>
+      <Property Name="EndWeight" Caption="结束称量" Group=""/>
+      <Property Name="WeightAuto" Caption="秤自动" Group=""/>
+      <Property Name="StatusValueList" Caption="状态值" Group=""/>
+      <Property Name="MaterialType" Caption="物料种类选择" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--胶料重量偏差值标签-->
+  <Component Name="RecipPlyFact" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="BackColor" Caption="背景色" Group=""/>
+      <Property Name="Font" Caption="字体" Group=""/>
+      <Property Name="ForeColor" Caption="字色" Group=""/>
+      <Property Name="FlatStyle" Caption="样式" Group=""/>
+      <Property Name="Text" Caption="文本" Group=""/>
+      <Property Name="TextAlign" Caption="文本对齐" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Locked" Caption="锁定" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--称量信息控件-->
+  <Component Name="RecipeInfoCB" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Text" Caption="文本" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="BackColor" Caption="背景颜色" Group=""/>
+      <Property Name="ForeColor" Caption="前景颜色" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Font" Caption="字体" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Locked" Caption="锁定" Group=""/>
+      <Property Name="Visible" Caption="是否可见" Group=""/>
+    </Propertys>
+  </Component>
+  <!--称量列表-->
+  <Component Name="WeightInfoList" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Text" Caption="文本" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="BackColor" Caption="背景颜色" Group=""/>
+      <Property Name="ForeColor" Caption="前景颜色" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Font" Caption="字体" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Locked" Caption="锁定" Group=""/>
+      <Property Name="Visible" Caption="是否可见" Group=""/>
+      <Property Name="WeightType" Caption="称量类型" Group=""/>
+    </Propertys>
+  </Component>
+  <!--称量信息-->
+  <Component Name="WeightInfo" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Text" Caption="文本" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="BackColor" Caption="背景颜色" Group=""/>
+      <Property Name="ForeColor" Caption="前景颜色" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Font" Caption="字体" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Locked" Caption="锁定" Group=""/>
+      <Property Name="Visible" Caption="是否可见" Group=""/>
+      <Property Name="WeightType" Caption="称量类型" Group=""/>
+    </Propertys>
+  </Component>
+  <!--称量信息表格-->
+  <Component Name="WeightInfoTable" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Text" Caption="文本" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="BackColor" Caption="背景颜色" Group=""/>
+      <Property Name="ForeColor" Caption="前景颜色" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Font" Caption="字体" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Locked" Caption="锁定" Group=""/>
+      <Property Name="Visible" Caption="是否可见" Group=""/>
+      <Property Name="WeightType" Caption="称量类型" Group=""/>
+      <Property Name="TableName" Caption="表格名称" Group=""/>
+      <Property Name="HeaderTextColor" Caption="标题颜色" Group=""/>
+      <Property Name="HeaderColor" Caption="标题背景色" Group=""/>
+      <Property Name="TableColor" Caption="标签背景色" Group=""/>
+      <Property Name="TableTextColor" Caption="标签文本色" Group=""/>
+    </Propertys>
+  </Component>
+  <!--密炼机信息表格-->
+  <Component Name="MixerInfo" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Text" Caption="文本" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="BackColor" Caption="背景颜色" Group=""/>
+      <Property Name="ForeColor" Caption="前景颜色" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Font" Caption="字体" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Locked" Caption="锁定" Group=""/>
+      <Property Name="Visible" Caption="是否可见" Group=""/>
+      <Property Name="WeightType" Caption="称量类型" Group=""/>
+      <Property Name="TableName" Caption="表格名称" Group=""/>
+      <Property Name="HeaderTextColor" Caption="标题颜色" Group=""/>
+      <Property Name="HeaderColor" Caption="标题背景色" Group=""/>
+      <Property Name="TableColor" Caption="标签背景色" Group=""/>
+      <Property Name="TableTextColor" Caption="标签文本色" Group=""/>
+    </Propertys>
+  </Component>
+  <!--密炼组件 end-->
+
+  <!--低温一次法begin-->
+  <!--开关标签-->
+  <Component Name="OnOffLabel" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="OnBackgroundColor" Caption="状态开背景色" Group=""/>
+      <Property Name="OffBackgroundColor" Caption="状态关背景色" Group=""/>
+      <Property Name="Status" Caption="开关状态" Group=""/>
+      <Property Name="BitValue" Caption="标志位" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--挡胶板-->
+  <Component Name="RubberPlate" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="AlarmBackgroundColor" Caption="报警色" Group=""/>
+      <Property Name="Status" Caption="开关状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--档臂-->
+  <Component Name="SwingArm" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Status" Caption="开关状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--小车-->
+  <Component Name="Car" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="X" Caption="起始横坐标" Group=""/>
+      <Property Name="Y" Caption="起始纵坐标" Group=""/>
+      <Property Name="RoadPos" Caption="控件导轨X轴位置" Group=""/>
+      <Property Name="RoadLenght" Caption="控件导轨长度" Group=""/>
+      <Property Name="RoadRealLenght" Caption="实际导轨长度" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--新小车-->
+  <Component Name="NewCar" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="X" Caption="起始横坐标" Group=""/>
+      <Property Name="Y" Caption="起始纵坐标" Group=""/>
+      <Property Name="RoadPos" Caption="控件导轨X轴位置" Group=""/>
+      <Property Name="RoadLenght" Caption="导轨长度减去小车长度" Group=""/>
+      <Property Name="RoadRealLenght" Caption="实际导轨长度" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--开炼机-->
+  <Component Name="Machine" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="MCEnabled" Caption="是否可用" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--自动翻胶-->
+  <Component Name="AutoTurnOver" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="MCEnabled" Caption="是否可用" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--密炼信息-->
+  <Component Name="MixInfo" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Title" Caption="标题" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="ForeColor" Caption="字体颜色" Group=""/>
+      <Property Name="BorderColor" Caption="边框颜色" Group=""/>
+      <Property Name="BorderWidth" Caption="边框宽度" Group=""/>
+      <Property Name="MixRecipe" Caption="密炼配方" Group=""/>
+      <Property Name="OutRecipe" Caption="出片配方" Group=""/>
+      <Property Name="PlanNum" Caption="设定车数" Group=""/>
+      <Property Name="OutNum" Caption="出片车次" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--小车信息-->
+  <Component Name="CarInfo" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Title" Caption="标题" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="ForeColor" Caption="字体颜色" Group=""/>
+      <Property Name="BorderColor" Caption="边框颜色" Group=""/>
+      <Property Name="BorderWidth" Caption="边框宽度" Group=""/>
+      <Property Name="CarStatus" Caption="小车状态" Group=""/>
+      <Property Name="DriveStatus" Caption="驱动状态" Group=""/>
+      <Property Name="CarPosition" Caption="小车位置" Group=""/>
+      <Property Name="CarSpeed" Caption="小车速度" Group=""/>
+      <Property Name="CurrFeedingEquip" Caption="当前送料机台" Group=""/>
+      <Property Name="CurrBackEquip" Caption="当前返回机台" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--小车表格信息-->
+  <Component Name="CarInfoTable" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Title" Caption="标题" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="CarStatus" Caption="小车状态" Group=""/>
+      <Property Name="DriveStatus" Caption="驱动状态" Group=""/>
+      <Property Name="CarPosition" Caption="小车位置" Group=""/>
+      <Property Name="CarSpeed" Caption="小车速度" Group=""/>
+      <Property Name="CurrFeedingEquip" Caption="当前送料机台" Group=""/>
+      <Property Name="CurrBackEquip" Caption="当前返回机台" Group=""/>
+      <Property Name="TableName" Caption="表格名称" Group=""/>
+      <Property Name="HeaderTextColor" Caption="标题颜色" Group=""/>
+      <Property Name="HeaderColor" Caption="标题背景色" Group=""/>
+      <Property Name="TableColor" Caption="标签背景色" Group=""/>
+      <Property Name="TableTextColor" Caption="标签文本色" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--开炼信息-->
+  <Component Name="MachineInfo" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Title" Caption="标题" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="ForeColor" Caption="字体颜色" Group=""/>
+      <Property Name="BorderColor" Caption="边框颜色" Group=""/>
+      <Property Name="BorderWidth" Caption="边框宽度" Group=""/>
+      <Property Name="Recipe" Caption="配方名称" Group=""/>
+      <Property Name="Time" Caption="时间" Group=""/>
+      <Property Name="Speed" Caption="速度" Group=""/>
+      <Property Name="Rollaway" Caption="辊距" Group=""/>
+      <Property Name="Temp" Caption="温度" Group=""/>
+      <Property Name="Power" Caption="功率" Group=""/>
+      <Property Name="OpenNumber" Caption="开炼车次" Group=""/>
+      <Property Name="MixNumber" Caption="密炼车次" Group=""/>
+      <Property Name="Step" Caption="步骤" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--开炼信息表格-->
+  <Component Name="MachineInfoTable" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Title" Caption="标题" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Recipe" Caption="配方名称" Group=""/>
+      <Property Name="Time" Caption="时间" Group=""/>
+      <Property Name="Rollaway" Caption="辊距" Group=""/>
+      <Property Name="Temp" Caption="温度" Group=""/>
+      <Property Name="Step" Caption="下一步动作" Group=""/>
+      <Property Name="MixingTripsName" Caption="车次" Group=""/>
+      <Property Name="WeightName" Caption="检量秤重量" Group=""/>
+      <Property Name="ActName" Caption="动作" Group=""/>
+      <Property Name="UseTimeName" Caption="用时" Group=""/>
+      <Property Name="OpenSpeedName" Caption="开炼机速度" Group=""/>
+      <Property Name="CoolSpeedName" Caption="冷却鼓速度" Group=""/>
+      <Property Name="WaterTempName" Caption="水温" Group=""/>
+      <Property Name="ModeName" Caption="模式" Group=""/>
+      <Property Name="BehindCurrentName" Caption="后辊电流" Group=""/>
+      <Property Name="FrontCurrentName" Caption="前辊电流" Group=""/>
+      <Property Name="TableName" Caption="表格名称" Group=""/>
+      <Property Name="HeaderTextColor" Caption="标题颜色" Group=""/>
+      <Property Name="HeaderColor" Caption="标题背景色" Group=""/>
+      <Property Name="TableColor" Caption="标签背景色" Group=""/>
+      <Property Name="TableTextColor" Caption="标签文本色" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--硫磺秤信息-->
+  <Component Name="SulfurScaleInfo" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Title" Caption="标题" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="ForeColor" Caption="字体颜色" Group=""/>
+      <Property Name="BorderColor" Caption="边框颜色" Group=""/>
+      <Property Name="BorderWidth" Caption="边框宽度" Group=""/>
+      <Property Name="PlanNum" Caption="设定值" Group=""/>
+      <Property Name="RealNum" Caption="完成值" Group=""/>
+      <Property Name="ScaleWeight" Caption="秤重量" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--硫磺秤信息表格-->
+  <Component Name="SulfurScaleInfoTable" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Title" Caption="标题" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="PlanNum" Caption="设定值" Group=""/>
+      <Property Name="RealNum" Caption="完成值" Group=""/>
+      <Property Name="ScaleWeight" Caption="秤重量" Group=""/>
+      <Property Name="Status" Caption="状态" Group=""/>
+      <Property Name="TableName" Caption="表格名称" Group=""/>
+      <Property Name="HeaderTextColor" Caption="标题颜色" Group=""/>
+      <Property Name="HeaderColor" Caption="标题背景色" Group=""/>
+      <Property Name="TableColor" Caption="标签背景色" Group=""/>
+      <Property Name="TableTextColor" Caption="标签文本色" Group=""/>
+      <Property Name="TableType" Caption="是否返回胶秤" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--检量秤信息表格-->
+  <Component Name="LQOInfoTable" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Title" Caption="标题" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="TableName" Caption="表格名称" Group=""/>
+      <Property Name="TableColor" Caption="标签背景色" Group=""/>
+      <Property Name="TableTextColor" Caption="标签文本色" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--开炼配方-->
+  <Component Name="RecipeOpening" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+    <Propertys>
+      <Property Name="Name" Caption="名称" Group=""/>
+      <Property Name="Location" Caption="位置" Group=""/>
+      <Property Name="Size" Caption="大小" Group=""/>
+      <Property Name="Dock" Caption="停靠" Group=""/>
+      <Property Name="AutoSizeColumnsMode" Caption="列尺寸模式" Group=""/>
+      <Property Name="RowHeadersVisible" Caption="行头可见" Group=""/>
+      <Property Name="RowHeadersWidth" Caption="行头宽度" Group=""/>
+      <Property Name="RowHeadersWidthSizeMode" Caption="行头宽度模式" Group=""/>
+      <Property Name="ScrollBars" Caption="滚动条" Group=""/>
+    </Propertys>
+    <DataBinding></DataBinding>
+  </Component>
+  <!--低温一次法end-->
+</Components>

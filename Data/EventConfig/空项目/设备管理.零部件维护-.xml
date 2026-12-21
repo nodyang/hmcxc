@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="设备管理/基础数据维护/零部件维护">
+            <Action action="93E59BB8-C4E6-4F31-A202-A1DD24A4C1E3">
+                <Caption>窗体初始化</Caption>
+                <Remark>窗体初始化</Remark>
+            </Action>
+            <Action action="FDF8A13AF8304CB9B1A6EC2D1F89E9A4">
+                <Caption>查询</Caption>
+                <Remark>查询零部件</Remark>
+            </Action>
+            <Action action="57134182E8C84B4BB34C7C9A74140EAC">
+                <Caption>添加</Caption>
+                <Remark>添加零部件</Remark>
+            </Action>
+            <Action action="8708F859-4281-4AC1-996F-A04EB7D7B8CC">
+                <Caption>修改</Caption>
+                <Remark>修改</Remark>
+            </Action>
+            <Action action="E86F69C4-4C71-4055-81AF-AFEB3B649DC8">
+                <Caption>维修历史</Caption>
+                <Remark>维修历史</Remark>
+            </Action>
+        </Path>
+    </Design>
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="93E59BB8-C4E6-4F31-A202-A1DD24A4C1E3">
+            <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+            <Runtime action="F6D92B18-5FAC-402A-80BF-9A98F8E5DE1D"/>
+        </Design>
+        <!--查询-->
+        <Design action="FDF8A13AF8304CB9B1A6EC2D1F89E9A4">
+            <Runtime action="31490C585CB3456DBA79B088DA7BE848"/>
+        </Design>
+        <!--添加-->
+        <Design action="57134182E8C84B4BB34C7C9A74140EAC">
+            <Runtime action="BC8F4A3741F1435B904C55CB15D7830A"/>
+        </Design>
+        <!--修改-->
+        <Design action="8708F859-4281-4AC1-996F-A04EB7D7B8CC">
+            <Runtime action="5AFE06BC-7931-46E2-9A7D-F789687FFE6F"/>
+        </Design>
+        <!--维修历史-->
+        <Design action="E86F69C4-4C71-4055-81AF-AFEB3B649DC8">
+            <Runtime action="25D3A183-EC6A-46A1-BA96-7AABCAF662AB"/>
+        </Design>
+    </DesignToRuntime>
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="F6D92B18-5FAC-402A-80BF-9A98F8E5DE1D" class="Mesnac.Action.Feeding.Equip.EqmPartsDetail.InitFormAction"/>
+            <Action action="31490C585CB3456DBA79B088DA7BE848" class="Mesnac.Action.Feeding.Equip.EqmPartsDetail.SelectAction"/>
+            <Action action="BC8F4A3741F1435B904C55CB15D7830A" class="Mesnac.Action.Feeding.Equip.EqmPartsDetail.InsertAction"/>
+            <Action action="5AFE06BC-7931-46E2-9A7D-F789687FFE6F" class="Mesnac.Action.Feeding.Equip.EqmPartsDetail.UpdateAction"/>
+            <Action action="25D3A183-EC6A-46A1-BA96-7AABCAF662AB" class="Mesnac.Action.Feeding.Equip.EqmPartsDetail.SelectActionOld"/>
+        </Import>
+    </Runtime>
+</ActionService>

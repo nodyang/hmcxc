@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Components>
+  <!--默认组件 begin-->
+  <Component Name="Form" Namespace="System.Windows.Forms" Asm="System.dll">
+    <Propertys>
+    </Propertys>
+  </Component>
+  <Component Name="FrmRunTemplate" Namespace="Mesnac.Gui.Common.FrmRunTemplate" Asm="Mesnac.Gui.Common.dll">
+    <Propertys>
+      <Property Name="LoadActionList" Caption="Load" Group="Event" ControlPropertyName="Load"/>
+      <Property Name="ActivatedActionList" Caption="Activated" Group="Event" ControlPropertyName="Activated"/>
+      <Property Name="ReloadActionList" Caption="Reload" Group="Event" ControlPropertyName="Reload"/>
+      <Property Name="RefreshDataActionList" Caption="RefreshData" Group="Event" ControlPropertyName="RefreshData"/>
+    </Propertys>
+  </Component>
+  <!--文本框-->
+  <Component Name="MCTextBox" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="KeyDownActionList" Caption="KeyPress" Group="Event" ControlPropertyName="KeyPress"/>
+      <Property Name="ValidatedActionList" Caption="Validated" Group="Event" ControlPropertyName="Validated"/>
+    </Propertys>
+  </Component>
+  <!--文本框-->
+  <Component Name="MCTextBoxTCAct" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="KeyDownActionList" Caption="KeyPress" Group="Event" ControlPropertyName="KeyPress"/>
+      <Property Name="TextChangedActionList" Caption="TextChanged" Group="Event" ControlPropertyName="TextChanged"/>
+      <Property Name="ValidatedActionList" Caption="Validated" Group="Event" ControlPropertyName="Validated"/>
+    </Propertys>
+  </Component>
+  <!--按钮-->
+  <Component Name="MCButton" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="ClickActionList" Caption="Click" Group="Event" ControlPropertyName="Click"/>
+      <Property Name="MouseDownActionList" Caption="MouseDown" Group="Event" ControlPropertyName="MouseDown"/>
+      <Property Name="MouseUpActionList" Caption="MouseUp" Group="Event" ControlPropertyName="MouseUp"/>
+    </Propertys>
+  </Component>
+  <!--多语言按钮-->
+  <Component Name="LanguageButton" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="ClickActionList" Caption="Click" Group="Event" ControlPropertyName="Click"/>
+      <Property Name="MouseDownActionList" Caption="MouseDown" Group="Event" ControlPropertyName="MouseDown"/>
+      <Property Name="MouseUpActionList" Caption="MouseUp" Group="Event" ControlPropertyName="MouseUp"/>
+    </Propertys>
+  </Component>
+  <!--复选框-->
+  <Component Name="MCCheckBox" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="ClickActionList" Caption="Click" Group="Event" ControlPropertyName="Click"/>
+      <Property Name="CheckedChangedActionList" Caption="CheckedChanged" Group="Event" ControlPropertyName="CheckedChanged"/>
+    </Propertys>
+  </Component>
+  <!--柱状图-->
+  <Component Name="MCTeeChartBar" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="LoadActionList" Caption="Load" Group="Event" ControlPropertyName="Load"/>
+      <Property Name="ActivatedActionList" Caption="Activated" Group="Event" ControlPropertyName="Activated"/>
+      <Property Name="ReloadActionList" Caption="Reload" Group="Event" ControlPropertyName="Reload"/>
+    </Propertys>
+  </Component>
+  <!--饼状图-->
+  <Component Name="MCTeeChartPie" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="LoadActionList" Caption="Load" Group="Event" ControlPropertyName="Load"/>
+      <Property Name="ActivatedActionList" Caption="Activated" Group="Event" ControlPropertyName="Activated"/>
+      <Property Name="ReloadActionList" Caption="Reload" Group="Event" ControlPropertyName="Reload"/>
+    </Propertys>
+  </Component>
+  <!--单选框-->
+  <Component Name="MCRadioButton" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="ClickActionList" Caption="Click" Group="Event" ControlPropertyName="Click"/>
+    </Propertys>
+  </Component>
+  <!--下拉框-->
+  <Component Name="MCCombobox" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="SelectedChanged" Caption="SelectedValueChanged" Group="Event" ControlPropertyName="SelectedValueChanged"/>
+    </Propertys>
+  </Component>
+  <!--日期控件-->
+  <Component Name="MCDateTimePicker" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="ValueChangedList" Caption="ValueChanged" Group="Event" ControlPropertyName="ValueChanged"/>
+    </Propertys>
+  </Component>
+  <!--数据表格-->
+  <Component Name="MCDataGridView" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="ClickActionList" Caption="CellClick" Group="Event" ControlPropertyName="CellClick"/>
+      <Property Name="DoubleClickActionList" Caption="CellDoubleClick" Group="Event" ControlPropertyName="CellDoubleClick"/>
+      <Property Name="SelectionChangedActionList" Caption="SelectionChanged" Group="Event" ControlPropertyName="SelectionChanged"/>
+    </Propertys>
+  </Component>
+  <!--树结构-->
+  <Component Name="MCTreeView" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="ClickActionList" Caption="CellClick" Group="Event" ControlPropertyName="CellClick"/>
+      <Property Name="DoubleClickActionList" Caption="DoubleClick" Group="Event" ControlPropertyName="DoubleClick"/>
+      <Property Name="AfterCheckActionList" Caption="AfterCheck" Group="Event" ControlPropertyName="AfterCheck"/>
+    </Propertys>
+  </Component>
+  <!--工具栏按钮-->
+  <Component Name="MCToolStripButton" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="ClickActionList" Caption="Click" Group="Event" ControlPropertyName="Click"/>
+    </Propertys>
+  </Component>
+  <!--数据连接-->
+  <Component Name="MCDataSource" Namespace="Mesnac.Controls.Base" Asm="Mesnac.Controls.Base.dll">
+    <Propertys>
+    </Propertys>
+  </Component>
+  <!--计时器-->
+  <Component Name="MCTimer" Namespace="Mesnac.Controls.Base" Asm="Mesnac.Controls.Base.dll">
+    <Propertys>
+      <Property Name="OnTickActionList" Caption="Tick" Group="Event" ControlPropertyName="Tick"/>
+    </Propertys>
+  </Component>
+  <!--特效按钮2-->
+  <Component Name="SpecialButtonB" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="ClickActionList" Caption="Tick" Group="Event" ControlPropertyName="Click"/>
+    </Propertys>
+  </Component>
+  <!--一键启动-->
+  <Component Name="MCStepShow" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+    <Propertys>
+      <Property Name="ClickActionList" Caption="Click" Group="Event" ControlPropertyName="Click"/>
+    </Propertys>
+  </Component>
+
+  <!--小料组件开始-->
+  <!--料仓(大)-->
+  <Component Name="StorageBinViewBig" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+    <Propertys>
+      <Property Name="ClickActionList" Caption="Click" Group="Event" ControlPropertyName="Click"/>
+    </Propertys>
+  </Component>
+  <!--料框-->
+  <Component Name="BasketView" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+    <Propertys>
+      <Property Name="ClickActionList" Caption="Click" Group="Event" ControlPropertyName="Click"/>
+    </Propertys>
+  </Component>
+  <!--报警信息列表-->
+  <Component Name="AlarmListDataGridView" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+    <Propertys>
+      <Property Name="ClickActionList" Caption="CellClick" Group="Event" ControlPropertyName="CellClick"/>
+      <Property Name="DoubleClickActionList" Caption="CellDoubleClick" Group="Event" ControlPropertyName="CellDoubleClick"/>
+      <Property Name="SelectionChangedActionList" Caption="SelectionChanged" Group="Event" ControlPropertyName="SelectionChanged"/>
+    </Propertys>
+  </Component>
+  <!--小料组件结束-->
+
+  <!--上辅机组件开始-->
+  <!--通断阀-->
+  <Component Name="OnoffValve" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="AlarmActionList" Caption="OnAlarm" Group="Event" ControlPropertyName="OnAlarm"/>
+    </Propertys>
+  </Component>
+  <!--螺旋给料-->
+  <Component Name="SpiralFeeder" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="AlarmActionList" Caption="OnAlarm" Group="Event" ControlPropertyName="OnAlarm"/>
+    </Propertys>
+  </Component>
+  <!--风机-->
+  <Component Name="Fan" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="AlarmActionList" Caption="OnAlarm" Group="Event" ControlPropertyName="OnAlarm"/>
+    </Propertys>
+  </Component>
+  <!--密炼机-->
+  <Component Name="Mixer2" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="AlarmActionList" Caption="OnAlarm" Group="Event" ControlPropertyName="OnAlarm"/>
+    </Propertys>
+  </Component>
+  <!--组合密炼机-->
+  <Component Name="CombinedMixer" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="AlarmActionList" Caption="OnAlarm" Group="Event" ControlPropertyName="OnAlarm"/>
+    </Propertys>
+  </Component>
+  <!--组合炭黑回收-->
+  <Component Name="CombinedCBRecycle" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="AlarmActionList" Caption="OnAlarm" Group="Event" ControlPropertyName="OnAlarm"/>
+    </Propertys>
+  </Component>
+  <!--组合炭黑日罐-->
+  <Component Name="CombinedDailyTank" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="AlarmActionList" Caption="OnAlarm" Group="Event" ControlPropertyName="OnAlarm"/>
+    </Propertys>
+  </Component>
+  <!--组合炭黑罐-->
+  <Component Name="CombinedCbWeight" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="AlarmActionList" Caption="OnAlarm" Group="Event" ControlPropertyName="OnAlarm"/>
+    </Propertys>
+  </Component>
+  <!--组合油秤-->
+  <Component Name="CombinedOilWeight" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="AlarmActionList" Caption="OnAlarm" Group="Event" ControlPropertyName="OnAlarm"/>
+    </Propertys>
+  </Component>
+  <!--新蝶阀-->
+  <Component Name="NewValve" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="DoubleClickActionList" Caption="DoubleClick" Group="Event" ControlPropertyName="DoubleClick"/>
+    </Propertys>
+  </Component>
+  <!--新球阀-->
+  <Component Name="NewBallValve" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="DoubleClickActionList" Caption="DoubleClick" Group="Event" ControlPropertyName="DoubleClick"/>
+    </Propertys>
+  </Component>
+  <!--新侧吹阀-->
+  <Component Name="NewSideValve" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="DoubleClickActionList" Caption="DoubleClick" Group="Event" ControlPropertyName="DoubleClick"/>
+    </Propertys>
+  </Component>
+  <!--新螺旋电机（左）-->
+  <Component Name="LSpiralFeeder" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="DoubleClickActionList" Caption="DoubleClick" Group="Event" ControlPropertyName="DoubleClick"/>
+    </Propertys>
+  </Component>
+  <!--新螺旋电机（右）-->
+  <Component Name="RSpiralFeeder" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="DoubleClickActionList" Caption="DoubleClick" Group="Event" ControlPropertyName="DoubleClick"/>
+    </Propertys>
+  </Component>
+  <!--新风机-->
+  <Component Name="NewFan" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="DoubleClickActionList" Caption="DoubleClick" Group="Event" ControlPropertyName="DoubleClick"/>
+    </Propertys>
+  </Component>
+  <!--新油泵-->
+  <Component Name="NewOilPump" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="DoubleClickActionList" Caption="DoubleClick" Group="Event" ControlPropertyName="DoubleClick"/>
+    </Propertys>
+  </Component>
+  <!--新炭黑秤-->
+  <Component Name="NewCBWeight" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="DoubleClickActionList" Caption="DoubleClick" Group="Event" ControlPropertyName="DoubleClick"/>
+    </Propertys>
+  </Component>
+  <!--新油秤-->
+  <Component Name="NewOilWeight" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="DoubleClickActionList" Caption="DoubleClick" Group="Event" ControlPropertyName="DoubleClick"/>
+    </Propertys>
+  </Component>
+  <!--新密炼机-->
+  <Component Name="NewComBinedMixer" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="DoubleClickActionList" Caption="DoubleClick" Group="Event" ControlPropertyName="DoubleClick"/>
+    </Propertys>
+  </Component>
+  <!--新导切机-->
+  <Component Name="NewDQJ" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="DoubleClickActionList" Caption="DoubleClick" Group="Event" ControlPropertyName="DoubleClick"/>
+    </Propertys>
+  </Component>
+  <!--新导切机（A）-->
+  <Component Name="NewDQJA" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="DoubleClickActionList" Caption="DoubleClick" Group="Event" ControlPropertyName="DoubleClick"/>
+    </Propertys>
+  </Component>
+  <!--新导切机（B）-->
+  <Component Name="NewDQJB" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+    <Propertys>
+      <Property Name="DoubleClickActionList" Caption="DoubleClick" Group="Event" ControlPropertyName="DoubleClick"/>
+    </Propertys>
+  </Component>
+  <!--上辅机组件结束-->
+  <!--一次法组件开始-->
+  <!--开炼机-->
+  <Component Name="Machine" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+    <Propertys>
+      <Property Name="ClickActionList" Caption="ClickActionList" Group="Event" ControlPropertyName="Click"/>
+    </Propertys>
+  </Component>
+  <!--一次法组件结束-->
+</Components>

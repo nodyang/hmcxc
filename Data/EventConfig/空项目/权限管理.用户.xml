@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="权限管理/用户">
+            <Action action="91707582779C431196925E05FA95869B">
+                <Caption>窗体初始化</Caption>
+                <Remark>窗体初始化</Remark>
+            </Action>
+          <Action action="AEC0BB6FD8124415B5208FC2AE48A3C4">
+            <Caption>查询</Caption>
+            <Remark>查询用户信息</Remark>
+          </Action>
+            <Action action="A2BFF0E9C5B34E12B94D16B16155906D">
+                <Caption>添加</Caption>
+                <Remark>添加用户</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="91707582779C431196925E05FA95869B">
+            <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+            <Runtime action="9600FD106AC946F58C88E2FF58F96FE2"/>
+        </Design>
+      <!--查询-->
+      <Design action="AEC0BB6FD8124415B5208FC2AE48A3C4">
+        <Runtime action="270362C580F142E9850B766CD9DDBBF8"/>
+      </Design>
+        <!--添加-->
+        <Design action="A2BFF0E9C5B34E12B94D16B16155906D">
+            <Runtime action="0F28D0DC44B44B2EA9280740FD9034FF"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Default/Mesnac.Action.Default.dll">
+            <Action action="9600FD106AC946F58C88E2FF58F96FE2" class="Mesnac.Action.Default.Purview.BasUser.InitFormAction"/>
+          <Action action="270362C580F142E9850B766CD9DDBBF8" class="Mesnac.Action.Default.Purview.BasUser.SelectAction"/>
+            <Action action="0F28D0DC44B44B2EA9280740FD9034FF" class="Mesnac.Action.Default.Purview.BasUser.InsertAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

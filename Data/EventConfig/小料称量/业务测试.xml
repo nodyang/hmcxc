@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<ActionService>
+    <Design>
+        <Path path="测试">
+            <Action action="3AF2FD2A3D8046E1A74BAAEEF8108CBC">
+                <Caption>业务测试</Caption>
+                <Remark>业务测试</Remark>
+            </Action>
+            <Action action="3AF2FD2A3D8046E1A74BAAEEF8108CBF">
+              <Caption>小料Action测试</Caption>
+              <Remark>小料Action测试</Remark>
+            </Action>
+            <Action action="916F2822D90E404FA6CCBB6ED5C229BF">
+              <Caption>打开曲线功能测试</Caption>
+              <Remark>打开曲线功能测试</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <Design action="3AF2FD2A3D8046E1A74BAAEEF8108CBC">
+            <Runtime action="4EF541839A5D489D93A871F4CBFEC9DA"/>
+        </Design>
+        <Design action="3AF2FD2A3D8046E1A74BAAEEF8108CBF">
+          <Runtime action="4EF541839A5D489D93A871F4CBFEC9DD"/>
+        </Design>
+        <Design action="916F2822D90E404FA6CCBB6ED5C229BF">
+          <Runtime action="8926EEC552F247ADB3ED4612B7D45A85"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Default/Mesnac.Action.Default.dll">
+            <Action action="4EF541839A5D489D93A871F4CBFEC9DA" class="Mesnac.Action.Default.Test.TestAction"/>
+        </Import>
+        <Import assembly = "Data/Action/ChemicalWeighing/Mesnac.Action.ChemicalWeighing.dll">
+          <Action action="4EF541839A5D489D93A871F4CBFEC9DD" class="Mesnac.Action.ChemicalWeighing.Test.TestAction"/>
+        </Import>
+        <Import assembly = "Data/Action/ChemicalWeighing/Mesnac.Action.ChemicalWeighing.dll">
+          <Action action="8926EEC552F247ADB3ED4612B7D45A85" class="Mesnac.Action.ChemicalWeighing.Curve.CurveShowAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

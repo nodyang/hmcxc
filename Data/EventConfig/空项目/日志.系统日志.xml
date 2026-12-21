@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<ActionService>
+    <Design>
+        <Path path="日志/系统日志">
+            <Action action="593F53FCCB2A4A139B7550E94827C7C8">
+                <Caption>系统日志初始化</Caption>
+                <Remark>系统日志初始化</Remark>
+            </Action>
+            <Action action="BE72327B99B94813AE7789E64A72E7AD">
+                <Caption>系统日志查询</Caption>
+                <Remark>系统日志查询</Remark>
+            </Action>
+            <Action action="33C3B4169DC84DB9A97878915C460F9B">
+                <Caption>导出系统日志</Caption>
+                <Remark>导出系统日志到Excel</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--系统日志初始化-->
+        <Design action="593F53FCCB2A4A139B7550E94827C7C8">
+            <Runtime action="75D668D1D98749AF8D1760214007FB91"/>
+        </Design>
+        <!--系统日志查询-->
+        <Design action="BE72327B99B94813AE7789E64A72E7AD">
+            <Runtime action="098C63CA926045BB84C287E003EC7845"/>
+        </Design>
+        <!--导出系统日志-->
+        <Design action="33C3B4169DC84DB9A97878915C460F9B">
+            <Runtime action="2C48AB730A7F44EFBFAC4BEC97CA32B8"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="75D668D1D98749AF8D1760214007FB91" class="Mesnac.Action.Feeding.Report.OperateReportInit"/>
+            <Action action="098C63CA926045BB84C287E003EC7845" class="Mesnac.Action.Feeding.Report.OperateReportSelect"/>
+            <Action action="2C48AB730A7F44EFBFAC4BEC97CA32B8" class="Mesnac.Action.Feeding.Report.ExportOperateDataAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

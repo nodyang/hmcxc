@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="报警管理/报警分类">
+            <Action action="0D51B6A7AD5A4F90BD02584E534B9F17">
+                <Caption>窗体初始化</Caption>
+                <Remark>窗体初始化</Remark>
+            </Action>
+            <Action action="FBCE08E4A696455CB92D7C68BE28E2D8">
+                <Caption>添加报警分类</Caption>
+                <Remark>添加报警分类</Remark>
+            </Action>
+            <Action action="9802722C1D224A35967E0117F10F7558">
+                <Caption>修改报警分类</Caption>
+                <Remark>修改报警分类</Remark>
+            </Action>
+            <Action action="49E0443D25DD420BA6220B6A27922D24">
+                <Caption>删除报警分类</Caption>
+                <Remark>删除报警分类</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="0D51B6A7AD5A4F90BD02584E534B9F17">
+            <Runtime action="8FBA1150F4FE4B5F95F197BA96287617"/>
+            <!--基础-->
+            <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+        </Design>
+        <!--添加-->
+        <Design action="FBCE08E4A696455CB92D7C68BE28E2D8">
+            <Runtime action="3DEB09A152EE4776B49A9C43331451DE"/>
+        </Design>
+        <!--修改-->
+        <Design action="9802722C1D224A35967E0117F10F7558">
+            <Runtime action="041C5D48964B4BB398ED5096BC5756B2"/>
+        </Design>
+        <!--删除-->
+        <Design action="49E0443D25DD420BA6220B6A27922D24">
+            <Runtime action="5CB9AB82C20E41C681BED836814C309F"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/ChemicalWeighing/Mesnac.Action.ChemicalWeighing.dll">
+            <Action action="8FBA1150F4FE4B5F95F197BA96287617" class="Mesnac.Action.ChemicalWeighing.Alarm.Pmt_AlarmType.InitFormAction"/>
+            <Action action="3DEB09A152EE4776B49A9C43331451DE" class="Mesnac.Action.ChemicalWeighing.Alarm.Pmt_AlarmType.InsertAction"/>
+            <Action action="041C5D48964B4BB398ED5096BC5756B2" class="Mesnac.Action.ChemicalWeighing.Alarm.Pmt_AlarmType.ModifyAction"/>
+            <Action action="5CB9AB82C20E41C681BED836814C309F" class="Mesnac.Action.ChemicalWeighing.Alarm.Pmt_AlarmType.DeleteAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

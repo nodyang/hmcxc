@@ -1,0 +1,146 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+<resheader name="resmimetype"><value>text/microsoft-resx</value></resheader><resheader name="version"><value>1.3</value></resheader><resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><data name="Mesnac_Controls_Default_MCTextBox_RegexType_LowerCaseEnglishCharacters" xml:space="preserve"><value>小写英文字符</value></data>
+  <data name="Mesnac_Controls_Feeding_SulfurScaleInfoTable_Ready" xml:space="preserve"><value>准备好</value></data>
+  <data name="Mesnac_Controls_Feeding_LQOInfoTable_Deviation" xml:space="preserve"><value>偏差</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_Default" xml:space="preserve"><value>默认</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightInfoTable_RealTolerance" xml:space="preserve"><value>实际误差</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_PositiveFloat" xml:space="preserve"><value>正浮点数</value></data>
+  <data name="Mesnac_Controls_Feeding_MachineInfoTable_Auto" xml:space="preserve"><value>自动</value></data>
+  <data name="Mesnac_Controls_Feeding_MachineInfoTable_Mode" xml:space="preserve"><value>模式</value></data>
+  <data name="Mesnac_Controls_Feeding_CarInfoTable_CarSpeed" xml:space="preserve"><value>小车速度</value></data>
+  <data name="Mesnac_Controls_Feeding_MachineInfoTable_OpenSpeed" xml:space="preserve"><value>开炼机速度</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightInfoTable_JarNum" xml:space="preserve"><value>罐号</value></data>
+  <data name="Mesnac_Controls_Feeding_MixStepList_MixPowerLimt" xml:space="preserve"><value>功率保护</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_errorProvider1_msg_ExceedRange" xml:space="preserve"><value>数值超出指定范围！</value></data>
+  <data name="Mesnac_Controls_Feeding_LQOInfoTable_IsAlarm" xml:space="preserve"><value>有报警</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightControl_WeightID" xml:space="preserve"><value>序号</value></data>
+  <data name="Mesnac_Controls_Feeding_MachineInfoTable_NextStep" xml:space="preserve"><value>下一步</value></data>
+  <data name="Mesnac_Controls_Feeding_MachineInfoTable_RearRollerCurrent" xml:space="preserve"><value>后辊电流</value></data>
+  <data name="Mesnac_Controls_Feeding_PlcPlanListGridView_RecipeVersion" xml:space="preserve"><value>配方版本</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_ChineseCharacters" xml:space="preserve"><value>汉字</value></data>
+  <data name="Mesnac_Controls_Feeding_MachineInfoTable_FrontRollerCurrent" xml:space="preserve"><value>前辊电流</value></data>
+  <data name="Mesnac_Controls_Feeding_SulfurScaleInfoTable_Weighting" xml:space="preserve"><value>称量中</value></data>
+  <data name="Mesnac_Controls_Feeding_LQOInfoTable_Weight" xml:space="preserve"><value>重量</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightInfoTable_ActName" xml:space="preserve"><value>动作</value></data>
+  <data name="Mesnac_Controls_Feeding_PlcPlanListGridView_PlanNum" xml:space="preserve"><value>设定</value></data>
+  <data name="Mesnac_Controls_Feeding_CarInfoTable_Stop" xml:space="preserve"><value>停止</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightInfoTable_RealWeight" xml:space="preserve"><value>实际重量</value></data>
+  <data name="Mesnac_Controls_Feeding_MachineInfoTable_MixNum" xml:space="preserve"><value>密炼车次</value></data>
+  <data name="Mesnac_Controls_Feeding_LQOInfoTable_NoAlarm" xml:space="preserve"><value>无报警</value></data>
+  <data name="Mesnac_Controls_Feeding_MachineInfoTable_Manual" xml:space="preserve"><value>手动</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_Integer" xml:space="preserve"><value>整数</value></data>
+  <data name="Mesnac_Controls_Feeding_CarInfoTable_CarStatus" xml:space="preserve"><value>小车模式</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_DateTime" xml:space="preserve"><value>yyyy-MM-dd HH:mm:ss</value></data>
+  <data name="Mesnac_Controls_Feeding_RecipeMixing_Readying" xml:space="preserve"><value>准备中...</value></data>
+  <data name="Mesnac_Controls_Feeding_MachineInfoTable_GlueTemp" xml:space="preserve"><value>胶温</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightControl_OverCartful" xml:space="preserve"><value>完成车次</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_Email" xml:space="preserve"><value>电子邮件</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_Float" xml:space="preserve"><value>浮点数</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_Month" xml:space="preserve"><value>月份</value></data>
+  <data name="Mesnac_Controls_Feeding_CarInfoTable_Running" xml:space="preserve"><value>运行</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_NegativeInteger" xml:space="preserve"><value>负整数</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightControl_SetLowTolerance" xml:space="preserve"><value>下误差</value></data>
+  <data name="Mesnac_Controls_Feeding_PlcPlanListGridView_RecipeMaterialName" xml:space="preserve"><value>配方名称</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_NonpositiveFloat" xml:space="preserve"><value>非正浮点数</value></data>
+  <data name="Mesnac_Controls_Feeding_PlcPlanListGridView_PlanStateName" xml:space="preserve"><value>状态</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_errorProvider1_msg_notEmpty" xml:space="preserve"><value>不允许为空！</value></data>
+  <data name="Mesnac_Controls_Feeding_SulfurScaleInfoTable_ReadyWeight" xml:space="preserve"><value>准备称量</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_PostCode" xml:space="preserve"><value>邮政编码</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightInfoTable_Weighting" xml:space="preserve"><value>称量</value></data>
+  <data name="Mesnac_Controls_Feeding_MaterialTypeConverter_ListItem1" xml:space="preserve"><value>胶料</value></data>
+  <data name="Mesnac_Controls_Feeding_MaterialTypeConverter_ListItem2" xml:space="preserve"><value>小料</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightControl_MaterialName" xml:space="preserve"><value>名称</value></data>
+  <data name="Mesnac_Controls_Feeding_MixStepList_MixEnergyLimit" xml:space="preserve"><value>能量保护</value></data>
+  <data name="Mesnac_Controls_Feeding_MixerInfo_Speed" xml:space="preserve"><value>转速</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_ChinaTel" xml:space="preserve"><value>中国电话号码</value></data>
+  <data name="Mesnac_Controls_Feeding_SulfurScaleInfoTable_Free" xml:space="preserve"><value>空闲</value></data>
+  <data name="Mesnac_Controls_Feeding_SulfurScaleInfoTable_Time" xml:space="preserve"><value>耗时</value></data>
+  <data name="Mesnac_Controls_Feeding_PlcPlanListGridView_RealNum" xml:space="preserve"><value>完成</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightControl_RealWeight" xml:space="preserve"><value>实际值</value></data>
+  <data name="Mesnac_Controls_Feeding_MixStepList_MixRollerGap" xml:space="preserve"><value>辊距</value></data>
+  <data name="Mesnac_Controls_Feeding_MachineInfoTable_RecipeMaterial" xml:space="preserve"><value>配方</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_Mobile" xml:space="preserve"><value>手机号码</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_IP" xml:space="preserve"><value>IP</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_QQ" xml:space="preserve"><value>QQ</value></data>
+  <data name="Mesnac_Controls_Feeding_MixerInfo_Pressure" xml:space="preserve"><value>压力</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_NumbersAndEnglishLetters" xml:space="preserve"><value>数字和英文字母</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightControl_SetTolerance" xml:space="preserve"><value>误差值</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightInfoTable_SetWeight" xml:space="preserve"><value>设定重量</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_Number" xml:space="preserve"><value>数字</value></data>
+  <data name="Mesnac_Controls_Feeding_CarInfoTable_DriveStatus" xml:space="preserve"><value>小车状态</value></data>
+  <data name="Mesnac_Controls_Feeding_SulfurScaleInfoTable_Unloading" xml:space="preserve"><value>卸料中</value></data>
+  <data name="Mesnac_Controls_Feeding_PlcPlanListGridView_PlanID" xml:space="preserve"><value>计划编号</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_Date" xml:space="preserve"><value>yyyy-MM-dd</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_Year" xml:space="preserve"><value>年份</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_Time" xml:space="preserve"><value>HH:mm:ss</value></data>
+  <data name="Mesnac_Controls_Feeding_SulfurScaleInfoTable_OneAlarm" xml:space="preserve"><value>零点报警</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_NumberOrEnglishLetterOrUnderline" xml:space="preserve"><value>数字、英文字母或下划线</value></data>
+  <data name="Mesnac_Controls_Feeding_CarInfoTable_NowBackUnit" xml:space="preserve"><value>当前返回机台</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightInfoTable_MaterialName" xml:space="preserve"><value>物料名称</value></data>
+  <data name="Mesnac_Controls_Feeding_MixStepList_MixTempLimit" xml:space="preserve"><value>温度保护</value></data>
+  <data name="Mesnac_Controls_Feeding_MachineInfoTable_SinglStep" xml:space="preserve"><value>单步</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightInfoTable_CompletionRatio" xml:space="preserve"><value>完成比</value></data>
+  <data name="Mesnac_Controls_Feeding_PlcPlanListGridView_CurNum" xml:space="preserve"><value>当前</value></data>
+  <data name="Mesnac_Controls_Feeding_MixStepList_MixRamPosition" xml:space="preserve"><value>栓位置</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightControl_SetUpTolerance" xml:space="preserve"><value>上误差</value></data>
+  <data name="Mesnac_Controls_Feeding_LQOInfoTable_Alarm" xml:space="preserve"><value>报警</value></data>
+  <data name="Mesnac_Controls_Feeding_SulfurScaleInfoTable_Stable" xml:space="preserve"><value>稳定</value></data>
+  <data name="Mesnac_Controls_Feeding_MixStepList_TermShowName" xml:space="preserve"><value>条件</value></data>
+  <data name="Mesnac_Controls_Feeding_MixStepList_MixTimeLimit" xml:space="preserve"><value>时间保护</value></data>
+  <data name="Mesnac_Controls_Feeding_MachineInfoTable_WaterTemp" xml:space="preserve"><value>水温</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_NonnegativeFloat" xml:space="preserve"><value>非负浮点数</value></data>
+  <data name="Mesnac_Controls_Feeding_MixStepList_ActionShowName" xml:space="preserve"><value>动作</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightInfoTable_Discharge" xml:space="preserve"><value>卸料</value></data>
+  <data name="Mesnac_Controls_Feeding_CarInfoTable_NowUnit" xml:space="preserve"><value>当前送料机台</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightControl_CARTFUL" xml:space="preserve"><value>设定车次</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_NegativeFloat" xml:space="preserve"><value>负浮点数</value></data>
+  <data name="Mesnac_Controls_Feeding_MachineInfoTable_CollSpeed" xml:space="preserve"><value>冷却鼓速度</value></data>
+  <data name="Mesnac_Controls_Feeding_SulfurScaleInfoTable_Weighted" xml:space="preserve"><value>称量好</value></data>
+  <data name="Mesnac_Controls_Feeding_MixerInfo_Current" xml:space="preserve"><value>电流</value></data>
+  <data name="Mesnac_Controls_Feeding_MixStepList_MixEnergy" xml:space="preserve"><value>能量</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_UpperCaseEnglishCharacters" xml:space="preserve"><value>大写英文字符</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightControl_RealTolerance" xml:space="preserve"><value>实误差</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_ChineseDate" xml:space="preserve"><value>yyyy年MM月dd日</value></data>
+  <data name="Mesnac_Controls_Feeding_SulfurScaleInfoTable_WaitUnload" xml:space="preserve"><value>等待卸料</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_EnglishCharacters" xml:space="preserve"><value>英文字符</value></data>
+  <data name="Mesnac_Controls_Feeding_MixStepList_MixTemp" xml:space="preserve"><value>温度</value></data>
+  <data name="Mesnac_Controls_Feeding_MixStepList_MixTime" xml:space="preserve"><value>时间</value></data>
+  <data name="Mesnac_Controls_Feeding_CarInfoTable_CarPos" xml:space="preserve"><value>目标机台</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_Day" xml:space="preserve"><value>日</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_URL" xml:space="preserve"><value>URL</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_SID" xml:space="preserve"><value>身份证号</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_Tel" xml:space="preserve"><value>座机电话号码</value></data>
+  <data name="Mesnac_Controls_Feeding_MachineInfoTable_AllTime" xml:space="preserve"><value>总时间</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightControl_SetWeight" xml:space="preserve"><value>设定值</value></data>
+  <data name="Mesnac_Controls_Feeding_MixStepList_MixPower" xml:space="preserve"><value>功率</value></data>
+  <data name="Mesnac_Controls_Feeding_MixStepList_MixPress" xml:space="preserve"><value>实误差</value></data>
+  <data name="Mesnac_Controls_Feeding_MixStepList_MixSpeed" xml:space="preserve"><value>速度</value></data>
+  </root>

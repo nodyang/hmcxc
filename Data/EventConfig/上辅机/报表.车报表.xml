@@ -1,0 +1,149 @@
+<?xml version="1.0"?>
+<ActionService>
+    <Design>
+        <Path path="报表/车报表">
+            <Action action="A6F08ABB8B1B4AFB9141247A613804E2">
+                <Caption>窗体初始化</Caption>
+                <Remark>车报表查询条件初始化</Remark>
+            </Action>
+            <Action action="3ABC2DE58DFA4C95B0D36B3BF853E138">
+                <Caption>查询</Caption>
+                <Remark>车报表查询</Remark>
+            </Action>
+            <Action action="FA715583DBF74A83B8C75CB46A2C5EE2">
+                <Caption>首条</Caption>
+                <Remark>首页</Remark>
+            </Action>
+            <Action action="FA038851224F4C889B5F7EA0BC802C27">
+                <Caption>上一条</Caption>
+                <Remark>上一条</Remark>
+            </Action>
+            <Action action="10FAADEC64904208853DFCA57C9952B1">
+                <Caption>下一条</Caption>
+                <Remark>下一条</Remark>
+            </Action>
+            <Action action="64E82AB000C64B12B68E3FE3511A37C4">
+                <Caption>末条</Caption>
+                <Remark>末条</Remark>
+            </Action>
+            <Action action="3F48AD82B5B34FBEB9DA907D631BFA38">
+                <Caption>初始化曲线图</Caption>
+                <Remark>初始化曲线图</Remark>
+            </Action>
+            <Action action="B80B492FD4EA43168DC944304027BBFD">
+                <Caption>报表明细</Caption>
+                <Remark>报表明细</Remark>
+            </Action>
+            <Action action="2E32F3B9E2BD483DA3DA18ABAC19F601">
+                <Caption>刷新配方列表</Caption>
+                <Remark>刷新配方列表（包括车报表和批报表）</Remark>
+            </Action>
+            <Action action="2E32F3B9E2BD483DA3DA18ABAC19F001">
+                <Caption>复位</Caption>
+                <Remark>复位</Remark>
+            </Action>
+            <Action action="2E32F3B9E2BD483DA3DA18ABAC19F002">
+                <Caption>左移</Caption>
+                <Remark>左移</Remark>
+            </Action>
+            <Action action="2E32F3B9E2BD483DA3DA18ABAC19F003">
+                <Caption>右移</Caption>
+                <Remark>右移</Remark>
+            </Action>
+            <Action action="2E32F3B9E2BD483DA3DA18ABAC19F004">
+                <Caption>放大</Caption>
+                <Remark>放大</Remark>
+            </Action>
+            <Action action="2E32F3B9E2BD483DA3DA18ABAC19F005">
+                <Caption>缩小</Caption>
+                <Remark>缩小</Remark>
+            </Action>
+            <Action action="2E32F3B9E2BD483DA3DA18ABAC19F006">
+                <Caption>上移</Caption>
+                <Remark>上移</Remark>
+            </Action>
+            <Action action="2E32F3B9E2BD483DA3DA18ABAC19F007">
+                <Caption>下移</Caption>
+                <Remark>下移</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="A6F08ABB8B1B4AFB9141247A613804E2">
+            <Runtime action="FCF2F2F8E79148658A77E7E6FFF54F82"/>
+            <Runtime action="2807A50EA361431CACE834002488AA92"/>
+        </Design>v
+        <!--查询-->
+        <Design action="3ABC2DE58DFA4C95B0D36B3BF853E138">
+            <Runtime action="72908DC3EC2F4F4A8FA2B52C51F65032"/>
+            <Runtime action="C08AD00255BC414E9FE2910347EDA69B"/>
+        </Design>
+        <Design action="FA715583DBF74A83B8C75CB46A2C5EE2">
+            <Runtime action="15D32C3A2893476089E23096AA520647"/>
+            <Runtime action="C08AD00255BC414E9FE2910347EDA69B"/>
+        </Design>
+        <Design action="FA038851224F4C889B5F7EA0BC802C27">
+            <Runtime action="30C550872870425591DD043CEBD4A704"/>
+            <Runtime action="C08AD00255BC414E9FE2910347EDA69B"/>
+        </Design>
+        <Design action="10FAADEC64904208853DFCA57C9952B1">
+            <Runtime action="76F28B4175DE4525B2CA7AC06CE2DBDF"/>
+            <Runtime action="C08AD00255BC414E9FE2910347EDA69B"/>
+        </Design>
+        <Design action="64E82AB000C64B12B68E3FE3511A37C4">
+            <Runtime action="76F603D46F5545AC88BF78B168EB2B49"/>
+            <Runtime action="C08AD00255BC414E9FE2910347EDA69B"/>
+        </Design>
+        <Design action="B80B492FD4EA43168DC944304027BBFD">
+            <Runtime action="4CCABA6DA27F4E319D1031F9A61D806D"/>
+        </Design>
+        <!--刷新配方列表-->
+        <Design action="2E32F3B9E2BD483DA3DA18ABAC19F601">
+            <Runtime action="2807A50EA361431CACE834002488AA92"/>
+        </Design>
+        <Design action="2E32F3B9E2BD483DA3DA18ABAC19F001">
+            <Runtime action="2807A50EA361431CACE834002488A001"/>
+        </Design>
+        <Design action="2E32F3B9E2BD483DA3DA18ABAC19F002">
+            <Runtime action="2807A50EA361431CACE834002488A002"/>
+        </Design>
+        <Design action="2E32F3B9E2BD483DA3DA18ABAC19F003">
+            <Runtime action="2807A50EA361431CACE834002488A003"/>
+        </Design>
+        <Design action="2E32F3B9E2BD483DA3DA18ABAC19F004">
+            <Runtime action="2807A50EA361431CACE834002488A004"/>
+        </Design>
+        <Design action="2E32F3B9E2BD483DA3DA18ABAC19F005">
+            <Runtime action="2807A50EA361431CACE834002488A005"/>
+        </Design>
+        <Design action="2E32F3B9E2BD483DA3DA18ABAC19F006">
+            <Runtime action="2807A50EA361431CACE834002488A006"/>
+        </Design>
+        <Design action="2E32F3B9E2BD483DA3DA18ABAC19F007">
+            <Runtime action="2807A50EA361431CACE834002488A007"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="FCF2F2F8E79148658A77E7E6FFF54F82" class="Mesnac.Action.Feeding.Report.LotReportLoad"/>
+            <Action action="72908DC3EC2F4F4A8FA2B52C51F65032" class="Mesnac.Action.Feeding.Report.LotReportSelect"/>
+            <Action action="30C550872870425591DD043CEBD4A704" class="Mesnac.Action.Feeding.Report.LotReportPrevious"/>
+            <Action action="76F28B4175DE4525B2CA7AC06CE2DBDF" class="Mesnac.Action.Feeding.Report.LotReportNext"/>
+            <Action action="15D32C3A2893476089E23096AA520647" class="Mesnac.Action.Feeding.Report.LotReportFirst"/>
+            <Action action="76F603D46F5545AC88BF78B168EB2B49" class="Mesnac.Action.Feeding.Report.LotReportLast"/>
+            <Action action="C08AD00255BC414E9FE2910347EDA69B" class="Mesnac.Action.Feeding.Report.LotReportInitChart"/>
+            <Action action="4CCABA6DA27F4E319D1031F9A61D806D" class="Mesnac.Action.Feeding.Report.PptLotFastReport"/>
+            <Action action="2807A50EA361431CACE834002488AA92" class="Mesnac.Action.Feeding.Report.LotRefreshRecipeList"/>
+            <Action action="2807A50EA361431CACE834002488A001" class="Mesnac.Action.Feeding.Report.ChartReset"/>
+            <Action action="2807A50EA361431CACE834002488A002" class="Mesnac.Action.Feeding.Report.ChartLeftScroll"/>
+            <Action action="2807A50EA361431CACE834002488A003" class="Mesnac.Action.Feeding.Report.ChartRightScroll"/>
+            <Action action="2807A50EA361431CACE834002488A004" class="Mesnac.Action.Feeding.Report.ChartAmplify"/>
+            <Action action="2807A50EA361431CACE834002488A005" class="Mesnac.Action.Feeding.Report.ChartNarrow"/>
+            <Action action="2807A50EA361431CACE834002488A006" class="Mesnac.Action.Feeding.Report.ChartTopScroll"/>
+            <Action action="2807A50EA361431CACE834002488A007" class="Mesnac.Action.Feeding.Report.ChartBottomScroll"/>
+        </Import>
+    </Runtime>
+</ActionService>

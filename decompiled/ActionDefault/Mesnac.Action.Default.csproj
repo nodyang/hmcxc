@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <AssemblyName>Mesnac.Action.Default</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <UseWindowsForms>True</UseWindowsForms>
+    <TargetFramework>net452</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="Mesnac.Action.Base" />
+    <Reference Include="Mesnac.Codd" />
+    <Reference Include="System.Data" />
+    <Reference Include="Mesnac.Controls.Base" />
+    <Reference Include="Mesnac.Equips" />
+    <Reference Include="Mesnac.Controls.Default" />
+    <Reference Include="Mesnac.Gui.Common" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Mesnac.PlugIn" />
+    <Reference Include="Mesnac.Basic" />
+    <Reference Include="ICSharpCode.Core" />
+    <Reference Include="System.Core" />
+    <Reference Include="Mesnac.Gui" />
+    <Reference Include="Mesnac.Gui.Run.Global" />
+  </ItemGroup>
+</Project>

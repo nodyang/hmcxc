@@ -1,0 +1,403 @@
+
+  <Object type="Mesnac.Gui.Common.FrmRunTemplate, Mesnac.Gui.Common, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="Step2Form" children="Controls">
+    <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCLabelBDA" children="Controls">
+      <Property name="ToolTipText" />
+      <Property name="Format" />
+      <Property name="TextName" />
+      <Property name="NewFillColor">Red</Property>
+      <Property name="OldFillColor">DarkGray</Property>
+      <Property name="MCKey" />
+      <Property name="MCDataSourceID" />
+      <Property name="IsDbControl">False</Property>
+      <Property name="InitDataSource" />
+      <Property name="ActionDataSource" />
+      <Property name="BindDataSource" />
+      <Property name="DbOptionType">None</Property>
+      <Property name="MCVisible">True</Property>
+      <Property name="MCEnabled">True</Property>
+      <Property name="TextAlign">MiddleCenter</Property>
+      <Property name="Text">自动</Property>
+      <Property name="Font">微软雅黑, 15.75pt, style=Bold</Property>
+      <Property name="ForeColor">White</Property>
+      <Property name="Location">1090, 146</Property>
+      <Property name="Name">MCLabelBDA</Property>
+      <Property name="Size">60, 32</Property>
+    </Object>
+    <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCLabelBWA" children="Controls">
+      <Property name="ToolTipText" />
+      <Property name="Format" />
+      <Property name="TextName" />
+      <Property name="NewFillColor">Red</Property>
+      <Property name="OldFillColor">DarkGray</Property>
+      <Property name="MCKey" />
+      <Property name="MCDataSourceID" />
+      <Property name="IsDbControl">False</Property>
+      <Property name="InitDataSource" />
+      <Property name="ActionDataSource" />
+      <Property name="BindDataSource" />
+      <Property name="DbOptionType">None</Property>
+      <Property name="MCVisible">True</Property>
+      <Property name="MCEnabled">True</Property>
+      <Property name="TextAlign">MiddleCenter</Property>
+      <Property name="Text">自动</Property>
+      <Property name="Font">微软雅黑, 15.75pt, style=Bold</Property>
+      <Property name="ForeColor">White</Property>
+      <Property name="Location">850, 146</Property>
+      <Property name="Name">MCLabelBWA</Property>
+      <Property name="Size">60, 32</Property>
+    </Object>
+    <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCLabelBGA" children="Controls">
+      <Property name="ToolTipText" />
+      <Property name="Format" />
+      <Property name="TextName" />
+      <Property name="NewFillColor">Red</Property>
+      <Property name="OldFillColor">DarkGray</Property>
+      <Property name="MCKey" />
+      <Property name="MCDataSourceID" />
+      <Property name="IsDbControl">False</Property>
+      <Property name="InitDataSource" />
+      <Property name="ActionDataSource" />
+      <Property name="BindDataSource" />
+      <Property name="DbOptionType">None</Property>
+      <Property name="MCVisible">True</Property>
+      <Property name="MCEnabled">True</Property>
+      <Property name="TextAlign">MiddleCenter</Property>
+      <Property name="Text">自动</Property>
+      <Property name="Font">微软雅黑, 15.75pt, style=Bold</Property>
+      <Property name="ForeColor">White</Property>
+      <Property name="Location">610, 146</Property>
+      <Property name="Name">MCLabelBGA</Property>
+      <Property name="Size">60, 32</Property>
+    </Object>
+    <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCLabelUnloadingA" children="Controls">
+      <Property name="ToolTipText" />
+      <Property name="Format" />
+      <Property name="TextName" />
+      <Property name="NewFillColor">Red</Property>
+      <Property name="OldFillColor">DarkGray</Property>
+      <Property name="MCKey" />
+      <Property name="MCDataSourceID" />
+      <Property name="IsDbControl">False</Property>
+      <Property name="InitDataSource" />
+      <Property name="ActionDataSource" />
+      <Property name="BindDataSource" />
+      <Property name="DbOptionType">None</Property>
+      <Property name="MCVisible">True</Property>
+      <Property name="MCEnabled">True</Property>
+      <Property name="TextAlign">MiddleCenter</Property>
+      <Property name="Text">自动</Property>
+      <Property name="Font">微软雅黑, 15.75pt, style=Bold</Property>
+      <Property name="ForeColor">White</Property>
+      <Property name="Location">370, 146</Property>
+      <Property name="Name">MCLabelUnloadingA</Property>
+      <Property name="Size">60, 32</Property>
+    </Object>
+    <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCLabelSysA" children="Controls">
+      <Property name="ToolTipText" />
+      <Property name="Format" />
+      <Property name="TextName" />
+      <Property name="NewFillColor">Red</Property>
+      <Property name="OldFillColor">DarkGray</Property>
+      <Property name="MCKey" />
+      <Property name="MCDataSourceID" />
+      <Property name="IsDbControl">False</Property>
+      <Property name="InitDataSource" />
+      <Property name="ActionDataSource" />
+      <Property name="BindDataSource" />
+      <Property name="DbOptionType">None</Property>
+      <Property name="MCVisible">True</Property>
+      <Property name="MCEnabled">True</Property>
+      <Property name="TextAlign">MiddleCenter</Property>
+      <Property name="Text">自动</Property>
+      <Property name="Font">微软雅黑, 15.75pt, style=Bold</Property>
+      <Property name="ForeColor">White</Property>
+      <Property name="Location">130, 146</Property>
+      <Property name="Name">MCLabelSysA</Property>
+      <Property name="Size">60, 32</Property>
+    </Object>
+    <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCLabelBDM" children="Controls">
+      <Property name="ToolTipText" />
+      <Property name="Format" />
+      <Property name="TextName" />
+      <Property name="NewFillColor">Red</Property>
+      <Property name="OldFillColor">DarkGray</Property>
+      <Property name="MCKey" />
+      <Property name="MCDataSourceID" />
+      <Property name="IsDbControl">False</Property>
+      <Property name="InitDataSource" />
+      <Property name="ActionDataSource" />
+      <Property name="BindDataSource" />
+      <Property name="DbOptionType">None</Property>
+      <Property name="MCVisible">True</Property>
+      <Property name="MCEnabled">True</Property>
+      <Property name="TextAlign">MiddleCenter</Property>
+      <Property name="Text">手动</Property>
+      <Property name="Font">微软雅黑, 15.75pt, style=Bold</Property>
+      <Property name="ForeColor">White</Property>
+      <Property name="Location">1000, 146</Property>
+      <Property name="Name">MCLabelBDM</Property>
+      <Property name="Size">60, 32</Property>
+    </Object>
+    <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCLabelBWM" children="Controls">
+      <Property name="ToolTipText" />
+      <Property name="Format" />
+      <Property name="TextName" />
+      <Property name="NewFillColor">Red</Property>
+      <Property name="OldFillColor">DarkGray</Property>
+      <Property name="MCKey" />
+      <Property name="MCDataSourceID" />
+      <Property name="IsDbControl">False</Property>
+      <Property name="InitDataSource" />
+      <Property name="ActionDataSource" />
+      <Property name="BindDataSource" />
+      <Property name="DbOptionType">None</Property>
+      <Property name="MCVisible">True</Property>
+      <Property name="MCEnabled">True</Property>
+      <Property name="TextAlign">MiddleCenter</Property>
+      <Property name="Text">手动</Property>
+      <Property name="Font">微软雅黑, 15.75pt, style=Bold</Property>
+      <Property name="ForeColor">White</Property>
+      <Property name="Location">760, 146</Property>
+      <Property name="Name">MCLabelBWM</Property>
+      <Property name="Size">60, 32</Property>
+    </Object>
+    <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCLabelBGM" children="Controls">
+      <Property name="ToolTipText" />
+      <Property name="Format" />
+      <Property name="TextName" />
+      <Property name="NewFillColor">Red</Property>
+      <Property name="OldFillColor">DarkGray</Property>
+      <Property name="MCKey" />
+      <Property name="MCDataSourceID" />
+      <Property name="IsDbControl">False</Property>
+      <Property name="InitDataSource" />
+      <Property name="ActionDataSource" />
+      <Property name="BindDataSource" />
+      <Property name="DbOptionType">None</Property>
+      <Property name="MCVisible">True</Property>
+      <Property name="MCEnabled">True</Property>
+      <Property name="TextAlign">MiddleCenter</Property>
+      <Property name="Text">手动</Property>
+      <Property name="Font">微软雅黑, 15.75pt, style=Bold</Property>
+      <Property name="ForeColor">White</Property>
+      <Property name="Location">520, 146</Property>
+      <Property name="Name">MCLabelBGM</Property>
+      <Property name="Size">60, 32</Property>
+    </Object>
+    <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCLabelUnloadingM" children="Controls">
+      <Property name="ToolTipText" />
+      <Property name="Format" />
+      <Property name="TextName" />
+      <Property name="NewFillColor">Red</Property>
+      <Property name="OldFillColor">DarkGray</Property>
+      <Property name="MCKey" />
+      <Property name="MCDataSourceID" />
+      <Property name="IsDbControl">False</Property>
+      <Property name="InitDataSource" />
+      <Property name="ActionDataSource" />
+      <Property name="BindDataSource" />
+      <Property name="DbOptionType">None</Property>
+      <Property name="MCVisible">True</Property>
+      <Property name="MCEnabled">True</Property>
+      <Property name="TextAlign">MiddleCenter</Property>
+      <Property name="Text">手动</Property>
+      <Property name="Font">微软雅黑, 15.75pt, style=Bold</Property>
+      <Property name="ForeColor">White</Property>
+      <Property name="Location">280, 146</Property>
+      <Property name="Name">MCLabelUnloadingM</Property>
+      <Property name="Size">60, 32</Property>
+    </Object>
+    <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCLabelSysM" children="Controls">
+      <Property name="ToolTipText" />
+      <Property name="Format" />
+      <Property name="TextName" />
+      <Property name="NewFillColor">Red</Property>
+      <Property name="OldFillColor">DarkGray</Property>
+      <Property name="MCKey" />
+      <Property name="MCDataSourceID" />
+      <Property name="IsDbControl">False</Property>
+      <Property name="InitDataSource" />
+      <Property name="ActionDataSource" />
+      <Property name="BindDataSource" />
+      <Property name="DbOptionType">None</Property>
+      <Property name="MCVisible">True</Property>
+      <Property name="MCEnabled">True</Property>
+      <Property name="TextAlign">MiddleCenter</Property>
+      <Property name="Text">手动</Property>
+      <Property name="Font">微软雅黑, 15.75pt, style=Bold</Property>
+      <Property name="ForeColor">White</Property>
+      <Property name="Location">40, 146</Property>
+      <Property name="Name">MCLabelSysM</Property>
+      <Property name="Size">60, 32</Property>
+    </Object>
+    <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCLabelBDMAState" children="Controls">
+      <Property name="ToolTipText" />
+      <Property name="Format" />
+      <Property name="TextName" />
+      <Property name="NewFillColor">Red</Property>
+      <Property name="OldFillColor">DarkGray</Property>
+      <Property name="MCKey" />
+      <Property name="MCDataSourceID" />
+      <Property name="IsDbControl">False</Property>
+      <Property name="InitDataSource" />
+      <Property name="ActionDataSource" />
+      <Property name="BindDataSource" />
+      <Property name="DbOptionType">None</Property>
+      <Property name="MCVisible">True</Property>
+      <Property name="MCEnabled">True</Property>
+      <Property name="TextAlign">MiddleCenter</Property>
+      <Property name="Text">码垛手自动状态</Property>
+      <Property name="Font">微软雅黑, 15.75pt, style=Bold</Property>
+      <Property name="ForeColor">White</Property>
+      <Property name="Location">975, 114</Property>
+      <Property name="Name">MCLabelBDMAState</Property>
+      <Property name="Size">200, 32</Property>
+    </Object>
+    <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCLabelBWMAState" children="Controls">
+      <Property name="ToolTipText" />
+      <Property name="Format" />
+      <Property name="TextName" />
+      <Property name="NewFillColor">Red</Property>
+      <Property name="OldFillColor">DarkGray</Property>
+      <Property name="MCKey" />
+      <Property name="MCDataSourceID" />
+      <Property name="IsDbControl">False</Property>
+      <Property name="InitDataSource" />
+      <Property name="ActionDataSource" />
+      <Property name="BindDataSource" />
+      <Property name="DbOptionType">None</Property>
+      <Property name="MCVisible">True</Property>
+      <Property name="MCEnabled">True</Property>
+      <Property name="TextAlign">MiddleCenter</Property>
+      <Property name="Text">封口手自动状态</Property>
+      <Property name="Font">微软雅黑, 15.75pt, style=Bold</Property>
+      <Property name="ForeColor">White</Property>
+      <Property name="Location">735, 114</Property>
+      <Property name="Name">MCLabelBWMAState</Property>
+      <Property name="Size">200, 32</Property>
+    </Object>
+    <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCLabelBGMAState" children="Controls">
+      <Property name="ToolTipText" />
+      <Property name="Format" />
+      <Property name="TextName" />
+      <Property name="NewFillColor">Red</Property>
+      <Property name="OldFillColor">DarkGray</Property>
+      <Property name="MCKey" />
+      <Property name="MCDataSourceID" />
+      <Property name="IsDbControl">False</Property>
+      <Property name="InitDataSource" />
+      <Property name="ActionDataSource" />
+      <Property name="BindDataSource" />
+      <Property name="DbOptionType">None</Property>
+      <Property name="MCVisible">True</Property>
+      <Property name="MCEnabled">True</Property>
+      <Property name="TextAlign">MiddleCenter</Property>
+      <Property name="Text">制袋手自动状态</Property>
+      <Property name="Font">微软雅黑, 15.75pt, style=Bold</Property>
+      <Property name="ForeColor">White</Property>
+      <Property name="Location">495, 114</Property>
+      <Property name="Name">MCLabelBGMAState</Property>
+      <Property name="Size">200, 32</Property>
+    </Object>
+    <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCLabelUnloadingMAState" children="Controls">
+      <Property name="ToolTipText" />
+      <Property name="Format" />
+      <Property name="TextName" />
+      <Property name="NewFillColor">Red</Property>
+      <Property name="OldFillColor">DarkGray</Property>
+      <Property name="MCKey" />
+      <Property name="MCDataSourceID" />
+      <Property name="IsDbControl">False</Property>
+      <Property name="InitDataSource" />
+      <Property name="ActionDataSource" />
+      <Property name="BindDataSource" />
+      <Property name="DbOptionType">None</Property>
+      <Property name="MCVisible">True</Property>
+      <Property name="MCEnabled">True</Property>
+      <Property name="TextAlign">MiddleCenter</Property>
+      <Property name="Text">解包手自动状态</Property>
+      <Property name="Font">微软雅黑, 15.75pt, style=Bold</Property>
+      <Property name="ForeColor">White</Property>
+      <Property name="Location">255, 114</Property>
+      <Property name="Name">MCLabelUnloadingMAState</Property>
+      <Property name="Size">200, 32</Property>
+    </Object>
+    <Object type="Mesnac.Controls.Default.SpinButton, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="SpinButton5" children="Controls">
+      <Property name="AutoModeName">CWSS_PLC.D118_AutoStart.BagDischargingMode</Property>
+      <Property name="Location">1000, 181</Property>
+      <Property name="Name">SpinButton5</Property>
+      <Property name="Size">150, 150</Property>
+    </Object>
+    <Object type="Mesnac.Controls.Default.SpinButton, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="SpinButton4" children="Controls">
+      <Property name="AutoModeName">CWSS_PLC.D118_AutoStart.BagWeldingMode</Property>
+      <Property name="Location">760, 181</Property>
+      <Property name="Name">SpinButton4</Property>
+      <Property name="Size">150, 150</Property>
+    </Object>
+    <Object type="Mesnac.Controls.Default.SpinButton, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="SpinButton3" children="Controls">
+      <Property name="AutoModeName">CWSS_PLC.D118_AutoStart.BagDrayMode</Property>
+      <Property name="Location">520, 181</Property>
+      <Property name="Name">SpinButton3</Property>
+      <Property name="Size">150, 150</Property>
+    </Object>
+    <Object type="Mesnac.Controls.Default.SpinButton, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="SpinButton2" children="Controls">
+      <Property name="AutoModeName">CWSS_PLC.D118_AutoStart.UnloadingMode</Property>
+      <Property name="Location">280, 181</Property>
+      <Property name="Name">SpinButton2</Property>
+      <Property name="Size">150, 150</Property>
+    </Object>
+    <Object type="Mesnac.Controls.Default.MCLabel, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCLabelSysMAState" children="Controls">
+      <Property name="ToolTipText" />
+      <Property name="Format" />
+      <Property name="TextName" />
+      <Property name="NewFillColor">Red</Property>
+      <Property name="OldFillColor">DarkGray</Property>
+      <Property name="MCKey" />
+      <Property name="MCDataSourceID" />
+      <Property name="IsDbControl">False</Property>
+      <Property name="InitDataSource" />
+      <Property name="ActionDataSource" />
+      <Property name="BindDataSource" />
+      <Property name="DbOptionType">None</Property>
+      <Property name="MCVisible">True</Property>
+      <Property name="MCEnabled">True</Property>
+      <Property name="TextAlign">MiddleCenter</Property>
+      <Property name="Text">系统手自动状态</Property>
+      <Property name="Font">微软雅黑, 15.75pt, style=Bold</Property>
+      <Property name="ForeColor">White</Property>
+      <Property name="Location">15, 114</Property>
+      <Property name="Name">MCLabelSysMAState</Property>
+      <Property name="Size">200, 32</Property>
+    </Object>
+    <Object type="Mesnac.Controls.Default.SpinButton, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="SpinButton1" children="Controls">
+      <Property name="AutoModeName">CWSS_PLC.D118_AutoStart.SystemMode</Property>
+      <Property name="Location">40, 181</Property>
+      <Property name="Name">SpinButton1</Property>
+      <Property name="Size">150, 150</Property>
+    </Object>
+    <Property name="LoadActionList">
+      <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAEAAAACAAAABwMAAAAAAQAAAAQAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAJBAAAAA0DBQQAAAAhTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uAwAAABU8R1VJRD5rX19CYWNraW5nRmllbGQVPE5hbWU+a19fQmFja2luZ0ZpZWxkFzxSZW1hcms+a19fQmFja2luZ0ZpZWxkAQEBAgAAAAYFAAAAIDQxREU3RTEzREFGRDQ2RjY4NDAxQkUzN0I1RkE3MkY0BgYAAAAQ5q2l6aqkMuWIneWni+WMlgYHAAAAEOatpemqpDLliJ3lp4vljJYL</Binary>
+    </Property>
+    <Property name="ActivatedActionList">
+      <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAAAAAAAAAAABwMAAAAAAQAAAAAAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAL</Binary>
+    </Property>
+    <Property name="ReloadActionList">
+      <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAAAAAAAAAAABwMAAAAAAQAAAAAAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAL</Binary>
+    </Property>
+    <Property name="RefreshDataActionList">
+      <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAAAAAAAAAAABwMAAAAAAQAAAAAAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAL</Binary>
+    </Property>
+    <Property name="BHaveAction">True</Property>
+    <Property name="MCPurview">False</Property>
+    <Property name="AllowOriginalSizeShow">False</Property>
+    <Property name="BackColor">8, 25, 51</Property>
+    <Property name="Size">1200, 540</Property>
+    <Property name="StartPosition">WindowsDefaultLocation</Property>
+    <Property name="Text">步骤2</Property>
+    <Property name="WindowState">Normal</Property>
+    <Property name="BackgroundImage" />
+    <Property name="BackgroundImageLayout">Tile</Property>
+    <Property name="Font">宋体, 9pt</Property>
+    <Property name="ForeColor">ControlText</Property>
+    <Property name="Name">Step2Form</Property>
+  </Object>

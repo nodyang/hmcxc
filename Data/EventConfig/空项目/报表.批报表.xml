@@ -1,0 +1,60 @@
+<?xml version="1.0"?>
+<ActionService>
+    <Design>
+        <Path path="报表/批报表">
+            <Action action="BC403E7247DA48758FC825E3BAC1B554">
+                <Caption>窗体初始化</Caption>
+                <Remark>批报表查询条件初始化</Remark>
+            </Action>
+            <Action action="286DCAC7D85B493E97597B6F3805D664">
+                <Caption>查询</Caption>
+                <Remark>批报表查询</Remark>
+            </Action>
+            <Action action="70FA15331C6F456AAB09635F970F3610">
+                <Caption>显示执行明细信息</Caption>
+                <Remark>显示执行明细信息(右侧表)</Remark>
+            </Action>
+            <Action action="0CFF48CBE10E4CCFA8F35E9A285F771C">
+                <Caption>显示批报表</Caption>
+                <Remark>显示批报表</Remark>
+            </Action>
+            <Action action="2E32F3B9E2BD483DA3DA18ABAC19DE01">
+                <Caption>刷新配方列表</Caption>
+                <Remark>刷新配方列表（包括车报表和批报表）</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="BC403E7247DA48758FC825E3BAC1B554">
+            <Runtime action="FBFAE4AB1A1F43B99AC4AA04EBBA294C"/>
+        </Design>
+        <!--批报表查询-->
+        <Design action="286DCAC7D85B493E97597B6F3805D664">
+            <Runtime action="29B75B6E580A4587BE01E2BE9FF4E652"/>
+        </Design>
+        <!--显示明细(右侧表)-->
+        <Design action="70FA15331C6F456AAB09635F970F3610">
+            <Runtime action="7B0EE6241D304F81AB036A88D3828C42"/>
+        </Design>
+        <!--显示重量明细信息-->
+        <Design action="0CFF48CBE10E4CCFA8F35E9A285F771C">
+            <Runtime action="A958E101E6124C06B48CEDA0BFE2A5DC"/>
+        </Design>
+        <!--刷新配方列表-->
+        <Design action="2E32F3B9E2BD483DA3DA18ABAC19DE01">
+            <Runtime action="2807A50EA361431CACE834002488BB89"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="FBFAE4AB1A1F43B99AC4AA04EBBA294C" class="Mesnac.Action.Feeding.Report.PlanLotReport.InitFormAction"/>
+            <Action action="29B75B6E580A4587BE01E2BE9FF4E652" class="Mesnac.Action.Feeding.Report.PlanLotReport.SelectAction"/>
+            <Action action="7B0EE6241D304F81AB036A88D3828C42" class="Mesnac.Action.Feeding.Report.PlanLotReport.PlanDetailAction"/>
+            <Action action="A958E101E6124C06B48CEDA0BFE2A5DC" class="Mesnac.Action.Feeding.Report.PlanLotReport.ReportDetailAction"/>
+            <Action action="2807A50EA361431CACE834002488BB89" class="Mesnac.Action.Feeding.Report.LotReport.RecipeRefreshAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

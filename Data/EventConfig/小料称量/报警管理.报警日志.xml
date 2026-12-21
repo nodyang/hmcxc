@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="报警管理/报警日志">
+            <Action action="3D5614FCCB1A4A3B8468E4666B262F8B">
+                <Caption>窗体初始化</Caption>
+                <Remark>窗体初始化</Remark>
+            </Action>
+            <Action action="8D062208C38F4DC4815B9F867C8BC3D5">
+              <Caption>查询</Caption>
+              <Remark>查询报警记录</Remark>
+            </Action>
+            <Action action="FC9AE04D5C96444DADE12866AF984AE8">
+                <Caption>导出</Caption>
+                <Remark>导出报警记录</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="3D5614FCCB1A4A3B8468E4666B262F8B">
+            <Runtime action="381AF9EAA5F9451FB1A81249A1085D4A"/>
+            <Runtime action="35F494E9F11647C6A25D90CCA251CA13"/>
+        </Design>
+        <!--查询-->
+        <Design action="8D062208C38F4DC4815B9F867C8BC3D5">
+          <Runtime action="35F494E9F11647C6A25D90CCA251CA13"/>
+        </Design>
+        <!--导出-->
+        <Design action="FC9AE04D5C96444DADE12866AF984AE8">
+            <Runtime action="B5431C1D115346DD9B8B8069FE3928D7"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>                                            
+        <Import assembly = "Data/Action/ChemicalWeighing/Mesnac.Action.ChemicalWeighing.dll">
+            <Action action="381AF9EAA5F9451FB1A81249A1085D4A" class="Mesnac.Action.ChemicalWeighing.Alarm.LRAlarmLog.InitFormAction"/>
+            <Action action="35F494E9F11647C6A25D90CCA251CA13" class="Mesnac.Action.ChemicalWeighing.Alarm.LRAlarmLog.SelectAction"/>
+            <Action action="B5431C1D115346DD9B8B8069FE3928D7" class="Mesnac.Action.ChemicalWeighing.Alarm.LRAlarmLog.ExportAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

@@ -1,0 +1,50 @@
+<MesnacPrj>
+  <Node Name="SCWSProject2" Text="SCWSProject2" ToolTipText="SCWSProject2" Tag="小料称量" ImageIndex="0" SelectedImageIndex="0">
+    <Node Name="nodeForm" Text="画面" ToolTipText="" Tag="nodeForm" ImageIndex="1" SelectedImageIndex="1">
+      <Node Name="FrmMainScada" Text="小料主监控画面" ToolTipText="" Tag="FrmMainScada" ImageIndex="3" SelectedImageIndex="3" />
+      <Node Name="FrmCurrentPlan" Text="生产计划" ToolTipText="" Tag="FrmCurrentPlan" ImageIndex="3" SelectedImageIndex="3" />
+      <Node Name="FrmRecipe" Text="配方管理" ToolTipText="FrmRecipe" Tag="FrmRecipe" ImageIndex="3" SelectedImageIndex="3" />
+      <Node Name="FrmMaterial" Text="物料管理" ToolTipText="FrmMaterial" Tag="FrmMaterial" ImageIndex="3" SelectedImageIndex="3" />
+      <Node Name="FrmBin" Text="料仓管理" ToolTipText="FrmBin" Tag="FrmBin" ImageIndex="3" SelectedImageIndex="3" />
+      <Node Name="FrmAlarmInfo" Text="报警参数" ToolTipText="FrmAlarmInfo" Tag="FrmAlarmInfo" ImageIndex="3" SelectedImageIndex="3" />
+      <Node Name="FrmAlarmRecord" Text="报警日志" ToolTipText="FrmAlarmRecord" Tag="FrmAlarmRecord" ImageIndex="3" SelectedImageIndex="3" />
+      <Node Name="FrmProductionReport" Text="生产报表" ToolTipText="FrmProductionReport" Tag="FrmProductionReport" ImageIndex="3" SelectedImageIndex="3" />
+      <Node Name="FrmMaterialReport" Text="物料统计报表" ToolTipText="FrmMaterialReport" Tag="FrmMaterialReport" ImageIndex="3" SelectedImageIndex="3" />
+      <Node Name="FrmBarcodeReport" Text="条码扫描报表" ToolTipText="FrmBarcodeReport" Tag="FrmBarcodeReport" ImageIndex="3" SelectedImageIndex="3" />
+      <Node Name="FrmAnalysisReport" Text="生产分析报表" ToolTipText="FrmAnalysisReport" Tag="FrmAnalysisReport" ImageIndex="3" SelectedImageIndex="3" />
+      <Node Name="FrmShift" Text="班次管理" ToolTipText="FrmShift" Tag="FrmShift" ImageIndex="3" SelectedImageIndex="3" />
+      <Node Name="FrmBasUser" Text="账户信息" ToolTipText="FrmBasUser" Tag="FrmBasUser" ImageIndex="3" SelectedImageIndex="3" />
+      <Node Name="FrmBasRole" Text="角色信息" ToolTipText="FrmBasRole" Tag="FrmBasRole" ImageIndex="3" SelectedImageIndex="3" />
+      <Node Name="FrmRolePurview" Text="权限分配" ToolTipText="FrmRolePurview" Tag="FrmRolePurview" ImageIndex="3" SelectedImageIndex="3" />
+      <Node Name="FrmOperationRecord" Text="操作日志" ToolTipText="FrmOperationRecord" Tag="FrmOperationRecord" ImageIndex="3" SelectedImageIndex="3" />
+      <Node Name="OneButtonStart" Text="OneButtonStart" ToolTipText="OneButtonStart" Tag="OneButtonStart" ImageIndex="3" SelectedImageIndex="3" />
+      <Node Name="Step1Form" Text="Step1Form" ToolTipText="Step1Form" Tag="Step1Form" ImageIndex="3" SelectedImageIndex="3" />
+      <Node Name="Step2Form" Text="Step2Form" ToolTipText="Step2Form" Tag="Step2Form" ImageIndex="3" SelectedImageIndex="3" />
+      <Node Name="Step3Form" Text="Step3Form" ToolTipText="Step3Form" Tag="Step3Form" ImageIndex="3" SelectedImageIndex="3" />
+      <Node Name="Step4Form" Text="Step4Form" ToolTipText="Step4Form" Tag="Step4Form" ImageIndex="3" SelectedImageIndex="3" />
+      <Node Name="ConfigParamDown" Text="ConfigParamDown" ToolTipText="ConfigParamDown" Tag="ConfigParamDown" ImageIndex="3" SelectedImageIndex="3" />
+      <Node Name="TransferSet" Text="TransferSet" ToolTipText="TransferSet" Tag="TransferSet" ImageIndex="3" SelectedImageIndex="3" />
+      <Node Name="WeightingSet" Text="WeightingSet" ToolTipText="WeightingSet" Tag="WeightingSet" ImageIndex="3" SelectedImageIndex="3" />
+      <Node Name="UnloadingSet" Text="UnloadingSet" ToolTipText="UnloadingSet" Tag="UnloadingSet" ImageIndex="3" SelectedImageIndex="3" />
+      <Node Name="FullAutomaticSet" Text="FullAutomaticSet" ToolTipText="FullAutomaticSet" Tag="FullAutomaticSet" ImageIndex="3" SelectedImageIndex="3" />
+      <Node Name="FrmAutoParameters" Text="自动称量参数维护" ToolTipText="FrmAutoParameters" Tag="FrmAutoParameters" ImageIndex="3" SelectedImageIndex="3" />
+      <Node Name="RealTimeCurve" Text="RealTimeCurve" ToolTipText="RealTimeCurve" Tag="RealTimeCurve" ImageIndex="3" SelectedImageIndex="3" />
+      <Node Name="AlarmTypeForm" Text="AlarmTypeForm" ToolTipText="AlarmTypeForm" Tag="AlarmTypeForm" ImageIndex="3" SelectedImageIndex="3" />
+    </Node>
+    <Node Name="nodeDevice" Text="设备" ToolTipText="" Tag="nodeDevice" ImageIndex="2" SelectedImageIndex="2">
+      <Node Name="CWSS_PLC" Text="CWSS_PLC" ToolTipText="" Tag="CWSS_PLC" ImageIndex="5" SelectedImageIndex="5" />
+    </Node>
+    <Node Name="nodeDataSource" Text="数据源" ToolTipText="" Tag="nodeDataSource" ImageIndex="6" SelectedImageIndex="6">
+      <Node Name="DataSource1" Text="DataSource1" ToolTipText="" Tag="DataSource1" ImageIndex="7" SelectedImageIndex="7" />
+    </Node>
+    <Node Name="nodeCommand" Text="命令" ToolTipText="" Tag="nodeCommand" ImageIndex="5" SelectedImageIndex="5">
+      <Node Name="校秤设置" Text="校秤设置" ToolTipText="Command" Tag="校秤设置" ImageIndex="4" SelectedImageIndex="4" />
+      <Node Name="手动校秤" Text="手动校秤" ToolTipText="Command" Tag="手动校秤" ImageIndex="4" SelectedImageIndex="4" />
+      <Node Name="退出登录" Text="退出登录" ToolTipText="Command" Tag="退出登录" ImageIndex="4" SelectedImageIndex="4" />
+      <Node Name="系统配置" Text="系统配置" ToolTipText="Command" Tag="系统配置" ImageIndex="4" SelectedImageIndex="4" />
+      <Node Name="重新登录" Text="重新登录" ToolTipText="Command" Tag="重新登录" ImageIndex="4" SelectedImageIndex="4" />
+      <Node Name="历史曲线" Text="历史曲线" ToolTipText="Command" Tag="历史曲线" ImageIndex="4" SelectedImageIndex="4" />
+      <Node Name="Spain" Text="Spain" ToolTipText="Command" Tag="Spain" ImageIndex="4" SelectedImageIndex="4" />
+    </Node>
+  </Node>
+</MesnacPrj>

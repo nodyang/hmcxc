@@ -1,0 +1,93 @@
+<?xml version="1.0"?>
+<ActionService>
+  <Design>
+    <!-- 
+    <Path path="PLC管理/PLC管理">   
+     <Action action="D4D8BD5B968B42BB813A9618EC0A2EF2">
+        <Caption>配方暂停</Caption>
+        <Remark>向配方暂定标志中写入1</Remark>
+      </Action>   
+    </Path>
+    -->
+    <Path path="PLC管理/PLC管理">
+      <Action action="686AB861B69047EF8211C4C69940F2D9" auto="false">
+        <Caption>实时记录保存</Caption>
+        <Remark>实时记录保存</Remark>
+      </Action>
+    </Path>
+    <Path path="PLC管理/数据存盘">
+      <Action action="FDEA18A5814D455993CEE6CE44AB7BCE" auto="false">
+        <Caption>数据存盘</Caption>
+        <Remark>数据存盘</Remark>
+      </Action>
+    </Path>
+    <Path path="PLC管理/PLC管理">
+      <Action action="9B6BF2082B73438790E7DD6C4680955E">
+        <Caption>数据库写入PLC</Caption>
+        <Remark>数据库写入PLC</Remark>
+      </Action>
+    </Path>
+    <Path path="PLC管理/PLC管理">
+      <Action action="373F1D28DD42408B90A066CB06115640">
+        <Caption>文本框写入PLC</Caption>
+        <Remark>文本框写入PLC</Remark>
+      </Action>
+    </Path>
+    <!-- 与上一条重复
+    <Path path="PLC管理/PLC管理">
+      <Action action="C443788C0BEE4530A05ADAB95E8D7BD9">
+        <Caption>文本框写入PLC</Caption>
+        <Remark>文本框写入PLC</Remark>
+      </Action>
+    </Path> 
+    -->
+    <Path path="PLC管理/物料称量参数">
+      <Action action="AE800A5432054528A3484DF412A31730">
+        <Caption>称量参数下载</Caption>
+        <Remark>称量参数下载</Remark>
+      </Action>
+    </Path>
+  </Design>
+
+  <DesignToRuntime>
+    <!-- 
+    <Design action="D4D8BD5B968B42BB813A9618EC0A2EF2">
+      <Runtime action="F197576B1FC94240873196871B8A3FC0"/>
+    </Design>
+    -->  
+    <Design action="686AB861B69047EF8211C4C69940F2D9">
+      <Runtime action="1FFB94CD653D46CA99ECAC71DAC45CCA"/>
+    </Design>
+    <!--无此设计时
+     <Design action="99B57AA34A214CCE98CCBB369E30B714">
+      <Runtime action="42CE09EFFCB141C79B139D777A40BC29"/>
+    </Design>
+    -->
+    <Design action="9B6BF2082B73438790E7DD6C4680955E">
+      <Runtime action="5A4556873F8D430DAF2C7A4BAD4C5B96"/>
+    </Design>
+    <Design action="373F1D28DD42408B90A066CB06115640">
+      <Runtime action="7205C92F44FC490EAD4961F696368D1A"/>
+    </Design>
+    <Design action="FDEA18A5814D455993CEE6CE44AB7BCE">
+      <Runtime action="3C28DB9BA31F45289DA1881B110BE2C5"/>
+    </Design>
+    <Design action="AE800A5432054528A3484DF412A31730">
+      <Runtime action="BE745D151A8C4C8AB6D2860A933B304A"/>
+    </Design>
+  </DesignToRuntime>
+
+  <Runtime>
+    <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+  <!-- <Action action="F197576B1FC94240873196871B8A3FC0" class="Mesnac.Action.Feeding.Technology.WritePLC"/> --><!--无此文件！-->
+  <!-- <Action action="42CE09EFFCB141C79B139D777A40BC29" class="Mesnac.Action.Feeding.Technology.TestRecipeSave"/>-->   
+      <Action action="5A4556873F8D430DAF2C7A4BAD4C5B96" class="Mesnac.Action.Feeding.FeedingPlc.DatabaseToPlc"/>
+      <Action action="7205C92F44FC490EAD4961F696368D1A" class="Mesnac.Action.Feeding.FeedingPlc.TextToPlc"/>
+      <Action action="3C28DB9BA31F45289DA1881B110BE2C5" class="Mesnac.Action.Feeding.FinishBatch.OnFinishBatch"/>
+      <Action action="BE745D151A8C4C8AB6D2860A933B304A" class="Mesnac.Action.Feeding.FeedingPlc.WeightPara"/>
+    </Import>
+    <Import assembly = "Data/Action/Default/Mesnac.Action.Default.dll">
+        <Action action="1FFB94CD653D46CA99ECAC71DAC45CCA" class="Mesnac.Action.Default.SynchroData.EquipAutoSaveData"/>
+    </Import>
+  </Runtime>
+</ActionService>

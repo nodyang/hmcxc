@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="工艺管理/下秤罐参数/一次法-秤罐参数">
+            <Action action="F00BA7E35EB4404BB022E6A5F2728CF0">
+                <Caption>窗体初始化</Caption>
+                <Remark>窗体初始化</Remark>
+            </Action>
+            <Action action="A565209810EB4775B143E66A38B3A01E">
+                <Caption>选择秤类型</Caption>
+                <Remark>选择秤类型，关联总罐号数据</Remark>
+            </Action>
+            <Action action="A099E50C42AC42C69FF755789ABDF4BE">
+                <Caption>添加</Caption>
+                <Remark>添加</Remark>
+            </Action>
+            <Action action="D578845252A6416892E75658E8CEFF55">
+                <Caption>查询</Caption>
+                <Remark>查询</Remark>
+            </Action>
+        </Path>    
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="F00BA7E35EB4404BB022E6A5F2728CF0">
+            <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+            <Runtime action="BD57438A2B8046609DA694AF057563E1"/>
+        </Design>
+        <!--选择罐类型-->
+        <Design action="A565209810EB4775B143E66A38B3A01E">
+            <Runtime action="7AA5E02329C14AC5880EE1E28D168FD9"/>
+        </Design>
+        <!--添加-->
+        <Design action="A099E50C42AC42C69FF755789ABDF4BE">
+            <Runtime action="6B06D0DFB8344117A565063E25FCB423"/>
+        </Design>
+        <!--查询-->
+        <Design action="D578845252A6416892E75658E8CEFF55">
+            <Runtime action="B59C1CD68E294859BEF5592D524FAE20"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="BD57438A2B8046609DA694AF057563E1" class="Mesnac.Action.Feeding.Basic.SytJar.Mill.InitFormAction"/>
+            <Action action="7AA5E02329C14AC5880EE1E28D168FD9" class="Mesnac.Action.Feeding.Basic.SytJar.Mill.SelectJarTypeComboBoxAction"/>
+            <Action action="6B06D0DFB8344117A565063E25FCB423" class="Mesnac.Action.Feeding.Basic.SytJar.Mill.InsertAction"/>
+            <Action action="B59C1CD68E294859BEF5592D524FAE20" class="Mesnac.Action.Feeding.Basic.SytJar.Mill.SelectAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

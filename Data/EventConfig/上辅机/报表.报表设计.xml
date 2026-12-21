@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<ActionService>
+  <Design>
+    <Path path="报表/报表设计">
+      <Action action="30CD00844F5B424F9463216FDF519608">
+        <Caption>设计器初始化</Caption>
+        <Remark>设计器初始化</Remark>
+      </Action>
+      <Action action="5EC2F95C331347A09D9105AD0C56BA11">
+        <Caption>通用报表显示</Caption>
+        <Remark>通用报表显示</Remark>
+      </Action>
+    </Path>
+  </Design>
+
+  <DesignToRuntime>
+    <Design action="30CD00844F5B424F9463216FDF519608">
+      <Runtime action="21A0E8288ADC42F7A32D258A8AFB369A"/>
+    </Design>
+  </DesignToRuntime>
+  <DesignToRuntime>
+    <Design action="5EC2F95C331347A09D9105AD0C56BA11">
+      <Runtime action="219DC04DE82846EFA203BFB701F9AC9B"/>
+    </Design>
+  </DesignToRuntime>
+
+  <Runtime>
+    <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+      <Action action="21A0E8288ADC42F7A32D258A8AFB369A" class="Mesnac.Action.Feeding.Report.ReportDesigner"/>
+      <Action action="219DC04DE82846EFA203BFB701F9AC9B" class="Mesnac.Action.Feeding.Report.ReportCommon"/>
+    </Import>
+  </Runtime>
+</ActionService>

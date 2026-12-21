@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+<resheader name="resmimetype"><value>text/microsoft-resx</value></resheader><resheader name="version"><value>1.3</value></resheader><resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><data name="Mesnac_Controls_Default_MCTextBox_RegexType_LowerCaseEnglishCharacters" xml:space="preserve"><value>Letras minúsculas en inglés</value></data>
+  <data name="Mesnac_Controls_Feeding_SulfurScaleInfoTable_Ready" xml:space="preserve"><value>Listo</value></data>
+  <data name="Mesnac_Controls_Feeding_LQOInfoTable_Deviation" xml:space="preserve"><value>Desviación</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_Default" xml:space="preserve"><value>Predeterminado</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightInfoTable_RealTolerance" xml:space="preserve"><value>Tolerancia real (kg)</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_PositiveFloat" xml:space="preserve"><value>Número flotante positivo</value></data>
+  <data name="Mesnac_Controls_Feeding_MachineInfoTable_Auto" xml:space="preserve"><value>Automático</value></data>
+  <data name="Mesnac_Controls_Feeding_MachineInfoTable_Mode" xml:space="preserve"><value>Modo</value></data>
+  <data name="Mesnac_Controls_Feeding_CarInfoTable_CarSpeed" xml:space="preserve"><value>Velocidad del carro</value></data>
+  <data name="Mesnac_Controls_Feeding_MachineInfoTable_OpenSpeed" xml:space="preserve"><value>Velocidad de molino abierto</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightInfoTable_JarNum" xml:space="preserve"><value>Número de tanque</value></data>
+  <data name="Mesnac_Controls_Feeding_MixStepList_MixPowerLimt" xml:space="preserve"><value>Protección de la Potencia</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_errorProvider1_msg_ExceedRange" xml:space="preserve"><value>El valor está fuera del rango especificado!</value></data>
+  <data name="Mesnac_Control_Feeding_AlarmListShow_Info" xml:space="preserve"><value>Mensaje: Haga doble clic para ir a la navegación de fallas.</value></data>
+  <data name="Mesnac_Controls_Feeding_LQOInfoTable_IsAlarm" xml:space="preserve"><value>Con alarma</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightControl_WeightID" xml:space="preserve"><value>Número de serie</value></data>
+  <data name="Mesnac_Controls_Feeding_MachineInfoTable_NextStep" xml:space="preserve"><value>Siguiente paso</value></data>
+  <data name="Mesnac_Controls_Feeding_MachineInfoTable_RearRollerCurrent" xml:space="preserve"><value>Corriente del rodillo trasero</value></data>
+  <data name="Mesnac_Controls_Feeding_PlcPlanListGridView_RecipeVersion" xml:space="preserve"><value>Versión de fórmula</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_ChineseCharacters" xml:space="preserve"><value>Caracteres chinos</value></data>
+  <data name="Mesnac_Controls_Feeding_MachineInfoTable_FrontRollerCurrent" xml:space="preserve"><value>Corriente del rodillo frontal</value></data>
+  <data name="Mesnac_Controls_Feeding_InfoMation_WeightReady" xml:space="preserve"><value>Preparado para pesar</value></data>
+  <data name="Mesnac_Controls_Feeding_SulfurScaleInfoTable_Weighting" xml:space="preserve"><value>Pesando</value></data>
+  <data name="Mesnac_Controls_Feeding_LQOInfoTable_Weight" xml:space="preserve"><value>Peso</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightInfoTable_ActName" xml:space="preserve"><value>Acción</value></data>
+  <data name="Mesnac_Controls_Feeding_PlcPlanListGridView_PlanNum" xml:space="preserve"><value>Configuración</value></data>
+  <data name="Mesnac_Controls_Feeding_InfoMation_ZeroCheckAlarm" xml:space="preserve"><value>Alarma de verificación de cero</value></data>
+  <data name="Mesnac_Controls_Feeding_CarInfoTable_Stop" xml:space="preserve"><value>Parar</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightInfoTable_RealWeight" xml:space="preserve"><value>Peso real (kg)</value></data>
+  <data name="Mesnac_Controls_Feeding_MachineInfoTable_MixNum" xml:space="preserve"><value>Número de lotes de mezcla</value></data>
+  <data name="Mesnac_Controls_Feeding_LQOInfoTable_NoAlarm" xml:space="preserve"><value>Sin alarma</value></data>
+  <data name="Mesnac_Controls_Feeding_MachineInfoTable_Manual" xml:space="preserve"><value>Manual</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_Integer" xml:space="preserve"><value>Enteros</value></data>
+  <data name="Mesnac_Controls_Feeding_CarInfoTable_CarStatus" xml:space="preserve"><value>Modo del carro</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_DateTime" xml:space="preserve"><value>yyyy-MM-dd HH:mm:ss</value></data>
+  <data name="Mesnac_Controls_Feeding_RecipeMixing_Readying" xml:space="preserve"><value>En preparación...</value></data>
+  <data name="Mesnac_Controls_Feeding_InfoMation_Weighting" xml:space="preserve"><value>En la báscula</value></data>
+  <data name="Mesnac_Controls_Feeding_MachineInfoTable_GlueTemp" xml:space="preserve"><value>Temperatura del caucho</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightControl_OverCartful" xml:space="preserve"><value>Número de lotes completados</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_Email" xml:space="preserve"><value>Correo electrónico</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_Float" xml:space="preserve"><value>Puntos flotantes</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_Month" xml:space="preserve"><value>Mes</value></data>
+  <data name="Mesnac_Controls_Feeding_CarInfoTable_Running" xml:space="preserve"><value>Funcionamiento</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_NegativeInteger" xml:space="preserve"><value>Enteros negativos</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightControl_SetLowTolerance" xml:space="preserve"><value>Tolerancia inferior</value></data>
+  <data name="Mesnac_Controls_Feeding_PlcPlanListGridView_RecipeMaterialName" xml:space="preserve"><value>Nombre de la fórmula</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_NonpositiveFloat" xml:space="preserve"><value>Número flotante no positivo</value></data>
+  <data name="Mesnac_Controls_Feeding_PlcPlanListGridView_PlanStateName" xml:space="preserve"><value>Estado</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_errorProvider1_msg_notEmpty" xml:space="preserve"><value>No se permite vacío!</value></data>
+  <data name="Mesnac_Controls_Feeding_InfoMation_Discharge" xml:space="preserve"><value>En descarga</value></data>
+  <data name="Mesnac_Controls_Feeding_SulfurScaleInfoTable_ReadyWeight" xml:space="preserve"><value>Listo para pesar</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_PostCode" xml:space="preserve"><value>Código postal</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightInfoTable_Weighting" xml:space="preserve"><value>Pesaje</value></data>
+  <data name="Mesnac_Controls_Feeding_InfoMation_WeightOver" xml:space="preserve"><value>Pesado correctamente</value></data>
+  <data name="Mesnac_Controls_Feeding_MaterialTypeConverter_ListItem1" xml:space="preserve"><value>Caucho</value></data>
+  <data name="Mesnac_Controls_Feeding_MaterialTypeConverter_ListItem2" xml:space="preserve"><value>Aditivos</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightControl_MaterialName" xml:space="preserve"><value>Nombre</value></data>
+  <data name="Mesnac_Controls_Feeding_MixStepList_MixEnergyLimit" xml:space="preserve"><value>Protección Energética</value></data>
+  <data name="Mesnac_Controls_Feeding_MixerInfo_Speed" xml:space="preserve"><value>Velocidad de rotación</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_ChinaTel" xml:space="preserve"><value>Número de teléfono de China</value></data>
+  <data name="Mesnac_Controls_Feeding_SulfurScaleInfoTable_Free" xml:space="preserve"><value>Inactivo</value></data>
+  <data name="Mesnac_Controls_Feeding_SulfurScaleInfoTable_Time" xml:space="preserve"><value>Tiempo consumido</value></data>
+  <data name="Mesnac_Controls_Feeding_PlcPlanListGridView_RealNum" xml:space="preserve"><value>Completado</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightControl_RealWeight" xml:space="preserve"><value>Valor real</value></data>
+  <data name="Mesnac_Controls_Feeding_MixStepList_MixRollerGap" xml:space="preserve"><value>Distancia entre rodillos</value></data>
+  <data name="Mesnac_Controls_Feeding_MachineInfoTable_RecipeMaterial" xml:space="preserve"><value>Fórmula</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_Mobile" xml:space="preserve"><value>Número de teléfono móvil</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_IP" xml:space="preserve"><value>IP</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_QQ" xml:space="preserve"><value>QQ</value></data>
+  <data name="Mesnac_Controls_Feeding_MixerInfo_Pressure" xml:space="preserve"><value>Presión</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_NumbersAndEnglishLetters" xml:space="preserve"><value>Números y letras en inglés</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightControl_SetTolerance" xml:space="preserve"><value>Valor de tolerancia</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightInfoTable_SetWeight" xml:space="preserve"><value>Peso establecido (kg)</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_Number" xml:space="preserve"><value>Números</value></data>
+  <data name="Mesnac_Controls_Feeding_CarInfoTable_DriveStatus" xml:space="preserve"><value>Estado del carro</value></data>
+  <data name="Mesnac_Controls_Feeding_SulfurScaleInfoTable_Unloading" xml:space="preserve"><value>En descarga</value></data>
+  <data name="Mesnac_Controls_Feeding_PlcPlanListGridView_PlanID" xml:space="preserve"><value>Número del plan</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_Date" xml:space="preserve"><value>yyyy-MM-dd</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_Year" xml:space="preserve"><value>Año</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_Time" xml:space="preserve"><value>HH:mm:ss</value></data>
+  <data name="Mesnac_Controls_Feeding_ChargeInforMation_D-Value" xml:space="preserve"><value>Diferencia</value></data>
+  <data name="Mesnac_Controls_Feeding_SulfurScaleInfoTable_OneAlarm" xml:space="preserve"><value>Alarma de punto cero</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_NumberOrEnglishLetterOrUnderline" xml:space="preserve"><value> Números, letras o guiones bajos</value></data>
+  <data name="Mesnac_Controls_Feeding_CarInfoTable_NowBackUnit" xml:space="preserve"><value>Máquina actual de retorno</value></data>
+  <data name="Mesnac_Controls_Feeding_InfoMation_ZeroCheck" xml:space="preserve"><value>Verificación de cero</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightInfoTable_MaterialName" xml:space="preserve"><value>Nombre del material</value></data>
+  <data name="Mesnac_Controls_Feeding_MixStepList_MixTempLimit" xml:space="preserve"><value>Protección de la temperatura</value></data>
+  <data name="Mesnac_Controls_Feeding_MachineInfoTable_SinglStep" xml:space="preserve"><value>Paso a paso</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightInfoTable_CompletionRatio" xml:space="preserve"><value>Porcentaje completado</value></data>
+  <data name="Mesnac_Controls_Feeding_PlcPlanListGridView_CurNum" xml:space="preserve"><value>Actual</value></data>
+  <data name="Mesnac_Controls_Feeding_MixStepList_MixRamPosition" xml:space="preserve"><value>Posición del émbolo superior</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightControl_SetUpTolerance" xml:space="preserve"><value>Tolerancia superior</value></data>
+  <data name="Mesnac_Controls_Feeding_LQOInfoTable_Alarm" xml:space="preserve"><value>Alarma</value></data>
+  <data name="Mesnac_Controls_Feeding_SulfurScaleInfoTable_Stable" xml:space="preserve"><value>Estabilidad</value></data>
+  <data name="Mesnac_Controls_Feeding_InfoMation_Free" xml:space="preserve"><value>Libre</value></data>
+  <data name="Mesnac_Controls_Feeding_MixStepList_TermShowName" xml:space="preserve"><value>Condiciones</value></data>
+  <data name="Mesnac_Controls_Feeding_MixStepList_MixTimeLimit" xml:space="preserve"><value>Protección del tiempo</value></data>
+  <data name="Mesnac_Controls_Feeding_MachineInfoTable_WaterTemp" xml:space="preserve"><value>Temperatura del agua</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_NonnegativeFloat" xml:space="preserve"><value>Número flotante no negativo</value></data>
+  <data name="Mesnac_Controls_Feeding_MixStepList_ActionShowName" xml:space="preserve"><value>Acción</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightInfoTable_Discharge" xml:space="preserve"><value>Descarga</value></data>
+  <data name="Mesnac_Controls_Feeding_CarInfoTable_NowUnit" xml:space="preserve"><value>Máquina actual de alimentación</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightControl_CARTFUL" xml:space="preserve"><value>Establecer el número de lotes</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_NegativeFloat" xml:space="preserve"><value>Número flotante negativo</value></data>
+  <data name="Mesnac_Controls_Feeding_MachineInfoTable_CollSpeed" xml:space="preserve"><value>Velocidad del tambor de enfriamiento</value></data>
+  <data name="Mesnac_Controls_Feeding_SulfurScaleInfoTable_Weighted" xml:space="preserve"><value>Pesaje completado</value></data>
+  <data name="Mesnac_Controls_Feeding_MixerInfo_Current" xml:space="preserve"><value>Corriente eléctrica</value></data>
+  <data name="Mesnac_Controls_Feeding_MixStepList_MixEnergy" xml:space="preserve"><value>Energía</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_UpperCaseEnglishCharacters" xml:space="preserve"><value>Letras mayúsculas en inglés</value></data>
+  <data name="Mesnac_Controls_Feeding_PlcPlanListGridView_PlanInfo" xml:space="preserve"><value>Información del plan</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightControl_RealTolerance" xml:space="preserve"><value>Tolerancia real</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_ChineseDate" xml:space="preserve"><value>YYYY año mm, DD</value></data>
+  <data name="Mesnac_Controls_Feeding_SulfurScaleInfoTable_WaitUnload" xml:space="preserve"><value>Esperando la descarga</value></data>
+  <data name="Mesnac_Controls_Feeding_PlcPlanListGridView_MixerScada" xml:space="preserve"><value>Monitoreo de datos de mezcla</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_EnglishCharacters" xml:space="preserve"><value>Caracteres en inglés</value></data>
+  <data name="Mesnac_Controls_Feeding_MixStepList_MixTemp" xml:space="preserve"><value>Temperatura</value></data>
+  <data name="Mesnac_Controls_Feeding_MixStepList_MixTime" xml:space="preserve"><value>Tiempo</value></data>
+  <data name="Mesnac_Controls_Feeding_CarInfoTable_CarPos" xml:space="preserve"><value>Máquina objetivo</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_Day" xml:space="preserve"><value>Día</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_URL" xml:space="preserve"><value>URL</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_SID" xml:space="preserve"><value>Número de identificación</value></data>
+  <data name="Mesnac_Controls_Default_MCTextBox_RegexType_Tel" xml:space="preserve"><value>Número de teléfono fijo</value></data>
+  <data name="Mesnac_Controls_Feeding_MachineInfoTable_AllTime" xml:space="preserve"><value>Tiempo total</value></data>
+  <data name="Mesnac_Controls_Feeding_WeightControl_SetWeight" xml:space="preserve"><value>Valor establecido</value></data>
+  <data name="Mesnac_Controls_Feeding_MixStepList_MixPower" xml:space="preserve"><value>Potencia</value></data>
+  <data name="Mesnac_Controls_Feeding_MixStepList_MixPress" xml:space="preserve"><value>Error real</value></data>
+  <data name="Mesnac_Controls_Feeding_MixStepList_MixSpeed" xml:space="preserve"><value>Velocidad</value></data>
+  </root>

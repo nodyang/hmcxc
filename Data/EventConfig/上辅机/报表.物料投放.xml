@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<ActionService>
+  <Design>
+    <Path path="报表/物料投放">
+      <Action action="8C00A87B48414EF19DF1988782ACE34F">
+        <Caption>物料投放初始化</Caption>
+        <Remark>物料投放初始化</Remark>
+      </Action>
+      <Action action="34FC9BEC9EED4F09ABFD1A1E0A3B0782">
+        <Caption>物料投放查询</Caption>
+        <Remark>物料投放查询</Remark>
+      </Action>
+      <Action action="CCCC9CAAF01D49D9B30113AC0B353BB0">
+        <Caption>打印预览</Caption>
+        <Remark>打印预览</Remark>
+      </Action>
+    </Path>
+  </Design>
+
+  <DesignToRuntime>
+    <Design action="8C00A87B48414EF19DF1988782ACE34F">
+      <Runtime action="48F469DBB40E478E8B1B096A5CE004BD"/>
+    </Design>
+  </DesignToRuntime>
+  <DesignToRuntime>
+    <Design action="34FC9BEC9EED4F09ABFD1A1E0A3B0782">
+      <Runtime action="6EF0B65970A04BA4856A54BCC4AC4113"/>
+    </Design>
+  </DesignToRuntime>
+  <DesignToRuntime>
+    <Design action="CCCC9CAAF01D49D9B30113AC0B353BB0">
+      <Runtime action="8D29E05DBFFC4215A3934AECF72C6492"/>
+    </Design>
+  </DesignToRuntime>
+
+  <Runtime>
+    <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+      <Action action="48F469DBB40E478E8B1B096A5CE004BD" class="Mesnac.Action.Feeding.Report.MaterialCountLoad"/>
+      <Action action="6EF0B65970A04BA4856A54BCC4AC4113" class="Mesnac.Action.Feeding.Report.MaterialCountSelect"/>
+      <Action action="8D29E05DBFFC4215A3934AECF72C6492" class="Mesnac.Action.Feeding.Report.MaterialCountReport"/>
+    </Import>
+  </Runtime>
+</ActionService>

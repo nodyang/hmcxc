@@ -1,0 +1,81 @@
+﻿<?xml version="1.0"?>
+<ActionService>
+  <Design>
+    <Path path="报表管理/分析报表">
+      <Action action="EA5C817E33704E5DB570E033CC5D6CA0">
+        <Caption>初始化分析报表</Caption>
+        <Remark>初始化分析报表</Remark>
+      </Action>
+      <Action action="AA1AC1D9B7AE4E42BD66EFF6491FA870">
+        <Caption>查询分析报表</Caption>
+        <Remark>查询分析报表</Remark>
+      </Action>
+      <Action action="4E88566CA53E4B4F80656FE3F302E395">
+        <Caption>导出分析报表</Caption>
+        <Remark>导出分析报表</Remark>
+      </Action>
+      <Action action="CE27DDCCB46C449D823F7CB18370CF77">
+        <Caption>超差分析报表查询</Caption>
+        <Remark>超差分析报表查询</Remark>
+      </Action>
+      <Action action="FBE395A1134F4C40B00777CB91B5AAF4">
+        <Caption>导出超差分析</Caption>
+        <Remark>导出超差分析</Remark>
+      </Action>
+     <Action action="A97ABD21750C47179BE3923E20455B99">
+        <Caption>查询检量超差报表</Caption>
+        <Remark>查询检量超差报表</Remark>
+      </Action>
+    <Action action="C26E82F15F134651858D68FE7BA2ABAF">
+        <Caption>导出检量超差分析</Caption>
+        <Remark>导出检量超差分析</Remark>
+      </Action>
+    </Path>
+  </Design>
+
+  <DesignToRuntime>
+    <!--初始化分析报表-->
+    <Design action="EA5C817E33704E5DB570E033CC5D6CA0">
+      <Runtime action="494A91C07511478996D59A3905EBC689"/>
+      <!--单表页面初始化-->
+      <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+    </Design>
+    <!--查询分析报表-->
+    <Design action="AA1AC1D9B7AE4E42BD66EFF6491FA870">
+      <Runtime action="BFECD36848954147AA8B266FD850CA57"/>
+    </Design>
+    <!--导出生产分析报表-->
+    <Design action="4E88566CA53E4B4F80656FE3F302E395">
+      <Runtime action="B221C663AA714C52A267E92C78373048"/>
+    </Design>
+    <!--超差分析报表查询-->
+    <Design action="CE27DDCCB46C449D823F7CB18370CF77">
+      <Runtime action="32E2D472D3D343158156512A634F4557"/>
+    </Design>
+    <!--导出超差分析-->
+    <Design action="FBE395A1134F4C40B00777CB91B5AAF4">
+      <Runtime action="5EFB75FBF4A84F3387E7E6A2B3008BA6"/>
+      <Runtime action="32E2D472D3D343158156512A634F4557"/>
+    </Design>
+    <!--查询检量超差报表-->
+    <Design action="A97ABD21750C47179BE3923E20455B99">
+      <Runtime action="9A5CF2633A6B401BAC581094B9C7CC35"/>
+    </Design>
+    <!--导出检量超差报表-->
+    <Design action="C26E82F15F134651858D68FE7BA2ABAF">
+      <Runtime action="2BCDCCC77EBB41D8800F31715C73160B"/>
+    </Design>
+  </DesignToRuntime>
+
+  <Runtime>
+    <Import assembly = "Data/Action/ChemicalWeighing/Mesnac.Action.ChemicalWeighing.dll">
+      <Action action="494A91C07511478996D59A3905EBC689" class="Mesnac.Action.ChemicalWeighing.Report.ProductionAnalysisReport.InitFormAction"/>
+      <Action action="BFECD36848954147AA8B266FD850CA57" class="Mesnac.Action.ChemicalWeighing.Report.ProductionAnalysisReport.SelectAnalysisAction"/>
+      <Action action="B221C663AA714C52A267E92C78373048" class="Mesnac.Action.ChemicalWeighing.Report.ProductionAnalysisReport.ExportAction"/>
+      <Action action="32E2D472D3D343158156512A634F4557" class="Mesnac.Action.ChemicalWeighing.Report.ProductionAnalysisReport.SelectOverErrorAction"/>
+      <Action action="5EFB75FBF4A84F3387E7E6A2B3008BA6" class="Mesnac.Action.ChemicalWeighing.Report.ProductionAnalysisReport.ExportOPAction"/>
+      <Action action="9A5CF2633A6B401BAC581094B9C7CC35" class="Mesnac.Action.ChemicalWeighing.Report.ProductionAnalysisReport.SelectCheckOverErrorAction"/>
+      <Action action="2BCDCCC77EBB41D8800F31715C73160B" class="Mesnac.Action.ChemicalWeighing.Report.ProductionAnalysisReport.ExportCheckAction"/>
+    </Import>
+  </Runtime>
+</ActionService>

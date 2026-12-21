@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="监控">
+            <Action action="5777FDD00B6B4A40B993A19D7D5D6180">
+                <Caption>单击切换值</Caption>
+                <Remark>单击切换值</Remark>
+            </Action>
+            <Action action="BF18569F918D48ED9787D8B9B6B3CAC3">
+                <Caption>画面跳转</Caption>
+                <Remark>画面跳转</Remark>
+            </Action>
+            <Action action="CA95305B2B0F476587664AB133CBA40D">
+              <Caption>画面跳转InPanel</Caption>
+              <Remark>画面跳转InPanel</Remark>
+            </Action>
+            <Action action="B26D97EEA4F04E589FB0673B43BD4723">
+              <Caption>画面跳转InTag</Caption>
+              <Remark>画面跳转InTag</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--单击切换值-->
+        <Design action="5777FDD00B6B4A40B993A19D7D5D6180">
+            <Runtime action="B5B39313240F4D33B1CBA1D465C7F154"/>
+        </Design>
+        <!--画面跳转-->
+        <Design action="BF18569F918D48ED9787D8B9B6B3CAC3">
+            <Runtime action="93265CFC848248A2ACE43116CE5626C7"/>
+        </Design>
+        <!--画面跳转InPanel-->
+        <Design action="CA95305B2B0F476587664AB133CBA40D">
+          <Runtime action="1DE6321B8A1044AA92B7578C89411381"/>
+        </Design>
+        <!--画面跳转InTag-->
+        <Design action="B26D97EEA4F04E589FB0673B43BD4723">
+          <Runtime action="C4702CA71E3E4AE29FBAFFBDF622347E"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="B5B39313240F4D33B1CBA1D465C7F154" class="Mesnac.Action.Feeding.Scada.MouseClickAction"/>
+            <Action action="93265CFC848248A2ACE43116CE5626C7" class="Mesnac.Action.Feeding.Scada.OpenFrmAction"/>
+        </Import>
+        <Import assembly = "Data/Action/Default/Mesnac.Action.Default.dll">
+          <Action action="1DE6321B8A1044AA92B7578C89411381" class="Mesnac.Action.Default.Scada.FormShowInPanel"/>
+          <Action action="C4702CA71E3E4AE29FBAFFBDF622347E" class="Mesnac.Action.Default.Scada.FormShowInTag"/>
+        </Import>
+    </Runtime>
+</ActionService>

@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="设备管理/基础数据维护/停机记录">
+          <Action action="973D4241-47DD-4D22-86EF-4CD235D81CF4">
+            <Caption>查询</Caption>
+            <Remark>查询报警记录</Remark>
+          </Action>
+          <Action action="77B6779B-E19C-4690-8328-73E2B5E32877">
+            <Caption>导出</Caption>
+            <Remark>导出报警记录</Remark>
+          </Action>
+          <Action action="9FD81135-5745-4D48-B893-5F68F6A298DD">
+            <Caption>窗体初始化</Caption>
+            <Remark>窗体初始化</Remark>
+          </Action>
+          <Action action="FF0E3012-4B65-4397-B14D-EDD65AC04038">
+            <Caption>修改</Caption>
+            <Remark>修改</Remark>
+          </Action>
+          <Action action="A6F4C2E2-0A94-4280-A307-FC356EC141B8">
+            <Caption>报修</Caption>
+            <Remark>报修</Remark>
+          </Action>
+          <Action action="409B7FBF-059C-4DD6-9902-1096D9939CBB">
+            <Caption>录入</Caption>
+            <Remark>录入</Remark>
+          </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+      <!--查询-->
+      <Design action="973D4241-47DD-4D22-86EF-4CD235D81CF4">
+        <Runtime action="4574E372-4455-4253-9E7D-84F7529D06F8"/>
+      </Design>
+      <!--导出-->
+      <Design action="77B6779B-E19C-4690-8328-73E2B5E32877">
+        <Runtime action="B1C01285-ED38-411B-BF6D-88D3A3EEDA32"/>
+      </Design>
+      <!--窗体初始化-->
+      <Design action="9FD81135-5745-4D48-B893-5F68F6A298DD">
+        <Runtime action="35EE211C-C0B4-4112-9464-226248FD15B0"/>
+        <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+      </Design>
+      <!--修改-->
+      <Design action="FF0E3012-4B65-4397-B14D-EDD65AC04038">
+        <Runtime action="CEDCC44D-78FC-4549-A593-A6FCFC048DE7"/>
+      </Design>
+      <!--报修-->
+      <Design action="A6F4C2E2-0A94-4280-A307-FC356EC141B8">
+        <Runtime action="27121321-EF5D-4D2D-9F53-3245CCB29039"/>
+      </Design>
+      <!--录入-->
+      <Design action="409B7FBF-059C-4DD6-9902-1096D9939CBB">
+        <Runtime action="0E98343E-6BAA-47AE-AC19-271DE517FFE1"/>
+      </Design>
+    </DesignToRuntime>
+
+    <Runtime>                                            
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="4574E372-4455-4253-9E7D-84F7529D06F8" class="Mesnac.Action.Feeding.Equip.EqmStopRecord.SelectAction"/>
+            <Action action="B1C01285-ED38-411B-BF6D-88D3A3EEDA32" class="Mesnac.Action.Feeding.Equip.EqmStopRecord.ExportAction"/>
+            <Action action="35EE211C-C0B4-4112-9464-226248FD15B0" class="Mesnac.Action.Feeding.Equip.EqmStopRecord.InitFormAction"/>
+            <Action action="CEDCC44D-78FC-4549-A593-A6FCFC048DE7" class="Mesnac.Action.Feeding.Equip.EqmStopRecord.UpdateAction"/>
+            <Action action="27121321-EF5D-4D2D-9F53-3245CCB29039" class="Mesnac.Action.Feeding.Equip.EqmStopRecord.ReportAction"/>
+            <Action action="0E98343E-6BAA-47AE-AC19-271DE517FFE1" class="Mesnac.Action.Feeding.Equip.EqmStopRecord.InsertAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

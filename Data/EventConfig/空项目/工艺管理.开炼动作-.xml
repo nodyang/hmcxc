@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="工艺管理/开炼动作">
+          <Action action="4B1E3D455776400E80D735789A2915F8">
+            <Caption>查询</Caption>
+            <Remark>查询开炼动作</Remark>
+          </Action>
+            <Action action="F48DBE82635448A192D8B69066386126">
+                <Caption>添加</Caption>
+                <Remark>添加开炼动作</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+      <!--查询-->
+      <Design action="4B1E3D455776400E80D735789A2915F8">
+        <Runtime action="4DEF0611FB254A99B2A2063A8D32C581"/>
+      </Design>
+        <!--添加-->
+        <Design action="F48DBE82635448A192D8B69066386126">
+            <Runtime action="E1E35F0CBF5C4F2C8A29DFA6064A3518"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="4DEF0611FB254A99B2A2063A8D32C581" class="Mesnac.Action.Feeding.Technical.PmtMillAction.SelectAction"/>
+            <Action action="E1E35F0CBF5C4F2C8A29DFA6064A3518" class="Mesnac.Action.Feeding.Technical.PmtMillAction.InsertAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

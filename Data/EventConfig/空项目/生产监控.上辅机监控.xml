@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="生产监控/上辅机监控">
+          <Action action="E0BB938F-9D94-4619-A6C3-5D0DB0E10A5A">
+            <Caption>隐藏与显示表格</Caption>
+            <Remark>隐藏与显示表格</Remark>
+          </Action>
+          <Action action="73CD0DC3-54E8-4EFA-8D00-0FD9AC7B3CB4">
+            <Caption>隐藏与显示曲线</Caption>
+            <Remark>隐藏与显示曲线</Remark>
+          </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+      <Design action="E0BB938F-9D94-4619-A6C3-5D0DB0E10A5A">
+        <Runtime action="9333B17D-B4C4-44DC-9CDD-5D47AC816E5D"/>
+      </Design>
+      <Design action="73CD0DC3-54E8-4EFA-8D00-0FD9AC7B3CB4">
+        <Runtime action="8B79932A-7FE6-4C7D-ABD7-B402CF3C8DCD"/>
+      </Design>
+    </DesignToRuntime>
+
+    <Runtime>                                            
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="9333B17D-B4C4-44DC-9CDD-5D47AC816E5D" class="Mesnac.Action.Feeding.MixMonitor.RecipeMixingClickAction"/>
+        </Import>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="8B79932A-7FE6-4C7D-ABD7-B402CF3C8DCD" class="Mesnac.Action.Feeding.MixMonitor.MultiCurveMoveClickAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

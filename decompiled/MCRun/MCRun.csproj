@@ -1,0 +1,49 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <AssemblyName>MCRun</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>True</UseWindowsForms>
+    <TargetFramework>net452</TargetFramework>
+    <Prefer32Bit>True</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="MCRun.images.loginbg.png" />
+    <EmbeddedResource Include="MCRun.images.loginbg.png" LogicalName="MCRun.images.loginbg.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="ICSharpCode.Core">
+      <HintPath>ICSharpCode.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Mesnac.Gui.Run">
+      <HintPath>Mesnac.Gui.Run.dll</HintPath>
+    </Reference>
+    <Reference Include="Mesnac.Basic">
+      <HintPath>Mesnac.Basic.dll</HintPath>
+    </Reference>
+    <Reference Include="Mesnac.Core">
+      <HintPath>Mesnac.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Mesnac.PlugIn">
+      <HintPath>Mesnac.PlugIn.dll</HintPath>
+    </Reference>
+    <Reference Include="Mesnac.Gui">
+      <HintPath>Mesnac.Gui.dll</HintPath>
+    </Reference>
+    <Reference Include="Mesnac.Gui.Common">
+      <HintPath>Mesnac.Gui.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Mesnac.Gui.Run.Global">
+      <HintPath>Mesnac.Gui.Run.Global.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,137 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="工艺管理/称量参数/上辅机-粉料称量参数">
+            <Action action="A64EAE84693B4D3091E64BAD573E45E8">
+                <Caption>窗体初始化</Caption>
+                <Remark>上辅机窗体初始化</Remark>
+            </Action>
+            <Action action="FB013017CE5B4616A32C6CCAC159423D">
+                <Caption>同步日罐数据</Caption>
+                <Remark>把日罐物料参数同步至上辅机-粉料称量基础数据</Remark>
+            </Action>
+            <Action action="6A5767EED6C64136A2F94F07BEC38485">
+                <Caption>下传</Caption>
+                <Remark>下传上辅机-粉料称量参数至PLC</Remark>
+            </Action>
+        </Path>
+        <Path path="工艺管理/称量参数/上辅机-油料称量参数">
+            <Action action="5852AE0C0F8549BB93EB6C36FAF07AFA">
+                <Caption>同步日罐数据</Caption>
+                <Remark>把日罐物料参数同步至上辅机-油料称量基础数据</Remark>
+            </Action>
+            <Action action="37291498BB324AC990C62DDCF54342AD">
+                <Caption>下传</Caption>
+                <Remark>下传上辅机-油料称量参数至PLC</Remark>
+            </Action>
+        </Path>
+        <Path path="工艺管理/称量参数/上辅机-胶料称量参数">
+            <Action action="964989F9D5C84E80B186D5AD0465E97F">
+                <Caption>添加</Caption>
+                <Remark>添加上辅机-胶料称量基础数据</Remark>
+            </Action>
+            <Action action="9289DA1252A644418E0AAE2AC08CDAF8">
+                <Caption>下传</Caption>
+                <Remark>下传上辅机-胶料称量参数至PLC</Remark>
+            </Action>
+        </Path>
+        <Path path="工艺管理/称量参数/下辅机-粉料称量参数">
+            <Action action="F9ABBFCB992B45AD94A7F9A4DAB52AEC">
+                <Caption>窗体初始化</Caption>
+                <Remark>下辅机窗体初始化</Remark>
+            </Action>
+            <Action action="60895EEEA00C48CDB28412878C076200">
+                <Caption>同步日罐数据</Caption>
+                <Remark>把日罐物料参数同步至下辅机-粉料称量基础数据</Remark>
+            </Action>
+            <Action action="8282ECB2401545B9991CCCA4F1A343BB">
+                <Caption>下传</Caption>
+                <Remark>下传下辅机-粉料称量参数至PLC</Remark>
+            </Action>
+        </Path>
+        <Path path="工艺管理/称量参数/下辅机-胶料称量参数">
+            <Action action="5CFFC7BB74194B13BB18B7A3CE11202E">
+                <Caption>添加</Caption>
+                <Remark>添加下辅机-胶料称量基础数据</Remark>
+            </Action>
+            <Action action="4F5715F5E5AF47A38CC2D3C78FD82523">
+                <Caption>下传</Caption>
+                <Remark>下传下辅机-胶料称量参数至PLC</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--上辅机-粉料、油料和胶料称量参数-窗体初始化-->
+        <Design action="A64EAE84693B4D3091E64BAD573E45E8">
+            <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+            <Runtime action="B1E589FD025C416892C73FED6335FECB"/>
+        </Design>
+        <!--同步日罐数据-上辅机-粉料-->
+        <Design action="FB013017CE5B4616A32C6CCAC159423D">
+            <Runtime action="060AAF15B292461C8DCD9FD89B8B5770"/>
+        </Design>
+        <!--下传-上辅机-粉料称量参数-->
+        <Design action="6A5767EED6C64136A2F94F07BEC38485">
+            <Runtime action="F9D6E68383B24C01B51028A7860E3B0F"/>
+        </Design>
+        <!--同步日罐数据-上辅机-油料-->
+        <Design action="5852AE0C0F8549BB93EB6C36FAF07AFA">
+            <Runtime action="1B3AFBD75D1D46B18A2081DA0A79A811"/>
+        </Design>
+        <!--下传-上辅机-油料称量参数-->
+        <Design action="37291498BB324AC990C62DDCF54342AD">
+            <Runtime action="93929E8EF0B14A3F955F9863FE53DA36"/>
+        </Design>
+        <!--添加-上辅机-胶料-->
+        <Design action="964989F9D5C84E80B186D5AD0465E97F">
+            <Runtime action="A17BD352F1DC4BCEBF9A24A04FB814A8"/>
+        </Design>
+        <!--下传-上辅机-胶料称量参数-->
+        <Design action="9289DA1252A644418E0AAE2AC08CDAF8">
+            <Runtime action="E28434DE80B44A178BDEC9156935D3AA"/>
+        </Design>
+        <!--下辅机-粉料和胶料称量参数-窗体初始化-->
+        <Design action="F9ABBFCB992B45AD94A7F9A4DAB52AEC">
+            <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+            <Runtime action="51650438F0F44A019651516522D15759"/>
+        </Design>
+        <!--同步日罐数据-下辅机-粉料-->
+        <Design action="60895EEEA00C48CDB28412878C076200">
+            <Runtime action="CB42DB2238AA4370B27CABCE1D86CDA9"/>
+        </Design>
+        <!--下传-下辅机-粉料称量参数-->
+        <Design action="8282ECB2401545B9991CCCA4F1A343BB">
+            <Runtime action="3230C0F7CACF41CCB5B3693CF99A870D"/>
+        </Design>
+        <!--添加-下辅机-胶料-->
+        <Design action="5CFFC7BB74194B13BB18B7A3CE11202E">
+            <Runtime action="EEBA9D190D8A41D4830F4F44729448DC"/>
+        </Design>
+        <!--下传-下辅机-胶料称量参数-->
+        <Design action="4F5715F5E5AF47A38CC2D3C78FD82523">
+            <Runtime action="6A64DF3792E94D5B9424468225031882"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="B1E589FD025C416892C73FED6335FECB" class="Mesnac.Action.Feeding.Technical.ParMixPowder.InitFormAction"/>
+            <Action action="060AAF15B292461C8DCD9FD89B8B5770" class="Mesnac.Action.Feeding.Technical.ParMixPowder.SynchAction"/>
+            <Action action="F9D6E68383B24C01B51028A7860E3B0F" class="Mesnac.Action.Feeding.Technical.ParMixPowder.DownloadAction"/>
+            
+            <Action action="1B3AFBD75D1D46B18A2081DA0A79A811" class="Mesnac.Action.Feeding.Technical.ParMixOil.SynchAction"/>
+            <Action action="93929E8EF0B14A3F955F9863FE53DA36" class="Mesnac.Action.Feeding.Technical.ParMixOil.DownloadAction"/>
+            
+            <Action action="A17BD352F1DC4BCEBF9A24A04FB814A8" class="Mesnac.Action.Feeding.Technical.ParMixRubber.InsertAction"/>
+            <Action action="E28434DE80B44A178BDEC9156935D3AA" class="Mesnac.Action.Feeding.Technical.ParMixRubber.DownloadAction"/>
+            
+            <Action action="51650438F0F44A019651516522D15759" class="Mesnac.Action.Feeding.Technical.ParMillPowder.InitFormAction"/>
+            <Action action="CB42DB2238AA4370B27CABCE1D86CDA9" class="Mesnac.Action.Feeding.Technical.ParMillPowder.SynchAction"/>
+            <Action action="3230C0F7CACF41CCB5B3693CF99A870D" class="Mesnac.Action.Feeding.Technical.ParMillPowder.DownloadAction"/>
+            
+            <Action action="EEBA9D190D8A41D4830F4F44729448DC" class="Mesnac.Action.Feeding.Technical.ParMillRubber.InsertAction"/>
+            <Action action="6A64DF3792E94D5B9424468225031882" class="Mesnac.Action.Feeding.Technical.ParMillRubber.DownloadAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

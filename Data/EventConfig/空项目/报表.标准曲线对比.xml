@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<ActionService>
+    <Design>
+        <Path path="报表/标准曲线对比">
+          <Action action="0E2B7837-FE23-4093-9B0A-E4FE8DA6D3E2">
+            <Caption>窗体初始化</Caption>
+            <Remark>工艺曲线分析初始化</Remark>
+          </Action>
+          <Action action="67780A95-D018-4CB0-A1F5-9F0AEBC0F655">
+            <Caption>查询</Caption>
+            <Remark>查询</Remark>
+          </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+      <Design action="0E2B7837-FE23-4093-9B0A-E4FE8DA6D3E2">
+        <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+        <Runtime action="A4451FC6-2D90-49AF-A996-3ED51F86FD16"/>
+      </Design>
+      <!--查询-->
+      <Design action="67780A95-D018-4CB0-A1F5-9F0AEBC0F655">
+        <Runtime action="BB278C02-F15B-4B3F-BE79-F6DE0995C443"/>
+      </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+          <Action action="A4451FC6-2D90-49AF-A996-3ED51F86FD16" class="Mesnac.Action.Feeding.Report.StandardLine.InitStandardLineAction"/>
+          <Action action="BB278C02-F15B-4B3F-BE79-F6DE0995C443" class="Mesnac.Action.Feeding.Report.StandardLine.StandardLineSelectAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

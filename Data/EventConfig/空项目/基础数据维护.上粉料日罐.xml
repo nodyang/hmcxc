@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="基础数据维护/上辅机粉料日罐信息">
+            <Action action="A6537E3DA26D4749B72E7AAE6F44B0DE">
+                <Caption>粉料和油料窗体初始化</Caption>
+                <Remark>粉料和油料窗体初始化</Remark>
+            </Action>
+            <Action action="C521798E6AD141E3A6FF24F4A0BEB6CA">
+                <Caption>添加</Caption>
+                <Remark>添加粉料日罐信息</Remark>
+            </Action>
+          <Action action="A099942BAE4E45E783CAC4162087A8F4">
+            <Caption>查询</Caption>
+            <Remark>查询粉料日罐信息</Remark>
+          </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="A6537E3DA26D4749B72E7AAE6F44B0DE">
+            <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+            <Runtime action="1ECE5CB8F82F4A32BDF1C0B713F44137"/>
+        </Design>
+      <!--添加-->
+        <Design action="C521798E6AD141E3A6FF24F4A0BEB6CA">
+            <Runtime action="1638102723424FF38C8F02FD1A22EA7F"/>
+        </Design>
+      <!--查询-->
+      <Design action="A099942BAE4E45E783CAC4162087A8F4">
+        <Runtime action="ACFB51B82E0E4CDFAEAA7DD4FCAAADB1"/>
+      </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="1ECE5CB8F82F4A32BDF1C0B713F44137" class="Mesnac.Action.Feeding.Technical.JarMixPowder.InitFormAction"/>
+            <Action action="1638102723424FF38C8F02FD1A22EA7F" class="Mesnac.Action.Feeding.Technical.JarMixPowder.InsertAction"/>
+            <Action action="ACFB51B82E0E4CDFAEAA7DD4FCAAADB1" class="Mesnac.Action.Feeding.Technical.JarMixPowder.SelectAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

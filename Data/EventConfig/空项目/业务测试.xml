@@ -1,0 +1,86 @@
+<?xml version="1.0"?>
+<ActionService>
+    <Design>
+        <Path path="测试">
+            <Action action="3AF2FD2A3D8046E1A74BAAEEF8108CBC">
+                <Caption>业务测试</Caption>
+                <Remark>业务测试</Remark>
+            </Action>
+        </Path>
+        <Path path="测试/报表存盘">
+            <Action action="E87824DF60954C37B84531B5FEB98C29">
+                <Caption>上辅机称量报表存盘测试</Caption>
+                <Remark>上辅机称量报表存盘测试</Remark>
+            </Action>
+            <Action action="4F4332C599414080A3480EC28B8B7457">
+                <Caption>密炼报表存盘测试</Caption>
+                <Remark>密炼报表存盘测试</Remark>
+            </Action>
+            <Action action="8269DD5CA2E84AEC87FC95954B51EDBF">
+                <Caption>下辅机称量报表存盘测试</Caption>
+                <Remark>下辅机称量报表存盘测试</Remark>
+            </Action>
+            <Action action="1A8C62EF339D46BBB6B0A4DEDA3F9CE5">
+                <Caption>开炼报表存盘测试</Caption>
+                <Remark>开炼报表存盘测试</Remark>
+            </Action>
+        </Path>
+        <Path path="测试/密炼步骤">
+            <Action action="E87824DF60954C37B84531B5FEB98C55">
+                <Caption>上辅机密炼步骤测试</Caption>
+                <Remark>上辅机密炼步骤测试</Remark>
+            </Action>
+        </Path>
+        <Path path="测试/PLC计划列表">
+            <Action action="162A3958E2694420B2CBD4E01595F2C1">
+                <Caption>上辅机PLC计划列表测试</Caption>
+                <Remark>上辅机PLC计划列表测试</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--测试-->
+        <Design action="3AF2FD2A3D8046E1A74BAAEEF8108CBC">
+            <Runtime action="4EF541839A5D489D93A871F4CBFEC9DA"/>
+        </Design>
+        <!--上辅机称量报表存盘测试-->
+        <Design action="E87824DF60954C37B84531B5FEB98C29">
+            <Runtime action="F8F6AD11598C4514ABD0CF9BFCF84ABB"/>
+        </Design>
+        <!--密炼报表存盘测试-->
+        <Design action="4F4332C599414080A3480EC28B8B7457">
+            <Runtime action="71BCF51CF4E84CC998745A6F1417D33F"/>
+        </Design>
+        <!--下辅机称量报表存盘测试-->
+        <Design action="8269DD5CA2E84AEC87FC95954B51EDBF">
+            <Runtime action="1EC53675FC184EF8B51B381DEB11DC09"/>
+        </Design>
+        <!--开炼报表存盘测试-->
+        <Design action="1A8C62EF339D46BBB6B0A4DEDA3F9CE5">
+            <Runtime action="296075FE2E6849908B26173B723CFC45"/>
+        </Design>
+        <!--上辅机密炼步骤测试-->
+        <Design action="E87824DF60954C37B84531B5FEB98C55">
+            <Runtime action="296075FE2E6849908B26173B723CFC68"/>
+        </Design>
+        <!--上辅机PLC计划列表测试-->
+        <Design action="162A3958E2694420B2CBD4E01595F2C1">
+            <Runtime action="5F685FD7B63C4C4EB0E8101784FC0D71"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Default/Mesnac.Action.Default.dll">
+            <Action action="4EF541839A5D489D93A871F4CBFEC9DA" class="Mesnac.Action.Default.Test.TestAction"/>
+        </Import>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="F8F6AD11598C4514ABD0CF9BFCF84ABB" class="Mesnac.Action.Feeding.Tester.Report.MixWeightReportSaveTestAction"/>
+            <Action action="71BCF51CF4E84CC998745A6F1417D33F" class="Mesnac.Action.Feeding.Tester.Report.MixReportSaveTestAction"/>
+            <Action action="1EC53675FC184EF8B51B381DEB11DC09" class="Mesnac.Action.Feeding.Tester.Report.MillWeightReportSaveTestAction"/>
+            <Action action="296075FE2E6849908B26173B723CFC45" class="Mesnac.Action.Feeding.Tester.Report.MillReportSaveTestAction"/>
+            <Action action="296075FE2E6849908B26173B723CFC68" class="Mesnac.Action.Feeding.Tester.MixCurve.FrmCurceTestAction"/>
+            <Action action="5F685FD7B63C4C4EB0E8101784FC0D71" class="Mesnac.Action.Feeding.Tester.PlcPlan.PlcPlanTestAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

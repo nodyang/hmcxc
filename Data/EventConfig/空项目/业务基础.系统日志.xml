@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="业务基础/系统日志">
+            <Action action="4A132E2D21E644529BF5B2050F5BA945">
+                <Caption>窗体初始化</Caption>
+                <Remark>窗体初始化</Remark>
+            </Action>
+          <Action action="7C45D89FEDA84DC2B6D03745B1D2CB34">
+            <Caption>查询</Caption>
+            <Remark>查询操作日志</Remark>
+          </Action>
+            <Action action="45D89FEDA84DC2B6D03745B1D2CB347C">
+                <Caption>导出</Caption>
+                <Remark>导出操作日志</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="4A132E2D21E644529BF5B2050F5BA945">
+            <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+            <Runtime action="911604118D854C2EBB5AACE9BBFC1BBA"/>
+        </Design>
+      <!--查询-->
+      <Design action="7C45D89FEDA84DC2B6D03745B1D2CB34">
+        <Runtime action="A5E3A8782CA44FD492ECA4816FBF3B45"/>
+      </Design>
+        <!--导出-->
+        <Design action="45D89FEDA84DC2B6D03745B1D2CB347C">
+            <Runtime action="3A8782CA44FD492ECA4816FBF3B45A5E"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>                                            
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="911604118D854C2EBB5AACE9BBFC1BBA" class="Mesnac.Action.Feeding.Basic.SysLog.InitFormAction"/>
+            <Action action="A5E3A8782CA44FD492ECA4816FBF3B45" class="Mesnac.Action.Feeding.Basic.SysLog.SelectAction"/>
+            <Action action="3A8782CA44FD492ECA4816FBF3B45A5E" class="Mesnac.Action.Feeding.Basic.SysLog.ExportAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

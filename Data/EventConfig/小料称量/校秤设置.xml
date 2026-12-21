@@ -1,0 +1,33 @@
+﻿<?xml version="1.0"?>
+<ActionService>
+    <Design>
+        <Path path="校秤设置">
+            <Action action="29D6DB6D6AD94BC48BC003E30DB4808F">
+                <Caption>校秤设置</Caption>
+                <Remark>调用校秤设置</Remark>
+            </Action>
+            <Action action="FF5F28A2A13741CA8F679575F5454CE9">
+              <Caption>手动校秤</Caption>
+              <Remark>调用手动校秤</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--校秤设置-->
+        <Design action="29D6DB6D6AD94BC48BC003E30DB4808F">
+            <Runtime action="E36F2499775E48F1BF76A029F2BAE8CA"/>
+        </Design>
+        <!--手动校秤-->
+        <Design action="FF5F28A2A13741CA8F679575F5454CE9">
+          <Runtime action="F25730F53CCE46568DB424277E0EEE5B"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/ChemicalWeighing/Mesnac.Action.ChemicalWeighing.dll">
+            <Action action="E36F2499775E48F1BF76A029F2BAE8CA" class="Mesnac.Action.ChemicalWeighing.ScaleCheck.ScaleCheckSetAction"/>
+            <Action action="F25730F53CCE46568DB424277E0EEE5B" class="Mesnac.Action.ChemicalWeighing.ScaleCheck.ManualScaleCheckAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

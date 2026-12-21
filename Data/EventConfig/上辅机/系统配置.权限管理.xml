@@ -1,0 +1,122 @@
+﻿<?xml version="1.0"?>
+<ActionService>
+    <Design>
+        <Path path="系统配置/权限管理">
+            <Action action="D6B0EF6999424EF49AE047BFACA3C5EA">
+                <Caption>窗体初始化</Caption>
+                <Remark>绑定角色、绑定角色权限树</Remark>
+            </Action>
+            <Action action="3D08F82CAC5B4943A1EB21C735900C80">
+                <Caption>权限初始化</Caption>
+                <Remark>根据工程文件填充权限基本信息</Remark>
+            </Action>
+            <Action action="71B81C53F35747EE9E46AFCA934B2D44">
+                <Caption>权限刷新</Caption>
+                <Remark>根据所选角色刷新权限树信息</Remark>
+            </Action>
+            <Action action="8A5B0345CFD84FEBAF5CC668E23844C1">
+                <Caption>权限保存</Caption>
+                <Remark>保存角色具有的权限信息</Remark>
+            </Action>
+            <Action action="3C31FD50D612468EA4578549BEAA3748">
+                <Caption>保存为默认权限</Caption>
+                <Remark>保存为默认权限信息</Remark>
+            </Action>
+            <Action action="5873B43CD28F465CAC533E267BBDD92F">
+                <Caption>勾选所有权限项</Caption>
+                <Remark>勾选树形控件的所有权限项</Remark>
+            </Action>
+            <Action action="70D2301767FE4FE9BAE93CE2C5E4DAAB">
+                <Caption>勾选默认权限项</Caption>
+                <Remark>勾选树形控件的默认权限项</Remark>
+            </Action>
+            <Action action="45633D3528ED4EA1BB47FCB5247155D3">
+                <Caption>取消勾选所有权限项</Caption>
+                <Remark>取消勾选树形控件的所有权限项</Remark>
+            </Action>
+        </Path>
+        <Path path="权限管理">
+            <Action action="EE88F12802884A19B5D9BE2310E2B605">
+                <Caption>通用权限控制</Caption>
+                <Remark>根据权限处理界面控件</Remark>
+            </Action>
+            <Action action="941988F1F078444996F53518FAE63C31" auto="True">
+                <Caption>通用权限验证</Caption>
+                <Remark>系统登录与权限验证</Remark>
+            </Action>
+            <Action action="CD72C0AB64BB4F81824C22A4A4BED295">
+                <Caption>重新登录</Caption>
+                <Remark>重新登录</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <Design action="EE88F12802884A19B5D9BE2310E2B605">
+            <Runtime action="133C4520540D410AA75A469E9941F112"/>
+        </Design>
+        <Design action="3D08F82CAC5B4943A1EB21C735900C80">
+            <Runtime action="8EEB122781B242B3953015C310BCA432"/>
+            <Runtime action="BC8F62A874114D19ADBB91AC82CA962F"/>
+            <Runtime action="2EC65AAB10F14CBAA53163D741633517"/>
+            <Runtime action="3A7E463A65914A0FA49B3712CAD958D0"/>
+        </Design>
+        <Design action="71B81C53F35747EE9E46AFCA934B2D44">
+            <Runtime action="BC8F62A874114D19ADBB91AC82CA962F"/>
+            <Runtime action="2EC65AAB10F14CBAA53163D741633517"/>
+            <Runtime action="3A7E463A65914A0FA49B3712CAD958D0"/>
+        </Design>
+        <Design action="D6B0EF6999424EF49AE047BFACA3C5EA">
+            <Runtime action="92933F989B7E4C6D8D1A1663618BC34D"/>
+            <Runtime action="BC8F62A874114D19ADBB91AC82CA962F"/>
+            <Runtime action="2EC65AAB10F14CBAA53163D741633517"/>
+            <Runtime action="3A7E463A65914A0FA49B3712CAD958D0"/>
+        </Design>
+        <!--保存权限-->
+        <Design action="8A5B0345CFD84FEBAF5CC668E23844C1">
+            <Runtime action="F36088B9CF234E44911363ED04CAFA40"/>
+        </Design>
+        <!--保存为默认权限-->
+        <Design action="3C31FD50D612468EA4578549BEAA3748">
+            <Runtime action="5DFBF45394784CE890B0E9348B3C9EBE"/>
+        </Design>
+        <!--勾选所有权限项-->
+        <Design action="5873B43CD28F465CAC533E267BBDD92F">
+            <Runtime action="A55D236F3E11472F9377AD126DCBF806"/>
+        </Design>
+        <!--勾选默认权限项-->
+        <Design action="70D2301767FE4FE9BAE93CE2C5E4DAAB">
+            <Runtime action="52AB4C267B0D4F6E909C79F3DBF13180"/>
+        </Design>
+        <!--取消勾选所有权限项-->
+        <Design action="45633D3528ED4EA1BB47FCB5247155D3">
+            <Runtime action="07D09911E7354DD98519161BE76952AE"/>
+        </Design>
+        <Design action="941988F1F078444996F53518FAE63C31">
+            <Runtime action="D3222F7267124F4BA9A1C7E8DA2503BB"/>
+        </Design>
+
+        <Design action="CD72C0AB64BB4F81824C22A4A4BED295">
+            <Runtime action="D3222F7267124F4BA9A1C7E8DA2503BB"/>
+            <Runtime action="440F675F88774F1CAFA9525C3D05FCF5"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Default/Mesnac.Action.Default.dll">
+            <Action action="133C4520540D410AA75A469E9941F112" class="Mesnac.Action.Default.Purview.CheckPurviewControl"/>
+            <Action action="8EEB122781B242B3953015C310BCA432" class="Mesnac.Action.Default.Purview.LoadPurview"/>
+            <Action action="92933F989B7E4C6D8D1A1663618BC34D" class="Mesnac.Action.Default.Purview.BindRole"/>
+            <Action action="BC8F62A874114D19ADBB91AC82CA962F" class="Mesnac.Action.Default.Purview.LoadFormPurview"/>
+            <Action action="2EC65AAB10F14CBAA53163D741633517" class="Mesnac.Action.Default.Purview.LoadFunctionPurview"/>
+            <Action action="3A7E463A65914A0FA49B3712CAD958D0" class="Mesnac.Action.Default.Purview.InitPurview"/>
+            <Action action="F36088B9CF234E44911363ED04CAFA40" class="Mesnac.Action.Default.Purview.SavePurview"/>
+            <Action action="5DFBF45394784CE890B0E9348B3C9EBE" class="Mesnac.Action.Default.Purview.SaveDefaultPurviewAction"/>
+            <Action action="A55D236F3E11472F9377AD126DCBF806" class="Mesnac.Action.Default.Purview.SelectAllPurviewAction"/>
+            <Action action="52AB4C267B0D4F6E909C79F3DBF13180" class="Mesnac.Action.Default.Purview.SetDefaultPurviewAction"/>
+            <Action action="07D09911E7354DD98519161BE76952AE" class="Mesnac.Action.Default.Purview.ClearSelectAction"/>
+            <Action action="D3222F7267124F4BA9A1C7E8DA2503BB" class="Mesnac.Action.Default.Purview.Login"/>
+            <Action action="440F675F88774F1CAFA9525C3D05FCF5" class="Mesnac.Action.Default.Purview.RefreshSystemPurview"/>
+        </Import>
+    </Runtime>
+</ActionService>

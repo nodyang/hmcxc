@@ -1,0 +1,155 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="生产计划/当班计划">
+            <Action action="931426E205FD49A193BCF03552075C2B">
+                <Caption>窗体初始化</Caption>
+                <Remark>绑定班次、绑定网络版生产计划</Remark>
+            </Action>
+            <Action action="0FB5D6CDECAF49FD9543680D24CDEFF5">
+                <Caption>胶称画面计划列表初始化</Caption>
+                <Remark>初始化并刷新胶料称监控画面计划列表数据</Remark>
+            </Action>
+            <Action action="FA8F61C2560D425C924AFD3691B35286">
+                <Caption>刷新</Caption>
+                <Remark>刷新网络计划</Remark>
+            </Action>
+            <Action action="C3425DFCE08D4F6595B3D74CA35B227C">
+                <Caption>选择接收</Caption>
+                <Remark>选择接收 网络计划</Remark>
+            </Action>
+            <Action action="3F906C95E59C49BC8BBA3E770A1A8455">
+                <Caption>全部接收</Caption>
+                <Remark>全部接收 网络计划</Remark>
+            </Action>
+            <Action action="103C6E617A684947AEF30DE5EBDB72C8">
+                <Caption>修改</Caption>
+                <Remark>修改 本地计划</Remark>
+            </Action>
+            <Action action="94AEACDEA2524ED8953111899B325A5E">
+                <Caption>添加</Caption>
+                <Remark>添加 本地计划</Remark>
+            </Action>
+            <Action action="AD59DA75AFD9448A87579A7798612C76">
+                <Caption>删除</Caption>
+                <Remark>删除 本地计划</Remark>
+            </Action>
+            <Action action="4C6C9CC24BCA40D29F058A4AA9E4A9C4">
+                <Caption>上移</Caption>
+                <Remark>上移 本地计划</Remark>
+            </Action>
+            <Action action="0BCB99841F3D41CAA0BEE470994FA26D">
+                <Caption>下移</Caption>
+                <Remark>下移 本地计划</Remark>
+            </Action>
+            <Action action="886FB2632A8F4901BA7D8EE737AB3A50">
+              <Caption>执行计划日期班次校验</Caption>
+              <Remark>执行计划日期班次校验</Remark>
+            </Action>
+            <Action action="26E025DA81544E379DB3D9688282DE7A">
+                <Caption>设置计划执行方式</Caption>
+                <Remark>设置计划执行方式</Remark>
+            </Action>
+            <Action action="63982DD90D3F4FAEBD764496482048E3">
+                <Caption>拆分计划(换班)</Caption>
+                <Remark>换班时拆分计划</Remark>
+            </Action>
+            <!--<Action action="26E025DA81544E379DB3D9688282DE76">
+              <Caption>验证主机手</Caption>
+              <Remark>验证主机手</Remark>
+            </Action>-->
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="931426E205FD49A193BCF03552075C2B">
+            <Runtime action="0BC6E1975B3F4AF8ACD0F6B60D5F0CEB"/>
+            <Runtime action="7FF18F84BCFB4C6EA5AD7DF87BD179D1"/>
+            <Runtime action="27725F77B480496FA58EC98E33D98B60"/>
+            <Runtime action="09D8A5C5766A4A6AA02C158B3A142F26"/>
+            <Runtime action="09D8A5C5766A4A6AA02C158B3A142F29"/>
+            <Runtime action="0D1B78EF2A024C0BA1CF832F563CC0C4"/>
+        </Design>
+        <!--胶称画面计划列表初始化-->
+        <Design action="0FB5D6CDECAF49FD9543680D24CDEFF5">
+            <Runtime action="1860BB31C9054F15917A93DB8B245386"/>
+        </Design>
+        <!--刷新-->
+        <Design action="FA8F61C2560D425C924AFD3691B35286">
+            <Runtime action="7FF18F84BCFB4C6EA5AD7DF87BD179D1"/>
+            <Runtime action="27725F77B480496FA58EC98E33D98B60"/>
+            <Runtime action="0D63C16A6029459ABF3145E203603D45"/>
+        </Design>
+        <!--选择接收-->
+        <Design action="C3425DFCE08D4F6595B3D74CA35B227C">
+            <Runtime action="97CFDBADA08C4792B2C71554C0BB3187"/>
+        </Design>
+        <!--全部接收-->
+        <Design action="3F906C95E59C49BC8BBA3E770A1A8455">
+            <Runtime action="3BBD7E79787B4E569CA4381C7818BDA9"/>
+        </Design>
+        <!--修改-->
+        <Design action="103C6E617A684947AEF30DE5EBDB72C8">
+            <Runtime action="C44B765A48C4418491B4F7E4AE2BAED5"/>
+        </Design>
+        <!--添加-->
+        <Design action="94AEACDEA2524ED8953111899B325A5E">
+            <Runtime action="5C6F60CB06094A049A9AD183BBAFDCF5"/>
+            <Runtime action="7FF18F84BCFB4C6EA5AD7DF87BD179D1"/>
+            <Runtime action="27725F77B480496FA58EC98E33D98B60"/>
+        </Design>
+        <!--删除-->
+        <Design action="AD59DA75AFD9448A87579A7798612C76">
+            <Runtime action="4D4FE82D3DEB467BAA8363A6E405808B"/>
+        </Design>
+        <!--上移-->
+        <Design action="4C6C9CC24BCA40D29F058A4AA9E4A9C4">
+            <Runtime action="5415C0B789EA443395E59D75350FC8B3"/>
+        </Design>
+        <!--下移-->
+        <Design action="0BCB99841F3D41CAA0BEE470994FA26D">
+            <Runtime action="3C8D944497304315B01BC3855DA91121"/>
+        </Design>
+        <!--执行计划日期班次校验-->
+        <Design action="886FB2632A8F4901BA7D8EE737AB3A50">
+            <Runtime action="50FCA6B30299462F94DDB6FC25549F3C"/>
+        </Design>
+        <!--设置计划执行方式-->
+        <Design action="26E025DA81544E379DB3D9688282DE7A">
+            <Runtime action="CC47BD6B7860442F80AAD25B200E091E"/>
+        </Design>
+        <!--拆分计划-->
+        <Design action="63982DD90D3F4FAEBD764496482048E3">
+            <Runtime action="8F816F3D7C0D4F5094C2B4ABD2585545"/>
+        </Design>
+        <!--验证主机手-->
+        <Design action="26E025DA81544E379DB3D9688282DE76">
+          <Runtime action="09D8A5C5766A4A6AA02C158B3A142F28"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="0BC6E1975B3F4AF8ACD0F6B60D5F0CEB" class="Mesnac.Action.Feeding.ProducingPlan.DutyPlanInit"/>
+            <Action action="1860BB31C9054F15917A93DB8B245386" class="Mesnac.Action.Feeding.ProducingPlan.InitPlyScreenPlan"/>
+            <Action action="7FF18F84BCFB4C6EA5AD7DF87BD179D1" class="Mesnac.Action.Feeding.ProducingPlan.RefreshServerPlan"/>
+            <Action action="27725F77B480496FA58EC98E33D98B60" class="Mesnac.Action.Feeding.ProducingPlan.RefreshClientPlan"/>
+            <Action action="97CFDBADA08C4792B2C71554C0BB3187" class="Mesnac.Action.Feeding.ProducingPlan.ReceiveSelectPlan"/>
+            <Action action="3BBD7E79787B4E569CA4381C7818BDA9" class="Mesnac.Action.Feeding.ProducingPlan.ReceiveAllPlan"/>
+            <Action action="C44B765A48C4418491B4F7E4AE2BAED5" class="Mesnac.Action.Feeding.ProducingPlan.ModifyPlan"/>
+            <Action action="5C6F60CB06094A049A9AD183BBAFDCF5" class="Mesnac.Action.Feeding.ProducingPlan.AddPlan"/>
+            <Action action="4D4FE82D3DEB467BAA8363A6E405808B" class="Mesnac.Action.Feeding.ProducingPlan.DeletePlan"/>
+            <Action action="5415C0B789EA443395E59D75350FC8B3" class="Mesnac.Action.Feeding.ProducingPlan.MoveUpPlan"/>
+            <Action action="3C8D944497304315B01BC3855DA91121" class="Mesnac.Action.Feeding.ProducingPlan.MoveDownPlan"/>
+            <Action action="0D63C16A6029459ABF3145E203603D45" class="Mesnac.Action.Feeding.ProducingPlan.CacheCondition"/>
+            <Action action="50FCA6B30299462F94DDB6FC25549F3C" class="Mesnac.Action.Feeding.ProducingPlan.PlanDateVerify"/>
+            <Action action="CC47BD6B7860442F80AAD25B200E091E" class="Mesnac.Action.Feeding.ProducingPlan.SetPlanExecuteType"/>
+            <Action action="09D8A5C5766A4A6AA02C158B3A142F26" class="Mesnac.Action.Feeding.ProducingPlan.InitPlanExecuteType"/>
+            <Action action="09D8A5C5766A4A6AA02C158B3A142F28" class="Mesnac.Action.Feeding.ProducingPlan.UserGoShift"/>
+            <Action action="09D8A5C5766A4A6AA02C158B3A142F29" class="Mesnac.Action.Feeding.ProducingPlan.InitPlcEquipState"/>
+            <Action action="8F816F3D7C0D4F5094C2B4ABD2585545" class="Mesnac.Action.Feeding.ProducingPlan.SplitPlanAction"/>
+            <Action action="0D1B78EF2A024C0BA1CF832F563CC0C4" class="Mesnac.Action.Feeding.ProducingPlan.InitWorkerInfo"/>
+        </Import>
+    </Runtime>
+</ActionService>

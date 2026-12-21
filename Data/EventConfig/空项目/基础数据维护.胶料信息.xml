@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="基础数据维护/胶料">
+            <Action action="EE6ED05405BF4CC9BB6E725CC4E841A7">
+                <Caption>窗体初始化</Caption>
+                <Remark>窗体初始化</Remark>
+            </Action>
+          <Action action="C76126D497DD46E88429ECB3D33E6145">
+            <Caption>查询</Caption>
+            <Remark>查询胶料信息</Remark>
+          </Action>
+            <Action action="6BE8BA3BAE2540F784895AF02B69C432">
+                <Caption>添加</Caption>
+                <Remark>添加胶料</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="EE6ED05405BF4CC9BB6E725CC4E841A7">
+            <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+            <Runtime action="C0727C196E314BABA0E8493010288C9F"/>
+        </Design>
+      <!--查询-->
+      <Design action="C76126D497DD46E88429ECB3D33E6145">
+        <Runtime action="2CA8FA6FA57A46C6B1E3D49E7D6BBD15"/>
+      </Design>
+        <!--添加-->
+        <Design action="6BE8BA3BAE2540F784895AF02B69C432">
+            <Runtime action="19775FB687404958B256E335E17BD7CC"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="C0727C196E314BABA0E8493010288C9F" class="Mesnac.Action.Feeding.Basic.BasRubInfo.InitFormAction"/>
+            <Action action="2CA8FA6FA57A46C6B1E3D49E7D6BBD15" class="Mesnac.Action.Feeding.Basic.BasRubInfo.SelectAction"/>
+            <Action action="19775FB687404958B256E335E17BD7CC" class="Mesnac.Action.Feeding.Basic.BasRubInfo.InsertAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

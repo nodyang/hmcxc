@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<ActionService>
+    <Design>
+        <Path path="工艺回溯/数据回放">
+            <Action action="900EC465566F4C9285ADB74BE8FC33E8">
+                <Caption>播放</Caption>
+                <Remark>数据回访</Remark>
+            </Action>
+            <Action action="4B36E8C5567743789CE93258E1E7852A">
+                <Caption>暂停</Caption>
+                <Remark>数据回访</Remark>
+            </Action>
+            <Action action="38D8487ED11944FEAFB4B084F4DB3A06">
+                <Caption>二倍速</Caption>
+                <Remark>数据回访</Remark>
+            </Action>
+            <Action action="A45A47210C5349FD8E0B8E790C32649E">
+                <Caption>四倍速</Caption>
+                <Remark>数据回访</Remark>
+            </Action>
+            <Action action="EA77A5AE32FE40659B8371B70A624AB6">
+                <Caption>半倍速</Caption>
+                <Remark>数据回访</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <Design action="900EC465566F4C9285ADB74BE8FC33E8">
+            <Runtime action="F5985D0BE97742079AB5C2641F20233B" parameters="1"/>
+        </Design>
+        <Design action="4B36E8C5567743789CE93258E1E7852A">
+            <Runtime action="F5985D0BE97742079AB5C2641F20233B" parameters="0"/>
+        </Design>
+        <Design action="38D8487ED11944FEAFB4B084F4DB3A06">
+            <Runtime action="F5985D0BE97742079AB5C2641F20233B" parameters="2"/>
+        </Design>
+        <Design action="A45A47210C5349FD8E0B8E790C32649E">
+            <Runtime action="F5985D0BE97742079AB5C2641F20233B" parameters="4"/>
+        </Design>
+        <Design action="EA77A5AE32FE40659B8371B70A624AB6">
+            <Runtime action="F5985D0BE97742079AB5C2641F20233B" parameters="0.5"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Default/Mesnac.Action.Default.dll">
+            <Action action="F5985D0BE97742079AB5C2641F20233B" class="Mesnac.Action.Default.SynchroData.EquipReadDataSpeed"/>
+        </Import>
+    </Runtime>
+</ActionService>

@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="多语言切换">
+          <Action action="7D69C17614C54594BDE2F8AFBA3A1550">
+              <Caption>西班牙语</Caption>
+              <Remark>西班牙语</Remark>
+          </Action>
+          <Action action="D106A822B4AF4F07B064BDF16A15B193">
+            <Caption>俄语</Caption>
+            <Remark>俄语</Remark>
+          </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--西班牙语-->
+        <Design action="7D69C17614C54594BDE2F8AFBA3A1550">
+            <Runtime action="C58FD99AFAA54EA98093ACC1B3373A35"/>
+        </Design>
+        <!--俄语-->
+        <Design action="D106A822B4AF4F07B064BDF16A15B193">
+            <Runtime action="4F17E0FA538C4D439601F085A2AA3E2F"/>
+        </Design>
+    </DesignToRuntime>
+    
+    <Runtime>
+        <Import assembly = "Data/Action/ChemicalWeighing/Mesnac.Action.ChemicalWeighing.dll">
+            <Action action="C58FD99AFAA54EA98093ACC1B3373A35" class="Mesnac.Action.ChemicalWeighing.LanguageSwitch.Spain"/>
+        </Import>
+    </Runtime>
+</ActionService>

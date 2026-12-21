@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="基础数据维护/物料细类">
+            <Action action="74D334592B254FDFB34E78889CB4FCA0">
+                <Caption>窗体初始化</Caption>
+                <Remark>窗体初始化</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--报警参数同步-->
+        <Design action="74D334592B254FDFB34E78889CB4FCA0">
+            <Runtime action="864FD4908ECE47308D6605B9D76AEBD8"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="864FD4908ECE47308D6605B9D76AEBD8" class="Mesnac.Action.Feeding.Basic.BasIkind.InitFormAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

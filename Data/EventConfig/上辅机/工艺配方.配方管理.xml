@@ -1,0 +1,182 @@
+<?xml version="1.0"?>
+<ActionService>
+    <Design>
+        <Path path="工艺配方/配方管理">
+            <Action action="F6F5C70F7B7E4BB389F52D4A274605C6">
+                <Caption>加载</Caption>
+                <Remark>初始化信息</Remark>
+            </Action>
+            <Action action="27EEB8E9134C42DF988DCC50B1963A48">
+                <Caption>新建</Caption>
+                <Remark>新建</Remark>
+            </Action>
+            <Action action="9376216C849A4975A498749AF6F724E1">
+                <Caption>编辑</Caption>
+                <Remark>编辑（配方输入项进入到编辑状态）</Remark>
+            </Action>
+            <Action action="1C1C45908C0648A8AB260C09337B8C97">
+                <Caption>只读</Caption>
+                <Remark>只读（禁用配方输入项）</Remark>
+            </Action>
+            <Action action="B9705361A1CA4453B128E5D74A857341">
+                <Caption>保存</Caption>
+                <Remark>保存正在编辑的配方</Remark>
+            </Action>
+            <Action action="F7CE673683834B7E89AA0787D31AF714">
+                <Caption>配方另存</Caption>
+                <Remark>当前配方另存</Remark>
+            </Action>
+            <Action action="3CF7F4BDA9E541C5956BD4BA622FCA3C">
+                <Caption>删除</Caption>
+                <Remark>删除当前选中的配方</Remark>
+            </Action>
+            <Action action="8137BDE47A604F868B6E2AE35B5653FA">
+                <Caption>选择配方</Caption>
+                <Remark>查询选择配方</Remark>
+            </Action>
+            <Action action="FD75CA6EC3A9441E81BE39FF5A0061CC">
+                <Caption>全部配方</Caption>
+                <Remark>查询全部配方</Remark>
+            </Action>
+            <Action action="3BB5705FE6AD4BACB785AB878D0D9B39">
+                <Caption>正用配方</Caption>
+                <Remark>查询正用配方</Remark>
+            </Action>
+            <Action action="57DB62D6C7E3427883A1A1BCB31CC8D1">
+                <Caption>停用配方</Caption>
+                <Remark>查询停用配方</Remark>
+            </Action>
+            <Action action="9C479AA8C8E444A6B62B6FE93E4A335B">
+                <Caption>作废配方</Caption>
+                <Remark>查询作废配方</Remark>
+            </Action>
+            <Action action="C002CA520A424F78A88BF6BF5409975C">
+                <Caption>配方查询放大器</Caption>
+                <Remark>配方查询放大器</Remark>
+            </Action>
+            <Action action="2F52763F10CA483CB157E332978E93FB">
+                <Caption>更新配方</Caption>
+                <Remark>从网络更新当前配方</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--加载-->
+        <Design action="F6F5C70F7B7E4BB389F52D4A274605C6">
+            <Runtime action="1E0075C630834DFA95527CBAB5605BB6"/>
+            <Runtime action="B9B5D520221B4B83AD389DC3A39BFFFC"/>
+            <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/><!--单表InitForm-->
+            <Runtime action="BEE04885352143DCA6CB55624D0BA798"/>
+            <Runtime action="16E0ED2AEFFA4C6BBB149F2F1629FE4D" /> <!--选择当前配方数据-->
+        </Design>
+        <!--新建-->
+        <Design action="27EEB8E9134C42DF988DCC50B1963A48">
+            <Runtime action="B9B5D520221B4B83AD389DC3A39BFFFC"/>
+            <Runtime action="434F628EA0E24F0FAEB365F7522508DC"/>
+        </Design>
+        <!--编辑-->
+        <Design action="9376216C849A4975A498749AF6F724E1">
+            <Runtime action="434F628EA0E24F0FAEB365F7522508DC"/>
+        </Design>
+        <!--只读-->
+        <Design action="1C1C45908C0648A8AB260C09337B8C97">
+            <Runtime action="BEE04885352143DCA6CB55624D0BA798"/>
+        </Design>
+        <!--保存-->
+        <Design action="B9705361A1CA4453B128E5D74A857341">
+            <Runtime action="1DDF408A3ECB4F41BC00340DE473097F"/>
+            <!--<Runtime action="5C4594487EC14F349903B3996E767846" parameters="1"/>--><!--单表Select-->
+            <!--<Runtime action="842B6C9F69CF41BFB0CCFC4D45FAC80A"/>--><!--单表ClearForm-->
+            <!--<Runtime action="B9B5D520221B4B83AD389DC3A39BFFFC"/>-->
+            <Runtime action="BEE04885352143DCA6CB55624D0BA798"/>
+            <!--<Runtime action="16E0ED2AEFFA4C6BBB149F2F1629FE4D" />--><!--选择当前配方数据-->
+        </Design>
+        <!--配方另存-->
+        <Design action="F7CE673683834B7E89AA0787D31AF714">
+            <Runtime action="ADE6AB11FA164527956520B0CC95596F"/>
+            <Runtime action="3F2F40BB38C440FE998740CB31ED6369" parameters="SELECT '' AS ObjID,'---请选择---' AS ShowName UNION ALL SELECT CONVERT(VARCHAR(100),ObjID) AS ObjID,rtrim(mater_name)+'('+substring(rtrim(isnull(recipe_code,'')),7,2)+')'+'['+rtrim(mater_code)+']' AS ShowName FROM pmt_recipe WHERE 1=1  order by ShowName"/>
+            <Runtime action="BEE04885352143DCA6CB55624D0BA798"/>
+        </Design>
+        <!--删除-->
+        <Design action="3CF7F4BDA9E541C5956BD4BA622FCA3C">
+            <Runtime action="8C91EC87E90F489BABED32C619634CC7"/>
+            <Runtime action="3F2F40BB38C440FE998740CB31ED6369" parameters="SELECT '' AS ObjID,'---请选择---' AS ShowName UNION ALL SELECT CONVERT(VARCHAR(100),ObjID) AS ObjID,rtrim(mater_name)+'('+substring(rtrim(isnull(recipe_code,'')),7,2)+')'+'['+rtrim(mater_code)+']' AS ShowName FROM pmt_recipe WHERE 1=1  order by ShowName"/>
+            <Runtime action="5C4594487EC14F349903B3996E767846" parameters="1"/><!--单表Select-->
+            <Runtime action="842B6C9F69CF41BFB0CCFC4D45FAC80A"/><!--单表ClearForm-->
+            <Runtime action="B9B5D520221B4B83AD389DC3A39BFFFC"/>
+            <Runtime action="BEE04885352143DCA6CB55624D0BA798"/>
+        </Design>
+        <!--选择配方-->
+        <Design action="8137BDE47A604F868B6E2AE35B5653FA">
+            <Runtime action="842B6C9F69CF41BFB0CCFC4D45FAC80A"/><!--单表ClearForm-->
+            <Runtime action="B9B5D520221B4B83AD389DC3A39BFFFC"/>
+            <Runtime action="6F9D2E14BD624BFCA03B37A56B5C1413"/>
+            <Runtime action="BEE04885352143DCA6CB55624D0BA798"/>
+        </Design>
+        <!--全部配方-->
+        <Design action="FD75CA6EC3A9441E81BE39FF5A0061CC">
+            <Runtime action="3F2F40BB38C440FE998740CB31ED6369" parameters="SELECT '' AS ObjID,'---请选择---' AS ShowName UNION ALL SELECT CONVERT(VARCHAR(100),ObjID) AS ObjID,rtrim(mater_name)+'('+substring(rtrim(isnull(recipe_code,'')),7,2)+')'+'['+rtrim(mater_code)+']' AS ShowName FROM pmt_recipe WHERE 1=1 order by ShowName"/>
+            <Runtime action="5C4594487EC14F349903B3996E767846" parameters="1"/><!--单表Select-->
+            <Runtime action="842B6C9F69CF41BFB0CCFC4D45FAC80A"/><!--单表ClearForm-->
+            <Runtime action="B9B5D520221B4B83AD389DC3A39BFFFC"/>
+            <Runtime action="BEE04885352143DCA6CB55624D0BA798"/>
+        </Design>
+        <!--正用配方-->
+        <Design action="3BB5705FE6AD4BACB785AB878D0D9B39">
+            <Runtime action="3F2F40BB38C440FE998740CB31ED6369" parameters="SELECT '' AS ObjID,'---请选择---' AS ShowName UNION ALL SELECT CONVERT(VARCHAR(100),ObjID) AS ObjID,rtrim(mater_name)+'('+substring(rtrim(isnull(recipe_code,'')),7,2)+')'+'['+rtrim(mater_code)+']' AS ShowName FROM pmt_recipe WHERE recipe_state=1  order by ShowName"/>
+            <Runtime action="5C4594487EC14F349903B3996E767846" parameters="1"/><!--单表Select-->
+            <Runtime action="842B6C9F69CF41BFB0CCFC4D45FAC80A"/><!--单表ClearForm-->
+            <Runtime action="B9B5D520221B4B83AD389DC3A39BFFFC"/>
+            <Runtime action="BEE04885352143DCA6CB55624D0BA798"/>
+        </Design>
+        <!--停用配方-->
+        <Design action="57DB62D6C7E3427883A1A1BCB31CC8D1">
+            <Runtime action="3F2F40BB38C440FE998740CB31ED6369" parameters="SELECT '' AS ObjID,'---请选择---' AS ShowName UNION ALL SELECT CONVERT(VARCHAR(100),ObjID) AS ObjID,rtrim(mater_name)+'('+substring(rtrim(isnull(recipe_code,'')),7,2)+')'+'['+rtrim(mater_code)+']' AS ShowName FROM pmt_recipe WHERE recipe_state=0  order by ShowName"/>
+            <Runtime action="5C4594487EC14F349903B3996E767846" parameters="1"/><!--单表Select-->
+            <Runtime action="842B6C9F69CF41BFB0CCFC4D45FAC80A"/><!--单表ClearForm-->
+            <Runtime action="B9B5D520221B4B83AD389DC3A39BFFFC"/>
+            <Runtime action="BEE04885352143DCA6CB55624D0BA798"/>
+        </Design>
+        <!--作废配方-->
+        <Design action="9C479AA8C8E444A6B62B6FE93E4A335B">
+            <Runtime action="3F2F40BB38C440FE998740CB31ED6369" parameters="SELECT '' AS ObjID,'---请选择---' AS ShowName UNION ALL SELECT CONVERT(VARCHAR(100),ObjID) AS ObjID,rtrim(mater_name)+'('+substring(rtrim(isnull(recipe_code,'')),7,2)+')'+'['+rtrim(mater_code)+']' AS ShowName FROM pmt_recipe WHERE recipe_state=2  order by ShowName"/>
+            <Runtime action="5C4594487EC14F349903B3996E767846" parameters="1"/><!--单表Select-->
+            <Runtime action="842B6C9F69CF41BFB0CCFC4D45FAC80A"/><!--单表ClearForm-->
+            <Runtime action="B9B5D520221B4B83AD389DC3A39BFFFC"/>
+            <Runtime action="BEE04885352143DCA6CB55624D0BA798"/>
+        </Design>
+        <!--配方查询放大器-->
+        <Design action="C002CA520A424F78A88BF6BF5409975C">
+            <Runtime action="52DC8E311C584E36BC0C47AD6489704E"/>
+        </Design>
+        <!--更新配方-->
+        <Design action="2F52763F10CA483CB157E332978E93FB">
+            <Runtime action="E63C4ED094E04707897202EC955AC198"/><!--缓存当前配方号-->
+            <Runtime action="33C79783ABAF489C87E304287AE6BB10"/>
+            <Runtime action="3F2F40BB38C440FE998740CB31ED6369" parameters="SELECT '' AS ObjID,'---请选择---' AS ShowName UNION ALL SELECT CONVERT(VARCHAR(100),ObjID) AS ObjID,rtrim(mater_name)+'('+substring(rtrim(isnull(recipe_code,'')),7,2)+')'+'['+rtrim(mater_code)+']' AS ShowName FROM pmt_recipe WHERE 1=1  order by ShowName"/>
+            <Runtime action="A264BCCCCE1A46A4B80B5B19A5FA1C90"/><!--把缓存的配方号设置为当前配方-->
+            <Runtime action="6F9D2E14BD624BFCA03B37A56B5C1413"/><!--选择当前配方-->
+            <Runtime action="BEE04885352143DCA6CB55624D0BA798"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="1E0075C630834DFA95527CBAB5605BB6" class="Mesnac.Action.Feeding.Technology.IniRecipe"/>
+            <Action action="B9B5D520221B4B83AD389DC3A39BFFFC" class="Mesnac.Action.Feeding.Technology.NewRecipe"/>
+            <Action action="1DDF408A3ECB4F41BC00340DE473097F" class="Mesnac.Action.Feeding.Technology.SaveRecipe"/>
+            <Action action="ADE6AB11FA164527956520B0CC95596F" class="Mesnac.Action.Feeding.Technology.RecipeSaveAs"/>
+            <Action action="8C91EC87E90F489BABED32C619634CC7" class="Mesnac.Action.Feeding.Technology.DeleteRecipe"/>
+            <Action action="6F9D2E14BD624BFCA03B37A56B5C1413" class="Mesnac.Action.Feeding.Technology.SelectedRecipe"/>
+            <Action action="BEE04885352143DCA6CB55624D0BA798" class="Mesnac.Action.Feeding.Technology.ReadOnlyRecipe"/>
+            <Action action="434F628EA0E24F0FAEB365F7522508DC" class="Mesnac.Action.Feeding.Technology.EditRecipe"/>
+            <Action action="3F2F40BB38C440FE998740CB31ED6369" class="Mesnac.Action.Feeding.Technology.SetSelectRecipeSql"/>
+            <Action action="52DC8E311C584E36BC0C47AD6489704E" class="Mesnac.Action.Feeding.Technology.RecipeFinderAction"/>
+            <Action action="33C79783ABAF489C87E304287AE6BB10" class="Mesnac.Action.Feeding.Technology.UpdateRecipe"/>
+            <Action action="16E0ED2AEFFA4C6BBB149F2F1629FE4D" class="Mesnac.Action.Feeding.Technology.InitCurrentRecipeData"/>
+            <Action action="E63C4ED094E04707897202EC955AC198" class="Mesnac.Action.Feeding.Technology.RecipeObjIdCacheAction"/>
+            <Action action="A264BCCCCE1A46A4B80B5B19A5FA1C90" class="Mesnac.Action.Feeding.Technology.SetRecipeObjIdFromCacheAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

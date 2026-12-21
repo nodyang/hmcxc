@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Config>
+  <Product>
+    <Name>Intelligent Multi-Ingredient Dosing System</Name>
+    <Version>:</Version>
+    <PublishDate>
+    </PublishDate>
+    <CopyRight>
+    </CopyRight>
+    <SID>41157F64-6CF7-44BD-A4FB-D38847EF7423</SID>
+    <URL>
+    </URL>
+    <PLCVersion>西门子:S_V1.0S</PLCVersion>
+    <PlCVersionState>1</PlCVersionState>
+    <ProCode>S-202402126</ProCode>
+    <CustomName>海程新材料（芜湖）20工位全自动小料</CustomName>
+    <Warning>
+    </Warning>
+    <UpdateContent>
+    </UpdateContent>
+  </Product>
+  <Project>
+    <Name>
+    </Name>
+  </Project>
+</Config>

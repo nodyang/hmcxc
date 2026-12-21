@@ -1,0 +1,46 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <AssemblyName>Mesnac.Gui.Run</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <UseWindowsForms>True</UseWindowsForms>
+    <TargetFramework>net452</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="System.Xml" />
+    <Reference Include="ICSharpCode.Core">
+      <HintPath>..\..\ICSharpCode.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Mesnac.PlugIn">
+      <HintPath>..\..\Mesnac.PlugIn.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="Mesnac.Basic">
+      <HintPath>..\..\Mesnac.Basic.dll</HintPath>
+    </Reference>
+    <Reference Include="Mesnac.Gui">
+      <HintPath>..\..\Mesnac.Gui.dll</HintPath>
+    </Reference>
+    <Reference Include="ThoughtWorks.QRCode">
+      <HintPath>..\..\ThoughtWorks.QRCode.dll</HintPath>
+    </Reference>
+    <Reference Include="Mesnac.Gui.Common">
+      <HintPath>..\..\Mesnac.Gui.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Mesnac.Gui.Run.Global">
+      <HintPath>..\..\Mesnac.Gui.Run.Global.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="Mesnac.Core">
+      <HintPath>..\..\Mesnac.Core.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

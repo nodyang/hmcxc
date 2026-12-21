@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="工艺管理/校秤配方/下校秤配方">
+            <Action action="0D8C629B70B146BA8DD1881BB838A661">
+                <Caption>窗体初始化</Caption>
+                <Remark>窗体初始化</Remark>
+            </Action>
+            <Action action="8F3BD12951EC4051B271379326CBFA00">
+                <Caption>保存</Caption>
+                <Remark>保存</Remark>
+            </Action>
+            <Action action="684283C9EFFB45D6AE8A0FC3453B58E4">
+                <Caption>下传PLC</Caption>
+                <Remark>下传PLC</Remark>
+            </Action>
+        </Path>    
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="0D8C629B70B146BA8DD1881BB838A661">
+            <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+            <Runtime action="FE33864DA62D4906BB7E0BCFD9FCC35F"/>
+        </Design>
+        <!--保存-->
+        <Design action="8F3BD12951EC4051B271379326CBFA00">
+            <Runtime action="3E437912C74646F897BEDA980A4E9245"/>
+        </Design>
+        <!--下传PLC-->
+        <Design action="684283C9EFFB45D6AE8A0FC3453B58E4">
+            <Runtime action="5F57850675B94D56A10D67C17795CFCE"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="FE33864DA62D4906BB7E0BCFD9FCC35F" class="Mesnac.Action.Feeding.Technical.PmtMillCheckScale.InitFormAction"/>
+            <Action action="3E437912C74646F897BEDA980A4E9245" class="Mesnac.Action.Feeding.Technical.PmtMillCheckScale.SaveAction"/>
+            <Action action="5F57850675B94D56A10D67C17795CFCE" class="Mesnac.Action.Feeding.Technical.PmtMillCheckScale.DownloadAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

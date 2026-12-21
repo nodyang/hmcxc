@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="基础数据维护/物料维护">
+            <Action action="AFAC1EA3220F4E09A8584F041C22167E">
+                <Caption>窗体初始化</Caption>
+                <Remark>窗体初始化</Remark>
+            </Action>
+            <Action action="70AA649716B34ABCB20AE9BEF3B6A087">
+                <Caption>选择物料大类</Caption>
+                <Remark>选择物料大类，关联物料细类数据</Remark>
+            </Action>
+            <Action action="191A127B586F4F0D99785C320B54145B">
+              <Caption>查询</Caption>
+              <Remark>查询物料信息</Remark>
+            </Action>
+            <Action action="5853071269054478ADD6681CA8A783DB">
+                <Caption>添加</Caption>
+                <Remark>添加物料信息</Remark>
+            </Action>
+            <Action action="CEA0BBB0D411411FBA3A663BFBEB02EA">
+                <Caption>导出</Caption>
+                <Remark>导出物料数据至Excel</Remark>
+            </Action>
+            <Action action="65A75BB16E314A92AD0C5F33FF3CDA22">
+                <Caption>导入</Caption>
+                <Remark>从Excel导入物料数据</Remark>
+            </Action>
+            <Action action="75256DD8472144CFA23381488D55DB26">
+                <Caption>全部删除</Caption>
+                <Remark>清空物料数据</Remark>
+            </Action>
+            <Action action="089855D5EA10411DA9580B15FF7AD9C9">
+                <Caption>快速添加胶料物料</Caption>
+                <Remark>快速添加胶料物料</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="AFAC1EA3220F4E09A8584F041C22167E">
+            <Runtime action="DFB842E040FC406ABF80F569475D9D1D"/>
+            <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+        </Design>
+        <!--选择物料大类-->
+        <Design action="70AA649716B34ABCB20AE9BEF3B6A087">
+            <Runtime action="41BC21AA09AE43D0A207BA954D01AD46"/>
+        </Design>
+        <!--查询-->
+        <Design action="191A127B586F4F0D99785C320B54145B">
+          <Runtime action="962D8D95A9D548FE93ACB82D69A42DCE"/>
+        </Design>
+        <!--添加-->
+        <Design action="5853071269054478ADD6681CA8A783DB">
+            <Runtime action="479BFC800CAB42EA8B030F503993BF22"/>
+        </Design>
+        <!--导出-->
+        <Design action="CEA0BBB0D411411FBA3A663BFBEB02EA">
+            <Runtime action="F4DDBD9A085945A89C25019495255878"/>
+        </Design>
+        <!--导入-->
+        <Design action="65A75BB16E314A92AD0C5F33FF3CDA22">
+            <Runtime action="6F22D6B73C7D4987A22815CC8A03C5F0"/>
+            <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+        </Design>
+        <!--全部删除-->
+        <Design action="75256DD8472144CFA23381488D55DB26">
+            <Runtime action="032C3CA5117546BAA69E811108392072"/>
+            <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+        </Design>
+        <!--快速添加胶料物料-->
+        <Design action="089855D5EA10411DA9580B15FF7AD9C9">
+            <Runtime action="D83E91406A3B46C3840BA7A3B1C800C8"/>
+        </Design>>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="DFB842E040FC406ABF80F569475D9D1D" class="Mesnac.Action.Feeding.Basic.BasMaterial.InitFormAction"/>
+            <Action action="41BC21AA09AE43D0A207BA954D01AD46" class="Mesnac.Action.Feeding.Basic.BasMaterial.SelectMKindComboBoxAction"/>
+            <Action action="962D8D95A9D548FE93ACB82D69A42DCE" class="Mesnac.Action.Feeding.Basic.BasMaterial.SelectAction"/>
+            <Action action="479BFC800CAB42EA8B030F503993BF22" class="Mesnac.Action.Feeding.Basic.BasMaterial.InsertAction"/>
+            <Action action="F4DDBD9A085945A89C25019495255878" class="Mesnac.Action.Feeding.Basic.BasMaterial.ExportAction"/>
+            <Action action="6F22D6B73C7D4987A22815CC8A03C5F0" class="Mesnac.Action.Feeding.Basic.BasMaterial.ImportAction"/>
+            <Action action="032C3CA5117546BAA69E811108392072" class="Mesnac.Action.Feeding.Basic.BasMaterial.CleanDataAction"/>
+            <Action action="D83E91406A3B46C3840BA7A3B1C800C8" class="Mesnac.Action.Feeding.Basic.BasMaterial.FastInsertAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

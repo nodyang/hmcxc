@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<ActionService>
+    <Design>
+        <Path path="报表/上校称报表">
+          <Action action="83907030-1657-4D9F-960B-E85E57D2AD07">
+            <Caption>窗体初始化</Caption>
+            <Remark>上校称报表初始化</Remark>
+          </Action>
+          <Action action="AB1EF39D-2A18-4069-BF2B-A97747F805DF">
+            <Caption>查询</Caption>
+            <Remark>查询</Remark>
+          </Action>
+          <Action action="0692DD62-5704-4DF1-A19B-3F456DCC9CC9">
+            <Caption>打印</Caption>
+            <Remark>打印</Remark>
+          </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+      <Design action="83907030-1657-4D9F-960B-E85E57D2AD07">
+        <Runtime action="AB23A638-0798-47E0-B06D-E7CE622508EB"/>
+      </Design>
+      <!--查询-->
+      <Design action="AB1EF39D-2A18-4069-BF2B-A97747F805DF">
+        <Runtime action="050B633A-4A42-41A3-8C2C-183C61B592C4"/>
+      </Design>
+     <!--打印-->
+      <Design action="0692DD62-5704-4DF1-A19B-3F456DCC9CC9">
+        <Runtime action="17AA8A3E-9DFC-420C-9F09-B83823F10B3C"/>
+      </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+          <Action action="AB23A638-0798-47E0-B06D-E7CE622508EB" class="Mesnac.Action.Feeding.Report.PptMixCheckScale.InitFormAction"/>
+          <Action action="050B633A-4A42-41A3-8C2C-183C61B592C4" class="Mesnac.Action.Feeding.Report.PptMixCheckScale.SelectAction"/>
+          <Action action="17AA8A3E-9DFC-420C-9F09-B83823F10B3C" class="Mesnac.Action.Feeding.Report.PptMixCheckScale.ExportAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

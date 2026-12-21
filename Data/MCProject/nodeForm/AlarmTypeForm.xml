@@ -1,0 +1,177 @@
+
+  <Object type="Mesnac.Gui.Common.FrmRunTemplate, Mesnac.Gui.Common, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="AlarmTypeForm" children="Controls">
+    <Object type="Mesnac.Controls.Default.MCDataGridView, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCDataGridView1" children="Controls">
+      <Property name="DisplayAllColumn">False</Property>
+      <Property name="DgvColumn">
+        <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJoBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EYXRhR3JpZFZpZXdDb2x1bW5zLCBNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGxdXQMAAAAGX2l0ZW1zBV9zaXplCF92ZXJzaW9uBAAAKk1lc25hYy5Db250cm9scy5CYXNlLkRhdGFHcmlkVmlld0NvbHVtbnNbXQIAAAAICAkDAAAAAgAAABYAAAAHAwAAAAABAAAABAAAAAQoTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGF0YUdyaWRWaWV3Q29sdW1ucwIAAAAJBAAAAAkFAAAADQIFBAAAAChNZXNuYWMuQ29udHJvbHMuQmFzZS5EYXRhR3JpZFZpZXdDb2x1bW5zAgAAAApfZmlsZWREYXRhDF9kaXNwbGF5TmFtZQEBAgAAAAYGAAAAC0FsYXJtX0xldmVsBgcAAAAO5oql6K2m5YiG57G7SUQBBQAAAAQAAAAGCAAAAApBbGFybV9UeXBlBgkAAAAS5oql6K2m5YiG57G75ZCN56ewCw==</Binary>
+      </Property>
+      <Property name="ClickActionList">
+        <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAAAAAAAAAAABwMAAAAAAQAAAAAAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAL</Binary>
+      </Property>
+      <Property name="DoubleClickActionList">
+        <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAAAAAAAAAAABwMAAAAAAQAAAAAAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAL</Binary>
+      </Property>
+      <Property name="SelectionChangedActionList">
+        <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAAAAAAAAAAABwMAAAAAAQAAAAAAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAL</Binary>
+      </Property>
+      <Property name="MCKey">[DataSource1].[Pmt_AlarmType]</Property>
+      <Property name="MCDataSourceID">MCDataSource1</Property>
+      <Property name="IsDbControl">True</Property>
+      <Property name="InitDataSource">select * from Pmt_AlarmType</Property>
+      <Property name="ActionDataSource">select * from Pmt_AlarmType</Property>
+      <Property name="BindDataSource">
+        <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAE5TeXN0ZW0uRGF0YSwgVmVyc2lvbj00LjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3N2E1YzU2MTkzNGUwODkFAQAAABVTeXN0ZW0uRGF0YS5EYXRhVGFibGUDAAAAGURhdGFUYWJsZS5SZW1vdGluZ1ZlcnNpb24JWG1sU2NoZW1hC1htbERpZmZHcmFtAwEBDlN5c3RlbS5WZXJzaW9uAgAAAAkDAAAABgQAAACFBDw/eG1sIHZlcnNpb249IjEuMCIgZW5jb2Rpbmc9InV0Zi0xNiI/Pg0KPHhzOnNjaGVtYSB4bWxucz0iIiB4bWxuczp4cz0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEiIHhtbG5zOm1zZGF0YT0idXJuOnNjaGVtYXMtbWljcm9zb2Z0LWNvbTp4bWwtbXNkYXRhIj4NCiAgPHhzOmVsZW1lbnQgbmFtZT0iTUNEYXRhR3JpZFZpZXciPg0KICAgIDx4czpjb21wbGV4VHlwZT4NCiAgICA8L3hzOmNvbXBsZXhUeXBlPg0KICA8L3hzOmVsZW1lbnQ+DQogIDx4czplbGVtZW50IG5hbWU9InRtcERhdGFTZXQiIG1zZGF0YTpJc0RhdGFTZXQ9InRydWUiIG1zZGF0YTpNYWluRGF0YVRhYmxlPSJNQ0RhdGFHcmlkVmlldyIgbXNkYXRhOlVzZUN1cnJlbnRMb2NhbGU9InRydWUiPg0KICAgIDx4czpjb21wbGV4VHlwZT4NCiAgICAgIDx4czpjaG9pY2UgbWluT2NjdXJzPSIwIiBtYXhPY2N1cnM9InVuYm91bmRlZCIgLz4NCiAgICA8L3hzOmNvbXBsZXhUeXBlPg0KICA8L3hzOmVsZW1lbnQ+DQo8L3hzOnNjaGVtYT4GBQAAAIABPGRpZmZncjpkaWZmZ3JhbSB4bWxuczptc2RhdGE9InVybjpzY2hlbWFzLW1pY3Jvc29mdC1jb206eG1sLW1zZGF0YSIgeG1sbnM6ZGlmZmdyPSJ1cm46c2NoZW1hcy1taWNyb3NvZnQtY29tOnhtbC1kaWZmZ3JhbS12MSIgLz4EAwAAAA5TeXN0ZW0uVmVyc2lvbgQAAAAGX01ham9yBl9NaW5vcgZfQnVpbGQJX1JldmlzaW9uAAAAAAgICAgCAAAAAAAAAP//////////Cw==</Binary>
+      </Property>
+      <Property name="DbOptionType">QueryAndModify</Property>
+      <Property name="MCVisible">True</Property>
+      <Property name="MCEnabled">True</Property>
+      <Property name="MCMultiSelect">False</Property>
+      <Property name="AutoGenerateColumns">False</Property>
+      <Property name="BackgroundColor">White</Property>
+      <Property name="ColumnHeadersHeight">30</Property>
+      <Property name="Dock">Fill</Property>
+      <Property name="Location">0, 66</Property>
+      <Property name="Name">MCDataGridView1</Property>
+      <Property name="Size">784, 495</Property>
+      <Property name="TabIndex">31</Property>
+    </Object>
+    <Object type="Mesnac.Controls.Default.MCButton, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCButton3" children="Controls">
+      <Property name="ClickActionList">
+        <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAAAAAAJAAAABwMAAAAAAQAAAAQAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAANBAs=</Binary>
+      </Property>
+      <Property name="MouseDownActionList">
+        <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAAAAAAAAAAABwMAAAAAAQAAAAAAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAL</Binary>
+      </Property>
+      <Property name="MouseUpActionList">
+        <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAAAAAAAAAAABwMAAAAAAQAAAAAAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAL</Binary>
+      </Property>
+      <Property name="MCKey">AlarmType_Title</Property>
+      <Property name="BindingParam" />
+      <Property name="MCDataSourceID" />
+      <Property name="IsDbControl">False</Property>
+      <Property name="InitDataSource" />
+      <Property name="ActionDataSource" />
+      <Property name="BindDataSource" />
+      <Property name="DbOptionType">None</Property>
+      <Property name="MCVisible">True</Property>
+      <Property name="MCEnabled">True</Property>
+      <Property name="MCPurview">False</Property>
+      <Property name="Format" />
+      <Property name="TextName" />
+      <Property name="NewFillColor">Red</Property>
+      <Property name="OldFillColor">DarkGray</Property>
+      <Property name="BackColor">GradientInactiveCaption</Property>
+      <Property name="FlatStyle">Flat</Property>
+      <Property name="Text">报警分类信息</Property>
+      <Property name="Dock">Top</Property>
+      <Property name="Font">微软雅黑, 14.25pt, style=Bold</Property>
+      <Property name="Location">0, 31</Property>
+      <Property name="Name">MCButton3</Property>
+      <Property name="Size">784, 35</Property>
+      <Property name="TabIndex">30</Property>
+    </Object>
+    <Object type="Mesnac.Controls.Default.MCtoolStrip, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCtoolStripMenu" children="Controls">
+      <Property name="Font">微软雅黑, 12pt</Property>
+      <Property name="ImageScalingSize">24, 24</Property>
+      <Property name="Items">
+        <Item type="Mesnac.Controls.Default.MCToolStripButton, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+          <Reference name="MCTSBAdd" />
+        </Item>
+        <Item type="Mesnac.Controls.Default.MCToolStripButton, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+          <Reference name="MCTSBM" />
+        </Item>
+        <Item type="Mesnac.Controls.Default.MCToolStripButton, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+          <Reference name="MCTSBDel" />
+        </Item>
+      </Property>
+      <Property name="Name">MCtoolStripMenu</Property>
+    </Object>
+    <Property name="LoadActionList">
+      <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAEAAAAEAAAABwMAAAAAAQAAAAQAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAJBAAAAA0DBQQAAAAhTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uAwAAABU8R1VJRD5rX19CYWNraW5nRmllbGQVPE5hbWU+a19fQmFja2luZ0ZpZWxkFzxSZW1hcms+a19fQmFja2luZ0ZpZWxkAQEBAgAAAAYFAAAAIDBENTFCNkE3QUQ1QTRGOTBCRDAyNTg0RTUzNEI5RjE3BgYAAAAP56qX5L2T5Yid5aeL5YyWBgcAAAAP56qX5L2T5Yid5aeL5YyWCw==</Binary>
+    </Property>
+    <Property name="ActivatedActionList">
+      <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAAAAAAAAAAABwMAAAAAAQAAAAAAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAL</Binary>
+    </Property>
+    <Property name="ReloadActionList">
+      <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAAAAAAAAAAABwMAAAAAAQAAAAAAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAL</Binary>
+    </Property>
+    <Property name="RefreshDataActionList">
+      <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAAAAAAAAAAABwMAAAAAAQAAAAAAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAL</Binary>
+    </Property>
+    <Property name="BHaveAction">False</Property>
+    <Property name="MCPurview">True</Property>
+    <Property name="AllowOriginalSizeShow">False</Property>
+    <Property name="BackColor">Control</Property>
+    <Property name="Size">800, 600</Property>
+    <Property name="StartPosition">WindowsDefaultLocation</Property>
+    <Property name="Text">报警分类管理</Property>
+    <Property name="WindowState">Normal</Property>
+    <Property name="BackgroundImage" />
+    <Property name="BackgroundImageLayout">Tile</Property>
+    <Property name="Font">微软雅黑, 10.5pt</Property>
+    <Property name="ForeColor">ControlText</Property>
+    <Property name="Name">AlarmTypeForm</Property>
+  </Object>
+  <Object type="Mesnac.Controls.Default.MCToolStripButton, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCTSBAdd">
+    <Property name="ClickActionList">
+      <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAEAAAACAAAABwMAAAAAAQAAAAQAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAJBAAAAA0DBQQAAAAhTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uAwAAABU8R1VJRD5rX19CYWNraW5nRmllbGQVPE5hbWU+a19fQmFja2luZ0ZpZWxkFzxSZW1hcms+a19fQmFja2luZ0ZpZWxkAQEBAgAAAAYFAAAAIEZCQ0UwOEU0QTY5NjQ1NUNCOTJEN0M2OEJFMjhFMkQ4BgYAAAAS5re75Yqg5oql6K2m5YiG57G7BgcAAAAS5re75Yqg5oql6K2m5YiG57G7Cw==</Binary>
+    </Property>
+    <Property name="MCDataSourceID" />
+    <Property name="IsDbControl">False</Property>
+    <Property name="InitDataSource" />
+    <Property name="ActionDataSource" />
+    <Property name="BindDataSource" />
+    <Property name="DbOptionType">None</Property>
+    <Property name="MCVisible">True</Property>
+    <Property name="MCEnabled">True</Property>
+    <Property name="MCPurview">True</Property>
+    <Property name="BindingParam" />
+    <Property name="Image">
+      <Binary>iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAABGdBTUEAALGPC/xhBQAAAs5JREFUaEPtmb9rFFEQx6+0EHO7mxSCRQpBsLKystZCCxsbK0sFlVQhnYJFEAKByNvnYRGwtEghYie2FqJEIsnt2/OMxN7/IM6c3+J4zt7u3L23GrgvfMiR3fnOTG73/UpnrrnmCqvu5rDbNcWlLO/fTHO3wvBn/h1fw23/l9Ln7mJq+o+p2D3ieBJZ7j5leflgyZTnEf7vlNjBDSrotVRoE0axxl2FXXuatXCfJHcvM9u/DPu4yqxbl4oIAj2GSBNHqS13xMQBoW/jPdKFlZQsJkgbRmle7EpJ4lL0kH428QsmJ4hPYt09lDGdknxwVzJuk8QMrqAcnZbM19NkUDsxxad8g5J0Soxbkw0b8yMz5X3M0NL1xqgfpXTLnaHAI99IA/0BDOx4BHvrX1dyqFpHpdZdE0x0jE1KIb4FXhDCrl7UwCPJREXgBohN2NWLbv7gBesJ38Bn2E3W8vbwlBCsJ3wDx1wbLKs1WtsLwWoiNMC1wbJavFQWgyvg0WZUoAAs/zQgkbtXvt8kuDZYViuz5UMpWMS4DYRNLTQi+3twbQirFt3I+1jRwCex5SrCptZoshO8K1hBWLWwGZeCJY5meYRGsTRje56VNJoL+PRAClZDBcIy2EvMtcGyWjxlS8FqYjTQdDlBewAnGagI3kA5hF29krzYkk0UhG7AltuwqxcF3PrLQEvgBjJT3IFdvdIX7pxkomJsjsBoI9/XkK7dX4ZdM1HSZ5KRAmxo3IZwTUVm3DrKaq7F/OACBf/yzVrHui9Jb7CAsnSiN/+JaNoiNKDcRjnTiUze+aZtwceYKGM2kdk33zw6ttxB+jASk0QEacOKjD/6icJT7CJdHFES1SZEAx9jIk1cYWb96RcwA3t8jAn7drTY+342QCO8n1jjY0zYtq+F/DChQmjtVPTo52CsuAqKA9oaPqXx/frUE1RMnch/s84114lVp/MbVy47AT2J/iEAAAAASUVORK5CYII=</Binary>
+    </Property>
+    <Property name="Name">MCTSBAdd</Property>
+    <Property name="Text">添加</Property>
+  </Object>
+  <Object type="Mesnac.Controls.Default.MCToolStripButton, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCTSBM">
+    <Property name="ClickActionList">
+      <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAEAAAACAAAABwMAAAAAAQAAAAQAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAJBAAAAA0DBQQAAAAhTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uAwAAABU8R1VJRD5rX19CYWNraW5nRmllbGQVPE5hbWU+a19fQmFja2luZ0ZpZWxkFzxSZW1hcms+a19fQmFja2luZ0ZpZWxkAQEBAgAAAAYFAAAAIDk4MDI3MjJDMUQyMjRBMzU5NjdFMDExN0YxMEY3NTU4BgYAAAAS5L+u5pS55oql6K2m5YiG57G7BgcAAAAS5L+u5pS55oql6K2m5YiG57G7Cw==</Binary>
+    </Property>
+    <Property name="MCDataSourceID" />
+    <Property name="IsDbControl">False</Property>
+    <Property name="InitDataSource" />
+    <Property name="ActionDataSource" />
+    <Property name="BindDataSource" />
+    <Property name="DbOptionType">None</Property>
+    <Property name="MCVisible">True</Property>
+    <Property name="MCEnabled">True</Property>
+    <Property name="MCPurview">True</Property>
+    <Property name="BindingParam" />
+    <Property name="Image">
+      <Binary>iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAABGdBTUEAALGPC/xhBQAAAplJREFUaEPtmD9oFEEYxQ8r8Q/JzhADYhHRRjsrQey00c5CUsZOwSYIFiJCCkEwkuLMzN4pEoQUEiRFJIgEQURU8FCUaMzMrJIiYmERsVAsjN+sb4/N3sV4cZhdyP7gEfabb9692+zMHlMpKSkp2dgE9egwk6rOpG6QllmonzKhR3bc/NCLluJCgc9xqX/EwdvrJFqLB4W7kwSlL3Ghq6r37Kw3tnSH+gDVJpKxQJpjmFIceKjHk4Cku5Wh5U0YasLE/BDGGygVg0Do26nwfyTUdO/w661oacKkmYnHa3o/SvlCi/NWS/imzMz20TmO1hha0El//muBAtqdJhM6K/WYVfUuTLFf+BrGBlHKB1qkcmXQv+p5jzB7MW8qrglzKDbKg0CqaibgmqLgL+1zj+uFHvF2G+z8Qs/wSDpYh5q1f4PQnIadX+h5Hs4EWo8mYOcX2uevtAnTmYSahJ1fAqEutw3UgbjQU7DzC217ydtz/QrNNOz8knr1/48ewM4vjsI/hJ1fXISnff8R7Pzi6M4/gZ1fHIV/Bju/OAkv9AvY+cXRnX8FO784CR+aN7Dzi6M7/w52fnEUXsHOL47CR7Dzi6PwC7DzS9/Yx8304Yv009hkAv27hFqEnX+4UPsQYpILc7El3FoK9WdY5UNQi47HQegxiq+lOd8ScnV9iU3yhH5gnbVheGhOoGSPAwdTIVfTEtrzxZ4Q20D2zBKlmECqM5nAaX1DW/7Q4r1nQ+FyBVyagUxwq+8YLgZMmnl67X/CZQtMmP5U+J8oFwcEm+W16Aitg1MsVJdoZ7lBtfu2TvqKnl+YUiwoWPOMvo2W6D/UIF3tDuf6MKVY8FF1kAs9bt8DNqg9IeMyOtp1/f1utJSUlJRseCqV312r9BD+m+E1AAAAAElFTkSuQmCC</Binary>
+    </Property>
+    <Property name="Name">MCTSBM</Property>
+    <Property name="Text">修改</Property>
+  </Object>
+  <Object type="Mesnac.Controls.Default.MCToolStripButton, Mesnac.Controls.Default, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCTSBDel">
+    <Property name="ClickActionList">
+      <Binary>AAEAAAD/////AQAAAAAAAAAMAgAAAEtNZXNuYWMuQ29udHJvbHMuQmFzZSwgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwEAQAAAJMBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tNZXNuYWMuQ29udHJvbHMuQmFzZS5EZXNpZ25BY3Rpb24sIE1lc25hYy5Db250cm9scy5CYXNlLCBWZXJzaW9uPTEuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAjTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uW10CAAAACAgJAwAAAAEAAAAEAAAABwMAAAAAAQAAAAQAAAAEIU1lc25hYy5Db250cm9scy5CYXNlLkRlc2lnbkFjdGlvbgIAAAAJBAAAAA0DBQQAAAAhTWVzbmFjLkNvbnRyb2xzLkJhc2UuRGVzaWduQWN0aW9uAwAAABU8R1VJRD5rX19CYWNraW5nRmllbGQVPE5hbWU+a19fQmFja2luZ0ZpZWxkFzxSZW1hcms+a19fQmFja2luZ0ZpZWxkAQEBAgAAAAYFAAAAIDQ5RTA0NDNEMjVERDQyMEJBNjIyMEI2QTI3OTIyRDI0BgYAAAAS5Yig6Zmk5oql6K2m5YiG57G7BgcAAAAS5Yig6Zmk5oql6K2m5YiG57G7Cw==</Binary>
+    </Property>
+    <Property name="MCDataSourceID" />
+    <Property name="IsDbControl">False</Property>
+    <Property name="InitDataSource" />
+    <Property name="ActionDataSource" />
+    <Property name="BindDataSource" />
+    <Property name="DbOptionType">None</Property>
+    <Property name="MCVisible">True</Property>
+    <Property name="MCEnabled">True</Property>
+    <Property name="MCPurview">True</Property>
+    <Property name="BindingParam" />
+    <Property name="Image">
+      <Binary>iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAABGdBTUEAALGPC/xhBQAAAk5JREFUaEPtmTFoFEEUhq+yUDDuzkkgmC6FBKwUbMVKm5DG0so2AQMhRaqUpvUyszmIjViJYJ2ksFMCwSK5YG7fSKqAaCFCmlSX9/be3u7NjcmG7NxeYD74udu3b+Z/b292b9mteTwed4Rv4XbQ+PGAN68PoWyvhAo2UZ2u9BF+boRSP+OU0UQ02vex2MOs8EEJpSNOHy1wudyzFWyTkPEqDxsRVg5uhBFsGYV+FBG8DJR+jktn0djXEZF+yqOrJ5Twqq9APAd4Vx99OQp2OFw9WMxGVpje5vAAdQUzWR5K6kne5Ya60g/vNODJRcJiWr2iInhny0nVy0MJqedsOXnRpZjLuRx8KcyOVnU6CddhmssqDg48NiaqUi0uqzg4KLeuq5VQ8IbLKs5dqafwT2c+WUpVLKfM9wWXdDUGDByLTmC2LgebiUv5BkxsJi5VQQPJLXOBGHQCBWCL5zXUBsRa/JhyhIQPvRh+TwYiuP0njQcyXqIYjUljNg2tATyaXzilRqZpPF8A5VwUN+UbMLGZkHwDHDflGzCxmZB8Axw35RswsZmQfAMcN+UbMLGZkK59AyR6/NLNiZtZPG4mA5FAwu9ePIIFitGYLHdQQ22gq+K309jcuQ+ASS4aODVNXCr9VUvj/0fTjSaauzfZuhxw0m+miSsJBd/Ztjxw4temkSthA8tsWy6B0p9thiVrf/z9r1tsWS7dV0hOl9JfodqzbOeGMbUXoNEn1L+c8VV1Gkr4KppHycOBoVH0/cF5qq//fESvqHhKj8dzKWq1Mz2+0gOMtJxeAAAAAElFTkSuQmCC</Binary>
+    </Property>
+    <Property name="Name">MCTSBDel</Property>
+    <Property name="Text">删除</Property>
+  </Object>
+  <Object type="Mesnac.Controls.Base.MCDataSource, Mesnac.Controls.Base, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="MCDataSource1">
+    <Property name="MCKey">[DataSource1].[Pmt_AlarmType]</Property>
+  </Object>

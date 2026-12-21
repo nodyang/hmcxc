@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="工艺管理/上秤罐参数/上辅机-秤罐参数">
+            <Action action="5020E03DF7414A9BB165BFAC916986A0">
+                <Caption>窗体初始化</Caption>
+                <Remark>窗体初始化</Remark>
+            </Action>
+            <Action action="9C506F6C6727434CA7D2B6C529351C1C">
+                <Caption>选择秤类型</Caption>
+                <Remark>选择秤类型，关联总罐号数据</Remark>
+            </Action>
+            <Action action="D14A66DA954B4F128DA20316381404AE">
+                <Caption>添加</Caption>
+                <Remark>添加</Remark>
+            </Action>
+            <Action action="D8225D80AC2D474BB5A79581FC09A836">
+                <Caption>查询</Caption>
+                <Remark>查询</Remark>
+            </Action>
+        </Path>    
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="5020E03DF7414A9BB165BFAC916986A0">
+            <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+            <Runtime action="C34B04360365480283D19C5603336998"/>
+        </Design>
+        <!--选择罐类型-->
+        <Design action="9C506F6C6727434CA7D2B6C529351C1C">
+            <Runtime action="D1E97555F8464685BAEBA8D458F180EC"/>
+        </Design>
+        <!--添加-->
+        <Design action="D14A66DA954B4F128DA20316381404AE">
+            <Runtime action="57E738EC623F433F87B3FDB720D679DB"/>
+        </Design>
+        <!--查询-->
+        <Design action="D8225D80AC2D474BB5A79581FC09A836">
+            <Runtime action="FD13CFA434194C8CBC85872E0EF8038D"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="C34B04360365480283D19C5603336998" class="Mesnac.Action.Feeding.Basic.SytJar.Mix.InitFormAction"/>
+            <Action action="D1E97555F8464685BAEBA8D458F180EC" class="Mesnac.Action.Feeding.Basic.SytJar.Mix.SelectJarTypeComboBoxAction"/>
+            <Action action="57E738EC623F433F87B3FDB720D679DB" class="Mesnac.Action.Feeding.Basic.SytJar.Mix.InsertAction"/>
+            <Action action="FD13CFA434194C8CBC85872E0EF8038D" class="Mesnac.Action.Feeding.Basic.SytJar.Mix.SelectAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

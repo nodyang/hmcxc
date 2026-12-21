@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<ActionService>
+    <Design>
+        <Path path="系统配置/通用配置 ">
+            <Action action="90B6FCB7EF364FBE8D7E245A0E7EA01B">
+                <Caption>加载</Caption>
+                <Remark>初始化信息</Remark>
+            </Action>
+            <Action action="7E079DB4C52643EA8068CE3545C0D628">
+                <Caption>保存</Caption>
+                <Remark>保存</Remark>
+            </Action>
+            <Action action="16EFB73A6BB14B15A62129A5CFB5AD35">
+              <Caption>PLC类型</Caption>
+              <Remark>PLC类型</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <Design action="90B6FCB7EF364FBE8D7E245A0E7EA01B">
+            <Runtime action="8DA4DB9B0F334A189B31330F6D5E7C4D"/>
+        </Design>
+        <Design action="7E079DB4C52643EA8068CE3545C0D628">
+            <Runtime action="99FAFCC58A824BFF941A31022AFC50AD"/>
+        </Design>
+        <Design action="16EFB73A6BB14B15A62129A5CFB5AD35">
+            <Runtime action="6D1A9DA7EB2B49699BC12CD17539A5BB"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="8DA4DB9B0F334A189B31330F6D5E7C4D" class="Mesnac.Action.Feeding.Sys.CommonConfigLoad"/>
+            <Action action="99FAFCC58A824BFF941A31022AFC50AD" class="Mesnac.Action.Feeding.Sys.CommonConfigSave"/>
+            <Action action="6D1A9DA7EB2B49699BC12CD17539A5BB" class="Mesnac.Action.Feeding.Sys.CommonConfigSelectedChange1"/>
+        </Import>
+    </Runtime>
+</ActionService>

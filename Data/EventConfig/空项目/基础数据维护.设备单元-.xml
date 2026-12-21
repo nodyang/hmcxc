@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="基础数据维护/设备单元">
+            <Action action="ED53E5022089475FB962D9D402B979F6">
+                <Caption>窗体初始化</Caption>
+                <Remark>窗体初始化</Remark>
+            </Action>
+            <Action action="0EAA7D0DB79B40FDB3A9B148D418740D">
+                <Caption>查询</Caption>
+                <Remark>查询设备单元信息</Remark>
+            </Action>
+            <Action action="D2563050877542898FF0B5F4E13368DE">
+                <Caption>添加</Caption>
+                <Remark>添加设备单元</Remark>
+            </Action>
+            <Action action="6B6D811109414ABAB2D2C13D6F9529DE">
+                <Caption>选择是否有罐</Caption>
+                <Remark>选择是否有罐，关联罐的类型</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="ED53E5022089475FB962D9D402B979F6">
+            <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+            <Runtime action="3920C027355A4E35A4B6094C58D687AF"/>
+        </Design>
+        <!--查询-->
+        <Design action="0EAA7D0DB79B40FDB3A9B148D418740D">
+            <Runtime action="C56A09F57D4A44B6890F6996CBEEE63B"/>
+        </Design>
+        <!--添加-->
+        <Design action="D2563050877542898FF0B5F4E13368DE">
+            <Runtime action="63107CF457F641999C31030C9ECD3BB3"/>
+        </Design>
+        <!--选择是否有罐-->
+        <Design action="6B6D811109414ABAB2D2C13D6F9529DE">
+            <Runtime action="5837606D9BFB410AB6294736134B24A7"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="3920C027355A4E35A4B6094C58D687AF" class="Mesnac.Action.Feeding.Basic.BasUnit.InitFormAction"/>
+            <Action action="C56A09F57D4A44B6890F6996CBEEE63B" class="Mesnac.Action.Feeding.Basic.BasUnit.SelectAction"/>
+            <Action action="63107CF457F641999C31030C9ECD3BB3" class="Mesnac.Action.Feeding.Basic.BasUnit.InsertAction"/>
+            <Action action="5837606D9BFB410AB6294736134B24A7" class="Mesnac.Action.Feeding.Basic.BasUnit.SelectIsNeedJarComboBoxAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+  <Design>
+    <Path path="设备管理/基础数据维护/零部件类型">
+        <Action action="0EF94730FBC04B00A2E2C62773D6B189">
+            <Caption>查询</Caption>
+            <Remark>查询零部件类型</Remark>
+        </Action>
+        <Action action="92AF49AED0BB483CAA8BAB1DE63C54B7">
+            <Caption>添加</Caption>
+            <Remark>添加零部件类型</Remark>
+        </Action>
+    </Path>
+  </Design>
+  <DesignToRuntime>
+      <!--查询-->
+      <Design action="0EF94730FBC04B00A2E2C62773D6B189">
+          <Runtime action="73EA6B00831D41218537C3A94542BD82"/>
+      </Design>
+    <!--添加-->
+    <Design action="92AF49AED0BB483CAA8BAB1DE63C54B7">
+      <Runtime action="B86D291911F54476A150EE42895E9E35"/>
+    </Design>
+  </DesignToRuntime>
+  <Runtime>
+    <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+        <Action action="73EA6B00831D41218537C3A94542BD82" class="Mesnac.Action.Feeding.Equip.EqmPartsType.SelectAction"/>
+      <Action action="B86D291911F54476A150EE42895E9E35" class="Mesnac.Action.Feeding.Equip.EqmPartsType.InsertAction"/>
+    </Import>
+  </Runtime>
+</ActionService>

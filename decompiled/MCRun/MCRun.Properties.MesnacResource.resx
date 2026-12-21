@@ -1,0 +1,420 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+<resheader name="resmimetype"><value>text/microsoft-resx</value></resheader><resheader name="version"><value>1.3</value></resheader><resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><data name="Icons_16X16_Wrench" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAlwIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAAkFJ
+REFUOE+Nz2tIk1EcBnA/hJQG+9IXQ7CRZRSmOI2pqzQtoZZm36LXmLqVLrSrhDHyEtEYhjeKKKxY
+w4YDr2yzlqll25Rgjqm0dPZuS2GzuRuik+RJx/GT8/KDA+fl+T/nnDdsXYPkAzWgMcBimVnobBu0
+i6vf3iDRzrxoaI981dShA+H1+SB68LKRxJsrv16XTLZBFWWNcrfbHzzE8MMMoUASRaLQntZIUUw9
+LiWfYXeF9XKvdyF4wJoyvqSWRKGZTDRG9GakJvMKBLzaTtLDyr8VBJaXIaDEt8loaOInspm1gkqp
+xeysE0uLAcy7/FhcCsD8y4aLJ0sKyGho+bmVAu3QRPBWj8cP15wb/tVf0OvH0d9vxMc3XcgokfGT
+Fa49pLJR5unS5ueNHRg3/obJaFld0zCN0Zga/Qm7bRaX263IaHdMpkttDFLZKCmR2n+CxaPYKYI8
+TpqwYkitg9ftwZVPc9iVJcWBqwpwexx06mtLBKlsLed8dSGlnsPuXAWYhd2I4fXgMF+Nc61WmlVn
+3Pwl69iKv+GZCruF88yAeJEeCVXDOHLvKw7ye8FpnqDjq0a2f0l6y+Tes7Jp+sy7KaTUj4HdNAGW
+ZBTMIjWOPxq2xt3qiySjm0sSGxic+jE6p+0PslptyJbbcKplCrHlAzh6f1BFxrZ2rFIbkVAzTF9Q
+OpH32YX8Xie4Ax4cEulARrYXK9Qw4u58sWZ3O8D95kOa2oXom5p5Eu8M81pXeHSRsi/m4ffAvmKV
+M+rS+8T/RLlPvRZro40AAAAASUVORK5CYIIL</value></data><data name="Mesnac_SystemFunctionTree" xml:space="preserve"><value>系统功能树</value></data>
+  <data name="Mesnac_MainMenu_Device" xml:space="preserve"><value>设备</value></data>
+  <data name="Mesnac_App_Title" xml:space="preserve"><value>密炼智能装备信息化平台 V1.0</value></data>
+  <data name="Icons_16X16_Report" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAA1AIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAAn5J
+REFUOE9tkl9IU1Ecxy8RlBCR0GPQS49qb0HgixERuSysHvIhCd80iDKioqCBf8J6yEmYc05tzGlp
+/ww1w3Qyzfy3YjmY2eb+tHRj/8+21r273849d2lu/uDDfTnfz/mecy73b568m1rvGTcndWOLpGNk
+lrQNzZBHL03kvmGCVKn6xaPXW6eKb7bvyyzPHcPEIuGFNERRRCiawLInANOSHQMmK+r6JlDeoINC
+qTMW39LkZSJbRze2QAQqgCggluTx0x+D1eGF6ZsLT4cX0NT/EX3Grzh+r2uaSnKbdI/Oyw3SPARB
+QCSRgHMtCJsrgOdGC7rGzJCm4/0Ca1JQ3XwwE5VHOzonN4CwAZ9OIZmIw7bqwcDkF3i8PnyyOnCt
+fQiF1S3zmag86uHPhKQ2w9sJHr4YZ8iCZksmKo/q1SSJ/0njfL8XJ/RunNK7UEq/p/VenOy2Q9Fl
+g6LNwhicsaCoRrVV0NAzQkS6L71FCs8ayEQpKcbqmn+DopqWrYLb2iFCVyGU4BGgzxiJpbAWDeGA
+czf7WlxAieYHSjqdsHv8OJwtqNUOU4GIcNiPQDiCYDQJd9iHvd85JjBLAhqWcP6iDaqzjlCrHSXg
+CcKduxBOguGO+JC/IgsW7WA7M+hrFGQLbnR+kAVqjoVD9DjueBD5Nlkwt0IbaO2sgYMKCrMFV9X0
+CJJAIwtwsRIeqxn5jh1MML0ibDag5AiqHr8mEOIItsqCILeHCXZ685hgcuk3jqmXWQPpFXIEFQ8M
+7BK3QxL8v7vEkStZP9Khyob1C/X6ZFnjICmr6yVlqrfkTGMvuaR8Q8qVBnKurptcbtKRivpnpPSO
+BvvP3p3lOI77C6CAhZ0mMMBaAAAAAElFTkSuQmCCCw==</value></data><data name="Icons_16X16_Refresh" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAA/wIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAAqlJ
+REFUOE+lk11Ik2EUxx+02dt0WGYk0QeDgoTqKuiqD4qgi1CZaQqVRg2NKCsT9EJJpKCLchUpmUUp
+uT7IxJgafUCOMpHK5SxNnZmCtjQ/KtGc/jq6Cp2XHXh4Lt5zfud/zvN/lSGtFeUTC8/15Sw467aH
+XBwg/O4IYcUjLLo7bo+uJ+dPyrRIdjI3se4fRJfcSKwTIt7BPrmTW+BEOxR2g3sYYh34NDQ7CCmd
+QBdfg3b4PetfwcYXsKNWAA1g/gAZrXBczo0eL0SUTIMk1DLnzhjzSz2sqpogvHKCzQKIkO57pThe
+IFGvIacTTsvJ6vCF7HmJKhlDkzmND8dYZfvFzrcQfNJFYHYXYXnfCLX0oj/fT34fnBGI9YsXYnw0
+Cdn9BHXjJ/4CmH/fQ+jtURbbwN/c4DOrUn8h175C7RCsqJgERFeirrhRBd+Ja4ICt/ej6SMEZXya
+AQnLHyTY0s/ySlgmxWueTqBCU50Ysz5izGxGbStHRVbjn96BPn1m8X9FQGob6mgLBkvf1C5ML8aJ
+rPYQWycKVNRDVLYLldmCOtWGFi9LnRZamotYWar1z9yTd6b44pz4Yp3NI7lbrahC2UFhL+rmAFqM
+fZb0TbcHuSTbj5GnO9AI6S55jS5YWzoiuVuKUBc+oy51oC52ooqHpiB+pmr0Se/QzPXMPejA3Azb
+xVxxAkkSf0waK7zkh7fZvLhXoqAHldvuhYgSnWUQXW4/6kwv4c9F7jMBiEuj3sBBgR0RwMqi79PU
+mmyoq92iRNTkyk4sArr1C806wpKyUYzlHjbUwOp7w/iZnax9MIwxr2/muFqiw6sgr8s70nVJKBrF
+UDbO4segHWpEn9I0VaQ/1szSy7I33zCktuRo+x12tUsMFlOFiq4gIKHeHpTSNOtXDjzezG+fUg/A
+iDR3wwAAAABJRU5ErkJgggs=</value></data><data name="Dialog_MessageBox_ExtAsk" xml:space="preserve"><value>确定要退出系统吗？</value></data>
+  <data name="Icons_16X16_UserGroup" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAUQMAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAAvtJ
+REFUOE+tkltMk2ccxr+AQQ6OyGmNUGJ1lljsVqgCllIotPJhW2PBA/MwNlkwDIIn9EaDU+chOjUq
+iUZN3JRBsFsMi4qnuExFN2kNsBCoW6ZTDpoSJAuJCdXy8xM/w40XXvi7eZP3eZ73f8grfDBstqIq
+m905kJ4pPsrKmd9vFe0WWXo/cq02UvRmSpY5MRhzSdYZW2RpDIe9SGt3FC0osDnz8gsWaOTrceIS
+degzsoFf8T0+TcyMtE5ZEnSWJRML7AsxZBVIRXLQpuZgNFlMsvyGHk8t+I/B4+0wsofb++b9JEvC
+V6KxPDgxE4doxdtRS3npIpQq3SlZfgPuzQH+zIJbevCYuFuq7j87N/bfc5Z4T4M5fnj7CjP/D9ZJ
+HZ6HgAtlctpWOSoI1nqDur1xRR8uOxzW8N8WNbWaSJpXp9O4NIn96nAuf66Gf76GVhEeFtLuCBLH
+wtq9mqknunZypreYo9c0/HhzNt/tUuJyfCpVu8fz3pMcNMaz/7NIqFfC1QQCh+MYC79mdV1pc5Ov
+knUdSVR7M1k7ZKa6bjrXNhRKDzRJO6mB4RqO5Kl4WF9G//fZHGj8jXlt+NLODoYKO26vZ+sTC+v+
+zmajN4+NAyIVZQkcmDsNuovgj1SpbROLFQKrDp2n9BFUdcGm1iFMx7xHBcNOw5V8VyrFFyXTHTMp
+f+VSNmXCi9qMaQw3iAzsU9H1TQLbpD0vLP8WmweWXOhjZcsQ2ce9I2NjKBZPnxnm/CRdWTlT90NM
+iL1neckohyoI3HDicy/H32QDxyw8hkKiLsNsVz9zfn6Cdm/H+C7egqAoY3cFI9Yk/Gukj9Vdg//L
+dPzFc0AVTI7tYGfw2tZLCSXnLiiX/ZIvx8bp1umv84VIQDeFF9pE/PHRBFJUjGbOAH00DVHJO2Tr
+u/l9cuy2PpWKpzFRDCg+5plCgU86nyrieBAb/fKeIFTI1ndzMShMdyUkwt0SGtHeGf5R2/3wyDZ3
+2KT2O6ER7uaQiCO3gibEyVYJQXgFeBuSmCAj4FMAAAAASUVORK5CYIIL</value></data><data name="Icons_16X16_Message" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAARAIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAAe5J
+REFUOE/F009si3Ecx/HvBak/rfZ5+miXjS6YjIo83F0kTkJ3cHFkLMKFAwdxsGRY6ToVJycXHDQx
+BHk60RBLlsnWv9Ri69P+ilXzLLR7+njqkY9ntsOydnbcL3nl97v83r/f7/CjlR/Jjs2+vF9U2C0v
+ywd2zZtdLxDczWR/K8v2trLJXg+Tb3rYxJUtSuqIx0efunZKhtGOxbSCdVmZk00SFe7umduQXr2k
+6UwTvv4GxqpASgPSBlDSXyF1mUC50I5ybcoFNbYOanz9IhvmIkN2PPqooeVhCWL4G8SngCw/RuIs
+lSnX11Yx8s2YGbFCfW+ro41aoL514UEc2B/+g8MDOg69BBIfXmDsOFVIDnjNwFboMSv0hL1OLWFD
+NW5D8blYJ3lmVYVy/Xsr1eFtyF5dg5x/bUPydQt+3CfoUYIWIagSwRghZLsFMxAUKzPR7Rg9Zvkv
+5d5GaG94qIMOqBEHasN2TFzaNPuEfeWfA20o3jGvuQxNMgNPzICp9prD+EVnmeQbXlTDzQ1PXWg6
+ZIVhBn494/5BlMPnCwLo3dEWaeq2C4UeB75c4xtiPTyKAQ7FfnPu4/E9yKMU4jDU4ZYocsDti3W6
+lPHzAsuccy0pfVpgyU4nS55ysnSXk8VOCMrgQbdv/kes2CD6Cy9z9uZzJU6vAAAAAElFTkSuQmCC
+Cw==</value></data><data name="Mesnac_MainMenu_Window" xml:space="preserve"><value>窗口(&amp;W)</value></data>
+  <data name="Mesnac_MainMenu_RefreshPlugIn" xml:space="preserve"><value>刷新自定义插件</value></data>
+  <data name="Mesnac_SystemMessage" xml:space="preserve"><value>系统国际化</value></data>
+  <data name="Mesnac_Dialog_WarnCaption" xml:space="preserve"><value>警告</value></data>
+  <data name="Icons_16X16_History" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAcQMAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAAxtJ
+REFUOE9tk3tIk1EYxj8C+yuJSJOKjCCF6OZlfmkXI/GfbC1SZ97SSlDsYhEZXZQiiuhCZRfNcFkW
+qSmVpiiaVnPeS/c5a5ui2zdnOpfm7mtuPfkdJbo98HDOgfP+zvNyzqF+157iyDlHKqKCNl5elRlV
++qwmpx9MIWuX3vhkYjI7DZX8qtHw2a3/V2KpcGdWo7Ah+pFAfVrMoGTQiQqtA0VKA3IVJpz9aGw+
+2jbBn93+p1IrYx/nyvmILNmBaqUOnCb1I3giKkCgfwC0miG0a7+hhLUhtnb03mzZjA5U7SosZAVI
+rPZB/7gRzgkLkvcmw2AwkdHhmIJeryegVkaOpwMmRL7UXiHFca/DBXfkMUh4vwCP2wrgcE79sm5M
+TwBmi4UA+vr6McIOQKocQo7chA15iiAqUxL9KruHh7h6X3I6V+B0uWAymzEyqiNrbs4BtMNfCIRL
+UscaEfdiKJ86KAmzp7X74lJnIux20josFisMJvN0gjEC4DTl+gHbdwcGBtUkQX23AhHlw3pqbwPP
+ltqyBlntcbCYXbBbnTBNWmG12AjAy3PRfwGX7hdjW8mQlYqvpydTmgOQJt5EAJxzxJcBG34B+Nsj
+EBsTi9T9KRCJHpIWrj4oRWiR2koJKujypCYaxz7wCCS/+wQONy3DO2knrIaZnqw2B76OfwOrGUav
+vJ8471UzfG4q9VTYk0C/mFoaCWIaJzuDCSRZuhrXG0/CqLNDNchCoeyDrPfztOXEXIKkIgYrL3Tl
+k6vcWuB3TVhDQ9hAY3cdjwBS6gIh6e6CazqESs1C2tMLpucT8fm7z7EiVwWf9LogAuC0Oc9PFi8J
+QUJTMOIlQQSSVMaHRqMl5gDcydUSGXxvKeB1uHHmIXHamLMuQlDFQ9TbYGwvW4vQggCszt6AwHM0
+KeYKVSoWB0QdmH+RwcLU+j+fcmi+X+mW+/7d67O99cvT9014Hh/scM/ogvepFoTe+4wVWS2Yd6IN
+c4+Imz0yGv/9TNOAJSG3/ZfOLinPRNkOj0OtVYtPyxj3Mx+lbhlNjFvKm0qPPeV/fWeK+gnU2mS9
++Bvs/AAAAABJRU5ErkJgggs=</value></data><data name="Mesnac_MainMenu_SynchData" xml:space="preserve"><value>数据同步</value></data>
+  <data name="Icons_16X16_About" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAegMAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAAyRJ
+REFUOE+dkutPG1QAxe800wXRuDgRUXDq1GSKbDHxgy6+ZjazEqORZUZNxA/7NE2miYYluoQFIoWF
+PqBQKGVU2OpGFkfWjG1BNwfGLRUZtDza0lLW0m6jjLS3tKswfl6wf4B6kpObe27Ouec+xF1fX80t
+PRq+bHHJlGUkLluG47LVFZe2cSnb3IlVdvrTslWNltGVuZRmt8y8bY/axQpKjwSG5oEL0UV+jihG
+l7h4Y5l2V5LKgRt82zvN4b5r/BpbVvoSvyg65+8Q/QtKjH6dqO6fXT4WXESnDA1jKZrGFqh3J6n5
+I07mzrKKhoOnfejcKazeFG3e2zROpLk0B/t6r8+Jz3oiCasvQ4NrgebRBcyK+pEUrWPJVfMK6vuj
+NKqAdl+aI940Vk+ansgSe7pDabH7x6BsVUL9kEQ/LGkYSWJQARX9t7A4YzT9FuW7gRim8TTNqqE5
+y+7QIh+cCElR1hWQptEUNc4EdYMJDFcluuEkH5+L4XDNcvTyDHvPz2Jyr7RL0qiaGkcWsPkzlJ+O
+SKFp90qDWtAPxZUxwSFnnH0X5/ni3M3sAeBzFbD/UpzaPyVmdT8tbkmH5zYfdk9L9QpeWa12fb/n
+Oq/ZZ3ipK8yjzSG2myaydtjR5GGjJcLr3TfRnJqlvO8WzeMLfHQ8KEVRxRX5jDVCgSHIxsZpnmu9
+Rp5hmh16d9YOu4xuiswhttiiFNsivNAxwysn59iiH5cit/x8pqgpRJFukif1AZ5qCHKf1s9O7VDW
+DpraQTbop3jeEqa4LUSJ4tauKIWVw0mx7pPe+YeNYTZUT5Cn9ZBfN8mD1R7y9v+etcPjFYM8Uhdg
+U+MUT5uCbDJNsdkeI/8bJ0Jsa9lzz5dOcr6fJLfKywOKD9VOIg642PzVAMUHrrC2aorHDvspqPNR
+qJo80RImv3KMe3d2Vq5+Z/Gy8VXxRvsZ8dYPDrHd5hBvdjjufveEQ5SdcQjNyZ9yPj2bvl8bYH2N
+j5y9FzJr37H3rdlmfe8f87/Bs1WFa8pOJdbVhhGa486s+h/xona9KO2UYtexYFb5Hyg5WCC2HurK
+zhSE+Bua4Ww0WsReyAAAAABJRU5ErkJgggs=</value></data><data name="Icons_16X16_Login" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAcAIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAAhpJ
+REFUOE+VjF9IU2Echr+iLgoVvPTKq3BXwyDDgXZTFwVCDrw1KK1gCIphljbNuclYLnQbuGWZk5Zm
+q4hcmtb+nM1yyxalZyCuP25nOZeakbnFqrdzxteFTJY98PLB732fj2Si9tlq4XAw/uIpl0yMhZPJ
+u3Mbb1rcX6S0zkzdeOzE/PpvsOvAxBpg4zMVB57zr9weu0FnW1Nh+ZDt/RSHexUYiACt9kVIGmxm
+qd7PDnL87d1PyB6GT9J5Ok1j3IXgd8A0/wvWJeC4mpkW7hIdm3fV/w13QsAlx9L71HgrKvrnDKrX
+CRwbWUOlOwGx0o9d1Z4jh4aWTYpXcXTN/oDKs7JA5+nk1TAtDb4NiPqikNyO4eDQCvZfj0BsjkI8
+EEWJdRmFmtkInadTfGr48NknX5FvWoTIuIACYxgi/oMCYwj7jBzyDRx2Sh/o6DydDrWm90BNH3K7
+P2OvNoTcKx+Rwye7M4wsLYfdlaMzO0p7c+h8M7zc5vO9RNVpGcoUdpAqBqTOy2cKpNYNUmYZJSU9
+e+h8M7xc/1d2OF3oudaPovKLNnLUUkTKzVJS2llMp+kolKrLglx9Rgan05OSm+Ttk7TOTLO8VRNg
+Azjf2Ixxuws3zYOC7KV1ZtqVHbcE+Vx9Y0q23hsRZBet/02XTj8tyGwggEePJwTZRqvtodMbGF4O
+OZhJQb5Pz9unTal2arTdQT5v6ek/IOQPNTRFjsOIXWAAAAAASUVORK5CYIIL</value></data><data name="Icons_16X16_Table" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAASQMAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAAvNJ
+REFUOE+dkOFvE3Uch++/8AVkEAJvjC9M9F/gjQFHhBcYEwhiFklcjJpo1Dfg3mgkg4khOoOTODe3
+0bFblkFgdd3W1LF1u9Lb1t5uvd712u3u2t7GbhhYg4+/uw6Mb73kyffTz+97T/o7qf/X2MnF+cVM
+elZR5iPSSjo1KebC3u/nJP/TqQvZzGDfaJs0O60wbXcyVfguYrpwRcwre7PrBdOFqxHP91Klq8RH
+U0SCDuMV2ub20b7QQvviYT5TvxfzAB8sHBQcEuznE/W86F4VeV/UXVh+6V/BR8uvcTTRwpvJA5xM
+vcx7D37kRPIQrcnDgiMiH+RM6n1OpV7neLKF1pkjHJvf/0IQ8Dc89YFt8KogrzVzY6tJmEdF59VE
+DmA37MQjBIGUiCeCxtNdqm6VnXqN4kad33J+lP1qkx1B74qPsV4nqNXwnCrPGg1Gbo0F0tS9eNB4
+8hjfdfir7rJWdujJCFnVoe4JRL8tco/isWq7QuDgbGywK96J9cUiAceHLVoHdM6OGJwbNWmN2Xye
+KAscvppxuPygyoczPp1pn59Un+4ln/4KoQBpfGQ88Dd9zKKJVy6hrNp0ptZx7RKWJTBLOLYlujKL
+uoVTtigULLYePeLmjd5Aig3KgSfupelrVEyDuVyRiwlb5AJ6wYgI8yXRhWfhjqYX8Dc36f6hJ5Du
+DwwEBC5blsazdY28pnNpwuCxrVE3NaqGxnZR48u7ayiqxlYxh5Vf4Ynv0t15LRJwZszkncEV2mWd
+C7LBG7+bdEwadEyV+HqmzLU/K7Tdc+mad/hFdbnxcIPhSiMUIN38uS/QixZz6Qz5bJY7s0ucG86T
+U7NkMirKwyXyqsq7ors7t0x+SSWtZDHtCt9+04XU3zu449U8cnmNdUPnj6zOaVnc1VhF13V0caUw
+nxb/LDwLd1Zyq9TFh7+8J+D+xCRDQ7e5I8tc7x/jaFec8dsyw7EmYQ678CzcuTUkMxFPNAVn3z7/
+1qcff8H/4cSxUxf/AWoyLinuzqiPAAAAAElFTkSuQmCCCw==</value></data><data name="Icons_16X16_TurnOff" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAArAMAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAA1ZJ
+REFUOE9dkm1sU1UYx69fNMZZut4V2rvOIbKAM6ghaiJOR9TEj77A7BiKoqBmDt1oB7JQN7Aw91I6
+dYIylRHAOA2BOCMxGXwwEA2JRkIxRoKjtmW4ud3ee5977r29Xf+eni8mnOSfnPye/3lezjkSC78Q
+t7e2kR2Lkv1uJ9nd28jexbUzQiz6FtcWHouQs/sdzv+XtT1C5oZNccmKbkFhLIHCN0NCzqFeWJ8O
+gJ0Yg/3zj7DOn4Vx8mto+98H+3wP3LF9KHyVgPMl93S2Q7J41TIoHO2H/fEeOKe+R8lguHEVDRP5
+8W+RT+zkRfbCOdwL1tVBEuOtO0d41UQM7rmfhHnecmCdPgNzdAR0iGtiAkXLFjGV87l4FO5ID6iz
+jSRzRzs5w/zwmdPCMD91Hewj3t7ebTCHE1A/HID+XgRqshfOtSnhUXmXZl8E1P46SRRtJWewWwRK
+zIKV7IOT3A53dBiwXTjMgXYwCXtgK2b7d6NoMpS4d6Y7AuPNV0nSWzeSe2xUJCiMfwcr8hJYxzro
+vT2CFbmm4zGw9mbob6/H3ImTIsE/Bz6AtrGFJLVlLRUnTgkz6+yA0bAU+QdDyKx5RjCXuyfXPA39
+gRD0h5dgqqNN8NnjY5hpepak6ZX3kDv6mYDmG5th3B+EtrIG2ea1gpUTXH3+Oej3KdDq/chuelnw
+mS8OIrtiOUk5xUd262sCWskhGMsD0FYEkW0JC1YeIb2uCUZ9ALNLqpDr6xcjpDe/gozfS1JmsULs
+oXtRUjWU8hq0xxuh13qRfeoJuKYFm1/a5SdXQ1M8SDesgqPmYc+p+Ku+DpnqAEnpGoWoLgjWs0tU
+LPz+B7TGx3BN9uByYwPSqx/F3wsqkHlkFczUJeGZ3NGFWcWPq0GeYLI6SOayWuihIOxPRoSh/Ov0
+gX2YaW7GdDjMn28QBYNELDe8HxlZhnVHCFcWLiLpyqIAmXcthlEbghYIgGI9mOdt3rgKqopcVww5
+rwwKKGBKCH/6/CRd8FXBqqkBC3EFFRiVMrSld0MPvwgzwS91cAj/NrXg+p11yFdUwpIDYP5qWAsV
+/OrxQfqhwhP/ZYFMlyplSnmrKMX3qdsr6eItt9GFm26m37jK+1SFl1IeH130yELnuWf8Vk/8P50y
+6P0zVfoBAAAAAElFTkSuQmCCCw==</value></data><data name="Mesnac_Dialog_Caption" xml:space="preserve"><value>提示</value></data>
+  <data name="Mesnac_Dialog_ErrorCaption" xml:space="preserve"><value>错误</value></data>
+  <data name="Mesnac_Dialog_btnSetting" xml:space="preserve"><value>设置(&amp;S)</value></data>
+  <data name="Mesnac_MainMenu_mnuChinese" xml:space="preserve"><value>中文</value></data>
+  <data name="Mesnac_Dialog_btnSave" xml:space="preserve"><value>保存(&amp;S)</value></data>
+  <data name="Mesnac_Dialog_btnOK" xml:space="preserve"><value>确定(&amp;O)</value></data>
+  <data name="Mesnac_MainMenu_ToolBar" xml:space="preserve"><value>工具栏</value></data>
+  <data name="Icons_16X16_Default" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAlgIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAAkBJ
+REFUOE+Nkl1oUmEYx73trovuuwm6aK27QbDqol10sWa5nEOLEVKEBdIaptN9VgY1aG5EjlRcLt1q
+jkJ3jtpcbrgo5weuNlqggz5so0mQByV059+r5+xCpW0/eHhvzvM7/+d9XsE2j90LG/a3sZzNH2XM
+nhAzQr1nBqaCTK8jwMiHJtnj7U8W6lVP9/OfV+MIRJl8YQssy+L3nyy+fE8juJyEM7iCuxMBiPQ2
+NPbZ5urVpn18Szk2f4QpEAHYAjK5PH78ymBlLYXgp68w0hE8mJzFxFwcDV3Wd0RSnWTUFy4J6i6P
+44zShdNKJ05cHcdJ+QscEQ7C6o+hiNkbKSWpURgO8q0cFt8il+A/WN5Esby2jtmlBNpNFI4qhsN8
+K4eR+lASXNC4IVbTkHbSEHfRaNZQOK92o0HhwGGhEdf0LvTa/ERg+Mi3cgxOze+YgIPFt/QmvNFV
+1F4fKhfo7R4uQacHIq0bUq0XMh1JoiOnlsZZ1WucujKGO6Z5zISTRDBcLtBYqD0kALL5v0im0jhW
+KbhlobkEagotJEULmV2iKd6FD5J+P9r6ZyBS+fDQHkN4NYVaRcUI24LdKD60xM80aioFHRbuDppv
+u8kmaEjIForVSuZvJadU60NTxzQML+NY/JwiW6gQKEfce0qwxSeoEsgfOUsCscYFWfc0LvXQpZJ1
+U2QTLlwkJbz5CgPPQogn1qsF0vvPGf4nu7KZyaLuRsVDOtSm3xDfG8s19Y0yO5Wwx8o0as04cE4X
+EggEgn9hgnImefVyAgAAAABJRU5ErkJgggs=</value></data><data name="Icons_16X16_Exit" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAPwMAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAAulJ
+REFUOE91kglIk2EYxz+KDjHNY5X6bWxuimfTojLMI0QhFQ+QTMTUNK9AjZRWJKQk0swUr3BiGmVo
+UipmeQVmmkQek2nzyntsMiud39QV2L9PHYQMf/CDB97/8/Dw8hB7EfhGPuH/cmLDp2yAcs//RLlk
+v6ec7jVQHqX9lH/NFBXxTqEOrJuTa+O6+NcqFSTbGRw2D97hKYjNqURGTQfyuqYgGlahfekvohvm
+Ndq4Lpeey2SGBma4IupBwyrwdBZ4JgPKJzUoHaHwYnoNl2u+U9q4Ls6v1uQmJiz4CttQOL6JrF4l
+sj7/t2BoBUFVo7sH/DJhHgBBTG3V9rVrUoYRE56ZTciWaJDWKUf6R8W2aZ0KZPb9gJ9oWHeDlYsX
+AA8niXnBQo++GReud2sh+LqGxJZ5JLUubHujVQZBtxLexWKKWI4K21SlxkGVHIuVm/FQRfkCubFo
+TsgBsd8AtrfrkNyziquNs4hsmkVM8zyuNc3Dv34OZ3O+UIRaEK/ZiPPBeoIf1pMCQUV4YdWNDdyP
+RJstG5zEagS0ryC0fhphDTPwrZnEufJvOFU1iTMPuukNkiI0av4xqF25ULtYYvU8D8uuNoCbJeDp
+AJ9QIdIkf+BeLgG/TAq7omE4FI/gZMUEnDI6KULhwt9ctGdh0ZGHJT4Xy85WwGkOfluTcCIIHEyt
+g0opg1n6B1gVS2FTJIFNoQTWojE4Cjp0P3GccRwUw3DRPqJaRlhYwzAkH5yiMbDzxOAVDIG7Zb4Y
+nCejsLvVsntA31HTfb0GBsqt2vTOwCBpzIB+SC64lXJ6wCDYj8U70jWrRArr5Ld7H9KJlC6FhbEp
+9IJyYFkuAyt3AKxH4h1zB0GWjMEyqVGtjetCRjeumxuZQM8vE5yKBTCFfWDSQ7YV9oNJb8C6/pq+
+uz1ghtcGWBgeCTgcVPCTXTEDkm4i6eZthf19ZKm0goypC9bG9+ZQcOU4VzQ1Z/GwP4Nu9qLlaJ9o
+COIfqXTMv61vT00AAAAASUVORK5CYIIL</value></data><data name="Icons_16X16_Load" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAALwMAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAAtlJ
+REFUOE+Vk+tLU2Ecx09v+gsSS+2Fr8IMp4vUTectw4qo10IvJE00i8goEtKpm255zpYRk+bSyNS8
+xEwtnXib5iXnZUud2vCWU8sbgk9JmvTt2fGAki+iL3zO4fn9nu/395wDD+OScUr9s3Yml9RMu1CR
+hjk1fWeSt9NynlrK+1nam8ohRkotpdqRs8WbqxwKjK1rYF3lYFuhrLIwTmagY85A0fN0zhWhZkqJ
+/mU1LMsaCgfrmgZlE8odptqh/DGwqkHnIovuJQ7tC9koH8vH36qktYa5dJgXWLQ589BDQ0rHFZtM
+6YSC9C5p0L6Yx4c0L2Th1UieYNtTmZ1D/exDtLn2zO/ufWnPJkzJWBbp/srxxbZ5FqZ5BYptBwNe
+WFnUfclAs5ODiZ7ATD1FI1mEKaaPDrponachi7kwzj6AziIXbHvSDchRMX0XDc4cNDpZtCxw0H/K
+JEyhTU4+fGOhG0rjKbaqUNT/WLDtietK43nSmw5t3z00U0/BoJwwBpuS9K3o6WQlrlfGYmP9u2A5
+qLXVDSRWXUX1jBJdS4XQDykIoxuSk/yJWKTYRLhsdoNEEwj8Fhz7tEEI/B+dxCWzBxIG/cFSz9P+
+dMJcLA8gicO+SLQEI3U0DOcbjyNEJRVsexKrfHGlzRu3bTIk9AYjznoK50rEhIksFpE79lDEf5Qg
+eUCK+5PhiDa5I4o7K1iBUHUQLrR7IfUzNVukiO+R4CYdJtP70YAiMbk1GoJrliBEv/FBwHNPSCu8
+4KY+jDBVGE5ninFEewghFd7wN3giqsoHcRYJkoZDEW6gJwgvpAHjMsjeuaN1okmYuautX1vY3tne
+XQj/pWW8CdJ6dyTZwyF7RgPCCsWbN+yRtHgUrbT5L7kCgurckDTqCvDfZIK1fjspMxFIpt8XY/KB
++LUHzlTt55iAB9+LMZ1AkiMUybMRCNKKdvgbGcj6bckKAvA/BLIiep0Z5g9ue+L2bdAOOAAAAABJ
+RU5ErkJgggs=</value></data><data name="Icons_16X16_Hint" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAkgMAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAAzxJ
+REFUOE+VUltMU1kUPZURQbE4CjoRRRMfk8iHMXxoxIwaZ5LRDz98TTIGNSbGxMT4NmqjQsDRUabj
+gzdUqFrBV3iYKorGF6Qi+kGgtL22tLe1vb1Ui/eethTauuZ4w8d86krWx9lnr3XWPtnkK1beEztK
+OWlYZ5dotUWmtZxMG/gINfBh2uCJ0Dv+EVrNUVppkWiVTaJl5s/Dmx76OxTxohK+O4Ev4MIJvAvG
+0S/H8TQQQ0HHIIpfB1H0QsTeejNM7K43BJg+xvBuKI4EgNWVA91kd5uI/pEvKHdGcdsXQ6GVYter
+AIZCo6wFSqNDoNist+GSLYQafhja92HcHxxFwdsAyLq7PvmZFIeej6JZGMWRtxJeumQIQ1Ece+KG
+PUAVoxaTB/mtPG4FRlHhCKHRF8WGB4JM1jZ56cNgDDXOCOo9EZTbw/jzqR/7uoLY8/oTSjt8ikFr
+1wf80exCvTeGEpZS741gTeMHSjY+8NN7YhSlLFaZIwzdQAQN3ij0wgjyjbwiRiKO/IoenO+T8I81
+hOJeGVV8GL9ed1Ky9q6XNrA4uoEwalwh/NXPGiwUy2640ekOM3ECG+r6sLWTfaqNQstJ0FolXOFD
+yKtxULL+Fk+vsjibXwTwi1HEz80i0vQC5hY7lMcft/MgB3owpyWIrGteLGn0Y43RjyJmsFJnpyT7
+LEcXNgeQqRPw01UBs+p8yDaISD3UC7LjJciq+0gvsCCr3o+MK26o/3Uh9YILGXUC1Lu6KFEfNcvZ
+N0VkVbuRVevBzCoPUrRurDjDwcR9xtkbNpB8EzLLvZj6txPTGKeecSL9soAJv7fLRL37DWbeHkLm
+RebK3DNKWGTNe2y7aFVGMPd4QHKNmHLBg8mn7Egr4DDphBVpJSLG/9YCMn7xTU36cQt+vORD+jke
+ajZ7SqEDMxi3FJmRs/M5VPv7MLHQiRRmnHKMwwTNAJK3d0OVfU6jrPO42dqTSbmG1uRNrwYnneAw
+8bSLbVg7SE5TE8lrM/6w5Lpx3IIyo2phhVE1/yvLHqnmVZ5UxP9H0upHhmSNF0nLDUiadX7eWPnb
+oVra2qlaXAuiPpQzVvpOTD/cRjIO5o2dvgGE/AdyxGDzIHkxsAAAAABJRU5ErkJgggs=</value></data><data name="Icons_16X16_Home" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAaQMAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAAxNJ
+REFUOE99kl1sU2UYx18TYvTCC2800cAuGJr4EW5MjJqYSIR5QShDMDoWJahogJAYUcqHAxaXfbG4
+gGObCXSMrV1hMJcBQRiIF+BQu3NKa0871q7b+rGetjttTzu3SPfztDYxRuGf/PM8b/L8f+/7Jo+4
+nx7eefuJ+pGkuv1KNFY4P7X9xxdfPXDjy6c/HtpcHHiQHjHLZW2jmmbXoTkBL3cF/aa6ESeEaOm+
+Qmns//X4Yc+y404te0KDPUMyB4dG2SCD+VYaSD8Y8GTTeFm7M6U1R2HnoJuujnZ6vmvnA6uDlRcW
+UMLR+wPKvp1cdtSZzu71wdZ+F8ePtGA9baOnx8pgt4WKU78j2mao6hzJi9VnXijF/tbzXTNLW+W0
+tvW3RTbbnAzZbfTZ7DQfaaW+sYUbw8NIN3/ilU4ZcTjCkj2O5KNvdS8thquuag21joy+dngOU7fE
+5bN2nJLMqdN2amq+Zt/+Q1z64To+j5sp16+stvkQTREe+vy2vuS9wQZRfW029NLALKaTEtcvfI9L
+knCM3kF2upFkF9IdN3f9AVxuBb/iIRbwsHbAj6gdQ+z+JVR8xXO9CTySA8VlBN0eFN8Y/f0DWI1v
+9NnP0H9ugMBEEO/YOJHJCZLT44iKs7liuKByi8pdrxef4kVRxohEY1Su30j58nJWlD/Lhsp30bQU
+weAk4XAYNRpBvGFNluIGoEsl6Pcz4Z/AH5gkqWns/sJMZeXbbNz0DuZ9B9CzWcKRKHFVZTYZNwB9
+8VJciOUnY0RCU4SnQ0yHQ2R0nYOHaql+fwvrTOsx7/2KP+/lSSSTpNNpsrkMYpXt34C4ajiuEjNu
+mJ9foLHpGz7ctoOq6i3U1TcaWwiZjM7cHzmjW0S83vsP4BnLDGRTkEuxaLgw0HnsKLu2fcJnn+7A
+0tFRBMA9w/li9x/A1NwCwcw8Ad2oxpzl3EX2N7ZhbjjGifMXkbNwK57nZiLPNaOKN22JUlyIjxzz
+FLzp51x23XBaX3M5pZuuZvWKSzn9tfMZVvbGeaw1gKjzImqMla5RClaFEOIvyslbb5/O5NsAAAAA
+SUVORK5CYIIL</value></data><data name="Icons_16X16_View" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAuAIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAAmJJ
+REFUOE+VkF1IU2EYxw92041QEERdSCRoISOhiyIigi4KBC+KPgaFaEZqtg3R0qCItC7sYhm2nObE
+mhVpq1A3tcksbXPOL8pRsyy3KW1Nne7snM2znf17kZfkEJX94L153uf3f573Zf5Gf69tm7HDqta/
+dHAtzwfZ+kf9UY2m82mDWn+ItvyZNz22vU9eOdA08B11A/Oof7eAO70BVL1wo0JtQWVJTSlt/Z32
+NkvyM4Md7Z94mFxLaBv2weoJY8gfRr83gqZhFpdvdUOVX7WHKlL02o7m15MLGA3G0fc1hPEfPKxu
+FvOiCG9UwKAvgrtdPhQW1OqoIqXhgfHtZAL4HBLgYgVMczFYvWHExARiAMYCHFqdIopLdHGqSGnU
+9Qz5SeNsOAYPJ8AfEeEJx2EnIRbypL6pILrdQHHZQ44qUiqvtzjiJCAkiAgux1eC/FERU2Qb+ywH
+48QczDNAbsG9KFWkHJdrlL4gRyIALp7AAgn5ForhI7sMk3Me5i9hGJwcDhxUGqgipfaKKv9qtZ3o
+4krIHNnETf7jwyIPhy8KF6nJC7WQpWenUWUV/w1mHC1bYO6yQVHaCl4QVkJYcgLkvI8CpwvrkJpy
+JIcqqzgvMnY4TwExMxZvb0TeyTKFbNd5fZGi1l1+8zF7Vqn1Zew8YUlNOZxJlVWsucwIXOfIDD8i
+7VmYucDY6RWTKZOvT99+dGtaavYGWpJiOkYme64ReRp8cwbaspgRevVvTHKmC0vNRB4DX7MZ9/cn
+/Zq8Jhrz9gETKojVm1CxI2mUltfOmSJDzqXdyXx5+rpOWvoPGOYnnlqjwoDFMa8AAAAASUVORK5C
+YIIL</value></data><data name="Mesnac_MainMenu_Help" xml:space="preserve"><value>帮助(&amp;H)</value></data>
+  <data name="Mesnac_MainMenu_File" xml:space="preserve"><value>文件(&amp;F)</value></data>
+  <data name="Mesnac_MainMenu_Exit" xml:space="preserve"><value>退出</value></data>
+  <data name="Mesnac_MainMenu_View" xml:space="preserve"><value>视图(&amp;V)</value></data>
+  <data name="Mesnac_MainMenu_Tool" xml:space="preserve"><value>工具(&amp;T)</value></data>
+  <data name="Icons_16X16_Ok" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAOwMAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAAuVJ
+REFUOE91kllI1FEYxW+UtgwmqdGIOi65pORGiaZFUiFj6YgpNbmMG5Y9SKZRYQ/WQxFhRJQLgqU5
+6qiZlmk2SC6IFeVuJq4zmsuMEiKalcbp//1nEkQ6cODjO+d37324bIMkTMySWK51irHG7ZZokUwz
+7fjsv5IxQyZlSlmpD+rVGZhDGVbwljfNtKOMOnx3nZKYAUtk2qL+ZMz/qcHYkhzvNZlonclEy/Q9
+tGnuY3SpmM+oQ12eWVMUU5YO3cDMajVqJ6+ifCIeJSoZStQ6F3Nz9dR5VE1cgupXKRTD6SBGB8ew
+gKRqCdSrCjxTx+Cp6iyKVJGQq6PXXDEZh5xhCWKVYqS0RKNRmw1iiGWb0jbn1U7cQdl0POTj0SgZ
+j+VujeFdzN1eOZmArMEgyN4EY3JeC1JiQxxejN0EsczlrrWmduEyFN/ikDUUxEGRKB6Ng3wkARXj
+CcgeDEZsfQhmFr7z8NSCFsdrXFAznwximcdDi+WGxetIbw9ERuMVBNW54kKvPVIH3BDx2RzSWjEP
+/YM9Sx0R2+WAdz+uwY1j2eEC5+VCbSKiXkn5Atn99U54NDIE1vlibnFhDT6g2IsjzVtxccAeL+fT
+4JfvvMz251hqUtWucFVY6Mo/dWX5lzLM6p/dO9uFgxx8rGUH4vuFCO80RZraA265lhomfLAt73S3
+EJJPZhAVCHSHrHDUb57lD/PiYN8mAc71ihDWaQlpjwihnUIQy3bdFgQcVe5BxIAtAtpM4agwWfds
+n3JHHGoyQkiPDQI7RAhut4L0qw2IIZb/ClaPBcpgLjzTZwfxx91wf26Jwp58BFR5w6/ZDJIea5zi
+8pPt3Au4g6hLDA+TRI8EBvsKjbSSLhHC+2wR1mUDl7ot8G8V4mSHFU58ECK024bPqENdYvS4TnZ5
+2w2dnhgp/ZvNEdRhDemwPaJGnHjTTDvKqENdPbZRDvkCsWelca5XtYnGu850kUwz7SjT1/Ri7C8B
+4iFORfolbwAAAABJRU5ErkJgggs=</value></data><data name="Mesnac_Dialog_btnClear" xml:space="preserve"><value>清除(&amp;R)</value></data>
+  <data name="Icons_16X16_Display" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAYwIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAAg1J
+REFUOE+d0m1PUmEYB/D7i/UVepktAQ+DbIWbLJsrLKgAmSU+xYySgogts5nOJedwADk8JE5t0ZvQ
+tTVYOkjQJbcetzb6d+4DkjXexLX9dt3X/fDfeXFIUlrVKtAhjgWg01qJZ0DisXSNDRcdgf/CKiqm
+akSMJCgbtPYgeqMVXAsXYRJ2YAorWP/LN+jFinqXVYRfoUQIR1sBg+kfsMRKGJLKsP7jjmJIKmFA
+OmwF8MsiJUtLfCtg5IMM1/sq7JkqbiX3cCOxh0EF6xZltqcrcGwctwIWF3lKFubfUfxsbJqzMgz8
+dxgjZRiFMgxnsNnIl8El5EaAfIi52QVKZkNvaHW3iAu3vRjYrKNf2sf11EF7yX2YN36pd6s7BQR8
+Lyl58TxEi9t5nDfZ4PwCWNYprJvH7Smfb9uCerewlYd32keJ74mf5tbX1E1XAbDlZNz7dNJe7gT2
+r42Aj2urmHR7KPFMPa6lMmloNVroNTpwSue6NaqeptOZ0zA66DQcJCkJl/NhjUyMeeqReALLgggh
+GlfxkSjCYhQ8w9YK1k/P2czYrM46MfX2n1OgQ32kXVlv3oUoxPAq9Br+Z0EEAyH0XTGjedy+OI1h
+ZnrSK9+3OY9KuyX1Rzlb+c/bcNiGj8ZHp+Turp6Z5rM/dVl/NTs/9xaM76kfY6OP8MDlVg07RjDu
+nmi51MVlG68I+Q2x+8fhrl18DAAAAABJRU5ErkJgggs=</value></data><data name="Mesnac_MainMenu_ModifyPassword" xml:space="preserve"><value>修改密码</value></data>
+  <data name="Mesnac_Dialog_btnAdd" xml:space="preserve"><value>添加(&amp;A)</value></data>
+  <data name="Mesnac_MainMenu_About" xml:space="preserve"><value>关于</value></data>
+  <data name="Mesnac_MainMenu_mnuEnglish" xml:space="preserve"><value>English</value></data>
+  <data name="Mesnac_MainMenu_mnuLanguage" xml:space="preserve"><value>语言(&amp;G)</value></data>
+  <data name="Mesnac_MainMenu_FullScreen" xml:space="preserve"><value>全屏</value></data>
+  <data name="Mesnac_Dialog_btnCancel" xml:space="preserve"><value>取消(&amp;C)</value></data>
+  <data name="Mesnac_MainMenu_SysConfig" xml:space="preserve"><value>系统工程配置</value></data>
+  <data name="Mesnac_Msg_PleaseSelect_Text" xml:space="preserve"><value>--请选择--</value></data>
+  <data name="Mesnac_Dialog_btnDetail" xml:space="preserve"><value>详细(&amp;D)</value></data>
+  <data name="Icons_16X16_Danger" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAMgMAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAAtxJ
+REFUOE9lkllIVHEYxS8hOmNuhbk7juaoqYmMoYyaOa02LVoKlpiJiqRYgRSUJaIp40K9BBbiIJQW
+FC1kmVgPLQ/heygGhRYSNy2duXPnzurp/11vL/nBgcP5zu/Pd4fh/h8xz2ha0RcO/zlezi+XV9pJ
+v0xlPJ+dP2zNLTYptY0jGkvUVv3uKWt9A8SHd+GaHIF7/A4844Nwvh7B6tggvtfUYDHLMOU0mtQK
+tj6rew6qrNlFi46BLrjfjcJtuQ7nrRasffssi7yXZb73o/hhbsdcRu6itPeISsE5bkVfNOns74T7
+UT+k7kaI16rg+fgC/4Y8ZVJPI/D4JubbL2EhyzApw3yesUSsrYN7tBtSRy0rNcNx9TS8nyYUHPBO
+T8HRcRaSuQVSZx18Yz2YrTyFJcZySwWHLM6eVkg3GpiaIPVehONKFbwfxhWcXTAxBrHWCKntDLuw
+Cd6B8/jddxlfDfss3PLRMt7VdY4t2Ott9XDUm2DPi4FrqFfBIXshMwx2YyrsxSlwVhggXKjA/OFj
+PLdcWip5elvgqN4PsUjHYC2EtBAG9Sk4PdCnPJDOHkiDPT8Z7uIkzMTFStzP8pOSqzQHtqxoCHlJ
+EApTYNUFwznUr+CQPWVCQQqEfB1sTJ4DOzAXES5xXxITeZdeA0G/HUIO065kWLWhsFeXYs3nlUWe
+MtpRx5aTBI9Bh5mICJ6bDgyxiBlaiFns9EymnYmwpcbCFqmGo+aELPKU0Y461BUzEjAdtMXCvVWF
+lCzERcGTrmVnamBLScBqaADE1mblAyB7ymhHHeoSQ6z8X3ilDpm0xcfCnahhp8Zj1W8TXGazgrMf
+kXnKaEcd6hIjwzRPVZtVLwODF4XIaPhiNBBDt8K6LRquJ89kkaeMdtShLjEKvj73/QPV9wJUU7Oh
+4XCERwFBYQDnty7mKaMddairYBvntl+A6YG/evi5Koh/ow62k8hTRjulpgzH/QWoKTDVVvn/jgAA
+AABJRU5ErkJgggs=</value></data><data name="Icons_16X16_Delete" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAuwIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAAmVJ
+REFUOE99kt1PkmEYxt/zNvsQw48IAVELLUw0xGCC7yvMcqUkRQtJIvs4YBYtG7g+/gIP6h/opLM6
+abVmB22ttQ7KreXWPCgKEcOP8fK8xOnVc7/OWonc271du+/rdz+fAoUs+cCC57De1A61UCHIw4JB
+yKJvw7vuFvFrJonSwwSUZBwrFYZQT5mOo/QggdJMAsQKa6IbxRt+sKiI4v0o2K0YsvtbtgxZNvOV
+p2+ieI97ohKUyRGsup0Q0g1GrHl7oFwdBIuIUBJhyLErSOv/Dkmb2lBIXEcxeYF7+lXv6oAd6brG
+Dc+32kbkxKNgFwdQCPVBmTqPPN9JqtWKlPkQ5NuTKE6F1B6LSPjp7MRXreHfXS7wIcueLihhDwpB
+J5TYKNjdONidONeBjdqYBxlHBxb26svf07xWj4yrA4WzLsj+HrAxCSwsce2AfMaFRYcVn2u2gTdj
+TqNDtu8I2OljkE/ZIZ+0c92LnGTDXI2uMkzxgV9YblhCYagL+RPdaspcrwx78NFkqTzgnaEF2csR
+sEA//yhWMJ9NzTzpUQ+WJsbxtt5YfsgbQzOWrl2CEvBCdvJnc1uR6baoSVp28k8UHMT3cAiv6/57
+gVe6JixOcNjvQ952AKz3MBYszZitrleTNNXytlYoI16kxsOY5YwKv9hnxI9IBMpxEfl2buxsw5dm
+E57tqf2zCmmqUY88xSGvyhArvHc4UfLxD2RugmI5iHmDAU92arack2rUIw95iSFWeF6vR85oRsHU
+gk8Nejyuqi5/STyoRx7yEkOs2nhapcHL3Vo82rFrW3gzyENeYgRBEH4DWjGXiciZGLcAAAAASUVO
+RK5CYIIL</value></data><data name="Mesnac_MainMenu_Option" xml:space="preserve"><value>选项</value></data>
+  <data name="Icons_16X16_Cancel" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAArwMAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAA1lJ
+REFUOE9Vk1lMVGcUx+9L+2CDoki1DOOsiMMiikJA2xojTY2GIlqKiEJQYGYYZcoyCqbumphIDBhj
+26R94M0YN9q06aRp0RrUsKmAu0HKJsis9565d0Sdf7/7oQ89yS/nfGf5n3u/myuoRq5qN4OoxkG0
+l/m63e9gZw6La5mv302SCjsz3HxYrHe4ldYTkM9+B6m4GCGXHeHW41B+PAzlh0Mc+fuDkH86gtBJ
+F6TS7Qg1N0L5+QgCtXa3KhCRW/YjULgNyvnLkGr2QbSVQj53AKHTjYwGLk6H9iBQXIpQ01kEvymC
+fMqlCkSEQI2d/Nu3QTp1BqpFAkEEbE74y4shn9kPVVx0WeHNL8Cr9hu8Rzl/hS3cCl9VBQk+p5Wk
+o05MFZVAaf+HN7wNivBUVsNv24FgbTmmCksQvt4xU2MLPN/uRdBRBt+eShK8jgpSWhogNloxvqkA
+8s1O3vhmYhLj+Vsx/nURpgeHeO5tSMak3QlPaSGUpnp4bLtImLKXk3KyDnJTA982tDEfSt99PhB+
+8ozzPh4uqcDLkkLI7DLlY05MVpaRMOmwknK0GmJVAaSd6zGxOhl9OiOkrh4+qBqxuE+rx2iaGdKO
+HIiVWyAfqMILWzkJI1+tJ6lgNfwbV4A2Z+F5kg5dWgOo+/8CPXoDRtKNoNwM+HLSIOZm4t8NX5Dw
+NMlMUl4mpE3ZeKSNRXfG55CfDvJBsecOpN47PJb6B3DLYMJIih705UqIOcvxOMFAwpOURJrOy8LA
+oo/Rkb4Kr7xePhDovYvrOj2uaRdBHh7muYm2X9E+NxZjqSYoa9PxYHECCY+TFtNDsxY3PluH8Msp
+3jhy6QrcGi0GWf5h/AL8vTKbCft4bfTCRfyl0eFFSgIemMwk9BmN9OfsaPSfbuENQxcu4Zc50RjS
+x4Myl4Ey0tAbFYU/MrIQ9nh4z01rFa5FzUG/jr3CfaMp4k9ORNu8GLSzwtU4DYb1OtDSVHiTlsBn
+sYBSU9AZNRu/fboGvc3NaIueBx+7j3saXUQVcL9OXQq/yYzfP/wIY+xzTVuSQeYlM5gSQcZEvEmw
+sCeJwdUPZsEfZ8Brg0UVmPkjuxZq3QzqXhhPXQu0dDtWw4ij2/MZLL41f4bO2HjqiPmEewYbFoT/
+ALC/rvqOvHcSAAAAAElFTkSuQmCCCw==</value></data><data name="Icons_16X16_PlugInList" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAqAIAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAAlJJ
+REFUOE+Nkd1LU2Ecx891f0cQ3QbRdRR10U0X1oVEkbjW8mCUFJSsonDTtsxh0jLDjUDwpVoOXW7q
+0WQz01pZsgmZ2FbO6XLb2c779u3ZswnFWdEXvpwXnufzfM7vMDtxvJwpugIL0mPfHN81HOI7h4O8
+ZXCaN/dx/FnHAPaxnagsrR73xDx2Iooyvq6nMRtZhScYRcvANEqQozfcf4d0+2Yr2wmgAKgFDanM
+NlY2fqI/+BltQ+MYmYtgf9Oj6pDu0TBkfhWKlUEmOQWj/S1qrw3jVPMoDpx2omdsgcJd/jCOmF3Y
+e/7+rsrWcrpG3tAFv0eCBkmRsbgSR3/oE3hRwFI8gaYnPuw22P806fAuQOXXqAGfmMQlxwdcsBOT
+uxzqLQEcZvuwp8aJk9cH0e6Z0QMsfeP01CKpRu9KKT0Rk6KCnCTg+2YKX2JJ+N5F9QCze4xML0YN
+UkkOFx0fwdo4NNpfk06h3hpAzZXnuPc0hOX4lh7Q8MBDT9sWikgLKnKyDE3RiEPZohRekMgcZPxI
+ZfUAo5MY5KPUIPHNj4b29zC1TqLRNgPWEcRl0ro7HLo9S+QAQQ8wVAwyxCBLmpNVSKoEpaBCUVU6
+DlUr28S2MnqAyRkAcsvUYIMYsB1hmNo4sOT7WdsUncWZ2xPo9UaQ4vN6QJ3jBaWXDDJCAXlZgayW
+K2oqsqpI3kl0IvHNKgYnrEPk/61Tg614ACb7PIxk8sZWPwyWVzjX4kNtsxc9zxaRFqsYHL/pogaA
+XLn+OzrAsVu9OHj14X/1UJOTlmEY5hcXYXvERS07YAAAAABJRU5ErkJgggs=</value></data><data name="Mesnac_Dialog_btnRemove" xml:space="preserve"><value>移除(&amp;R)</value></data>
+  <data name="Mesnac_Msg_DataBaseConnect_Error" xml:space="preserve"><value>获取数据连接失败，请检查数据库连接字符串是否正确!</value></data>
+  <data name="Mesnac_MainMenu_StatusBar" xml:space="preserve"><value>状态栏</value></data>
+  </root>

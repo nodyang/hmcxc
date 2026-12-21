@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="工艺管理/密炼条件">
+          <Action action="BA5A159EE3034574ABC2B8B10DEBE118">
+            <Caption>查询</Caption>
+            <Remark>查询密炼条件</Remark>
+          </Action>
+            <Action action="2712DD187C764FF5B597A060FAA647AC">
+                <Caption>添加</Caption>
+                <Remark>添加密炼条件</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+      <!--查询-->
+      <Design action="BA5A159EE3034574ABC2B8B10DEBE118">
+        <Runtime action="99F6C62B796A490DA0B94BD9FE84B3C1"/>
+      </Design>
+        <!--添加-->
+        <Design action="2712DD187C764FF5B597A060FAA647AC">
+            <Runtime action="688C1C8E3C964E1281BB79430D09DCC8"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="99F6C62B796A490DA0B94BD9FE84B3C1" class="Mesnac.Action.Feeding.Technical.PmtMixTerm.SelectAction"/>
+            <Action action="688C1C8E3C964E1281BB79430D09DCC8" class="Mesnac.Action.Feeding.Technical.PmtMixTerm.InsertAction"/>
+        </Import>                                                
+    </Runtime>
+</ActionService>

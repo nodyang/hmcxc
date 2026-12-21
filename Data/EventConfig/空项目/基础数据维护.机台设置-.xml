@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="基础数据维护/机台设置">
+            <Action action="C208BBF4F1644116A212392A094D0BB6">
+                <Caption>窗体初始化</Caption>
+                <Remark>窗体初始化</Remark>
+            </Action>
+          <Action action="0DC4A03855FB4574A758DA2719C1FC32">
+            <Caption>取消勾选</Caption>
+            <Remark>取消勾选所有设备单元项</Remark>
+          </Action>
+          <Action action="6DA00AE223FD46A8948DD9CA55305BBF">
+            <Caption>勾选所有</Caption>
+            <Remark>勾选所有设备单元项</Remark>
+          </Action>
+          <Action action="71A9E1051FCD484296A7000B498206F7">
+            <Caption>添加机台配置信息</Caption>
+            <Remark>添加机台配置信息</Remark>
+          </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="C208BBF4F1644116A212392A094D0BB6">
+            <Runtime action="5344F2143F7D46A085AD2AE50DDE0A3D"/>
+        </Design>
+      <!--取消勾选所有设备单元项-->
+      <Design action="0DC4A03855FB4574A758DA2719C1FC32">
+        <Runtime action="8FA3910FFA9244809D318D04BB595826"/>
+      </Design>
+      <!--勾选所有设备单元项-->
+      <Design action="6DA00AE223FD46A8948DD9CA55305BBF">
+        <Runtime action="9E1DF5DC6B7A4A07831C705BE3EE7437"/>
+      </Design>
+      <!--添加机台配置信息-->
+      <Design action="71A9E1051FCD484296A7000B498206F7">
+        <Runtime action="C762E7C6D3224E32AC53F1DE9F12AE08"/>
+      </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="5344F2143F7D46A085AD2AE50DDE0A3D" class="Mesnac.Action.Feeding.Basic.BasEquipUnit.InitFormAction"/>
+            <Action action="8FA3910FFA9244809D318D04BB595826" class="Mesnac.Action.Feeding.Basic.BasEquipUnit.ClearSelectAction"/>
+            <Action action="9E1DF5DC6B7A4A07831C705BE3EE7437" class="Mesnac.Action.Feeding.Basic.BasEquipUnit.SelectAllAction"/>
+            <Action action="C762E7C6D3224E32AC53F1DE9F12AE08" class="Mesnac.Action.Feeding.Basic.BasEquipUnit.InsertBasEquip"/>
+        </Import>
+    </Runtime>
+</ActionService>

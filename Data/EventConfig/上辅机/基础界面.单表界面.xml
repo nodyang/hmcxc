@@ -1,0 +1,114 @@
+<?xml version="1.0"?>
+<ActionService>
+    <Design>
+        <Path path="基础界面/单表界面">
+            <Action action="DBFCA530635C476CB681C5DE4BB367A1">
+                <Caption>界面初始化</Caption>
+                <Remark>界面初始化</Remark>
+            </Action>
+            <Action action="8D25ED7CBA574DB3AC420685312DAB9E">
+                <Caption>添加</Caption>
+                <Remark>添加信息</Remark>
+            </Action>
+            <Action action="58FA0BA53F864AE8880040CEAA3C6471">
+                <Caption>删除</Caption>
+                <Remark>删除选中的信息</Remark>
+            </Action>
+            <Action action="2C9BF2E5DBFE4E32B44E102189802BBB">
+                <Caption>修改</Caption>
+                <Remark>配方管理中的条件信息查询</Remark>
+            </Action>
+            <Action action="CB8B62D709154D13914F39BFA425A23C">
+                <Caption>查询</Caption>
+                <Remark>配方管理中的条件信息查询</Remark>
+            </Action>
+            <Action action="621685B8B8A640CE882035C7D5747382">
+                <Caption>清空界面</Caption>
+                <Remark>选择表格中的行</Remark>
+            </Action>
+            <Action action="2C47F20A8B7C4659B0C1D664471DB345">
+                <Caption>选择行</Caption>
+                <Remark>选择表格中的行</Remark>
+            </Action>
+            <Action action="AC10E82EFE6D46F6907A1856FCEC17F9">
+                <Caption>上一行</Caption>
+                <Remark>选择表格中的行</Remark>
+            </Action>
+            <Action action="877B262A6BA34ED7A67F3A29BB226B20">
+                <Caption>下一行</Caption>
+                <Remark>选择表格中的行</Remark>
+            </Action>
+            <Action action="F5311D3581A24FAAADDC2A766071BEF5">
+                <Caption>第一行</Caption>
+                <Remark>选择表格中的行</Remark>
+            </Action>
+            <Action action="402F2CA5D75F4CD69FCF78B69E352F78">
+                <Caption>最后一行</Caption>
+                <Remark>选择表格中的行</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <Design action="DBFCA530635C476CB681C5DE4BB367A1">
+            <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+        </Design>
+        <Design action="8D25ED7CBA574DB3AC420685312DAB9E">
+            <Runtime action="1942F1734E274046BBA560E773432C57"/>
+            <Runtime action="5C4594487EC14F349903B3996E767846"/>
+            <Runtime action="842B6C9F69CF41BFB0CCFC4D45FAC80A"/>
+            <Runtime action="7A1A74C2B7A24E4CBCB6FEC66381CDF7"/>
+        </Design>
+        <Design action="58FA0BA53F864AE8880040CEAA3C6471">
+            <Runtime action="D5C76AEA0E7243CE9DF395A58D518BF1"/>
+            <Runtime action="5C4594487EC14F349903B3996E767846"/>
+            <Runtime action="842B6C9F69CF41BFB0CCFC4D45FAC80A"/>
+            <Runtime action="36C9248482B4430D9C1F5B8043A3A83F"/>
+        </Design>
+        <Design action="2C9BF2E5DBFE4E32B44E102189802BBB">
+            <Runtime action="F76269B481B24C7AAC24283C1BDC1476"/>
+            <Runtime action="5C4594487EC14F349903B3996E767846"/>
+            <Runtime action="842B6C9F69CF41BFB0CCFC4D45FAC80A"/>
+            <Runtime action="36C9248482B4430D9C1F5B8043A3A83F"/>
+        </Design>
+        <Design action="CB8B62D709154D13914F39BFA425A23C">
+            <Runtime action="5C4594487EC14F349903B3996E767846"/>
+        </Design>
+        <Design action="621685B8B8A640CE882035C7D5747382">
+            <Runtime action="842B6C9F69CF41BFB0CCFC4D45FAC80A"/>
+        </Design>
+        <Design action="2C47F20A8B7C4659B0C1D664471DB345">
+            <Runtime action="36C9248482B4430D9C1F5B8043A3A83F"/>
+        </Design>
+        <Design action="AC10E82EFE6D46F6907A1856FCEC17F9">
+            <Runtime action="EAA1680FFDCD4ABD8E43C4E4BB30BBD9"/>
+        </Design>
+        <Design action="877B262A6BA34ED7A67F3A29BB226B20">
+            <Runtime action="206A6E149A2A4C05A1E9314D19F8CDE3"/>
+        </Design>
+        <Design action="F5311D3581A24FAAADDC2A766071BEF5">
+            <Runtime action="5D07C4FBB8B44C068FC17392AC175A07"/>
+        </Design>
+        <Design action="402F2CA5D75F4CD69FCF78B69E352F78">
+            <Runtime action="7A1A74C2B7A24E4CBCB6FEC66381CDF7"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Default/Mesnac.Action.Default.dll">
+            <Action action="D583AE252A2F4739BB33365899FDC9A5" class="Mesnac.Action.Default.SynchroData.IniForm"/>
+            <Action action="1942F1734E274046BBA560E773432C57" class="Mesnac.Action.Default.SynchroData.Insert"/>
+            <Action action="D5C76AEA0E7243CE9DF395A58D518BF1" class="Mesnac.Action.Default.SynchroData.Delete"/>
+            <Action action="F76269B481B24C7AAC24283C1BDC1476" class="Mesnac.Action.Default.SynchroData.Update"/>
+            <Action action="5C4594487EC14F349903B3996E767846" class="Mesnac.Action.Default.SynchroData.Select"/>
+
+            <Action action="842B6C9F69CF41BFB0CCFC4D45FAC80A" class="Mesnac.Action.Default.SynchroData.ClearForm"/>
+            <Action action="36C9248482B4430D9C1F5B8043A3A83F" class="Mesnac.Action.Default.SynchroData.SelectRow"/>
+            <Action action="206A6E149A2A4C05A1E9314D19F8CDE3" class="Mesnac.Action.Default.SynchroData.NextRow"/>
+            <Action action="EAA1680FFDCD4ABD8E43C4E4BB30BBD9" class="Mesnac.Action.Default.SynchroData.PreRow"/>
+            <Action action="5D07C4FBB8B44C068FC17392AC175A07" class="Mesnac.Action.Default.SynchroData.FirstRow"/>
+            <Action action="7A1A74C2B7A24E4CBCB6FEC66381CDF7" class="Mesnac.Action.Default.SynchroData.LastRow"/>
+            <Action action="E53B211B00DD43B9BA4CE103C603CEAD" class="Mesnac.Action.Default.SynchroData.LastTimeRow"/>
+        </Import>
+    </Runtime>
+</ActionService>

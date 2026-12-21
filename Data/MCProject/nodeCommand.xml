@@ -1,0 +1,9 @@
+<Object type="ActionFrom" name="Action">
+  <Property actionname="校秤设置" name="校秤设置" remark="调用校秤设置" guid="29D6DB6D6AD94BC48BC003E30DB4808F" />
+  <Property actionname="手动校秤" name="手动校秤" remark="调用手动校秤" guid="FF5F28A2A13741CA8F679575F5454CE9" />
+  <Property actionname="退出登录" name="退出登录" remark="退出登录" guid="614DEBB1279E42E2A0D73EE5251B629E" />
+  <Property actionname="系统配置" name="系统配置" remark="系统配置" guid="91CB1366D0BD42428D58B16CDC0F176B" />
+  <Property actionname="重新登录" name="重新登录" remark="重新登录" guid="F547127055354781BBBBA89A73A3155B" />
+  <Property actionname="历史曲线" name="打开曲线功能测试" remark="打开曲线功能测试" guid="916F2822D90E404FA6CCBB6ED5C229BF" />
+  <Property actionname="Spain" name="西班牙语" remark="西班牙语" guid="7D69C17614C54594BDE2F8AFBA3A1550" />
+</Object>

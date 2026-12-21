@@ -1,0 +1,1404 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Components>
+  <!--默认组件 begin-->
+    <Component Name="Form" Namespace="System.Windows.Forms" Asm="System.dll">
+        <Propertys>
+        </Propertys>
+    </Component>
+    <Component Name="FrmRunTemplate" Namespace="Mesnac.Gui.Common.FrmRunTemplate" Asm="Mesnac.Gui.Common.dll">
+        <Propertys>
+        </Propertys>
+    </Component>
+    <Component Name="MCButton" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+        <Propertys>
+            <Property Name="MCKey" Caption="业务标识" Group="业务" ControlPropertyName=""/>
+            <Property Name="TextName" Caption="文本" Group="动画" ControlPropertyName="TextValue"/>
+            <Property Name="BindingParam" Caption="关联变量" Group="动画" ControlPropertyName=""/>
+        </Propertys>
+    </Component>
+    <Component Name="LanguageButton" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+        <Property Name="BindingParam" Caption="画面跳转" Group="动画" ControlPropertyName=""/>
+      </Propertys>
+    </Component>
+    <Component Name="MCToolStripButton" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+        <Property Name="BindingParam" Caption="关联变量" Group="动画" ControlPropertyName=""/>
+      </Propertys>
+    </Component>
+    <Component Name="MCCheckBox" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+        <Propertys>
+            <Property Name="MCKey" Caption="业务标识" Group="业务" ControlPropertyName=""/>
+            <Property Name="TextName" Caption="文本" Group="动画" ControlPropertyName="MCValue"/>
+        </Propertys>
+    </Component>
+    <Component Name="MCCombobox" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+        <Propertys>
+            <Property Name="MCKey" Caption="业务标识" Group="业务" ControlPropertyName=""/>
+            <Property Name="TextName" Caption="文本" Group="动画" ControlPropertyName=""/>
+        </Propertys>
+    </Component>
+    <Component Name="MCDataGridView" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+        <Propertys>
+            <Property Name="MCKey" Caption="业务标识" Group="业务" ControlPropertyName=""/>
+        </Propertys>
+    </Component>
+    <Component Name="MCTreeView" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+        <Propertys>
+            <Property Name="MCKey" Caption="业务标识" Group="业务" ControlPropertyName=""/>
+        </Propertys>
+    </Component>
+    <Component Name="MCRadioButton" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+        <Propertys>
+            <Property Name="MCKey" Caption="业务标识" Group="业务" ControlPropertyName=""/>
+        </Propertys>
+    </Component>
+    <Component Name="MCDateTimePicker" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+        <Propertys>
+            <Property Name="MCKey" Caption="业务标识" Group="业务" ControlPropertyName=""/>
+        </Propertys>
+    </Component>
+    <Component Name="MCTextBox" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+        <Propertys>
+            <Property Name="MCKey" Caption="业务标识" Group="业务" ControlPropertyName=""/>
+            <Property Name="TextName" Caption="文本" Group="动画" ControlPropertyName="MCValue"/>
+        </Propertys>
+    </Component>
+    <Component Name="MCTextBoxTCAct" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+        <Propertys>
+            <Property Name="MCKey" Caption="业务标识" Group="业务" ControlPropertyName=""/>
+            <Property Name="TextName" Caption="文本" Group="动画" ControlPropertyName="MCValue"/>
+        </Propertys>
+    </Component>
+    <Component Name="MCSimpleTB" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+        <Property Name="MCKey" Caption="业务标识" Group="业务" ControlPropertyName=""/>
+        <Property Name="TextName" Caption="文本" Group="动画" ControlPropertyName=""/>
+      </Propertys>
+    </Component>
+    <Component Name="MCLabel" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+        <Propertys>
+            <Property Name="MCKey" Caption="业务标识" Group="业务" ControlPropertyName=""/>
+            <Property Name="TextName" Caption="文本" Group="动画" ControlPropertyName="TextValue"/>
+        </Propertys>
+    </Component>
+    <Component Name="SpecialLabelBlue" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+        <Property Name="MCKey" Caption="业务标识" Group="业务" ControlPropertyName=""/>
+        <Property Name="TextName" Caption="文本" Group="动画" ControlPropertyName="TextValue"/>
+      </Propertys>
+    </Component>
+    <Component Name="SpecialLabelGreen" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+        <Property Name="MCKey" Caption="业务标识" Group="业务" ControlPropertyName=""/>
+        <Property Name="TextName" Caption="文本" Group="动画" ControlPropertyName="TextValue"/>
+      </Propertys>
+    </Component>
+    <Component Name="SpecialLabel" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+        <Property Name="MCKey" Caption="业务标识" Group="业务" ControlPropertyName=""/>
+        <Property Name="CurWeightName" Caption="实时重量" Group="动画" ControlPropertyName="CurWeightValue"/>
+        <Property Name="WeighingStatusNameA" Caption="称量状态A" Group="动画" ControlPropertyName="WeighingStatusValueA"/>
+        <Property Name="WeighingStatusNameB" Caption="称量状态B" Group="动画" ControlPropertyName="WeighingStatusValueB"/>
+      </Propertys>
+    </Component>
+    <Component Name="InfoPanel" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+        <Property Name="MCKey" Caption="业务标识" Group="业务" ControlPropertyName=""/>
+      </Propertys>
+    </Component>
+    <Component Name="MCDataSource" Namespace="Mesnac.Controls.Base" Asm="Mesnac.Controls.Base.dll">
+        <Propertys>
+            <Property Name="MCKey" Caption="业务标识" Group="业务" ControlPropertyName="TableName"/>
+        </Propertys>
+    </Component>
+    <Component Name="Button" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+        <Propertys>
+            <Property Name="TextName" Caption="文本" Group="动画" ControlPropertyName="TextValue"/>
+        </Propertys>
+    </Component>
+    <Component Name="Label" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+        <Propertys>
+            <Property Name="TextName" Caption="文本" Group="动画" ControlPropertyName="TextValue"/>
+        </Propertys>
+    </Component>
+    <!--替换标签-->
+    <Component Name="ReplaceLabel" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+        <Propertys>
+            <Property Name="TextName" Caption="文本" Group="动画" ControlPropertyName="TextValue"/>
+        </Propertys>
+    </Component>
+    <!--组合标签-->
+    <Component Name="CombinedLabel" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+        <Propertys>
+            <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+            <Property Name="CompleteNumName" Caption="完成数" Group="动画" ControlPropertyName="CompleteNum"/>
+            <Property Name="WeightName" Caption="重量" Group="动画" ControlPropertyName="Weight"/>
+        </Propertys>
+        <DataBinding></DataBinding>
+    </Component>
+    <Component Name="TextBox" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+        <Propertys>
+            <Property Name="TextName" Caption="文本" Group="动画" ControlPropertyName="TextValue"/>
+        </Propertys>
+    </Component>
+    <!--实时曲线-->
+    <Component Name="Curve" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+        <Propertys>
+            <Property Name="PointName" Caption="值" Group="动画" ControlPropertyName="PointValue"/>
+        </Propertys>
+    </Component>
+    <!--多曲线-->
+    <Component Name="MultiCurve" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+        <Propertys>
+            <Property Name="MixTimeName" Caption="密炼时间" Group="密炼" ControlPropertyName="MixTime"/>
+            <Property Name="PointName1" Caption="曲线变量01" Group="动画" ControlPropertyName="PointValue1"/>
+            <Property Name="PointName2" Caption="曲线变量02" Group="动画" ControlPropertyName="PointValue2"/>
+            <Property Name="PointName3" Caption="曲线变量03" Group="动画" ControlPropertyName="PointValue3"/>
+            <Property Name="PointName4" Caption="曲线变量04" Group="动画" ControlPropertyName="PointValue4"/>
+            <Property Name="PointName5" Caption="曲线变量05" Group="动画" ControlPropertyName="PointValue5"/>
+            <Property Name="PointName6" Caption="曲线变量06" Group="动画" ControlPropertyName="PointValue6"/>
+            <Property Name="PointName7" Caption="曲线变量07" Group="动画" ControlPropertyName="PointValue7"/>
+            <Property Name="PointName8" Caption="曲线变量08" Group="动画" ControlPropertyName="PointValue8"/>
+            <Property Name="PointName9" Caption="曲线变量09" Group="动画" ControlPropertyName="PointValue9"/>
+            <Property Name="PointName10" Caption="曲线变量10" Group="动画" ControlPropertyName="PointValue10"/>
+            <Property Name="PointName11" Caption="曲线变量11" Group="动画" ControlPropertyName="PointValue11"/>
+            <Property Name="PointName12" Caption="曲线变量12" Group="动画" ControlPropertyName="PointValue12"/>
+        </Propertys>
+        <DataBinding></DataBinding>
+    </Component>
+    <!--可拖动多曲线-->
+    <Component Name="MultiCurveMove" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+        <Property Name="MixTimeName" Caption="密炼时间" Group="密炼" ControlPropertyName="MixTime"/>
+        <Property Name="PointName1" Caption="曲线变量01" Group="动画" ControlPropertyName="PointValue1"/>
+        <Property Name="PointName2" Caption="曲线变量02" Group="动画" ControlPropertyName="PointValue2"/>
+        <Property Name="PointName3" Caption="曲线变量03" Group="动画" ControlPropertyName="PointValue3"/>
+        <Property Name="PointName4" Caption="曲线变量04" Group="动画" ControlPropertyName="PointValue4"/>
+        <Property Name="PointName5" Caption="曲线变量05" Group="动画" ControlPropertyName="PointValue5"/>
+        <Property Name="PointName6" Caption="曲线变量06" Group="动画" ControlPropertyName="PointValue6"/>
+        <Property Name="PointName7" Caption="曲线变量07" Group="动画" ControlPropertyName="PointValue7"/>
+        <Property Name="PointName8" Caption="曲线变量08" Group="动画" ControlPropertyName="PointValue8"/>
+        <Property Name="PointName9" Caption="曲线变量09" Group="动画" ControlPropertyName="PointValue9"/>
+        <Property Name="PointName10" Caption="曲线变量10" Group="动画" ControlPropertyName="PointValue10"/>
+        <Property Name="PointName11" Caption="曲线变量11" Group="动画" ControlPropertyName="PointValue11"/>
+        <Property Name="PointName12" Caption="曲线变量12" Group="动画" ControlPropertyName="PointValue12"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--曲线图-->
+    <Component Name="MCTeeChart" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+        <Propertys>
+            <Property Name="MixTimeName" Caption="密炼时间" Group="密炼" ControlPropertyName="MixTime"/>
+            <Property Name="PointName1" Caption="曲线变量01" Group="动画" ControlPropertyName="PointValue1"/>
+            <Property Name="PointName2" Caption="曲线变量02" Group="动画" ControlPropertyName="PointValue2"/>
+            <Property Name="PointName3" Caption="曲线变量03" Group="动画" ControlPropertyName="PointValue3"/>
+            <Property Name="PointName4" Caption="曲线变量04" Group="动画" ControlPropertyName="PointValue4"/>
+            <Property Name="PointName5" Caption="曲线变量05" Group="动画" ControlPropertyName="PointValue5"/>
+            <Property Name="PointName6" Caption="曲线变量06" Group="动画" ControlPropertyName="PointValue6"/>
+            <Property Name="PointName7" Caption="曲线变量07" Group="动画" ControlPropertyName="PointValue7"/>
+            <Property Name="PointName8" Caption="曲线变量08" Group="动画" ControlPropertyName="PointValue8"/>
+            <Property Name="PointName9" Caption="曲线变量09" Group="动画" ControlPropertyName="PointValue9"/>
+            <Property Name="PointName10" Caption="曲线变量10" Group="动画" ControlPropertyName="PointValue10"/>
+            <Property Name="PointName11" Caption="曲线变量11" Group="动画" ControlPropertyName="PointValue11"/>
+            <Property Name="PointName12" Caption="曲线变量12" Group="动画" ControlPropertyName="PointValue12"/>
+        </Propertys>
+        <DataBinding></DataBinding>
+    </Component>
+    <!--柱状图-->
+    <Component Name="MCTeeChartBar" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+        <Property Name="MCKey" Caption="业务标识" Group="业务" ControlPropertyName=""/>
+      </Propertys>
+    </Component>
+    <!--饼状图-->
+    <Component Name="MCTeeChartPie" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+        <Property Name="MCKey" Caption="业务标识" Group="业务" ControlPropertyName=""/>
+      </Propertys>
+    </Component>
+    <!--仪表盘-->
+    <Component Name="Meter" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+        <Propertys>
+            <Property Name="ScaleName" Caption="指针值" Group="动画" ControlPropertyName="Value" />
+        </Propertys>
+    </Component>
+    <!--进度条-->
+    <Component Name="MCProgressBar" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+        <Propertys>
+            <Property Name="MCKey" Caption="业务标识" Group="业务" ControlPropertyName="TableName"/>
+        </Propertys>
+    </Component>
+    <!--进度条进阶版-->
+    <Component Name="MCProgressBarBetter" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+      <Propertys>
+        <Property Name="MCKey" Caption="业务标识" Group="业务" ControlPropertyName="TableName"/>
+        <Property Name="SetWeightName" Caption="设定重量" Group="动画" ControlPropertyName="SetWeightValue"/>
+        <Property Name="SetErrorName" Caption="设定误差" Group="动画" ControlPropertyName="SetErrorValue"/>
+        <Property Name="CurWeightName" Caption="实时重量" Group="动画" ControlPropertyName="CurWeightValue"/>
+      </Propertys>
+    </Component>
+    <!--报表-->
+    <Component Name="MCReport" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+        <Propertys>
+            <Property Name="MCKey" Caption="业务标识" Group="业务" ControlPropertyName="TableName"/>
+        </Propertys>
+    </Component>
+    <!--一键启动-->
+    <Component Name="MCStepShow" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+        <Propertys>
+            <Property Name="CurAutoStepNumName" Caption="当前步骤" Group="动画" ControlPropertyName="CurAutoStepNumber"/>
+            <Property Name="BindingParam" Caption="关联画面" Group="动画" ControlPropertyName=""/>
+        </Propertys>
+    </Component>
+    <!--手自动模式显示-->
+    <Component Name="SpinButton" Namespace="Mesnac.Controls.Default" Asm="Mesnac.Controls.Default.dll">
+        <Propertys>
+            <Property Name="AutoModeName" Caption="当前步骤" Group="动画" ControlPropertyName="AutoModeValue"/>
+        </Propertys>
+    </Component>
+  <!--默认组件 end -->
+  
+  <!--小料称量组件start-->
+    <!--料框-->
+    <Component Name="BasketView" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+    <Propertys>
+	    <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+    </Propertys>
+    </Component>
+    <!--报警灯-->
+    <Component Name="AlarmLight" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+    <Propertys>
+	    <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+    </Propertys>
+    </Component>
+    <!--报警灯(新)-->
+    <Component Name="AlarmLightNew" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+    <Propertys>
+	    <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+    </Propertys>
+    </Component>
+    <!--系统状态显示-->
+    <Component Name="SystemStateShow" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+    <Propertys>
+	    <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+    </Propertys>
+    </Component>
+    <!--状态显示按钮-->
+    <Component Name="StateButton" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+    <Propertys>
+	    <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+    </Propertys>
+    </Component>
+    <!--螺旋给料器(左)-->
+    <Component Name="LSCREW" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+    <Propertys>
+	    <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+    </Propertys>
+    </Component>
+    <!--螺旋给料器(右)-->
+    <Component Name="RSCREW" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+    <Propertys>
+	    <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+    </Propertys>
+    </Component>
+    <!--震动给料器(左)-->
+    <Component Name="LFEEDING" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+    <Propertys>
+	    <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+    </Propertys>
+    </Component>
+    <!--震动给料器(右)-->
+    <Component Name="RFEEDING" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+    <Propertys>
+	    <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+    </Propertys>
+    </Component>
+    <!--传送带-->
+    <Component Name="UCConveyor" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+    <Propertys>
+	    <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="ConveyorDirection"/>
+    </Propertys>
+    </Component>
+    <!--螺旋给料器大(左)-->
+    <Component Name="LSCREWBIG" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+    <Propertys>
+	    <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+    </Propertys>
+    </Component>
+    <!--震动给料器大(左)-->
+    <Component Name="LFEEDINGBIG" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+    <Propertys>
+	    <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+    </Propertys>
+    </Component>
+    <!--螺旋给料器大(右)-->
+    <Component Name="RSCREWBIG" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+    <Propertys>
+	    <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+    </Propertys>
+    </Component>
+    <!--震动给料器大(右)-->
+    <Component Name="RFEEDINGBIG" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+    <Propertys>
+	    <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+    </Propertys>
+    </Component>
+    <!--传送带(新)-->
+    <Component Name="UCConveyorNew" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+    <Propertys>
+	    <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+    </Propertys>
+    </Component>
+    <Component Name="AlarmListDataGridView" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+      <Propertys>
+        <Property Name="MCKey" Caption="业务标识" Group="业务" ControlPropertyName=""/>
+      </Propertys>
+    </Component>
+    <!--料仓门-->
+    <Component Name="Door" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--传送带（a）-->
+    <Component Name="CsdD" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--传送带（b）-->
+    <Component Name="CsdLR" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--秤-->
+    <Component Name="Weight" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="料桶到位信号" Group="动画" ControlPropertyName="Status"/>
+        <Property Name="UDStatusName" Caption="料桶升降信号" Group="动画" ControlPropertyName="UDStatus"/>
+      </Propertys>
+    </Component>
+    <!--管道--> 
+    <Component Name="UCConduit" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+      <Propertys>
+        <Property Name="StateName" Caption="状态值" Group="动画" ControlPropertyName="StateValue"/>
+      </Propertys>
+    </Component>
+    <!-- 双柱阻挡器 -->
+    <Component Name="DoubleBlocker" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!-- 重载阻挡器 -->
+    <Component Name="heavyLoadBlocker" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+  <!-- 给料器 -->
+  <Component Name="feeder" Namespace="Mesnac.Controls.ChemicalWeighing" Asm="Mesnac.Controls.ChemicalWeighing.dll">
+    <Propertys>
+      <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+    </Propertys>
+  </Component>
+  <!--小料称量组件end-->
+
+  <!--密炼组件 begin-->
+    <!--组合炭黑回收罐-->
+    <Component Name="CombinedCBRecycle" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="PressureSwitchStatusName" Caption="压力开关状态" Group="动画" ControlPropertyName="PressureSwitchStatus"/>
+        <Property Name="FanStatusName" Caption="风机状态" Group="动画" ControlPropertyName="FanStatus"/>
+        <Property Name="TopTubeStatusName" Caption="顶竖管状态" Group="动画" ControlPropertyName="TopTubeStatus"/>
+        <Property Name="MiddleUpTubeStatusName" Caption="中上竖管状态" Group="动画" ControlPropertyName="MiddleUpTubeStatus"/>
+        <Property Name="MiddleDownTubeStatusName" Caption="中下竖管状态" Group="动画" ControlPropertyName="MiddleDownTubeStatus"/>
+        <Property Name="BottomLeftTubeStatusName" Caption="底左竖管状态" Group="动画" ControlPropertyName="BottomLeftTubeStatus"/>
+        <Property Name="BottomRightTubeStatusName" Caption="底右竖管状态" Group="动画" ControlPropertyName="BottomRightTubeStatus"/>
+        <Property Name="DailyTankStatusName" Caption="罐状态" Group="动画" ControlPropertyName="DailyTankStatus"/>
+        <Property Name="UpSpiralFeederStatusName" Caption="上螺旋状态" Group="动画" ControlPropertyName="UpSpiralFeederStatus"/>
+        <Property Name="DownSpiralFeederStatusName" Caption="下螺旋状态" Group="动画" ControlPropertyName="DownSpiralFeederStatus"/>
+        <Property Name="UpOnoffStatusName" Caption="上通断阀状态" Group="动画" ControlPropertyName="UpOnoffStatus"/>
+        <Property Name="DownLeftOnoffStatusName" Caption="下左通断阀状态" Group="动画" ControlPropertyName="DownLeftOnoffStatus"/>
+        <Property Name="DownRightOnoffStatusName" Caption="下右通断阀状态" Group="动画" ControlPropertyName="DownRightOnoffStatus"/>
+      </Propertys>
+    </Component>
+    <!--组合日罐-->
+    <Component Name="CombinedDailyTank" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="PressureSwitchStatusName" Caption="压力开关状态" Group="动画" ControlPropertyName="PressureSwitchStatus"/>
+        <Property Name="TopTubeStatusName" Caption="顶端管的状态" Group="动画" ControlPropertyName="TopTubeStatus"/>
+        <Property Name="DedustStatusName" Caption="除尘的状态" Group="动画" ControlPropertyName="DedustStatus"/>
+        <Property Name="DailyTankStatusName" Caption="日罐的状态" Group="动画" ControlPropertyName="DailyTankStatus"/>
+        <Property Name="SpiralFeederStatusName" Caption="螺旋给料的状态" Group="动画" ControlPropertyName="SpiralFeederStatus"/>
+        <Property Name="BottomTubeStatusName" Caption="底部管的状态" Group="动画" ControlPropertyName="BottomTubeStatus"/>
+        <Property Name="OnoffValveStatusName" Caption="通断阀的状态" Group="动画" ControlPropertyName="OnoffValveStatus"/>
+      </Propertys>
+    </Component>
+    <!--组合阀-->
+    <Component Name="OnOffStatus" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="线圈状态" Group="动画" ControlPropertyName="OnOffLableStatus"/>
+        <Property Name="Coil1StatusName" Caption="反馈1状态" Group="动画" ControlPropertyName="Coil1Status"/>
+        <Property Name="Coil2StatusName" Caption="反馈2状态" Group="动画" ControlPropertyName="Coil2Status"/>
+        <Property Name="Coil3StatusName" Caption="反馈3状态" Group="动画" ControlPropertyName="Coil3Status"/>
+        <Property Name="Coil4StatusName" Caption="反馈4状态" Group="动画" ControlPropertyName="Coil4Status"/>
+      </Propertys>
+    </Component>
+    <!--组合密炼机-->
+    <Component Name="CombinedMixer" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="BatchFeederStatusName" Caption="导开机状态" Group="动画" ControlPropertyName="BatchFeederStatus"/>
+        <Property Name="RubberWeightStatusName" Caption="胶料称状态" Group="动画" ControlPropertyName="RubberWeightStatus"/>
+        <Property Name="RubberWeightMotorStatusName" Caption="胶料称电机状态" Group="动画" ControlPropertyName="RubberWeightMotorStatus"/>
+        <Property Name="RWWeightValueName" Caption="胶料称称量值" Group="动画" ControlPropertyName="RWWeightValue"/>
+        <Property Name="TransmissionBeltStatusName" Caption="传输带状态" Group="动画" ControlPropertyName="TransmissionBeltStatus"/>
+        <Property Name="CsdSensorStatusName" Caption="传送带光电开关状态" Group="动画" ControlPropertyName="CsdSensorStatus"/>
+        <Property Name="CsdMotorStatusName" Caption="传送带电机状态" Group="动画" ControlPropertyName="CsdMotorStatus"/>
+        <Property Name="SdsUpStatusName" Caption="上顶栓上" Group="动画" ControlPropertyName="SdsUpStatus"/>
+        <Property Name="SdsMiddleStatusName" Caption="上顶栓中" Group="动画" ControlPropertyName="SdsMiddleStatus"/>
+        <Property Name="SdsDownStatusName" Caption="上顶栓下" Group="动画" ControlPropertyName="SdsDownStatus"/>
+        <Property Name="JlmStatusName" Caption="加料门状态" Group="动画" ControlPropertyName="JlmStatus"/>
+        <Property Name="MixerStatusName" Caption="密炼机状态" Group="动画" ControlPropertyName="MixerStatus"/>
+        <Property Name="XlmStatusName" Caption="卸料门状态" Group="动画" ControlPropertyName="XlmStatus"/>
+      </Propertys>
+    </Component>
+    <!--组合管道-->
+    <Component Name="CombinedStraightTube" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="TopLeftTubeStatusName" Caption="顶左横管状态" Group="动画" ControlPropertyName="TopLeftTubeStatus"/>
+        <Property Name="TopRightTubeStatusName" Caption="顶右横管状态" Group="动画" ControlPropertyName="TopRightTubeStatus"/>
+        <Property Name="UpLeftTubeStatusName" Caption="上左竖管状态" Group="动画" ControlPropertyName="UpLeftTubeStatus"/>
+        <Property Name="UpRightTubeStatusName" Caption="上右竖管状态" Group="动画" ControlPropertyName="UpRightTubeStatus"/>
+        <Property Name="LeftOnoffStatusName" Caption="左通断阀状态" Group="动画" ControlPropertyName="LeftOnoffStatus"/>
+        <Property Name="RightOnoffStatusName" Caption="右通断阀状态" Group="动画" ControlPropertyName="RightOnoffStatus"/>
+        <Property Name="DownLeftTubeStatusName" Caption="下左竖管状态" Group="动画" ControlPropertyName="DownLeftTubeStatus"/>
+        <Property Name="DownRightTubeStatusName" Caption="下右竖管状态" Group="动画" ControlPropertyName="DownRightTubeStatus"/>
+        <Property Name="BottomLeftTubeStatusName" Caption="底左横管状态" Group="动画" ControlPropertyName="BottomLeftTubeStatus"/>
+        <Property Name="BottomRightTubeStatusName" Caption="底右横管状态" Group="动画" ControlPropertyName="BottomRightTubeStatus"/>
+      </Propertys>
+    </Component>
+    <!--组合炭黑称-->
+    <Component Name="CombinedCbWeight" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="CBWeightActOutStatusName" Caption="炭黑称卸料状态" Group="动画" ControlPropertyName="CBWeightActOutStatus"/>
+        <Property Name="CBWeightSetValueName" Caption="炭黑称设定值" Group="动画" ControlPropertyName="CBWeightSetValue"/>
+        <Property Name="CBWeightWeightValueName" Caption="炭黑称称量值" Group="动画" ControlPropertyName="CBWeightWeightValue"/>
+        <Property Name="UpOnoff1StatusName" Caption="上1通断阀状态" Group="动画" ControlPropertyName="UpOnoff1Status"/>
+        <Property Name="UpOnoff2StatusName" Caption="上2通断阀状态" Group="动画" ControlPropertyName="UpOnoff2Status"/>
+        <Property Name="TubeStatusName" Caption="管状态" Group="动画" ControlPropertyName="TubeStatus"/>
+        <Property Name="CBIMWeightStatusName" Caption="炭黑检料称状态" Group="动画" ControlPropertyName="CBIMWeightStatus"/>
+        <Property Name="DownOnoff1StatusName" Caption="下1通断阀状态" Group="动画" ControlPropertyName="DownOnoff1Status"/>
+        <Property Name="DownOnoff2StatusName" Caption="下2通断阀状态" Group="动画" ControlPropertyName="DownOnoff2Status"/>
+        <Property Name="DownOnoff3StatusName" Caption="下3通断阀状态" Group="动画" ControlPropertyName="DownOnoff3Status"/>
+        <Property Name="DownTubeStatusName" Caption="下横管状态" Group="动画" ControlPropertyName="DownTubeStatus" />
+      </Propertys>
+    </Component>
+    <!--组合油称-->
+    <Component Name="CombinedOilWeight" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="OilWeightActOutStatusName" Caption="油称卸料状态" Group="动画" ControlPropertyName="OilWeightActOutStatus"/>
+        <Property Name="OilWeightSetValueName" Caption="油称设定值" Group="动画" ControlPropertyName="OilWeightSetValue"/>
+        <Property Name="OilWeightWeightValueName" Caption="油称称量值" Group="动画" ControlPropertyName="OilWeightWeightValue"/>
+        <Property Name="UpOnoffStatusName" Caption="上通断阀状态" Group="动画" ControlPropertyName="UpOnoffStatus"/>
+        <Property Name="UpTubeStatusName" Caption="上左竖管状态" Group="动画" ControlPropertyName="UpTubeStatus"/>
+        <Property Name="OilHopperStatusName" Caption="油斗状态" Group="动画" ControlPropertyName="OilHopperStatus"/>
+        <Property Name="DownTubeStatusName" Caption="下竖管状态" Group="动画" ControlPropertyName="DownTubeStatus"/>
+        <Property Name="DownOnoffStatusName" Caption="下通断阀状态" Group="动画" ControlPropertyName="DownOnoffStatus"/>
+        <Property Name="DownHTubeStatusName" Caption="下横管状态" Group="动画" ControlPropertyName="DownHTubeStatus"/>
+      </Propertys>
+    </Component>
+    <!--配方步骤-->
+    <Component Name="RecipeMixing" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="DataName" Caption="配方数据" Group="动画" ControlPropertyName="Data"/>
+        <Property Name="FinishStatusName" Caption="一车结束标志" Group="动画" ControlPropertyName="FinishStatus"/>
+        <Property Name="CurrStepNumName" Caption="当前步骤" Group="动画" ControlPropertyName="CurrStepNum"/>
+        <Property Name="MixingTimeName" Caption="时间" Group="动画" ControlPropertyName="MixingTime"/>
+        <Property Name="MixingTempName" Caption="温度" Group="动画" ControlPropertyName="MixingTemp"/>
+        <Property Name="MixingEnergyName" Caption="能量" Group="动画" ControlPropertyName="MixingEnergy"/>
+        <Property Name="MixingPowerName" Caption="功率" Group="动画" ControlPropertyName="MixingPower"/>
+        <Property Name="MixingPressName" Caption="压力" Group="动画" ControlPropertyName="MixingPress"/>
+        <Property Name="MixingSpeedName" Caption="转速" Group="动画" ControlPropertyName="MixingSpeed"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--配方步骤-->
+    <Component Name="AlarmLabel" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="DataName" Caption="配方数据" Group="动画" ControlPropertyName="Data"/>
+        <Property Name="AlarmName1" Caption="报警信息1" Group="动画" ControlPropertyName="AlarmValue1"/>
+        <Property Name="AlarmName2" Caption="报警信息2" Group="动画" ControlPropertyName="AlarmValue2"/>
+        <Property Name="ControlAlarmName" Caption="控件报警" Group="动画" ControlPropertyName="ControlAlarmValue"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--PLC计划列表网格-->
+    <Component Name="PlcPlanListGridView" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="DataName" Caption="PLC计划列表" Group="动画" ControlPropertyName="Data"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--称量列表网格-->
+    <Component Name="WeightListGridView" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="DataName" Caption="胶料列表" Group="动画" ControlPropertyName="Data"/>
+        <Property Name="StepNumName" Caption="当前步骤" Group="动画" ControlPropertyName="StepNum"/>
+        <Property Name="CurrentRecipPlyName1" Caption="称量的第01种胶料" Group="动画" ControlPropertyName="CurrentRecipPly1"/>
+        <Property Name="CurrentRecipPlyName2" Caption="称量的第02种胶料" Group="动画" ControlPropertyName="CurrentRecipPly2"/>
+        <Property Name="CurrentRecipPlyName3" Caption="称量的第03种胶料" Group="动画" ControlPropertyName="CurrentRecipPly3"/>
+        <Property Name="CurrentRecipPlyName4" Caption="称量的第04种胶料" Group="动画" ControlPropertyName="CurrentRecipPly4"/>
+        <Property Name="CurrentRecipPlyName5" Caption="称量的第05种胶料" Group="动画" ControlPropertyName="CurrentRecipPly5"/>
+        <Property Name="CurrentRecipPlyName6" Caption="称量的第06种胶料" Group="动画" ControlPropertyName="CurrentRecipPly6"/>
+        <Property Name="CurrentRecipPlyName7" Caption="称量的第07种胶料" Group="动画" ControlPropertyName="CurrentRecipPly7"/>
+        <Property Name="CurrentRecipPlyName8" Caption="称量的第08种胶料" Group="动画" ControlPropertyName="CurrentRecipPly8"/>
+        <Property Name="CurrentRecipPlyName9" Caption="称量的第09种胶料" Group="动画" ControlPropertyName="CurrentRecipPly9"/>
+        <Property Name="CurrentRecipPlyName10" Caption="称量的第10种胶料" Group="动画" ControlPropertyName="CurrentRecipPly10"/>
+        <Property Name="CurrentRecipPlyName11" Caption="称量的第11种胶料" Group="动画" ControlPropertyName="CurrentRecipPly11"/>
+        <Property Name="CurrentRecipPlyName12" Caption="称量的第12种胶料" Group="动画" ControlPropertyName="CurrentRecipPly12"/>
+        <Property Name="CurrentRecipPlyName13" Caption="称量的第13种胶料" Group="动画" ControlPropertyName="CurrentRecipPly13"/>
+        <Property Name="CurrentRecipPlyName14" Caption="称量的第14种胶料" Group="动画" ControlPropertyName="CurrentRecipPly14"/>
+        <Property Name="CurrentRecipPlyName15" Caption="称量的第15种胶料" Group="动画" ControlPropertyName="CurrentRecipPly15"/>
+        <Property Name="PlyCurrentValueName1" Caption="第01种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue1"/>
+        <Property Name="PlyCurrentValueName2" Caption="第02种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue2"/>
+        <Property Name="PlyCurrentValueName3" Caption="第03种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue3"/>
+        <Property Name="PlyCurrentValueName4" Caption="第04种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue4"/>
+        <Property Name="PlyCurrentValueName5" Caption="第05种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue5"/>
+        <Property Name="PlyCurrentValueName6" Caption="第06种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue6"/>
+        <Property Name="PlyCurrentValueName7" Caption="第07种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue7"/>
+        <Property Name="PlyCurrentValueName8" Caption="第08种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue8"/>
+        <Property Name="PlyCurrentValueName9" Caption="第09种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue9"/>
+        <Property Name="PlyCurrentValueName10" Caption="第10种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue10"/>
+        <Property Name="PlyCurrentValueName11" Caption="第11种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue11"/>
+        <Property Name="PlyCurrentValueName12" Caption="第12种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue12"/>
+        <Property Name="PlyCurrentValueName13" Caption="第13种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue13"/>
+        <Property Name="PlyCurrentValueName14" Caption="第14种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue14"/>
+        <Property Name="PlyCurrentValueName15" Caption="第15种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue15"/>
+        <Property Name="EndAndWaitPloyName" Caption="称量结束等待送物料" Group="动画" ControlPropertyName="EndAndWaitPloy"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--密炼步骤网格-->
+    <Component Name="MixStepListGridView" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="DataName" Caption="密炼步骤" Group="动画" ControlPropertyName="Data"/>
+        <Property Name="StepNumName" Caption="当前步骤" Group="动画" ControlPropertyName="StepNum"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--胶料秤监控画面小料列表-->
+    <Component Name="SmallMaterialList" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="DataName" Caption="小料列表" Group="动画" ControlPropertyName="Data"/>
+        <Property Name="SmallMaterialName1" Caption="称量的第1种小料" Group="动画" ControlPropertyName="SmallMaterial1"/>
+        <Property Name="SmallMaterialName2" Caption="称量的第2种小料" Group="动画" ControlPropertyName="SmallMaterial2"/>
+        <Property Name="SmallMaterialName3" Caption="称量的第3种小料" Group="动画" ControlPropertyName="SmallMaterial3"/>
+        <Property Name="SmallMaterialName4" Caption="称量的第4种小料" Group="动画" ControlPropertyName="SmallMaterial4"/>
+        <Property Name="SmallMaterialName5" Caption="称量的第5种小料" Group="动画" ControlPropertyName="SmallMaterial5"/>
+        <Property Name="SmallMaterialName6" Caption="称量的第6种小料" Group="动画" ControlPropertyName="SmallMaterial6"/>
+        <Property Name="SmallMaterialValueName1" Caption="第1种小料实际值" Group="动画" ControlPropertyName="SmallMaterialValue1"/>
+        <Property Name="SmallMaterialValueName2" Caption="第2种小料实际值" Group="动画" ControlPropertyName="SmallMaterialValue2"/>
+        <Property Name="SmallMaterialValueName3" Caption="第3种小料实际值" Group="动画" ControlPropertyName="SmallMaterialValue3"/>
+        <Property Name="SmallMaterialValueName4" Caption="第4种小料实际值" Group="动画" ControlPropertyName="SmallMaterialValue4"/>
+        <Property Name="SmallMaterialValueName5" Caption="第5种小料实际值" Group="动画" ControlPropertyName="SmallMaterialValue5"/>
+        <Property Name="SmallMaterialValueName6" Caption="第6种小料实际值" Group="动画" ControlPropertyName="SmallMaterialValue6"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--胶料秤称量监控条码物料列表-->
+    <Component Name="BarcodeMaterialList" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="DataName" Caption="条码物料列表" Group="动画" ControlPropertyName="Data"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--解包站-->
+    <Component Name="BagOpenStation" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--导开机-->
+    <Component Name="BatchFeeder" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--压送罐-->
+    <Component Name="BlowingTank" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--炭黑秤-->
+    <Component Name="CBWeight" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="ActOutStatusName" Caption="卸料状态" Group="动画" ControlPropertyName="ActOutStatus"/>
+        <Property Name="SetValueName" Caption="设定值" Group="动画" ControlPropertyName="SetValue"/>
+        <Property Name="WeightValueName" Caption="称量值" Group="动画" ControlPropertyName="WeightValue"/>
+      </Propertys>
+    </Component>
+    <!--通用秤-->
+    <Component Name="WeightControl" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="秤状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--检量秤-->
+    <Component Name="WeightControlEZ" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="秤状态" Group="动画" ControlPropertyName="Status"/>
+        <Property Name="IsAlarmName" Caption="报警" Group="动画" ControlPropertyName="IsAlarm"/>
+      </Propertys>
+    </Component>
+    <!--炭黑检料秤-->
+    <Component Name="CBIMWeight" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--上顶栓-->
+    <Component Name="MixerSDS" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="上顶栓状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--加料门-->
+    <Component Name="ChargingDoor" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--日罐-->
+    <Component Name="DailyTank" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="综合料位" Group="动画" ControlPropertyName="Status"/>
+        <Property Name="HhLevelName" Caption="高高料位" Group="动画" ControlPropertyName="HhLevel"/>
+        <Property Name="HightLevel1Name" Caption="高料位1" Group="动画" ControlPropertyName="HighLevel1"/>
+        <Property Name="HighLevel2Name" Caption="高料位2" Group="动画" ControlPropertyName="HighLevel2"/>
+        <Property Name="MidLevelName" Caption="中料位" Group="动画" ControlPropertyName="MidLevel"/>
+        <Property Name="LowLevelName" Caption="低料位" Group="动画" ControlPropertyName="LowLevel"/>
+      </Propertys>
+    </Component>
+    <!--料仓-->
+    <Component Name="DailyTankEZ" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--除尘-->
+    <Component Name="Dedust" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--新日罐除尘器-->
+    <Component Name="DTDedust" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="DTDedustName" Caption="日罐除尘状态" Group="动画" ControlPropertyName="StatusValue"/>
+      </Propertys>
+    </Component>
+    <!--新阀-->
+    <Component Name="NewValve" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="NewValveName" Caption="状态" Group="动画" ControlPropertyName="StatusValue"/>
+      </Propertys>
+    </Component>
+    <!--新球阀-->
+    <Component Name="NewBallValve" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="NewBallValveName" Caption="状态" Group="动画" ControlPropertyName="StatusValue"/>
+      </Propertys>
+    </Component>
+    <!--新油泵-->
+    <Component Name="NewOilPump" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="NewOilPumpName" Caption="状态" Group="动画" ControlPropertyName="StatusValue"/>
+      </Propertys>
+    </Component>
+    <!--新总除尘-->
+    <Component Name="BigDedust" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="BigDedustName" Caption="状态" Group="动画" ControlPropertyName="StatusValue"/>
+      </Propertys>
+    </Component>
+    <!--左螺旋电机-->
+    <Component Name="LSpiralFeeder" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="LSpiralFeederName" Caption="状态" Group="动画" ControlPropertyName="StatusValue"/>
+      </Propertys>
+    </Component>
+    <!--右螺旋电机-->
+    <Component Name="RSpiralFeeder" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="RSpiralFeederName" Caption="状态" Group="动画" ControlPropertyName="StatusValue"/>
+      </Propertys>
+    </Component>
+    <!--新风机-->
+    <Component Name="NewFan" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="NewFanName" Caption="状态" Group="动画" ControlPropertyName="StatusValue"/>
+      </Propertys>
+    </Component>
+    <!--新传送带-->
+    <Component Name="NewTransmissionBelt" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="NewTransmissionBeltName" Caption="状态" Group="动画" ControlPropertyName="StatusValue"/>
+      </Propertys>
+    </Component>
+    <!--新传送带-->
+    <Component Name="NewTransmissionBeltA" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="NewTransmissionBeltAName" Caption="状态" Group="动画" ControlPropertyName="StatusValue"/>
+      </Propertys>
+    </Component>
+    <!--新炭黑秤-->
+    <Component Name="NewCBWeight" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="NewCBWeightName" Caption="状态" Group="动画" ControlPropertyName="StatusValue"/>
+      </Propertys>
+    </Component>
+    <!--新油秤-->
+    <Component Name="NewOilWeight" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="NewOilWeightName" Caption="状态" Group="动画" ControlPropertyName="StatusValue"/>
+      </Propertys>
+    </Component>
+    <!--新压送罐-->
+    <Component Name="PressTank" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--新密炼机-->
+    <Component Name="NewMixer" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--新密炼机进料口-->
+    <Component Name="MixerIn" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--新密炼机出料口-->
+    <Component Name="MixerOut" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--新密炼机转子-->
+    <Component Name="MixerRotor" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--新组合密炼机-->
+    <Component Name="NewComBinedMixer" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="SdsStatus" Caption="上顶栓" Group="动画" ControlPropertyName="SdsstatusValue"/>
+        <Property Name="MixerStatus" Caption="密炼机" Group="动画" ControlPropertyName="MixerstatusValue"/>
+        <Property Name="JlStatus" Caption="进料门" Group="动画" ControlPropertyName="JlstatusValue"/>
+        <Property Name="ClStatus" Caption="卸料门" Group="动画" ControlPropertyName="ClstatusValue"/>
+        <Property Name="BindingParam" Caption="关联变量" Group="动画" ControlPropertyName=""/>
+      </Propertys>
+    </Component>
+    <!--导切机-->
+    <Component Name="NewDQJ" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="LStatus" Caption="传送带电机" Group="动画" ControlPropertyName="LStatusValue"/>
+        <Property Name="RStatus" Caption="切刀电机" Group="动画" ControlPropertyName="RStatusValue"/>
+      </Propertys>
+    </Component>
+    <!--导切机1-->
+    <Component Name="NewDQJA" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="NewDQJ1Name" Caption="状态" Group="动画" ControlPropertyName="StatusValue"/>
+      </Propertys>
+    </Component>
+    <!--导切机2-->
+    <Component Name="NewDQJB" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="NewDQJ2Name" Caption="状态" Group="动画" ControlPropertyName="StatusValue"/>
+      </Propertys>
+    </Component>
+    <!--料位灯-->
+    <Component Name="NewLight" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--岔道阀上下-->
+    <Component Name="NewCDFUD" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--岔道阀左右-->
+    <Component Name="NewCDFLR" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--模式切换-->
+    <Component Name="ModeSwitch" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--侧吹阀-->
+    <Component Name="NewSideValve" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="NewSideValveName" Caption="状态" Group="动画" ControlPropertyName="StatusValue"/>
+      </Propertys>
+    </Component>
+    <!--秤信息框-->
+    <Component Name="WeightInformation" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="TitleColor" Caption="标题颜色" Group="动画" ControlPropertyName="ColorStatuse"/>
+        <Property Name="ModeStateName" Caption="模式" Group="动画" ControlPropertyName="ModeStatus"/>
+        <Property Name="RpName" Caption="配方名" Group="动画" ControlPropertyName="RpData"/>
+        <Property Name="WeightName" Caption="重量" Group="动画" ControlPropertyName="WeightData"/>
+        <Property Name="WeightSetName" Caption="设定" Group="动画" ControlPropertyName="WeightSetData"/>
+        <Property Name="WeightFinName" Caption="完成" Group="动画" ControlPropertyName="WeightFinData"/>
+        <Property Name="WeightStateName" Caption="状态" Group="动画" ControlPropertyName="WeightStateData"/>
+      </Propertys>
+    </Component>
+      <!--密炼信息框-->
+    <Component Name="MixerInformation" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="TitleColor" Caption="标题颜色" Group="动画" ControlPropertyName="ColorStatuse"/>
+        <Property Name="ModeStateName" Caption="模式" Group="动画" ControlPropertyName="ModeStatus"/>
+        <Property Name="RpName" Caption="配方名" Group="动画" ControlPropertyName="RpData"/>
+        <Property Name="Mixertemp" Caption="温度" Group="动画" ControlPropertyName="MixertempData"/>
+        <Property Name="Mixertime" Caption="时间" Group="动画" ControlPropertyName="MixertimeData"/>
+        <Property Name="MixerSetName" Caption="设定" Group="动画" ControlPropertyName="MixerSetData"/>
+        <Property Name="MixerFinName" Caption="完成" Group="动画" ControlPropertyName="MixerFinData"/>
+      </Propertys>
+    </Component>
+    <!--计划信息-->
+    <Component Name="PlanInforMation" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="RpName" Caption="配方名" Group="动画" ControlPropertyName="RpData"/>
+        <Property Name="PlanIDName" Caption="计划编号" Group="动画" ControlPropertyName="PlanIDData"/>
+        <Property Name="WeightSetName" Caption="设定" Group="动画" ControlPropertyName="WeightSetData"/>
+        <Property Name="WeightFinName" Caption="完成" Group="动画" ControlPropertyName="WeightFinData"/>
+      </Propertys>
+    </Component>
+    <!--称量信息表格-->
+    <Component Name="RecipeWeight" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="DataName" Caption="配方称量数据" Group="动画" ControlPropertyName="Data"/>
+        <Property Name="CurrStepName" Caption="当前步骤" Group="动画" ControlPropertyName="CurrStep"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--分页面左信息-->
+    <Component Name="DetailInforMation" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="WeightName" Caption="重量" Group="动画" ControlPropertyName="WeightData"/>
+        <Property Name="StateName" Caption="状态" Group="动画" ControlPropertyName="StateData"/>
+     
+      </Propertys>
+    </Component>
+      <!--差值信息-->
+    <Component Name="ChargeInforMation" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="WeightName" Caption="重量" Group="动画" ControlPropertyName="WeightData"/>
+        <Property Name="StateName" Caption="状态" Group="动画" ControlPropertyName="StateData"/>
+        <Property Name="WeightSetName" Caption="设定" Group="动画" ControlPropertyName="WeightSetData"/>
+        <Property Name="WeightFinName" Caption="完成" Group="动画" ControlPropertyName="WeightFinData"/>
+      </Propertys>
+    </Component>
+    <!--密炼步骤进度条-->
+    <Component Name="MixerProgressBar" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="MCKey" Caption="业务标识" Group="业务" ControlPropertyName="TableName"/>
+        <Property Name="MixGuideInfo" Caption="密炼启动引导" Group="动画" ControlPropertyName="MixGuideValue"/>
+      
+      </Propertys>
+    </Component>
+  
+    <!--脱水罐-->
+    <Component Name="DehydrationTank" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--卸料门-->
+    <Component Name="DischargeDoor" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--风机-->
+    <Component Name="Fan" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--油斗-->
+    <Component Name="OilHopper" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--油泵-->
+    <Component Name="OilPump" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--油罐-->
+    <Component Name="OilTank" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--油秤-->
+    <Component Name="OilWeight" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+        <Property Name="ActOutStatusName" Caption="卸料状态" Group="动画" ControlPropertyName="ActOutStatus"/>
+        <Property Name="SetValueName" Caption="设定值" Group="动画" ControlPropertyName="SetValue"/>
+        <Property Name="WeightValueName" Caption="称量值" Group="动画" ControlPropertyName="WeightValue"/>
+      </Propertys>
+    </Component>
+    <!--通断阀-->
+    <Component Name="OnoffValve" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--组合阀开关-->
+    <Component Name="OnoffValve2" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--压力开关-->
+    <Component Name="PressureSwitch" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--组合阀线圈-->
+    <Component Name="Coil" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--胶料秤-->
+    <Component Name="RubberWeight" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+        <Property Name="MotorStatusName" Caption="电机状态" Group="动画" ControlPropertyName="MotorStatus" />
+        <Property Name="WeightValueName" Caption="称量值" Group="动画" ControlPropertyName="WeightValue" />
+      </Propertys>
+    </Component>
+    <!--螺旋给料-->
+    <Component Name="SpiralFeeder" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--螺旋给料EZ-->
+    <Component Name="SpiralFeederEZ" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--岔道阀(入)-->
+    <Component Name="SwitchInValve" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--岔道阀(出)-->
+    <Component Name="SwitchOutValve" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--传送带-->
+    <Component Name="TransmissionBelt" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+        <Property Name="SensorStatusName" Caption="光电开关状态" Group="动画" ControlPropertyName="SensorStatus"/>
+        <Property Name="CsdMotorStatusName" Caption="传送带电机状态" Group="动画" ControlPropertyName="CsdMotorStatus"/>
+      </Propertys>
+    </Component>
+    <!--密炼机2-->
+    <Component Name="Mixer2" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="jlmStatusName" Caption="加料门状态" Group="动画" ControlPropertyName="jlmStatus"/>
+        <Property Name="mixerStatusName" Caption="密炼机状态" Group="动画" ControlPropertyName="mixerStatus"/>
+        <Property Name="xlmStatusName" Caption="卸料门状态" Group="动画" ControlPropertyName="xlmStatus"/>
+      </Propertys>
+    </Component>
+    <!--直管2-->
+    <!--
+      <Component Name="StraightTube2" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+          <Propertys>
+              <Property Name="StatusName" Caption="状态" Group="" ControlPropertyName="Status"/>
+          </Propertys>
+          <DataBinding>
+          </DataBinding>
+      </Component>
+      -->
+    <!--横管-->
+    <Component Name="StraightTubeH" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--竖管-->
+    <Component Name="StraightTubeV" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+    </Component>
+    <!--物料称量状态标签-->
+    <Component Name="MaterialStatus" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="FirstPloyName" Caption="正在称第01种物料" Group="动画" ControlPropertyName="FirstPloy"/>
+        <Property Name="SecondPloyName" Caption="正在称第02种物料" Group="动画" ControlPropertyName="SecondPloy"/>
+        <Property Name="ThirdPloyName" Caption="正在称第03种物料" Group="动画" ControlPropertyName="ThirdPloy"/>
+        <Property Name="FourthPloyName" Caption="正在称第04种物料" Group="动画" ControlPropertyName="FourthPloy"/>
+        <Property Name="FifthPloyName" Caption="正在称第05种物料" Group="动画" ControlPropertyName="FifthPloy"/>
+        <Property Name="SixthPloyName" Caption="正在称第06种物料" Group="动画" ControlPropertyName="SixthPloy"/>
+        <Property Name="SeventhPloyName" Caption="正在称第07种物料" Group="动画" ControlPropertyName="SeventhPloy"/>
+        <Property Name="EightPloyName" Caption="正在称第08种物料" Group="动画" ControlPropertyName="EighthPloy"/>
+        <Property Name="NinethPloyName" Caption="正在称第09种物料" Group="动画" ControlPropertyName="NinethPloy"/>
+        <Property Name="TenthPloyName" Caption="正在称第10种物料" Group="动画" ControlPropertyName="TenthPloy"/>
+        <Property Name="EleventhPloyName" Caption="正在称第11种物料" Group="动画" ControlPropertyName="EleventhPloy"/>
+        <Property Name="TwelvethPloyName" Caption="正在称第12种物料" Group="动画" ControlPropertyName="TwelvethPloy"/>
+        <Property Name="ThirteenthPloyName" Caption="正在称第13种物料" Group="动画" ControlPropertyName="ThirteenthPloy"/>
+        <Property Name="FourteenthPloyName" Caption="正在称第14种物料" Group="动画" ControlPropertyName="FourteenthPloy"/>
+        <Property Name="FifteenthPloyName" Caption="正在称第15种物料" Group="动画" ControlPropertyName="FifteenthPloy"/>
+        <Property Name="SendingPloyName" Caption="正在送物料" Group="动画" ControlPropertyName="SendingPloy"/>
+        <Property Name="EndAndWaitPloyName" Caption="称量结束等待送物料" Group="动画" ControlPropertyName="EndAndWaitPloy"/>
+        <Property Name="EndWeightName" Caption="结束称量" Group="动画" ControlPropertyName="EndWeight"/>
+        <Property Name="WeightAutoName" Caption="秤自动" Group="动画" ControlPropertyName="WeightAuto"/>
+      </Propertys>
+    </Component>
+    <!--密炼步骤标签-->
+    <Component Name="MixingStep" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="FinishStatusName" Caption="一车结束标志" Group="动画" ControlPropertyName="FinishStatus"/>
+        <Property Name="LengthMixerName" Caption="当前步骤" Group="动画" ControlPropertyName="LengthMixer"/>
+        <Property Name="DataName" Caption="配方数据" Group="动画" ControlPropertyName="Data"/>
+      </Propertys>
+    </Component>
+    <!--胶料重量偏差值标签-->
+    <Component Name="RecipPlyFact" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="DataName" Caption="胶料列表" Group="动画" ControlPropertyName="Data"/>
+        <Property Name="CurrentRecipPlyName1" Caption="称量的第01种胶料" Group="动画" ControlPropertyName="CurrentRecipPly1"/>
+        <Property Name="CurrentRecipPlyName2" Caption="称量的第02种胶料" Group="动画" ControlPropertyName="CurrentRecipPly2"/>
+        <Property Name="CurrentRecipPlyName3" Caption="称量的第03种胶料" Group="动画" ControlPropertyName="CurrentRecipPly3"/>
+        <Property Name="CurrentRecipPlyName4" Caption="称量的第04种胶料" Group="动画" ControlPropertyName="CurrentRecipPly4"/>
+        <Property Name="CurrentRecipPlyName5" Caption="称量的第05种胶料" Group="动画" ControlPropertyName="CurrentRecipPly5"/>
+        <Property Name="CurrentRecipPlyName6" Caption="称量的第06种胶料" Group="动画" ControlPropertyName="CurrentRecipPly6"/>
+        <Property Name="CurrentRecipPlyName7" Caption="称量的第07种胶料" Group="动画" ControlPropertyName="CurrentRecipPly7"/>
+        <Property Name="CurrentRecipPlyName8" Caption="称量的第08种胶料" Group="动画" ControlPropertyName="CurrentRecipPly8"/>
+        <Property Name="CurrentRecipPlyName9" Caption="称量的第09种胶料" Group="动画" ControlPropertyName="CurrentRecipPly9"/>
+        <Property Name="CurrentRecipPlyName10" Caption="称量的第10种胶料" Group="动画" ControlPropertyName="CurrentRecipPly10"/>
+        <Property Name="CurrentRecipPlyName11" Caption="称量的第11种胶料" Group="动画" ControlPropertyName="CurrentRecipPly11"/>
+        <Property Name="CurrentRecipPlyName12" Caption="称量的第12种胶料" Group="动画" ControlPropertyName="CurrentRecipPly12"/>
+        <Property Name="CurrentRecipPlyName13" Caption="称量的第13种胶料" Group="动画" ControlPropertyName="CurrentRecipPly13"/>
+        <Property Name="CurrentRecipPlyName14" Caption="称量的第14种胶料" Group="动画" ControlPropertyName="CurrentRecipPly14"/>
+        <Property Name="CurrentRecipPlyName15" Caption="称量的第15种胶料" Group="动画" ControlPropertyName="CurrentRecipPly15"/>
+        <Property Name="PlyCurrentValueName1" Caption="第01种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue1"/>
+        <Property Name="PlyCurrentValueName2" Caption="第02种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue2"/>
+        <Property Name="PlyCurrentValueName3" Caption="第03种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue3"/>
+        <Property Name="PlyCurrentValueName4" Caption="第04种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue4"/>
+        <Property Name="PlyCurrentValueName5" Caption="第05种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue5"/>
+        <Property Name="PlyCurrentValueName6" Caption="第06种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue6"/>
+        <Property Name="PlyCurrentValueName7" Caption="第07种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue7"/>
+        <Property Name="PlyCurrentValueName8" Caption="第08种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue8"/>
+        <Property Name="PlyCurrentValueName9" Caption="第09种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue9"/>
+        <Property Name="PlyCurrentValueName10" Caption="第10种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue10"/>
+        <Property Name="PlyCurrentValueName11" Caption="第11种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue11"/>
+        <Property Name="PlyCurrentValueName12" Caption="第12种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue12"/>
+        <Property Name="PlyCurrentValueName13" Caption="第13种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue13"/>
+        <Property Name="PlyCurrentValueName14" Caption="第14种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue14"/>
+        <Property Name="PlyCurrentValueName15" Caption="第15种胶料实际值" Group="动画" ControlPropertyName="PlyCurrentValue15"/>
+        <Property Name="FinishStatusName" Caption="一车结束标志" Group="动画" ControlPropertyName="FinishStatus"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--监控画面称量信息列表-->
+    <Component Name="RecipeInfoCB" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="SmallMaterialValueName1" Caption="第01种物料实际值" Group="动画" ControlPropertyName="SmallMaterialValue1"/>
+        <Property Name="SmallMaterialValueName2" Caption="第02种物料实际值" Group="动画" ControlPropertyName="SmallMaterialValue2"/>
+        <Property Name="SmallMaterialValueName3" Caption="第03种物料实际值" Group="动画" ControlPropertyName="SmallMaterialValue3"/>
+        <Property Name="SmallMaterialValueName4" Caption="第04种物料实际值" Group="动画" ControlPropertyName="SmallMaterialValue4"/>
+        <Property Name="SmallMaterialValueName5" Caption="第05种物料实际值" Group="动画" ControlPropertyName="SmallMaterialValue5"/>
+        <Property Name="SmallMaterialValueName6" Caption="第06种物料实际值" Group="动画" ControlPropertyName="SmallMaterialValue6"/>
+        <Property Name="SmallMaterialValueName7" Caption="第07种物料实际值" Group="动画" ControlPropertyName="SmallMaterialValue7"/>
+        <Property Name="SmallMaterialValueName8" Caption="第08种物料实际值" Group="动画" ControlPropertyName="SmallMaterialValue8"/>
+        <Property Name="SmallMaterialValueName9" Caption="第09种物料实际值" Group="动画" ControlPropertyName="SmallMaterialValue9"/>
+        <Property Name="SmallMaterialValueName10" Caption="第10种物料实际值" Group="动画" ControlPropertyName="SmallMaterialValue10"/>
+        <Property Name="SmallMaterialValueName11" Caption="第11种物料实际值" Group="动画" ControlPropertyName="SmallMaterialValue11"/>
+        <Property Name="SmallMaterialValueName12" Caption="第12种物料实际值" Group="动画" ControlPropertyName="SmallMaterialValue12"/>
+        <Property Name="SmallMaterialValueName13" Caption="第13种物料实际值" Group="动画" ControlPropertyName="SmallMaterialValue13"/>
+        <Property Name="SmallMaterialValueName14" Caption="第14种物料实际值" Group="动画" ControlPropertyName="SmallMaterialValue14"/>
+        <Property Name="SmallMaterialValueName15" Caption="第15种物料实际值" Group="动画" ControlPropertyName="SmallMaterialValue15"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--胶料秤监控画面小料列表-->
+    <Component Name="SmallMaterialList2" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="DataName" Caption="小料列表" Group="动画" ControlPropertyName="Data"/>
+        <Property Name="SmallMaterialName" Caption="称量的小料状态" Group="动画" ControlPropertyName="SmallMaterial"/>
+        <Property Name="SmallMaterialValueName" Caption="称量小料实际值" Group="动画" ControlPropertyName="SmallMaterialValue"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--胶料秤监控画面小料列表-->
+    <Component Name="SmallMaterialItem" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="DataName" Caption="小料列表" Group="动画" ControlPropertyName="Data"/>
+        <Property Name="SmallMaterialName" Caption="称量的小料状态" Group="动画" ControlPropertyName="SmallMaterial"/>
+        <Property Name="SmallMaterialValueName" Caption="称量小料实际值" Group="动画" ControlPropertyName="SmallMaterialValue"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--称量列表-->
+    <Component Name="WeightInfoList" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="MaterialValueName1" Caption="第01种物料实际值" Group="动画" ControlPropertyName="MaterialValue1"/>
+        <Property Name="MaterialValueName2" Caption="第02种物料实际值" Group="动画" ControlPropertyName="MaterialValue2"/>
+        <Property Name="MaterialValueName3" Caption="第03种物料实际值" Group="动画" ControlPropertyName="MaterialValue3"/>
+        <Property Name="MaterialValueName4" Caption="第04种物料实际值" Group="动画" ControlPropertyName="MaterialValue4"/>
+        <Property Name="MaterialValueName5" Caption="第05种物料实际值" Group="动画" ControlPropertyName="MaterialValue5"/>
+        <Property Name="MaterialValueName6" Caption="第06种物料实际值" Group="动画" ControlPropertyName="MaterialValue6"/>
+        <Property Name="MaterialValueName7" Caption="第07种物料实际值" Group="动画" ControlPropertyName="MaterialValue7"/>
+        <Property Name="MaterialValueName8" Caption="第08种物料实际值" Group="动画" ControlPropertyName="MaterialValue8"/>
+        <Property Name="MaterialValueName9" Caption="第09种物料实际值" Group="动画" ControlPropertyName="MaterialValue9"/>
+        <Property Name="MaterialValueName10" Caption="第10种物料实际值" Group="动画" ControlPropertyName="MaterialValue10"/>
+        <Property Name="MaterialValueName11" Caption="第11种物料实际值" Group="动画" ControlPropertyName="MaterialValue11"/>
+        <Property Name="MaterialValueName12" Caption="第12种物料实际值" Group="动画" ControlPropertyName="MaterialValue12"/>
+        <Property Name="MaterialValueName13" Caption="第13种物料实际值" Group="动画" ControlPropertyName="MaterialValue13"/>
+        <Property Name="MaterialValueName14" Caption="第14种物料实际值" Group="动画" ControlPropertyName="MaterialValue14"/>
+        <Property Name="MaterialValueName15" Caption="第15种物料实际值" Group="动画" ControlPropertyName="MaterialValue15"/>
+        <Property Name="DataName" Caption="配方称量数据" Group="动画" ControlPropertyName="Data"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--称量信息-->
+    <Component Name="WeightInfo" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="WeightStateName" Caption="状态" Group="动画" ControlPropertyName="WeightState"/>
+        <Property Name="WeightCountName" Caption="完成数" Group="动画" ControlPropertyName="WeightCount"/>
+        <Property Name="WeightDataName" Caption="重量" Group="动画" ControlPropertyName="WeightData"/>
+        <Property Name="DataName" Caption="配方称量数据" Group="动画" ControlPropertyName="Data"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--称量信息表格-->
+    <Component Name="WeightInfoTable" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="WeightStateName" Caption="状态" Group="动画" ControlPropertyName="WeightState"/>
+        <Property Name="WeightCountName" Caption="完成数" Group="动画" ControlPropertyName="WeightCount"/>
+        <Property Name="WeightDataName" Caption="重量" Group="动画" ControlPropertyName="WeightData"/>
+        <Property Name="DataName" Caption="配方称量数据" Group="动画" ControlPropertyName="Data"/>
+        <Property Name="CurrStepName" Caption="当前步骤" Group="动画" ControlPropertyName="CurrStep"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--密炼机信息表格-->
+    <Component Name="MixerInfo" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="RecipeName" Caption="配方名称" Group="动画" ControlPropertyName="RecipeData"/>
+        <Property Name="MixSet" Caption="设定" Group="动画" ControlPropertyName="SetData"/>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="StatusData"/>
+        <Property Name="MixPower" Caption="功率" Group="动画" ControlPropertyName="PowerData"/>
+        <Property Name="MixPress" Caption="压力" Group="动画" ControlPropertyName="PressData"/>
+        <Property Name="MixCurrent" Caption="电流" Group="动画" ControlPropertyName="CurrentData"/>
+        <Property Name="MixSpeed" Caption="转速" Group="动画" ControlPropertyName="SpeedData"/>
+        <Property Name="MixSetSpd" Caption="上顶栓" Group="动画" ControlPropertyName="SetSedData"/>
+        <Property Name="MixSide" Caption="辊距" Group="动画" ControlPropertyName="SideData"/>
+        <Property Name="MixFinish" Caption="完成" Group="动画" ControlPropertyName="FinishData"/>
+        <Property Name="MixTime" Caption="时间" Group="动画" ControlPropertyName="TimeData"/>
+        <Property Name="MixTemp" Caption="温度" Group="动画" ControlPropertyName="TempData"/>
+        <Property Name="MixOutDoor" Caption="卸料门" Group="动画" ControlPropertyName="OutDoorData"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--报警表格-->
+    <Component Name="AlarmListShow" Namespace="Mesnac.Controls.Feeding" Asm="Mesnac.Controls.Feeding.dll">
+      <Propertys>
+        <Property Name="DataName" Caption="配方数据" Group="动画" ControlPropertyName="Data"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+  <!--密炼组件 end-->
+
+  <!--低温一次法begin-->
+    <Component Name="OnOffLabel" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--挡胶板-->
+    <Component Name="RubberPlate" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--摆臂-->
+    <Component Name="SwingArm" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+      <Propertys>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--密炼信息-->
+    <Component Name="MixInfo" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+      <Propertys>
+        <Property Name="MixRecipeName" Caption="密炼配方" Group="动画" ControlPropertyName="MixRecipe"/>
+        <Property Name="OutRecipeName" Caption="出片配方" Group="动画" ControlPropertyName="OutRecipe"/>
+        <Property Name="PlanNumName" Caption="设定车数" Group="动画" ControlPropertyName="PlanNum"/>
+        <Property Name="OutNumName" Caption="出片车次" Group="动画" ControlPropertyName="OutNum"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--小车控件-->
+    <Component Name="Car" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+      <Propertys>
+        <Property Name="IsAlarmName" Caption="小车报警" Group="动画" ControlPropertyName="IsAlarm"/>
+        <Property Name="StatusName" Caption="小车物料" Group="动画" ControlPropertyName="Status1"/>
+        <Property Name="ModeName" Caption="卸料阀" Group="动画" ControlPropertyName="Mode"/>
+        <Property Name="PosName" Caption="小车实时位置" Group="动画" ControlPropertyName="Pos"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--新小车控件-->
+    <Component Name="NewCar" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+      <Propertys>
+        <Property Name="LiaoName" Caption="小车物料" Group="动画" ControlPropertyName="LiaoStatus1"/>
+        <Property Name="CarName" Caption="小车报警" Group="动画" ControlPropertyName="CarStatus1"/>
+        <Property Name="FaName" Caption="小车卸料阀" Group="动画" ControlPropertyName="FaStatus1"/>
+        <Property Name="PosName" Caption="小车实时位置" Group="动画" ControlPropertyName="Pos"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--小车信息-->
+    <Component Name="CarInfo" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+      <Propertys>
+        <Property Name="CarStatusName" Caption="小车状态" Group="动画" ControlPropertyName="CarStatus"/>
+        <Property Name="DriveStatusName" Caption="驱动状态" Group="动画" ControlPropertyName="DriveStatus"/>
+        <Property Name="CarPositionName" Caption="小车位置" Group="动画" ControlPropertyName="CarPosition"/>
+        <Property Name="CarSpeedName" Caption="小车速度" Group="动画" ControlPropertyName="CarSpeed"/>
+        <Property Name="CurrFeedingEquipName" Caption="当前送料机台" Group="动画" ControlPropertyName="CurrFeedingEquip"/>
+        <Property Name="CurrBackEquipName" Caption="当前返回机台" Group="动画" ControlPropertyName="CurrBackEquip"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--小车表格信息-->
+    <Component Name="CarInfoTable" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+      <Propertys>
+        <Property Name="CarStatusName" Caption="小车模式" Group="动画" ControlPropertyName="CarStatus"/>
+        <Property Name="DriveStatusName" Caption="小车状态" Group="动画" ControlPropertyName="DriveStatus"/>
+        <Property Name="CarPositionName" Caption="目标位置" Group="动画" ControlPropertyName="CarPosition"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--开炼信息-->
+    <Component Name="MachineInfo" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+      <Propertys>
+        <Property Name="RecipeName" Caption="配方名称" Group="动画" ControlPropertyName="Recipe"/>
+        <Property Name="TimeName" Caption="时间" Group="动画" ControlPropertyName="Time"/>
+        <Property Name="SpeedName" Caption="速度" Group="动画" ControlPropertyName="Speed"/>
+        <Property Name="RollawayName" Caption="辊距" Group="动画" ControlPropertyName="Rollaway"/>
+        <Property Name="TempName" Caption="温度" Group="动画" ControlPropertyName="Temp"/>
+        <Property Name="PowerName" Caption="功率" Group="动画" ControlPropertyName="Power"/>
+        <Property Name="OpenNumberName" Caption="开炼车次" Group="动画" ControlPropertyName="OpenNumber"/>
+        <Property Name="MixNumberName" Caption="密炼车次" Group="动画" ControlPropertyName="MixNumber"/>
+        <Property Name="StepName" Caption="步骤" Group="动画" ControlPropertyName="Step"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--开炼信息表格-->
+    <Component Name="MachineInfoTable" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+      <Propertys>
+        <Property Name="RecipeName" Caption="配方名称" Group="动画" ControlPropertyName="Recipe"/>
+        <Property Name="MixingTripsName" Caption="车次" Group="动画" ControlPropertyName="MixingTrips"/>
+        <Property Name="WeightName" Caption="检量秤重量" Group="动画" ControlPropertyName="Weight"/>
+        <Property Name="TimeName" Caption="时间" Group="动画" ControlPropertyName="Time"/>
+        <Property Name="RollawayName" Caption="辊距" Group="动画" ControlPropertyName="Rollaway"/>
+        <Property Name="TempName" Caption="胶温" Group="动画" ControlPropertyName="Temp"/>
+        <Property Name="StepName" Caption="下一步动作" Group="动画" ControlPropertyName="Step"/>
+        <Property Name="ActName" Caption="动作" Group="动画" ControlPropertyName="Act"/>
+        <Property Name="UseTimeName" Caption="用时" Group="动画" ControlPropertyName="UseTime"/>
+        <Property Name="OpenSpeedName" Caption="开炼机速度" Group="动画" ControlPropertyName="OpenSpeed"/>
+        <Property Name="CoolSpeedName" Caption="冷却鼓速度" Group="动画" ControlPropertyName="CoolSpeed"/>
+        <Property Name="WaterTempName" Caption="水温" Group="动画" ControlPropertyName="WaterTemp"/>
+        <Property Name="ModeName" Caption="模式" Group="动画" ControlPropertyName="Mode"/>
+        <Property Name="BehindCurrentName" Caption="后辊电流" Group="动画" ControlPropertyName="BehindCurrent"/>
+        <Property Name="FrontCurrentName" Caption="前辊电流" Group="动画" ControlPropertyName="FrontCurrent"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--硫磺秤信息-->
+    <Component Name="SulfurScaleInfo" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+      <Propertys>
+        <Property Name="PlanNumName" Caption="设定值" Group="动画" ControlPropertyName="PlanNum"/>
+        <Property Name="RealNumName" Caption="完成值" Group="动画" ControlPropertyName="RealNum"/>
+        <Property Name="ScaleWeightName" Caption="秤重量" Group="动画" ControlPropertyName="ScaleWeight"/>
+        <Property Name="StatusName" Caption="状态" Group="动画" ControlPropertyName="Status"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--硫磺秤信息表格-->
+    <Component Name="SulfurScaleInfoTable" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+      <Propertys>
+        <Property Name="PlanNumName" Caption="设定值" Group="动画" ControlPropertyName="PlanNum"/>
+        <Property Name="ActCodeName" Caption="动作" Group="动画" ControlPropertyName="ActCode"/>
+        <Property Name="ScaleWeightName" Caption="秤重量" Group="动画" ControlPropertyName="ScaleWeight"/>
+        <Property Name="CartfulName" Caption="设定车次" Group="动画" ControlPropertyName="Cartful"/>
+        <Property Name="OverCartfulName" Caption="完成车次" Group="动画" ControlPropertyName="OverCartful"/>
+        <Property Name="UpLimitName" Caption="上误差" Group="动画" ControlPropertyName="UpLimit"/>
+        <Property Name="LowLimitName" Caption="下误差" Group="动画" ControlPropertyName="LowLimit"/>
+        <Property Name="TolValueName" Caption="偏差" Group="动画" ControlPropertyName="TolValue"/>
+        <Property Name="TimeName" Caption="耗时" Group="动画" ControlPropertyName="Time"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--检量秤信息表格-->
+    <Component Name="LQOInfoTable" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+      <Propertys>
+        <Property Name="ActCodeName" Caption="动作" Group="动画" ControlPropertyName="ActCode"/>
+        <Property Name="ScaleWeightName" Caption="秤重量" Group="动画" ControlPropertyName="ScaleWeight"/>
+        <Property Name="TolValueName" Caption="偏差" Group="动画" ControlPropertyName="TolValue"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+    <!--配方步骤-->
+    <Component Name="RecipeOpening" Namespace="Mesnac.Controls.OneStepMixing" Asm="Mesnac.Controls.OneStepMixing.dll">
+      <Propertys>
+        <Property Name="OpeningTimeName" Caption="01时间" Group="动画" ControlPropertyName="OpeningTime"/>
+        <Property Name="CoolingDrumSpeedName" Caption="02冷却鼓速度" Group="动画" ControlPropertyName="CoolingDrumSpeed"/>
+        <Property Name="OpenMachineSpeedName" Caption="03开炼机速度" Group="动画" ControlPropertyName="OpenMachineSpeed"/>
+        <Property Name="RollawayName" Caption="04辊距" Group="动画" ControlPropertyName="Rollaway"/>
+        <Property Name="OpeningTempName" Caption="05温度" Group="动画" ControlPropertyName="OpeningTemp"/>
+        <Property Name="MixingPowerName" Caption="06功率" Group="动画" ControlPropertyName="MixingPower"/>
+        <Property Name="WaterTempName" Caption="07水温" Group="动画" ControlPropertyName="WaterTemp"/>
+        <Property Name="LengthMixerName" Caption="08当前步骤" Group="动画" ControlPropertyName="LengthMixer"/>
+        <Property Name="FinishStatusName" Caption="09一车结束标志" Group="动画" ControlPropertyName="FinishStatus"/>
+        <Property Name="DataName" Caption="配方数据" Group="动画数据" ControlPropertyName="Data"/>
+      </Propertys>
+      <DataBinding></DataBinding>
+    </Component>
+  <!--低温一次法end-->
+</Components>

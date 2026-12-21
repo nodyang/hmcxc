@@ -1,0 +1,3 @@
+<DataSources>
+  <DataSourceItem Name="DataSource1" Driver="MS SQL Server" Server="103.36.36.135,9030" UserName="sa" Password="!QAZ2wsx" DataBase="CWSS_Standard" ConnectionTimeout="5" DriverAssembly="ICSharpCode.Data.SQLServer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" DriverClass="ICSharpCode.Data.Core.DatabaseDrivers.SQLServer.SQLServerDatabaseDriver" DataSourceClass="ICSharpCode.Data.Core.DatabaseObjects.Database" />
+</DataSources>

@@ -1,0 +1,106 @@
+﻿<?xml version="1.0"?>
+<ActionService>
+    <Design>
+        <Path path="生产管理/生产计划">
+            <Action action="XL29E587A4434F37B4CD44547C71F158">
+                <Caption>窗体初始化</Caption>
+                <Remark>计划窗体初始化</Remark>
+            </Action>
+            <Action action="XLA8EB24C7F64AEB822BCA2F660456F0">
+                <Caption>刷新计划</Caption>
+                <Remark>刷新计划</Remark>
+            </Action>
+            <Action action="XLFA1B0154EC4BF9A85842E61F573666">
+                <Caption>添加</Caption>
+                <Remark>添加计划</Remark>
+            </Action>
+            <Action action="XLB5F8775C6F4DBFB628A7F67992B043">
+                <Caption>删除</Caption>
+                <Remark>删除计划</Remark>
+            </Action>
+            <Action action="XL43CD3276F0417CAC65197D1799B9B2">
+                <Caption>上移</Caption>
+                <Remark>上移计划</Remark>
+            </Action>
+            <Action action="XL731CC24667438B9FDD7E5BFC0CDEF3">
+                <Caption>下移</Caption>
+                <Remark>下移计划</Remark>
+            </Action>
+            <Action action="XL5F36B3CC9C4045BE93847D795D4CA5">
+                <Caption>终止计划</Caption>
+                <Remark>终止计划</Remark>
+            </Action>
+            <Action action="XLC67E5D04EC49FE861A2B092D3C08F7">
+                <Caption>修改计划数</Caption>
+                <Remark>修改生产计划数</Remark>
+            </Action>
+            <Action action="3E24793CFB7C4B20B0A3A3A4C5DF7679">
+              <Caption>手动接受计划更新</Caption>
+              <Remark>手动接受计划更新</Remark>
+            </Action>
+            <Action action="0D929E8ED9694288B13370EABC3DD9A8">
+              <Caption>生产预算</Caption>
+              <Remark>生产预算</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="XL29E587A4434F37B4CD44547C71F158">
+            <Runtime action="XLCC6E533A4F4996ABA68033DC7C65C0"/>
+            <Runtime action="XL647FE39D884C0F93A5D38D602DA313"/>
+        </Design>
+        <!--刷新计划-->
+        <Design action="XLA8EB24C7F64AEB822BCA2F660456F0">
+            <Runtime action="XL647FE39D884C0F93A5D38D602DA313"/>
+        </Design>
+        <!--添加-->
+        <Design action="XLFA1B0154EC4BF9A85842E61F573666">
+            <Runtime action="XL7F568118464E2CAACF7412D62F2BCA"/>
+        </Design>
+        <!--删除-->
+        <Design action="XLB5F8775C6F4DBFB628A7F67992B043">
+            <Runtime action="XLD0838B296F4A12A7142F556B06D536"/>
+        </Design>
+        <!--上移-->
+        <Design action="XL43CD3276F0417CAC65197D1799B9B2">
+            <Runtime action="XL569A1D600A4041B4A59FD884A274E2"/>
+        </Design>
+        <!--下移-->
+        <Design action="XL731CC24667438B9FDD7E5BFC0CDEF3">
+            <Runtime action="XL0730304B3448909E3F38EE284614EA"/>
+        </Design>
+        <!--终止计划-->
+        <Design action="XL5F36B3CC9C4045BE93847D795D4CA5">
+            <Runtime action="XLBB7212543D433C87FC0A1CC7FCF2B5"/>
+        </Design>
+        <!--修改计划数-->
+        <Design action="XLC67E5D04EC49FE861A2B092D3C08F7">
+            <Runtime action="XLB64CB43CE544929CC792B2EAADB25A"/>
+        </Design>
+        <!--手动接受计划更新-->
+        <Design action="3E24793CFB7C4B20B0A3A3A4C5DF7679">
+          <Runtime action="0F8F96C31A1045B0A018B1C3FA2611E1"/>
+        </Design>
+        <!--生产预算-->
+        <Design action="0D929E8ED9694288B13370EABC3DD9A8">
+          <Runtime action="0676BC70B78F4CFEA5F1AC04E0C3DD8F"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/ChemicalWeighing/Mesnac.Action.ChemicalWeighing.dll">
+          <Action action="XLCC6E533A4F4996ABA68033DC7C65C0" class="Mesnac.Action.ChemicalWeighing.Product.PptPlan.InitFormAction"/>
+          <Action action="XL647FE39D884C0F93A5D38D602DA313" class="Mesnac.Action.ChemicalWeighing.Product.PptPlan.RefreshAction"/>
+          <Action action="XL7F568118464E2CAACF7412D62F2BCA" class="Mesnac.Action.ChemicalWeighing.Product.PptPlan.InsertAction"/>
+          <Action action="XLD0838B296F4A12A7142F556B06D536" class="Mesnac.Action.ChemicalWeighing.Product.PptPlan.DeleteAction"/>
+          <Action action="XL569A1D600A4041B4A59FD884A274E2" class="Mesnac.Action.ChemicalWeighing.Product.PptPlan.MoveUpAction"/>
+          <Action action="XL0730304B3448909E3F38EE284614EA" class="Mesnac.Action.ChemicalWeighing.Product.PptPlan.MoveDownAction"/>
+          <Action action="XLBB7212543D433C87FC0A1CC7FCF2B5" class="Mesnac.Action.ChemicalWeighing.Product.PptPlan.StopAction"/>
+          <Action action="XLB64CB43CE544929CC792B2EAADB25A" class="Mesnac.Action.ChemicalWeighing.Product.PptPlan.ModifyPlanNumAction"/>
+          <Action action="0F8F96C31A1045B0A018B1C3FA2611E1" class="Mesnac.Action.ChemicalWeighing.Product.PptPlan.UpdatePlanStateClick"/>
+          <Action action="0676BC70B78F4CFEA5F1AC04E0C3DD8F" class="Mesnac.Action.ChemicalWeighing.Product.PptPlan.ProductionBudgetAction"/>
+        </Import>
+    </Runtime>
+</ActionService>

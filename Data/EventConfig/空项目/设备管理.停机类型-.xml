@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+  <Design>
+    <Path path="设备管理/基础数据维护/停机类型">
+      <Action action="D2BA01E95CCD4CE3B0E068B0E28EC21E">
+        <Caption>窗体初始化</Caption>
+        <Remark>窗体初始化</Remark>
+      </Action>
+      <Action action="F553EA5D-8730-4900-83D6-5954CCE69A34">
+        <Caption>查询</Caption>
+        <Remark>查询停机类型信息</Remark>
+      </Action>
+      <Action action="8D44B800-BD46-45CC-8B9F-B47C2133C0C0">
+        <Caption>添加</Caption>
+        <Remark>添加停机类型信息</Remark>
+      </Action>
+    </Path>
+  </Design>
+
+  <DesignToRuntime>
+    <!--窗体初始化-->
+    <Design action="D2BA01E95CCD4CE3B0E068B0E28EC21E">
+        <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+        <Runtime action="0DA50DB7391B4432BA421D5490A5ECFD"/>
+    </Design>
+    <!--查询-->
+    <Design action="F553EA5D-8730-4900-83D6-5954CCE69A34">
+      <Runtime action="7FB14A93-A980-4E9F-B917-C954501F88C7"/>
+    </Design>
+    <!--添加-->
+    <Design action="8D44B800-BD46-45CC-8B9F-B47C2133C0C0">
+      <Runtime action="389F3A26-B332-4898-8111-404DCD470A23"/>
+    </Design>
+  </DesignToRuntime>
+
+  <Runtime>
+    <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+      <Action action="0DA50DB7391B4432BA421D5490A5ECFD" class="Mesnac.Action.Feeding.Equip.EqmStopType.InitFormAction"/>
+      <Action action="7FB14A93-A980-4E9F-B917-C954501F88C7" class="Mesnac.Action.Feeding.Equip.EqmStopType.SelectAction"/>
+      <Action action="389F3A26-B332-4898-8111-404DCD470A23" class="Mesnac.Action.Feeding.Equip.EqmStopType.InsertAction"/>
+    </Import>
+  </Runtime>
+</ActionService>

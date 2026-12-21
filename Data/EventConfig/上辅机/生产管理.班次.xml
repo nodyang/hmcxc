@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ActionService>
+    <Design>
+        <Path path="生产管理/班次">
+            <Action action="3D92D2771CCC4CD48AAD274F8473D1B7">
+                <Caption>窗体初始化</Caption>
+                <Remark>窗体初始化</Remark>
+            </Action>
+            <Action action="DC6BD2856AF54AB3BAEC2CE68B47A7B5">
+                <Caption>查询</Caption>
+                <Remark>查询班次信息</Remark>
+            </Action>
+            <Action action="9DEFD94F666641AE8010EF3A3BF46AB1">
+                <Caption>添加</Caption>
+                <Remark>添加班次</Remark>
+            </Action>
+            <Action action="21409A0B38B141028B75C7239D69160B">
+                <Caption>下传PLC</Caption>
+                <Remark>下传班次时间至PLC</Remark>
+            </Action>
+        </Path>
+    </Design>
+
+    <DesignToRuntime>
+        <!--窗体初始化-->
+        <Design action="3D92D2771CCC4CD48AAD274F8473D1B7">
+            <Runtime action="D583AE252A2F4739BB33365899FDC9A5"/>
+            <Runtime action="C45CF53552A847668647E57239ED0B63"/>
+        </Design>
+        <!--查询-->
+        <Design action="DC6BD2856AF54AB3BAEC2CE68B47A7B5">
+            <Runtime action="4F13346DC1764885A417B1CAA9B6E324"/>
+        </Design>
+        <!--添加-->
+        <Design action="9DEFD94F666641AE8010EF3A3BF46AB1">
+            <Runtime action="3C87C3C205C64331970713BF21145071"/>
+        </Design>
+        <!--下传PLC-->
+        <Design action="21409A0B38B141028B75C7239D69160B">
+            <Runtime action="EC29BCD611A54AA7985603CBD0051D81"/>
+        </Design>
+    </DesignToRuntime>
+
+    <Runtime>
+        <Import assembly = "Data/Action/Feeding/Mesnac.Action.Feeding.dll">
+            <Action action="C45CF53552A847668647E57239ED0B63" class="Mesnac.Action.Feeding.Product.PptShift.InitFormAction"/>
+            <Action action="4F13346DC1764885A417B1CAA9B6E324" class="Mesnac.Action.Feeding.Product.PptShift.SelectAction"/>
+            <Action action="3C87C3C205C64331970713BF21145071" class="Mesnac.Action.Feeding.Product.PptShift.InsertAction"/>
+            <Action action="EC29BCD611A54AA7985603CBD0051D81" class="Mesnac.Action.Feeding.Product.PptShift.DownloadAction"/>
+        </Import>
+    </Runtime>
+</ActionService>
