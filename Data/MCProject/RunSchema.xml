@@ -7,7 +7,7 @@
   <!--网络服务器连接检测模式:0-网络库检测，1-Ping检测-->
   <add key="CheckConnectMode" value="1" />
   <!--网络数据库服务器IP地址-->
-  <add key="NetDbServerIP" value="127.0.0.1" />
+  <add key="NetDbServerIP" value="192.168.1.230" />
   <!--本地数据库-->
   <add key="DataSource.Local" value="DataSource1" />
   <!--本地曲线库-->
