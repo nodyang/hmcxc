@@ -7,7 +7,7 @@
   <!--网络服务器连接检测模式:0-网络库检测，1-Ping检测-->
   <add key="CheckConnectMode" value="1" />
   <!--网络数据库服务器IP地址-->
-  <add key="NetDbServerIP" value="192.168.1.230" />
+  <add key="NetDbServerIP" value="127.0.0.1" />
   <!--本地数据库-->
   <add key="DataSource.Local" value="DataSource1" />
   <!--本地曲线库-->
@@ -28,7 +28,7 @@
   <!--消息窗口显示模式，0-显示3秒自动关闭，1-手动关闭-->
   <add key="MessageDialogMode" value="0" />
   <!--最后一次登录上辅机的本地用户-->
-  <add key="LocalUserGUID" value="00000002-0000-0000-0000-000000000003" />
+  <add key="LocalUserGUID" value="00000002-0000-0000-0000-000000000001" />
   <!--默认小数精度，即保留几位小数，最大3位小数-->
   <add key="DefaultPrecision" value="3" />
   <!--工艺回溯系统路径-->

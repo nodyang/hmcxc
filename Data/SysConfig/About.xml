@@ -10,8 +10,8 @@
     <SID>41157F64-6CF7-44BD-A4FB-D38847EF7423</SID>
     <URL>
     </URL>
-    <PLCVersion>西门子:S_V1.0S</PLCVersion>
-    <PlCVersionState>1</PlCVersionState>
+    <PLCVersion>无法获取PLC类型版本</PLCVersion>
+    <PlCVersionState>0</PlCVersionState>
     <ProCode>S-202402126</ProCode>
     <CustomName>海程新材料（芜湖）20工位全自动小料</CustomName>
     <Warning>
